@@ -140,7 +140,11 @@ footer.site .net li span{white-space:nowrap}
 html.consent-known:not(.consent-open) .consent{display:none}
 html:not(.consent-known) body>:not(#consent):not(.consent-status),html.consent-open body>:not(#consent):not(.consent-status){filter:blur(8px);pointer-events:none;user-select:none}
 .consent-in{width:min(34rem,100%);background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 60px rgba(11,47,49,.28);padding:28px 24px 24px}
-.consent h2{font-size:1.6rem;margin:0 0 10px}
+.consent-brand{display:flex;flex-wrap:nowrap;align-items:center;gap:10px;min-width:0;margin:0 0 8px}
+.consent-brand svg{width:36px;height:36px;flex:none}
+.consent-name{margin:0;min-width:0;font:800 1.25rem/1 var(--sans);letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+.consent-name b{color:var(--brand)}
+.consent h2{font-size:1rem;font-weight:700;letter-spacing:0;line-height:1.3;margin:0 0 10px;color:var(--muted)}
 .consent p{margin:0 0 18px;font-size:1.05rem;line-height:1.5;color:var(--ink)}
 .consent a{color:var(--brand-d);font-weight:700}
 .consent-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}

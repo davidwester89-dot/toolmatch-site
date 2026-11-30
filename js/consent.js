@@ -133,9 +133,9 @@ function build() {
   el.className = 'consent';
   el.setAttribute('role', 'dialog');
   el.setAttribute('aria-modal', 'true');
-  el.setAttribute('aria-labelledby', 'consent-title');
+  el.setAttribute('aria-labelledby', 'consent-name consent-title');
   el.setAttribute('aria-describedby', 'consent-text');
-  el.innerHTML = '<div class="consent-in"><h2 id="consent-title">Cookies</h2>'
+  el.innerHTML = '<div class="consent-in"><div class="consent-brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0f6e6e"/><path d="M11 21.5l6 6 12-13" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 4.5l1.3 3.2 3.2 1.3-3.2 1.3L31 13.5l-1.3-3.2L26.5 9l3.2-1.3z" fill="#f0a83c"/></svg><span id="consent-name" class="consent-name">Tool<b>Match</b></span></div><h2 id="consent-title">Cookies</h2>'
     + '<p id="consent-text">We gebruiken cookies om bezoeken te meten en de site te verbeteren. <a href="' + BASE + '/privacy/#cookies">Privacy en cookies</a></p>'
     + '<div class="consent-btns"><button type="button" class="consent-btn" data-c="yes">Accepteren</button>'
     + '<button type="button" class="consent-btn consent-essential" data-c="no">Alleen essentieel</button></div></div>';

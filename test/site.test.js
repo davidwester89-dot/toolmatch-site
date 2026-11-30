@@ -96,6 +96,19 @@ test('cookiemuur in de layout, buiten main, Consent Mode standaard denied', () =
   assert.equal(priv.includes('Weigeren'), false);
 });
 
+test('cookiemuur toont het headerlogo en de sitenaam', () => {
+  const h = read(join(ROOT, 'index.html'));
+  const headerSvg = (h.match(/<header class="site">[\s\S]*?<a class="logo"[^>]*>(<svg[\s\S]*?<\/svg>)/) || [])[1];
+  assert.ok(headerSvg, 'headerlogo ontbreekt');
+  const at = h.indexOf('<div id="consent"');
+  const dialog = h.slice(at, h.indexOf('<script type="module"', at));
+  assert.ok(dialog.includes(headerSvg), 'dialooglogo wijkt af van het headerlogo');
+  assert.match(dialog, /aria-labelledby="consent-name consent-title"/);
+  assert.match(dialog, /<span id="consent-name" class="consent-name">Tool<b>Match<\/b><\/span>/);
+  assert.match(dialog, /<h2 id="consent-title">Cookies<\/h2>/);
+  assert.equal((dialog.match(/<svg /g) || []).length, 1);
+});
+
 test('externe links: noopener; partnerlinks nooit zonder sponsored', () => {
   for (const f of pages) for (const m of read(f).matchAll(/<a [^>]*href="https?:\/\/(?!toolmatch\.nl)[^"]*"[^>]*>/g)) {
     assert.ok(/rel="[^"]*noopener/.test(m[0]), f + ' ' + m[0]);

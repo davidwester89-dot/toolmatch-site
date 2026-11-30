@@ -70,6 +70,32 @@ test('GA alleen via consent.js (geen gtag inline), JSON-LD geldig', () => {
   assert.ok(read(join(ROOT, 'js/keuzehulp.js')).includes("from './consent.js'"));
 });
 
+test('cookiemuur in de layout, buiten main, Consent Mode standaard denied', () => {
+  const h = read(join(ROOT, 'index.html'));
+  const main = h.slice(h.indexOf('<main'), h.indexOf('</main>'));
+  assert.equal(main.includes('role="dialog"'), false);
+  assert.match(h, /role="dialog"/);
+  assert.match(h, /aria-modal="true"/);
+  assert.match(h, />Accepteren</);
+  assert.match(h, />Alleen essentieel</);
+  assert.equal(h.includes('>Weigeren<'), false);
+  const src = (h.match(/<script>(\(function\(\)\{[\s\S]*?\}\)\(\);)<\/script>/) || [])[1];
+  assert.ok(src, 'inline consent-stub ontbreekt');
+  assert.match(src, /analytics_storage:'denied'/);
+  assert.match(src, /ad_storage:'denied'/);
+  assert.match(src, /ad_user_data:'denied'/);
+  assert.match(src, /ad_personalization:'denied'/);
+  assert.equal(src.includes("analytics_storage:'granted'"), false);
+  const hash = createHash('sha256').update(src).digest('base64');
+  assert.ok(h.includes(`'sha256-${hash}'`), 'CSP-hash dekt de inline stub niet');
+  assert.equal(read(join(ROOT, 'style.css')).includes('has-consent'), false);
+  const priv = read(join(ROOT, 'privacy/index.html'));
+  assert.match(priv, /Alleen essentieel/);
+  assert.match(priv, /tm-consent/);
+  assert.equal(priv.includes('(geen cookie)'), false);
+  assert.equal(priv.includes('Weigeren'), false);
+});
+
 test('externe links: noopener; partnerlinks nooit zonder sponsored', () => {
   for (const f of pages) for (const m of read(f).matchAll(/<a [^>]*href="https?:\/\/(?!toolmatch\.nl)[^"]*"[^>]*>/g)) {
     assert.ok(/rel="[^"]*noopener/.test(m[0]), f + ' ' + m[0]);

@@ -1,4 +1,4 @@
-import json, html, os, re, subprocess
+import json, html, os, re, subprocess, hashlib, base64
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAANDEN_NL=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december']
 def BUILD_ISO():
@@ -7,13 +7,45 @@ def BUILD_ISO():
 def BUILD_NL():
     y,m,d=BUILD_ISO().split('-')
     return f"{int(d)} {MAANDEN_NL[int(m)-1]} {y}"
+# Cookiemuur: alleen /privacy/ heeft een bodywijziging (L7). Vast de mergedag, niet BUILD_DATE,
+# anders herschrijft de L7-check de datum en glipt een verkeerde fallback erdoor.
+PRIVACY_UPDATED='2026-11-30'
+def PRIVACY_NL():
+    y,m,d=PRIVACY_UPDATED.split('-')
+    return f"{int(d)} {MAANDEN_NL[int(m)-1]} {y}"
 # Trengo-partnerlink: alleen pagina's met een echte wijziging in deze hash.
 # /ai-chatbot-website/: body (knop + partnerzin). /keuzehulp/: client-side via partnerlinks.js.
 # Hubs niet tillen. lastmod gaat niet achteruit (beide stonden op 18-11).
 TRENGO_PAD=('/ai-chatbot-website/','/keuzehulp/')
 os.chdir(ROOT)
 D='https://toolmatch.nl'
-CSP='''<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; object-src 'none'">'''
+# Inline in <head>: Consent Mode v2 staat standaard op denied, en een bekende keuze verbergt de muur vóór de eerste paint.
+# Versie 2 moet gelijk blijven aan CONSENT_VERSION in js/lib/consent.js. gtag.js zit hier niet in.
+CONSENT_SRC="""(function(){
+window.dataLayer=window.dataLayer||[];
+if(!window.gtag)window.gtag=function(){window.dataLayer.push(arguments);};
+window.gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+window.gtag('set','ads_data_redaction',true);
+window.gtag('set','url_passthrough',false);
+var KEY='tm-consent',VER=2,MAX=365*864e5;
+function ok(c){if(!c||c.v!==VER||(c.choice!=='granted'&&c.choice!=='denied'))return false;var t=Date.parse(c.date);if(!isFinite(t))return false;var n=Date.now();return n-t<=MAX&&t-n<=864e5;}
+function read(){try{if(ok(JSON.parse(localStorage.getItem(KEY))))return true;}catch(e){}try{var parts=('; '+document.cookie).split('; '+KEY+'=');if(parts.length<2)return false;return ok(JSON.parse(decodeURIComponent(parts.pop().split(';').shift())));}catch(e){return false;}}
+if(read())document.documentElement.classList.add('consent-known');
+})();"""
+CONSENT_HASH=base64.b64encode(hashlib.sha256(CONSENT_SRC.encode()).digest()).decode()
+CONSENT_TAG='<script>'+CONSENT_SRC+'</script>'
+CSP=f'''<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-{CONSENT_HASH}' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; object-src 'none'">'''
+CONSENT_WALL='''<div id="consent" class="consent" role="dialog" aria-modal="true" aria-labelledby="consent-title" aria-describedby="consent-text">
+  <div class="consent-in">
+    <h2 id="consent-title">Cookies</h2>
+    <p id="consent-text">We gebruiken cookies om bezoeken te meten en de site te verbeteren. <a href="/privacy/#cookies">Privacy en cookies</a></p>
+    <div class="consent-btns">
+      <button type="button" class="consent-btn" data-c="yes">Accepteren</button>
+      <button type="button" class="consent-btn consent-essential" data-c="no">Alleen essentieel</button>
+    </div>
+  </div>
+</div>
+'''
 MARK='<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0f6e6e"/><path d="M11 21.5l6 6 12-13" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 4.5l1.3 3.2 3.2 1.3-3.2 1.3L31 13.5l-1.3-3.2L26.5 9l3.2-1.3z" fill="#f0a83c"/></svg>'
 # BreadcrumbList voor de losse pagina's (Home › pagina), gelijk aan het zichtbare kruimelpad.
 BC_LOSSE={'/over/':'Over ToolMatch','/partnerlinks/':'Partnerlinks','/contact/':'Contact','/disclaimer/':'Disclaimer','/privacy/':'Privacy en cookies'}
@@ -22,7 +54,7 @@ def bc_losse(path):
     crumb={"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":D+"/"},{"@type":"ListItem","position":2,"name":BC_LOSSE[path],"item":D+path}]}
     # Privacy kreeg op 9-11 een zichtbare tekstwijziging (directe partnerlink). Andere losse pagina's blijven een kale BreadcrumbList.
     if path=='/privacy/':
-        ld={"@context":"https://schema.org","@graph":[{"@type":"WebPage","url":D+path,"name":BC_LOSSE[path],"inLanguage":"nl-NL","dateModified":"2026-11-17"},crumb]}
+        ld={"@context":"https://schema.org","@graph":[{"@type":"WebPage","url":D+path,"name":BC_LOSSE[path],"inLanguage":"nl-NL","dateModified":PRIVACY_UPDATED},crumb]}
     else:
         ld={"@context":"https://schema.org",**crumb}
     return '<script type="application/ld+json">\n'+json.dumps(ld,ensure_ascii=False,indent=1)+'\n</script>\n'
@@ -57,6 +89,7 @@ def head(path,title,desc,ogt,extra=''):
 <link rel="preload" href="/fonts/inter-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script src="/js/nav.js" defer></script>
+{CONSENT_TAG}
 {extra}</head>
 <body>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
@@ -105,7 +138,7 @@ FOOT_T=f'''<footer class="site">
     <p class="fine">© 2026 ToolMatch — alle rechten voorbehouden · <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a></p>
   </div>
 </footer>
-@@SCRIPTS@@
+{CONSENT_WALL}@@SCRIPTS@@
 </body>
 </html>
 '''
@@ -277,15 +310,27 @@ def sub(path,title,desc,crumb,h1,lead,body):
 </main>
 
 '''+FOOT
-PRIV='''      <h2 id="cookies">Cookies en statistieken</h2>
-      <p>Als je de site voor het eerst bezoekt, vragen we of je cookies voor statistieken goedvindt. Je kiest zelf: <strong>Accepteren</strong> of <strong>Weigeren</strong>.</p>
+PRIV=f'''      <h2 id="cookies">Cookies en statistieken</h2>
+      <p>Als je de site voor het eerst bezoekt, vragen we in een venster of je cookies voor statistieken goedvindt. Je kiest zelf: <strong>Accepteren</strong> of <strong>Alleen essentieel</strong>. De knoppen zijn gelijk. Tot je kiest, is de pagina erachter niet te gebruiken.</p>
       <ul>
-        <li><strong>Weiger je, of kies je niets?</strong> Dan plaatsen we geen cookies en laden we geen statistieken. Er gaat dan geen verzoek naar Google.</li>
-        <li><strong>Accepteer je?</strong> Dan meten we met Google Analytics 4 hoe de site wordt gebruikt, bijvoorbeeld welke pagina's worden bekeken. Google Analytics zet daarvoor cookies (_ga en _ga_…), die maximaal 12 maanden bewaard blijven.</li>
+        <li><strong>Alleen essentieel.</strong> Dan laden we geen statistieken. Er gaat geen verzoek naar Google en we plaatsen geen Analytics-cookies.</li>
+        <li><strong>Accepteren.</strong> Dan meten we met Google Analytics 4 hoe de site wordt gebruikt, bijvoorbeeld welke pagina's worden bekeken. Google Analytics zet daarvoor cookies (_ga en _ga_…), die maximaal 12 maanden bewaard blijven.</li>
       </ul>
-      <p>We hebben Google Analytics zo ingesteld dat er geen advertentiegegevens worden gedeeld: Google-signalen en advertentiepersonalisatie staan uit. We sturen alleen het adres van de pagina mee, zonder de extra tekst achter het vraagteken.</p>
-      <p>Je keuze bewaren we in de opslag van je eigen browser (geen cookie). Na 12 maanden vragen we het opnieuw.</p>
-      <p><strong>Van gedachten veranderd?</strong> Via <a href="/privacy/#cookies" data-consent-open>Cookie-instellingen</a> (ook onderaan elke pagina) pas je je keuze aan. Kies je Weigeren, dan stoppen de statistieken en wissen we de Analytics-cookies.</p>
+      <p>We hebben Google Analytics zo ingesteld dat er geen advertentiegegevens worden gedeeld: Google-signalen en advertentiepersonalisatie staan uit, en meten start pas na Accepteren. We sturen alleen het adres van de pagina mee, zonder de extra tekst achter het vraagteken.</p>
+      <div class="tbl">
+        <table class="cookies">
+          <caption class="sr">Cookies op ToolMatch</caption>
+          <thead>
+            <tr><th>Cookie</th><th>Doel</th><th>Bewaartermijn</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>tm-consent</td><td>Onthoudt je keuze (essentieel). Dezelfde keuze staat ook in de browseropslag onder de sleutel tm-consent.</td><td>12 maanden</td></tr>
+            <tr><td>_ga en _ga_…</td><td>Statistieken via Google Analytics 4. Alleen na Accepteren.</td><td>maximaal 12 maanden</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Na 12 maanden, of als deze uitleg verandert, vragen we je keuze opnieuw.</p>
+      <p><strong>Van gedachten veranderd?</strong> Via <a href="/privacy/#cookies" data-consent-open>Cookie-instellingen</a> (ook onderaan elke pagina) pas je je keuze aan. Kies je Alleen essentieel, dan stoppen de statistieken en wissen we de Analytics-cookies.</p>
 
       <h2>Geen account, geen nieuwsbrief</h2>
       <p>Je hoeft geen account aan te maken en er is geen nieuwsbrief. Je antwoorden in de keuzehulp blijven in je browser en staan alleen in de adresbalk; die tekst sturen we nooit naar Google.</p>
@@ -303,7 +348,7 @@ PRIV='''      <h2 id="cookies">Cookies en statistieken</h2>
       <h2>Je rechten</h2>
       <p>Je mag vragen welke gegevens we van je hebben en vragen om ze te laten verwijderen. Mail daarvoor naar <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>. Ben je het niet eens met hoe we met je gegevens omgaan, dan kun je een klacht indienen bij de <a href="https://www.autoriteitpersoonsgegevens.nl/" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>
 
-      <p class="note">Redactie ToolMatch · bijgewerkt op 17 november 2026</p>'''
+      <p class="note">Redactie ToolMatch · bijgewerkt op {PRIVACY_NL()}</p>'''
 OVER='''      <h2>Wie we zijn</h2>
       <p>ToolMatch wordt gemaakt door Redactie ToolMatch. We zoeken uit wat tools echt doen, wat ze per maand kosten en hoe ze met je gegevens omgaan. Dat zetten we in gewone taal op een rij, voor ondernemers die zelf hun tools kiezen: van zzp'ers tot kleine teams.</p>
 
@@ -319,7 +364,7 @@ OVER='''      <h2>Wie we zijn</h2>
       <p>Een vraag, een tip of een fout gezien? Mail naar <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>.</p>
 
       <p class="note">Redactie ToolMatch · bijgewerkt op 3 november 2026</p>'''
-open('privacy/index.html','w').write(sub('/privacy/','Privacy en cookies | ToolMatch','Hoe ToolMatch met je gegevens omgaat: geen cookies zonder toestemming, en Google Analytics alleen als je op Accepteren klikt.','Privacy en cookies','Privacy en cookies','ToolMatch verzamelt zo min mogelijk. Zonder jouw toestemming plaatsen we geen cookies en meten we niets.',PRIV))
+open('privacy/index.html','w').write(sub('/privacy/','Privacy en cookies | ToolMatch','Hoe ToolMatch met je gegevens omgaat: statistieken alleen na Accepteren, en je keuze 12 maanden in browser en cookie.','Privacy en cookies','Privacy en cookies','ToolMatch verzamelt zo min mogelijk. Tot je een keuze maakt plaatsen we geen cookies en meten we niets.',PRIV))
 open('over/index.html','w').write(sub('/over/','Over ToolMatch: wie we zijn en hoe we werken','ToolMatch helpt ondernemers de juiste (AI-)tools kiezen. Lees hoe Redactie ToolMatch werkt: onafhankelijk, met echte prijzen en privacy als criterium.','Over ToolMatch','Over ToolMatch','ToolMatch helpt ondernemers de juiste (AI-)tools te kiezen, zonder geld en tijd te verspillen aan abonnementen die niet bij hun werk passen.',OVER))
 exec(open('scripts/pages.py').read())
 exec(open('scripts/spokes.py').read())
@@ -352,6 +397,7 @@ LASTMOD.update(SALON_INLINK_PAD)  # inlink naar /boekingssysteem-salon/ vanaf af
 LASTMOD.update(CTA_NEUTRAAL_PAD); LASTMOD.update({u:WL_UPD[u] for u in WL_UPD})  # onbetaalde CTA's neutraal 17-11 (L7); hubs niet tillen
 LASTMOD.update({u:BUILD_ISO() for u in TRENGO_PAD})  # Trengo-partnerlink: alleen body/client-wijziging; datum = BUILD_DATE (nuchter_datums bewaart later via max)
 LASTMOD[CANVA]=BUILD_ISO()  # Canva-gids: privacy-URL-fix live op 19-11; alleen deze pagina, hub /gids/ niet tillen
+LASTMOD['/privacy/']=PRIVACY_UPDATED  # cookiemuur: body van /privacy/ (L7); hubs niet tillen
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{D}{u}</loc><lastmod>{LASTMOD.get(u,GC)}</lastmod></url>\n' for u in URLS)+'</urlset>\n')
 
 # GitHub Pages: vaste alias, geen artikel en niet in de sitemap.

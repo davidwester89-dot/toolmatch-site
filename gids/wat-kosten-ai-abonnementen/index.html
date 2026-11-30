@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bID5qhBj02IXPUCz24il+CVwdaCb6FajjP+eKu2uMjY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="impact-site-verification" value="4cedf3a1-b7d3-4bae-8898-6a31939e1d08">
 <meta name="e08923fead07e26" content="c805cc3c2262098e1a99fce841da04b0" />
@@ -27,6 +27,17 @@
 <link rel="preload" href="/fonts/inter-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script src="/js/nav.js" defer></script>
+<script>(function(){
+window.dataLayer=window.dataLayer||[];
+if(!window.gtag)window.gtag=function(){window.dataLayer.push(arguments);};
+window.gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+window.gtag('set','ads_data_redaction',true);
+window.gtag('set','url_passthrough',false);
+var KEY='tm-consent',VER=2,MAX=365*864e5;
+function ok(c){if(!c||c.v!==VER||(c.choice!=='granted'&&c.choice!=='denied'))return false;var t=Date.parse(c.date);if(!isFinite(t))return false;var n=Date.now();return n-t<=MAX&&t-n<=864e5;}
+function read(){try{if(ok(JSON.parse(localStorage.getItem(KEY))))return true;}catch(e){}try{var parts=('; '+document.cookie).split('; '+KEY+'=');if(parts.length<2)return false;return ok(JSON.parse(decodeURIComponent(parts.pop().split(';').shift())));}catch(e){return false;}}
+if(read())document.documentElement.classList.add('consent-known');
+})();</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -242,6 +253,16 @@
     <p class="fine">© 2026 ToolMatch — alle rechten voorbehouden · <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a></p>
   </div>
 </footer>
+<div id="consent" class="consent" role="dialog" aria-modal="true" aria-labelledby="consent-title" aria-describedby="consent-text">
+  <div class="consent-in">
+    <h2 id="consent-title">Cookies</h2>
+    <p id="consent-text">We gebruiken cookies om bezoeken te meten en de site te verbeteren. <a href="/privacy/#cookies">Privacy en cookies</a></p>
+    <div class="consent-btns">
+      <button type="button" class="consent-btn" data-c="yes">Accepteren</button>
+      <button type="button" class="consent-btn consent-essential" data-c="no">Alleen essentieel</button>
+    </div>
+  </div>
+</div>
 <script type="module" src="/js/consent.js"></script>
 </body>
 </html>

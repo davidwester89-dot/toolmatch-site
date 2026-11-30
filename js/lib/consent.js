@@ -1,17 +1,42 @@
 // Toestemming voor statistieken (Google Analytics 4). Pure logica, getest in test/consent.test.js.
 // - Zonder toestemming wordt gtag.js nooit geladen (geen verzoek naar Google).
-// - De keuze staat in localStorage (geen cookie), met versie en datum; na 12 maanden of bij een nieuwe versie vragen we opnieuw.
-// - Intrekken: status 'denied', _ga-cookies wissen en Analytics stoppen.
+// - De keuze staat 12 maanden in localStorage én in een first-party cookie, met versie en datum.
+//   Ontbreekt de ene, dan geldt de andere. Na 12 maanden of bij een nieuwe versie vragen we opnieuw.
+// - Consent Mode v2: standaard alles denied; analytics_storage wordt pas 'granted' na Accepteren, daarna laden we gtag.js.
+// - Alleen essentieel: status 'denied', _ga-cookies wissen en Analytics stoppen. De keuze-cookie blijft staan.
 
 export const CONSENT_KEY = 'tm-consent';
-export const CONSENT_VERSION = 1;
+export const CONSENT_COOKIE = 'tm-consent';
+export const CONSENT_VERSION = 2;
 export const MAX_AGE_DAYS = 365;
 export const GA_ID_RE = /^G-[A-Z0-9]{4,20}$/;
 
-/** Lees de opgeslagen keuze. Geeft null als er niets (geldigs) is, de versie anders is of de keuze ouder is dan 12 maanden. */
-export function readConsent(storage, now = new Date()) {
-  let raw;
-  try { raw = storage.getItem(CONSENT_KEY); } catch { return null; }
+function safeGet(storage) {
+  try { return storage.getItem(CONSENT_KEY); } catch { return null; }
+}
+
+/** Ruwe cookie-waarde (zonder decode) of null. */
+export function readCookieRaw(doc, name = CONSENT_COOKIE) {
+  const raw = String((doc && doc.cookie) || '');
+  for (const part of raw.split(';')) {
+    const i = part.indexOf('=');
+    if (i < 0) continue;
+    if (part.slice(0, i).trim() === name) return part.slice(i + 1).trim();
+  }
+  return null;
+}
+
+function decodeCookieValue(raw) {
+  if (raw == null || raw === '') return null;
+  let text = String(raw);
+  if (text.includes('%')) {
+    try { text = decodeURIComponent(text); } catch { /* laat de ruwe tekst staan */ }
+  }
+  return text;
+}
+
+/** Geldige keuze of null (ontbrekend, andere versie, kapot, ouder dan 12 maanden of te ver in de toekomst). */
+export function parseConsent(raw, now = new Date()) {
   if (!raw) return null;
   let c;
   try { c = JSON.parse(raw); } catch { return null; }
@@ -21,13 +46,35 @@ export function readConsent(storage, now = new Date()) {
   return c;
 }
 
-export function saveConsent(storage, choice, now = new Date()) {
+/**
+ * Lees de opgeslagen keuze. Eerst localStorage, daarna de first-party cookie als de opslag leeg of ongeldig is.
+ * @param {Storage} storage
+ * @param {Date} [now]
+ * @param {Document} [doc]
+ */
+export function readConsent(storage, now = new Date(), doc = null) {
+  const fromStore = parseConsent(safeGet(storage), now);
+  if (fromStore) return fromStore;
+  if (!doc) return null;
+  return parseConsent(decodeCookieValue(readCookieRaw(doc, CONSENT_COOKIE)), now);
+}
+
+/** SameSite=Lax, Secure, Path=/, Max-Age=365 dagen. De waarde is hetzelfde JSON als in localStorage. */
+export function writeConsentCookie(doc, json) {
+  if (!doc) return;
+  const maxAge = MAX_AGE_DAYS * 86400;
+  doc.cookie = `${CONSENT_COOKIE}=${encodeURIComponent(json)}; Max-Age=${maxAge}; Path=/; SameSite=Lax; Secure`;
+}
+
+export function saveConsent(storage, choice, now = new Date(), doc = null) {
   const c = { v: CONSENT_VERSION, choice, date: now.toISOString() };
-  try { storage.setItem(CONSENT_KEY, JSON.stringify(c)); } catch { /* opslag geblokkeerd: keuze geldt alleen voor deze pagina */ }
+  const json = JSON.stringify(c);
+  try { storage.setItem(CONSENT_KEY, json); } catch { /* opslag geblokkeerd: keuze geldt via de cookie, of alleen deze pagina */ }
+  writeConsentCookie(doc, json);
   return c;
 }
 
-/** Wis alle Google Analytics-cookies (_ga, _ga_<id>, _gid, _gat*) op dit domein en het hoofddomein. */
+/** Wis alle Google Analytics-cookies (_ga, _ga_<id>, _gid, _gat*) op dit domein en het hoofddomein. De keuze-cookie blijft. */
 export function clearGaCookies(doc, hostname) {
   const names = String(doc.cookie || '').split(';').map((s) => s.split('=')[0].trim()).filter((n) => /^_g(a|id|at)/.test(n));
   const parts = hostname.split('.');
@@ -70,6 +117,8 @@ export function isInternal(storage) {
   try { return storage.getItem(INTERN_KEY) === '1'; } catch { return false; }
 }
 
+const DENIED = { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+
 /**
  * Toestemmingsbeheer. Afhankelijkheden worden meegegeven zodat het testbaar is zonder browser.
  * @param {{gaId:string, storage:Storage, doc:Document, win:object, hostname:string, load:(src:string)=>void, now?:()=>Date}} o
@@ -82,16 +131,29 @@ export function createConsent({ gaId, storage, doc, win, hostname, load, now = (
 
   function gtag() { (win.dataLayer = win.dataLayer || []).push(arguments); }
 
+  /** Ontbrekende kopie aanvullen, zonder de datum te verversen. */
+  function syncStores(rec) {
+    if (!rec) return;
+    const fromLs = parseConsent(safeGet(storage), now());
+    const fromCk = doc ? parseConsent(decodeCookieValue(readCookieRaw(doc, CONSENT_COOKIE)), now()) : null;
+    if (fromLs && !fromCk) writeConsentCookie(doc, JSON.stringify(fromLs));
+    if (fromCk && !fromLs) {
+      try { storage.setItem(CONSENT_KEY, JSON.stringify(fromCk)); } catch { /* alleen de cookie onthoudt de keuze */ }
+    }
+  }
+
   function start() {
     if (!enabled) return;
     win[`ga-disable-${gaId}`] = false;
     active = true;
+    win.gtag = win.gtag || gtag;
     if (loaded) { gtag('consent', 'update', { analytics_storage: 'granted' }); return; }
     loaded = true;
-    win.gtag = gtag;
-    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    // Standaard denied (nooit al granted). Daarna pas de update, en dan pas gtag.js.
+    gtag('consent', 'default', DENIED);
     gtag('set', 'ads_data_redaction', true);
     gtag('set', 'url_passthrough', false);
+    gtag('consent', 'update', { analytics_storage: 'granted' });
     gtag('js', now());
     // Schone URL voor alle hits (ook latere events), nooit de invoer uit de querystring.
     const page = { page_location: cleanUrl(win.location && win.location.href), page_referrer: cleanUrl(doc.referrer) };
@@ -119,8 +181,13 @@ export function createConsent({ gaId, storage, doc, win, hostname, load, now = (
     get loaded() { return loaded; },
     get active() { return active; },
     /** Keuze van de bezoeker: 'granted', 'denied' of null (nog niet gekozen / verlopen). */
-    choice() { return enabled ? (readConsent(storage, now())?.choice ?? null) : null; },
-    /** Bij het laden van een pagina: alleen starten als er een geldige toestemming is. True = melding tonen. */
+    choice() {
+      if (!enabled) return null;
+      const rec = readConsent(storage, now(), doc);
+      syncStores(rec);
+      return rec?.choice ?? null;
+    },
+    /** Bij het laden van een pagina: alleen starten als er een geldige toestemming is. True = muur tonen. */
     init() {
       if (!enabled) return false;
       const c = this.choice();
@@ -128,8 +195,8 @@ export function createConsent({ gaId, storage, doc, win, hostname, load, now = (
       else clearGaCookies(doc, hostname);
       return c === null;
     },
-    accept() { if (!enabled) return; saveConsent(storage, 'granted', now()); start(); },
-    reject() { if (!enabled) return; saveConsent(storage, 'denied', now()); stop(); },
+    accept() { if (!enabled) return; saveConsent(storage, 'granted', now(), doc); start(); },
+    reject() { if (!enabled) return; saveConsent(storage, 'denied', now(), doc); stop(); },
     /** Event naar GA, alleen na toestemming. */
     track(name, params) {
       if (!active) return false;

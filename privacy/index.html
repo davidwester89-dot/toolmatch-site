@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bID5qhBj02IXPUCz24il+CVwdaCb6FajjP+eKu2uMjY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="impact-site-verification" value="4cedf3a1-b7d3-4bae-8898-6a31939e1d08">
 <meta name="e08923fead07e26" content="c805cc3c2262098e1a99fce841da04b0" />
 <title>Privacy en cookies | ToolMatch</title>
-<meta name="description" content="Hoe ToolMatch met je gegevens omgaat: geen cookies zonder toestemming, en Google Analytics alleen als je op Accepteren klikt.">
+<meta name="description" content="Hoe ToolMatch met je gegevens omgaat: statistieken alleen na Accepteren, en je keuze 12 maanden in browser en cookie.">
 <link rel="canonical" href="https://toolmatch.nl/privacy/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f6e6e">
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="nl_NL">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Privacy en cookies | ToolMatch">
-<meta property="og:description" content="Hoe ToolMatch met je gegevens omgaat: geen cookies zonder toestemming, en Google Analytics alleen als je op Accepteren klikt.">
+<meta property="og:description" content="Hoe ToolMatch met je gegevens omgaat: statistieken alleen na Accepteren, en je keuze 12 maanden in browser en cookie.">
 <meta property="og:url" content="https://toolmatch.nl/privacy/">
 <meta property="og:image" content="https://toolmatch.nl/og.png">
 <meta property="og:image:width" content="1200">
@@ -27,6 +27,17 @@
 <link rel="preload" href="/fonts/inter-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script src="/js/nav.js" defer></script>
+<script>(function(){
+window.dataLayer=window.dataLayer||[];
+if(!window.gtag)window.gtag=function(){window.dataLayer.push(arguments);};
+window.gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+window.gtag('set','ads_data_redaction',true);
+window.gtag('set','url_passthrough',false);
+var KEY='tm-consent',VER=2,MAX=365*864e5;
+function ok(c){if(!c||c.v!==VER||(c.choice!=='granted'&&c.choice!=='denied'))return false;var t=Date.parse(c.date);if(!isFinite(t))return false;var n=Date.now();return n-t<=MAX&&t-n<=864e5;}
+function read(){try{if(ok(JSON.parse(localStorage.getItem(KEY))))return true;}catch(e){}try{var parts=('; '+document.cookie).split('; '+KEY+'=');if(parts.length<2)return false;return ok(JSON.parse(decodeURIComponent(parts.pop().split(';').shift())));}catch(e){return false;}}
+if(read())document.documentElement.classList.add('consent-known');
+})();</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -36,7 +47,7 @@
    "url": "https://toolmatch.nl/privacy/",
    "name": "Privacy en cookies",
    "inLanguage": "nl-NL",
-   "dateModified": "2026-11-17"
+   "dateModified": "2026-11-30"
   },
   {
    "@type": "BreadcrumbList",
@@ -80,20 +91,32 @@
     <div class="wrap">
       <p class="crumbs"><a href="/">Home</a> › Privacy en cookies</p>
       <h1>Privacy en cookies</h1>
-      <p class="lead">ToolMatch verzamelt zo min mogelijk. Zonder jouw toestemming plaatsen we geen cookies en meten we niets.</p>
+      <p class="lead">ToolMatch verzamelt zo min mogelijk. Tot je een keuze maakt plaatsen we geen cookies en meten we niets.</p>
     </div>
   </section>
   <div class="wrap">
     <div class="prose">
       <h2 id="cookies">Cookies en statistieken</h2>
-      <p>Als je de site voor het eerst bezoekt, vragen we of je cookies voor statistieken goedvindt. Je kiest zelf: <strong>Accepteren</strong> of <strong>Weigeren</strong>.</p>
+      <p>Als je de site voor het eerst bezoekt, vragen we in een venster of je cookies voor statistieken goedvindt. Je kiest zelf: <strong>Accepteren</strong> of <strong>Alleen essentieel</strong>. De knoppen zijn gelijk. Tot je kiest, is de pagina erachter niet te gebruiken.</p>
       <ul>
-        <li><strong>Weiger je, of kies je niets?</strong> Dan plaatsen we geen cookies en laden we geen statistieken. Er gaat dan geen verzoek naar Google.</li>
-        <li><strong>Accepteer je?</strong> Dan meten we met Google Analytics 4 hoe de site wordt gebruikt, bijvoorbeeld welke pagina's worden bekeken. Google Analytics zet daarvoor cookies (_ga en _ga_…), die maximaal 12 maanden bewaard blijven.</li>
+        <li><strong>Alleen essentieel.</strong> Dan laden we geen statistieken. Er gaat geen verzoek naar Google en we plaatsen geen Analytics-cookies.</li>
+        <li><strong>Accepteren.</strong> Dan meten we met Google Analytics 4 hoe de site wordt gebruikt, bijvoorbeeld welke pagina's worden bekeken. Google Analytics zet daarvoor cookies (_ga en _ga_…), die maximaal 12 maanden bewaard blijven.</li>
       </ul>
-      <p>We hebben Google Analytics zo ingesteld dat er geen advertentiegegevens worden gedeeld: Google-signalen en advertentiepersonalisatie staan uit. We sturen alleen het adres van de pagina mee, zonder de extra tekst achter het vraagteken.</p>
-      <p>Je keuze bewaren we in de opslag van je eigen browser (geen cookie). Na 12 maanden vragen we het opnieuw.</p>
-      <p><strong>Van gedachten veranderd?</strong> Via <a href="/privacy/#cookies" data-consent-open>Cookie-instellingen</a> (ook onderaan elke pagina) pas je je keuze aan. Kies je Weigeren, dan stoppen de statistieken en wissen we de Analytics-cookies.</p>
+      <p>We hebben Google Analytics zo ingesteld dat er geen advertentiegegevens worden gedeeld: Google-signalen en advertentiepersonalisatie staan uit, en meten start pas na Accepteren. We sturen alleen het adres van de pagina mee, zonder de extra tekst achter het vraagteken.</p>
+      <div class="tbl">
+        <table class="cookies">
+          <caption class="sr">Cookies op ToolMatch</caption>
+          <thead>
+            <tr><th>Cookie</th><th>Doel</th><th>Bewaartermijn</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>tm-consent</td><td>Onthoudt je keuze (essentieel). Dezelfde keuze staat ook in de browseropslag onder de sleutel tm-consent.</td><td>12 maanden</td></tr>
+            <tr><td>_ga en _ga_…</td><td>Statistieken via Google Analytics 4. Alleen na Accepteren.</td><td>maximaal 12 maanden</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Na 12 maanden, of als deze uitleg verandert, vragen we je keuze opnieuw.</p>
+      <p><strong>Van gedachten veranderd?</strong> Via <a href="/privacy/#cookies" data-consent-open>Cookie-instellingen</a> (ook onderaan elke pagina) pas je je keuze aan. Kies je Alleen essentieel, dan stoppen de statistieken en wissen we de Analytics-cookies.</p>
 
       <h2>Geen account, geen nieuwsbrief</h2>
       <p>Je hoeft geen account aan te maken en er is geen nieuwsbrief. Je antwoorden in de keuzehulp blijven in je browser en staan alleen in de adresbalk; die tekst sturen we nooit naar Google.</p>
@@ -111,7 +134,7 @@
       <h2>Je rechten</h2>
       <p>Je mag vragen welke gegevens we van je hebben en vragen om ze te laten verwijderen. Mail daarvoor naar <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>. Ben je het niet eens met hoe we met je gegevens omgaan, dan kun je een klacht indienen bij de <a href="https://www.autoriteitpersoonsgegevens.nl/" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>
 
-      <p class="note">Redactie ToolMatch · bijgewerkt op 17 november 2026</p>
+      <p class="note">Redactie ToolMatch · bijgewerkt op 30 november 2026</p>
     </div>
   </div>
 </main>
@@ -147,6 +170,16 @@
     <p class="fine">© 2026 ToolMatch — alle rechten voorbehouden · <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a></p>
   </div>
 </footer>
+<div id="consent" class="consent" role="dialog" aria-modal="true" aria-labelledby="consent-title" aria-describedby="consent-text">
+  <div class="consent-in">
+    <h2 id="consent-title">Cookies</h2>
+    <p id="consent-text">We gebruiken cookies om bezoeken te meten en de site te verbeteren. <a href="/privacy/#cookies">Privacy en cookies</a></p>
+    <div class="consent-btns">
+      <button type="button" class="consent-btn" data-c="yes">Accepteren</button>
+      <button type="button" class="consent-btn consent-essential" data-c="no">Alleen essentieel</button>
+    </div>
+  </div>
+</div>
 <script type="module" src="/js/consent.js"></script>
 </body>
 </html>

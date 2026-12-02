@@ -37,6 +37,11 @@ header.site .nav-toggle{display:none}
   nav.main a.nav-cta{margin:4px 0 0;justify-content:center}
   .nav-toggle:not([hidden])[aria-expanded="false"]+nav.main{display:none}
 }
+/* Met JS (scripting:enabled) staat het menu al vanaf de eerste paint dicht: geen verspringende kop als nav.js laadt (CLS mobiel, 2-12-2026). Zonder JS blijft alles zichtbaar. */
+@media(max-width:899px) and (scripting:enabled){
+  header.site .nav-toggle[hidden]{display:inline-flex;min-height:44px;padding:8px 18px;font-size:1rem}
+  .nav-toggle[aria-expanded="false"]+nav.main{display:none}
+}
 /* buttons */
 .btn{font:inherit;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 28px;border-radius:99px;border:2px solid var(--brand);background:var(--brand);color:#fff;text-decoration:none;font-size:1.05rem;transition:background .15s,transform .15s,box-shadow .15s;box-shadow:0 8px 20px -8px rgba(15,110,110,.55)}
 .btn:hover{background:var(--brand-d);border-color:var(--brand-d);color:#fff;transform:translateY(-1px)}
@@ -225,3 +230,9 @@ h3 .tlogo{width:32px;height:32px;vertical-align:-7px;margin-right:10px}
 .tbl th[scope=row] > a:has(> .tlogo){display:inline-flex;align-items:flex-start;gap:8px}
 .tbl th[scope=row] > a > .tlogo{margin:0}
 .tbl th[scope=col] > .tlogo{display:block;margin:0 0 6px}
+/* Tapdoelen op touchschermen minimaal 44x44 px (mobiel-optimalisatie 2-12-2026). Alleen layout. */
+@media (pointer:coarse){
+  table a{display:inline-block;min-width:44px;padding:12px 0;margin:-12px 0}
+  .crumbs a,footer li a,dd>a.claim-source,p.go>a,.xlink>a,.res h3>a,.wrap>p>a:only-child,.prose>p>a:only-child{display:inline-block;min-width:44px;padding:12px 0;margin:-12px 0}
+  .wrap>ul>li,ul.go-l>li,ul.bronnen>li{margin:0}.wrap>ul>li>a:only-child,ul.go-l>li>a,ul.bronnen>li>a{display:block;padding:10px 0}
+}

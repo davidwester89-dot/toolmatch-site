@@ -4,4 +4,4 @@ export const DR_CAT = new Set(['/ai-assistenten/', '/ai-chatbot-website/', '/ai-
 export const DR_PADEN = new Set([...DR_CAT, '/', '/over/', '/partnerlinks/']);
 export const DR_UPD = '2026-12-02';
 export const NOOT_KORT_TXT = 'Sommige links zijn partnerlinks.';
-export const drFile = (f) => DR_CAT.has('/' + f.replace(/^.*?toolmatch-site\//, '').replace(/^\.\//, '').replace(/index\.html$/, ''));
+export const drFile = (f) => DR_CAT.has('/' + f.replace(/^.*toolmatch-site\//, '').replace(/^\.\//, '').replace(/index\.html$/, ''));

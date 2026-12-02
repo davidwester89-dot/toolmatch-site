@@ -213,6 +213,49 @@ meth=''.join(f'''        <div class="m">
 ''' for i,(t,p,d) in enumerate(METH))
 qs=''.join(f'          <li><div><h3>{q}</h3><p>{a}</p></div></li>\n' for q,a in QS)
 faq=''.join(f'      <details>\n        <summary>{q}</summary>\n        <p>{a}</p>\n      </details>\n' for q,a in FAQ)
+# Home in de volgorde van BoekhoudMatch (2-12-2026): vraag 1, tools per situatie (partners, met tag), categorieën, werkwijze.
+HPTAG='<span class="ptag">Partner<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 10.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>'
+Q1_OPTS=[('schrijven','Teksten schrijven'),('notuleren','Vergaderen en notuleren'),('klantcontact','Klantcontact en chatbot'),('automatiseren','Werk automatiseren'),('beeld','Beeld en design'),('data','Data en analyse')]
+Q1=f'''  <div class="wrap qwrap"><div class="hero-q"><p class="hero-q-step">Vraag 1 van 5</p><p class="hero-q-title" id="hq">Waar wil je vooral hulp bij?</p><div class="hero-q-opts" role="group" aria-labelledby="hq">{''.join(f'<a class="choice" href="/keuzehulp/?doel={v}" rel="nofollow" data-cta="home_q1"><span class="choice-lbl">{l}</span></a>' for v,l in Q1_OPTS)}</div></div></div>
+'''
+# (id, situatie, naam, prijsregel, punten, vergelijkingspagina, knoptekst). Feiten uit js/lib/tools.js; partnerlink uit js/lib/partnerlinks.js.
+HPICKS=[
+('calcom','Afspraken laten inplannen','Cal.com','Gratis versie voor één persoon',['Plannen voor teams','Klanten kiezen zelf een moment'],'/online-afspraken-plannen/','Bekijk Cal.com'),
+('simplybook','Boekingen voor je salon','SimplyBook.me','Gratis versie',['Eigen boekingswebsite','In hogere plannen ook betalingen en aanbetalingen'],'/boekingssysteem-salon/','Bekijk SimplyBook.me'),
+('metricool','Social media inplannen','Metricool','Gratis versie voor één merk',['Plannen en analyseren','Starter: vanaf €16 per maand bij jaarbetaling'],'/social-media-inplannen/','Bekijk Metricool'),
+('make','Werk automatiseren','Make','Gratis versie',['Visuele bouwer voor automatiseringen','Veel controle over elke stap'],'/automatiseren-zonder-code/','Bekijk Make'),
+('gemini','AI in Gmail en Documenten','Gemini in Google Workspace','Business Starter: €8,10 per gebruiker per maand',['Vanaf Business Starter in Gmail en als chat','Vanaf Business Standard ook in Documenten en Meet'],'/ai-assistenten/','Bekijk Gemini'),
+('trengo','Eén inbox voor klantcontact','Trengo','Boost: €299 per maand bij jaarbetaling',['Mail, WhatsApp, chat en social in één inbox','10 gebruikers inbegrepen'],'/ai-chatbot-website/','Bekijk Trengo'),
+]
+def _hpick(i,sit,naam,prijs,pts,pag,knop):
+    # Knop naar de vergelijking: daar staat de partner vooraan, met partnerknop en partnerzin (geen extra uitgaande links op home).
+    return f'''        <article class="pick"><p class="pick-badge">{sit}</p><h3 class="pick-name">{naam}{HPTAG}</h3><p class="pick-price">{prijs}</p><ul class="pick-pts">{''.join(f'<li>{p}</li>' for p in pts)}</ul><div class="pick-act"><a class="btn" href="{pag}">{knop}</a></div></article>
+'''
+HPICKS_HTML=f'''  <section class="sec picks-sec" aria-labelledby="h-picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Per situatie</span>
+        <h2 id="h-picks">Tools per situatie</h2>
+        <p>Wat bij jou past, zie je in de vergelijking per categorie of in de keuzehulp.</p>
+      </div>
+      <div class="picks out">
+{''.join(_hpick(*x) for x in HPICKS)}        <article class="pick pick-q"><p class="pick-badge">Twijfel je nog?</p><h3 class="pick-name">De keuzehulp</h3><p class="pick-price">5 vragen</p><ul class="pick-pts"><li>Wat je wilt doen</li><li>Budget en aantal mensen</li><li>Opslag in de EU</li></ul><div class="pick-act"><a class="btn" href="/keuzehulp/" data-cta="home_pick">Start de keuzehulp</a></div></article>
+      </div>
+    </div>
+  </section>
+'''
+HBAND='''  <section class="sec" id="klaar" aria-labelledby="h-klaar">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="h-klaar">Klaar om te kiezen?</h2>
+          <p>Vijf vragen over je werk, je budget en je gegevens. Je ziet direct welke tools passen.</p>
+        </div>
+        <a class="btn" href="/keuzehulp/" data-cta="home_band">Start de keuzehulp</a>
+      </div>
+    </div>
+  </section>
+'''
 TITLE="AI-tools voor ondernemers: kies wat past | ToolMatch"
 DESC="Welke (AI-)tools heb je als ondernemer echt nodig? ToolMatch helpt je kiezen op wat je doet, wat het per maand kost en waar je gegevens staan."
 idx=head('/',TITLE,DESC,"ToolMatch: de juiste (AI-)tools voor ondernemers",LD)+f'''
@@ -238,7 +281,8 @@ idx=head('/',TITLE,DESC,"ToolMatch: de juiste (AI-)tools voor ondernemers",LD)+f
       </div>
     </div>
   </section>
-
+{Q1}
+{HPICKS_HTML}
   <section class="sec" id="categorieen" aria-labelledby="h-cat">
     <div class="wrap">
       <div class="sec-head">
@@ -287,6 +331,7 @@ idx=head('/',TITLE,DESC,"ToolMatch: de juiste (AI-)tools voor ondernemers",LD)+f
     </div>
   </section>
 
+{HBAND}
   <section class="sec tint" id="contact" aria-labelledby="h-contact">
     <div class="wrap">
       <div class="cta-band">

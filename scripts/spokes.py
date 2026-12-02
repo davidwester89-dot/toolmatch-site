@@ -34,6 +34,9 @@ CTA_NEUTRAAL_PAD={u:CTA_NEUTRAAL_UPD for u in ('/ai-afbeeldingen-en-ontwerp/','/
 AFFILIATES_PAD={'/online-afspraken-plannen/':AFFILIATES_UPD,'/social-media-inplannen/':AFFILIATES_UPD,'/ai-assistenten/':AFFILIATES_UPD,'/ai-mail-en-offertes/':AFFILIATES_UPD,'/ai-presentatie-maken/':AFFILIATES_UPD,'/keuzehulp/':AFFILIATES_UPD,'/privacy/':AFFILIATES_UPD}  # vier affiliate-CTA's 17-11 (L7); hubs niet tillen
 SALON_INLINK_UPD='2026-11-19'
 SALON_INLINK_PAD={'/online-afspraken-plannen/':SALON_INLINK_UPD,'/keuzehulp/':SALON_INLINK_UPD}  # inlink naar /boekingssysteem-salon/ 19-11 (L7)
+# AEO + CRO Golf 2 (2-12-2026): direct antwoord in de lead, note-CTA en extra FAQ; alleen eigen bodywijziging, hubs niet tillen.
+G2_UPD='2026-12-02'
+G2_PAD={'/online-afspraken-plannen/':G2_UPD,'/websitebezoekers-herkennen/':G2_UPD}
 VERDER_GIDS=('/gids/ai-veilig-gebruiken/','/gids/ai-beleid-opstellen/')
 PRIJS_UPD={'/gids/ai-veilig-gebruiken/':'2026-10-30'}  # NL-IP-prijscheck 30-10: bronnen ChatGPT/Claude opnieuw bekeken (opt-out-claims nagelezen), L7
 INBOUND_UPD={'/ai-tekst-schrijven/':'2026-11-05'}  # Verder lezen + /ai-presentatie-maken/ (techronde 5-11): zichtbare wijziging, L7
@@ -264,8 +267,9 @@ cat('/crm-klein-bedrijf/','CRM voor een klein bedrijf: gratis en betaald | ToolM
 cat('/online-afspraken-plannen/','Online afspraken laten plannen door klanten | ToolMatch',
  'Laat klanten zelf een afspraak kiezen in je agenda. Vergelijk tools voor online afspraken plannen op koppelingen, herinneringen, betalen vooraf en prijs.',
  'Afspraken plannen','Online afspraken laten plannen door klanten',
- 'Geen heen-en-weer gemail meer over een tijd: klanten kiezen zelf een moment in je agenda. Dit zijn de tools, met prijs en wat de gratis versie kan.',
- f'''      <p>Een afsprakenplanner geeft je een boekingspagina met de tijden waarop je beschikbaar bent. De klant kiest een moment, de afspraak staat in je agenda en beide krijgen een bevestiging. Voor een kapper, coach of adviseur werkt dat anders dan voor een salesgesprek, dus kijk goed wat je nodig hebt. Heb je een kapsalon of beautysalon, lees dan hoe je kiest op no-shows, aanbetaling en boeken via je website of Google: {L('/boekingssysteem-salon/','boekingssysteem salon')}.</p>
+ 'Met een online afsprakenplanner kiezen klanten zelf een tijd in je agenda en krijgen jullie allebei een bevestiging. Calendly, Cal.com en SimplyBook.me hebben een gratis versie, dus je kunt zonder kosten beginnen. Wil je dat klanten vooraf betalen, dan kan dat bij SimplyBook.me vanaf het Basic-plan. Acuity Scheduling heeft een proefperiode van 7 dagen.',
+ f'''      <p class="note"><strong>Direct kiezen:</strong> {L('/keuzehulp/','doe de keuzehulp')} en zie welke planner bij je past, of spring naar {L('#overzicht','de tools naast elkaar')}.</p>
+      <p>Een afsprakenplanner geeft je een boekingspagina met de tijden waarop je beschikbaar bent. De klant kiest een moment, de afspraak staat in je agenda en beide krijgen een bevestiging. Voor een kapper, coach of adviseur werkt dat anders dan voor een salesgesprek, dus kijk goed wat je nodig hebt. Heb je een kapsalon of beautysalon, lees dan hoe je kiest op no-shows, aanbetaling en boeken via je website of Google: {L('/boekingssysteem-salon/','boekingssysteem salon')}.</p>
       <p>Na de afspraak wil je de klant vaak vastleggen. Daarvoor gebruik je een {L('/crm-klein-bedrijf/','CRM om klantgegevens bij te houden')}. En met een koppeling kun je {L('/automatiseren-zonder-code/','herinneringen automatisch versturen')}.</p>
 ''',
  [('acuity','je als dienstverlener afspraken plant en intakeformulieren en herinneringen wilt.'),
@@ -277,7 +281,8 @@ cat('/online-afspraken-plannen/','Online afspraken laten plannen door klanten | 
   '<strong>Prijs per persoon of per bedrijf.</strong> Sommige planners rekenen per gebruiker, andere per account.'],
  [('Wat is de beste gratis afsprakenplanner?','Calendly, Cal.com en SimplyBook.me hebben een gratis versie. Welke past, hangt af van wat je nodig hebt; wij zetten ze op alfabetische volgorde.'),
   ('Kunnen klanten vooraf betalen?','Bij SimplyBook.me kan dat volgens de aanbieder vanaf het Basic-abonnement. Bij de andere tools hebben we dat niet gecontroleerd.'),
-  ('Krijgen klanten een herinnering?','De meeste planners sturen een bevestiging. Of herinneringen in jouw abonnement zitten, verschilt per tool en plan; check dat op de prijspagina.')])
+  ('Krijgen klanten een herinnering?','De meeste planners sturen een bevestiging. Of herinneringen in jouw abonnement zitten, verschilt per tool en plan; check dat op de prijspagina.'),
+  ('Wat kost Calendly?','Calendly Standard kost €12 per gebruiker per maand bij maandelijks betalen en €10 per maand bij jaarbetaling. Calendly heeft ook een gratis versie. De prijspagina vermeldt niet of btw inbegrepen is.')])
 
 cat('/ai-afbeeldingen-en-ontwerp/','AI voor afbeeldingen, logo’s en presentaties | ToolMatch',
  'Beelden, een logo of een presentatie maken met AI. Vergelijk ontwerptools op wat de gratis versie kan, de prijs en of je het beeld zakelijk mag gebruiken.',
@@ -401,7 +406,7 @@ for c in CAT:
     body+='      <h2 id="zo-kies-je">Zo kies je</h2>\n      <ul>\n'+''.join(f'        <li>{k}</li>\n' for k in c['kies'])+'      </ul>\n'
     body+=f'      <p>Nog niet zeker? {L("/keuzehulp/","Doe de keuzehulp")} en zie wat bij jouw situatie past.</p>\n' if c['slug']!='/ai-assistenten/' else ''
     body+=verder_lezen(c['slug'])+faq_html(c['faq'])+bronnen_html(srcs)+byline(c['slug'])
-    graph=[{"@type":"CollectionPage","@id":D+c['slug'],"url":D+c['slug'],"name":c['h1'],"description":c['desc'],"inLanguage":"nl-NL","isPartOf":{"@id":D+"/#website"},"publisher":ORG,"dateModified":SALON_INLINK_PAD.get(c['slug']) or (BUILD_ISO() if c['slug'] in TRENGO_PAD else CTA_NEUTRAAL_PAD.get(c['slug'])) or {'/automatiseren-zonder-code/':'2026-11-12','/ai-afbeeldingen-en-ontwerp/':'2026-11-16','/ai-assistenten/':'2026-11-17','/ai-data-analyse/':'2026-11-16','/ai-mail-en-offertes/':'2026-11-17','/ai-vertalen/':'2026-11-16','/ai-tekst-schrijven/':'2026-11-16','/ai-chatbot-website/':'2026-11-16','/online-afspraken-plannen/':'2026-11-17','/social-media-inplannen/':'2026-11-17','/ai-notuleren/':'2026-11-16'}.get(c['slug']) or MAKE_UPD.get(c['slug']) or (INBOUND_UPD.get(c['slug']) or LOGO_UPD.get(c['slug'])) or (NOTULY_UPD[c['slug']] if c['slug'] in NOTULY_UPD else VERDER_UPD if c['slug'] in VERDER else VALUTA_UPD.get(c['slug'],GC))},
+    graph=[{"@type":"CollectionPage","@id":D+c['slug'],"url":D+c['slug'],"name":c['h1'],"description":c['desc'],"inLanguage":"nl-NL","isPartOf":{"@id":D+"/#website"},"publisher":ORG,"dateModified":G2_PAD.get(c['slug']) or SALON_INLINK_PAD.get(c['slug']) or (BUILD_ISO() if c['slug'] in TRENGO_PAD else CTA_NEUTRAAL_PAD.get(c['slug'])) or {'/automatiseren-zonder-code/':'2026-11-12','/ai-afbeeldingen-en-ontwerp/':'2026-11-16','/ai-assistenten/':'2026-11-17','/ai-data-analyse/':'2026-11-16','/ai-mail-en-offertes/':'2026-11-17','/ai-vertalen/':'2026-11-16','/ai-tekst-schrijven/':'2026-11-16','/ai-chatbot-website/':'2026-11-16','/online-afspraken-plannen/':'2026-11-17','/social-media-inplannen/':'2026-11-17','/ai-notuleren/':'2026-11-16'}.get(c['slug']) or MAKE_UPD.get(c['slug']) or (INBOUND_UPD.get(c['slug']) or LOGO_UPD.get(c['slug'])) or (NOTULY_UPD[c['slug']] if c['slug'] in NOTULY_UPD else VERDER_UPD if c['slug'] in VERDER else VALUTA_UPD.get(c['slug'],GC))},
       {"@type":"ItemList","name":c['h1'],"itemListOrder":"https://schema.org/ItemListUnordered","itemListElement":[{"@type":"ListItem","position":n+1,"name":T[i]['naam'],"url":D+c['slug']+'#'+i} for n,i in enumerate(ids)]},
       crumbs_ld([('Home','/'),(c['crumb'],c['slug'])]),faq_ld(c['slug'],c['faq'])]
     zet(c['slug'],c['title'],c['desc'],c['crumb'],c['h1'],c['lead'],body,graph)

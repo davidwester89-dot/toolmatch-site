@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 
 const PAD = '/gids/canva-voor-ondernemers/';
 const D = '2026-11-19';
-const VERWACHT_1911 = new Set(['/ai-chatbot-website/', '/keuzehulp/', PAD, '/boekingssysteem-salon/', '/online-afspraken-plannen/']);
+const VERWACHT_1911 = new Set(['/ai-chatbot-website/', '/keuzehulp/', PAD, '/boekingssysteem-salon/']); // /online-afspraken-plannen/ sinds Golf 2 op 2-12
 
 test('Canva-gids: datePublished blijft 10-11; dateModified, bijgewerkt en lastmod zijn 19-11', () => {
   const h = readFileSync('gids/canva-voor-ondernemers/index.html', 'utf8');

@@ -327,8 +327,8 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
   assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-11-18"/);
   assert.match(site, /bijgewerkt op 18 november 2026/);
   const leads = readFileSync(join(ROOT, 'websitebezoekers-herkennen/index.html'), 'utf8');
-  assert.match(leads, /"dateModified": "2026-11-18"/);
-  assert.match(leads, /bijgewerkt op 18 november 2026/);
+  assert.match(leads, /"dateModified": "2026-12-02"/); // Golf 2 (2-12)
+  assert.match(leads, /bijgewerkt op 2 december 2026/);
 });
 
 const V12 = [

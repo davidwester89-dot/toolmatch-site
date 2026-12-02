@@ -27,7 +27,8 @@ export const STIJL_PADEN = new Set([
 export const TRENGO_DATUM = '2026-11-19';
 export const TRENGO_PADEN = new Set(['/ai-chatbot-website/', '/keuzehulp/', '/gids/canva-voor-ondernemers/']);
 export const LATERE_REVISIE = {
-  '/online-afspraken-plannen/': '2026-11-19',
+  '/online-afspraken-plannen/': '2026-12-02', // 19-11 salon-inlink; 2-12 AEO + CRO Golf 2
+  '/websitebezoekers-herkennen/': '2026-12-02', // 2-12 AEO + CRO Golf 2
 };
 export const revisieDatum = (pad, vorige) => {
   const kandidaten = [vorige, STIJL_PADEN.has(pad) ? '2026-11-18' : null, TRENGO_PADEN.has(pad) ? TRENGO_DATUM : null, LATERE_REVISIE[pad]].filter(Boolean);

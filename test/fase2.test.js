@@ -64,9 +64,12 @@ test('categoriepagina: tools op alfabetische volgorde (Nederlandse sortering), o
   const col = new Intl.Collator('nl', { sensitivity: 'base' });
   for (const p of CATS) {
     const h = read(p);
-    const h3 = [...h.matchAll(/<article class="res tool" id="[^"]+">\s*<h3>(?:<img class="tlogo"[^>]*>|<span class="tlogo tlogo-f"[^>]*>[^<]<\/span>)?([^<]+)<\/h3>/g)].map((m) => m[1].replace(/&amp;/g, '&'));
+    const h3 = [...h.matchAll(/<article class="res tool" id="[^"]+">\s*<h3>(?:<img class="tlogo"[^>]*>|<span class="tlogo tlogo-f"[^>]*>[^<]<\/span>)?([^<]+)(<span class="ptag">[\s\S]*?<\/svg><\/span>)?<\/h3>/g)].map((m) => [m[1].replace(/&amp;/g, '&'), !!m[2]]);
     assert.ok(h3.length >= 3, p);
-    assert.deepEqual(h3, [...h3].sort(col.compare), p + ': ' + h3.join(', '));
+    // Partners eerst (Dave 2-12): kaarten met de tag Partner bovenaan, daarna alfabetisch; binnen elke groep alfabetisch.
+    const pn = h3.filter((x) => x[1]).map((x) => x[0]), rest = h3.filter((x) => !x[1]).map((x) => x[0]);
+    assert.deepEqual(h3.map((x) => x[0]), [...[...pn].sort(col.compare), ...[...rest].sort(col.compare)], p + ': ' + h3.join(', '));
+    h3.splice(0, h3.length, ...h3.map((x) => x[0]));
     const rij = [...h.split('id="overzicht"')[1].split('</table>')[0].matchAll(/<th scope="row"><a href="#[^"]+">(?:<img class="tlogo"[^>]*>|<span class="tlogo tlogo-f"[^>]*>[^<]<\/span>)?([^<]+)<\/a>/g)].map((m) => m[1].replace(/&amp;/g, '&'));
     assert.deepEqual(rij, h3, p + ' tabel');
     const il = ld(h).find((n) => n['@type'] === 'ItemList').itemListElement.map((x) => x.name);

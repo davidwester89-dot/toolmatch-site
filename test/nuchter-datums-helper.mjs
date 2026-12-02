@@ -29,6 +29,9 @@ export const TRENGO_PADEN = new Set(['/ai-chatbot-website/', '/keuzehulp/', '/gi
 export const LATERE_REVISIE = {
   '/online-afspraken-plannen/': '2026-12-02', // 19-11 salon-inlink; 2-12 AEO + CRO Golf 2
   '/websitebezoekers-herkennen/': '2026-12-02', // 2-12 AEO + CRO Golf 2
+  // 2-12 partners eerst (Dave): categoriepagina's met een partnertool en de pagina's met tekst over de volgorde.
+  '/ai-assistenten/': '2026-12-02', '/ai-chatbot-website/': '2026-12-02', '/ai-mail-en-offertes/': '2026-12-02',
+  '/social-media-inplannen/': '2026-12-02', '/': '2026-12-02', '/over/': '2026-12-02', '/partnerlinks/': '2026-12-02',
 };
 export const revisieDatum = (pad, vorige) => {
   const kandidaten = [vorige, STIJL_PADEN.has(pad) ? '2026-11-18' : null, TRENGO_PADEN.has(pad) ? TRENGO_DATUM : null, LATERE_REVISIE[pad]].filter(Boolean);

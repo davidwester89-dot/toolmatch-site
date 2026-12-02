@@ -187,7 +187,7 @@ FAQ=[
 ('Wat is ToolMatch?','ToolMatch is een Nederlandse site die ondernemers helpt om de juiste (AI-)tools te kiezen: voor tekst, offertes, facturatie, planning, klantbeheer, notuleren, ontwerp en automatisering. We kijken naar wat je werk vraagt, wat een tool echt per maand kost en hoe er met je gegevens wordt omgegaan.'),
 ('Voor wie is ToolMatch bedoeld?','Voor ondernemers die zelf hun tools kiezen: van zzp\'ers en freelancers tot kleine bedrijven met een paar mensen. Je hebt geen technische kennis nodig.'),
 ('Kost ToolMatch iets?','Nee. ToolMatch is gratis te gebruiken en je hebt geen account nodig.'),
-('Verdient ToolMatch aan de tools die jullie noemen?','Soms. Bij een deel van de knoppen staat een partnerlink, bijvoorbeeld de knop naar Hostinger op <a href="/ai-website-maken/">AI website maken</a>. Klik je daarop en neem je een abonnement, dan kan ToolMatch een vergoeding krijgen; voor jou verandert de prijs daardoor niet. Bij zo\'n knop staat een korte vermelding, en een vergoeding bepaalt nooit de volgorde of de uitkomst van een vergelijking. Partnerlinks tellen niet mee in de uitkomst van de keuzehulp. Meer uitleg staat op <a href="/partnerlinks/">partnerlinks</a>.'),
+('Verdient ToolMatch aan de tools die jullie noemen?','Soms. Bij een deel van de knoppen staat een partnerlink, bijvoorbeeld de knop naar Hostinger op <a href="/ai-website-maken/">AI website maken</a>. Klik je daarop en neem je een abonnement, dan kan ToolMatch een vergoeding krijgen; voor jou verandert de prijs daardoor niet. Bij zo\'n knop staat een korte vermelding. In overzichten staan partners bovenaan, met de tag Partner. Partnerlinks tellen niet mee in de uitkomst van de keuzehulp. Meer uitleg staat op <a href="/partnerlinks/">partnerlinks</a>.'),
 ('Mag ik gegevens van klanten in een AI-tool zetten?','Dat hangt af van de tool en van wat je erin zet. Gaat het om persoonsgegevens, dan geldt de AVG en ben jij verantwoordelijk voor wat ermee gebeurt. Kijk daarom of de aanbieder een verwerkersovereenkomst biedt, waar de gegevens worden opgeslagen en of je invoer wordt gebruikt om het AI-model te trainen. Twijfel je, laat persoonsgegevens dan weg.'),
 ]
 ld={"@context":"https://schema.org","@graph":[
@@ -283,7 +283,7 @@ idx=head('/',TITLE,DESC,"ToolMatch: de juiste (AI-)tools voor ondernemers",LD)+f
         <span class="eyebrow">Veelgestelde vragen</span>
         <h2 id="h-faq">Goed om te weten</h2>
       </div>
-{faq}      <p class="note">Redactie ToolMatch · bijgewerkt op 3 november 2026</p>
+{faq}      <p class="note">Redactie ToolMatch · bijgewerkt op 2 december 2026</p>
     </div>
   </section>
 
@@ -365,7 +365,7 @@ OVER='''      <h2>Wie we zijn</h2>
 
       <h2>Zo werken we</h2>
       <ul>
-        <li><strong>Onafhankelijk.</strong> De volgorde in een vergelijking volgt uit wat bij jouw situatie past, nooit uit een vergoeding.</li>
+        <li><strong>Eerlijke keuzehulp.</strong> De uitkomst van de keuzehulp volgt uit wat bij jouw situatie past, nooit uit een vergoeding. In overzichten staan partners bovenaan, met de tag Partner.</li>
         <li><strong>Partnerlinks herkenbaar.</strong> Partnerlinks worden bij de knoppen vermeld. Hoe dat werkt, lees je op <a href="/partnerlinks/">partnerlinks</a>.</li>
         <li><strong>Alleen echte gegevens.</strong> Prijzen en functies halen we bij de aanbieder zelf, met de bron en de datum erbij. We verzinnen geen cijfers, beoordelingen of reviews.</li>
         <li><strong>Privacy telt mee.</strong> Waar je gegevens staan en wat een tool ermee doet, weegt mee in onze vergelijkingen.</li>
@@ -374,7 +374,7 @@ OVER='''      <h2>Wie we zijn</h2>
       <h2>Contact</h2>
       <p>Een vraag, een tip of een fout gezien? Mail naar <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>.</p>
 
-      <p class="note">Redactie ToolMatch · bijgewerkt op 3 november 2026</p>'''
+      <p class="note">Redactie ToolMatch · bijgewerkt op 2 december 2026</p>'''
 open('privacy/index.html','w').write(sub('/privacy/','Privacy en cookies | ToolMatch','Hoe ToolMatch met je gegevens omgaat: statistieken alleen na Accepteren, en je keuze 12 maanden in browser en cookie.','Privacy en cookies','Privacy en cookies','ToolMatch verzamelt zo min mogelijk. Tot je een keuze maakt plaatsen we geen cookies en meten we niets.',PRIV))
 open('over/index.html','w').write(sub('/over/','Over ToolMatch: wie we zijn en hoe we werken','ToolMatch helpt ondernemers de juiste (AI-)tools kiezen. Lees hoe Redactie ToolMatch werkt: onafhankelijk, met echte prijzen en privacy als criterium.','Over ToolMatch','Over ToolMatch','ToolMatch helpt ondernemers de juiste (AI-)tools te kiezen, zonder geld en tijd te verspillen aan abonnementen die niet bij hun werk passen.',OVER))
 exec(open('scripts/pages.py').read())
@@ -410,6 +410,7 @@ LASTMOD.update({u:BUILD_ISO() for u in TRENGO_PAD})  # Trengo-partnerlink: allee
 LASTMOD[CANVA]=BUILD_ISO()  # Canva-gids: privacy-URL-fix live op 19-11; alleen deze pagina, hub /gids/ niet tillen
 LASTMOD['/privacy/']=PRIVACY_UPDATED  # cookiemuur: body van /privacy/ (L7); hubs niet tillen
 LASTMOD.update(G2_PAD)  # AEO + CRO Golf 2 (2-12): twee pagina's met eigen bodywijziging; hubs niet tillen
+LASTMOD.update(DR_PAD); LASTMOD.update({u:DR_UPD for u in ('/','/over/','/partnerlinks/')})  # partners eerst 2-12 (L7)
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{D}{u}</loc><lastmod>{LASTMOD.get(u,GC)}</lastmod></url>\n' for u in URLS)+'</urlset>\n')
 
 # GitHub Pages: vaste alias, geen artikel en niet in de sitemap.
@@ -435,3 +436,18 @@ exec(open('scripts/nuchter_datums.py').read())
 # Reviewed source anchors on the actual claims; source lists and schema stay intact.
 from claim_sources import apply_plan
 apply_plan()
+# Partners eerst (Dave 2-12): na de bronankers (die op positie werken) partnerrijen en partnerkaarten bovenaan zetten,
+# daarna de rest in de bestaande alfabetische volgorde. Alleen categoriepagina's in DR_PAD.
+def _partners_eerst(html):
+    def sorteer(m, item_re):
+        items=re.findall(item_re, m.group(2), flags=re.S)
+        assert ''.join(items)==m.group(2), 'onverwachte opbouw'
+        p=[x for x in items if 'class="ptag"' in x]
+        return m.group(1)+''.join(p+[x for x in items if 'class="ptag"' not in x])+m.group(3)
+    html,n1=re.subn(r'(<tbody>\n)((?:          <tr>.*?</tr>\n)+)(          </tbody>)', lambda m: sorteer(m, r'          <tr>.*?</tr>\n'), html, count=1, flags=re.S)
+    html,n2=re.subn(r'(<div class="results">\n)((?:      <article class="res tool".*?</article>\n)+)(      </div>)', lambda m: sorteer(m, r'      <article class="res tool".*?</article>\n'), html, count=1, flags=re.S)
+    assert n1==1 and n2==1, 'partners eerst: tabel of kaarten niet gevonden'
+    return html
+for _u in DR_PAD:
+    _f=_u.strip('/')+'/index.html'
+    _s=open(_f).read(); open(_f,'w').write(_partners_eerst(_s))

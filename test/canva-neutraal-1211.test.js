@@ -321,8 +321,8 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
     assert.match(h, /bijgewerkt op 18 november 2026/, f);
   }
   const chatbot = readFileSync(join(ROOT, 'ai-chatbot-website/index.html'), 'utf8');
-  assert.match(chatbot, /"dateModified": "2026-11-19"/);
-  assert.match(chatbot, /bijgewerkt op 19 november 2026/);
+  assert.match(chatbot, /"dateModified": "2026-12-02"/); // partners eerst 2-12
+  assert.match(chatbot, /bijgewerkt op 2 december 2026/);
   const site = readFileSync(join(ROOT, 'ai-website-maken/index.html'), 'utf8');
   assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-11-18"/);
   assert.match(site, /bijgewerkt op 18 november 2026/);

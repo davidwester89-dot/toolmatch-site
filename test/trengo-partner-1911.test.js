@@ -1,3 +1,4 @@
+import { drFile, NOOT_KORT_TXT } from './partners-eerst-0212.mjs';
 // Trengo-partnerlink (19-11, herbouw op b9e47c3): goedgekeurde CTA via PARTNERLINKS.
 // Link exact: https://trengo.com/getdemo?kfl_ln=matchcheck-toolmatch
 // rel="sponsored nofollow noopener" + partnerzin. Ranking identiek (match.js ongewijzigd; tools.js alleen SimplyBook-prijsclaim).
@@ -44,14 +45,14 @@ test('ai-chatbot-website: Trengo is partnerknop met rel en partnerzin; Tidio bli
   assert.equal(knop[2], REL);
   assert.equal(knop[3], 'Naar de site van Trengo (opent in een nieuw tabblad)');
   assert.equal(knop[4], 'Naar de site van Trengo');
-  assert.match(h, new RegExp(`<p class="pnoot">${NOOT.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</p>`));
+  assert.ok(h.includes(`<p class="pnoot">${NOOT_KORT_TXT}</p>`)); // partners eerst 2-12: korte zin
   assert.equal(h.split(TRENGO).length - 1, 1, 'trackinglink één keer');
   assert.ok(h.includes('<p class="go"><a href="https://www.tidio.com/" rel="noopener">Bron: Tidio</a></p>'));
   assert.doesNotMatch(h, /data-vendor="tidio"/);
   assert.doesNotMatch(h, /Bron: Trengo/);
   assert.doesNotMatch(h, /heydessa|dessa\.ai/i);
-  assert.match(h, /"dateModified": "2026-11-19"/);
-  assert.match(h, /bijgewerkt op 19 november 2026/);
+  assert.match(h, /"dateModified": "2026-12-02"/); // partners eerst 2-12
+  assert.match(h, /bijgewerkt op 2 december 2026/);
 });
 
 test('onbetaalde merken blijven bronlink; geen Dessa; partnerzin alleen bij sponsored', () => {
@@ -72,10 +73,10 @@ test('onbetaalde merken blijven bronlink; geen Dessa; partnerzin alleen bij spon
     const src = readFileSync(f, 'utf8');
     assert.doesNotMatch(src, /heydessa|dessa\.ai/i, f);
     for (const m of src.matchAll(/<p class="pnoot">([^<]*)<\/p>/g)) {
-      assert.equal(m[1], NOOT, f);
+      assert.equal(m[1], drFile(f) ? NOOT_KORT_TXT : NOOT, f);
     }
     const heeftSponsored = /rel="sponsored nofollow noopener"/.test(src);
-    const heeftNoot = src.includes(`<p class="pnoot">${NOOT}</p>`);
+    const heeftNoot = src.includes(`<p class="pnoot">${drFile(f) ? NOOT_KORT_TXT : NOOT}</p>`);
     if (heeftSponsored) assert.ok(heeftNoot, 'partnerzin ontbreekt bij sponsored: ' + f);
   }
   assert.equal(PARTNER_NOOT, NOOT);

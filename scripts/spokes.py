@@ -37,6 +37,12 @@ SALON_INLINK_PAD={'/online-afspraken-plannen/':SALON_INLINK_UPD,'/keuzehulp/':SA
 # AEO + CRO Golf 2 (2-12-2026): direct antwoord in de lead, note-CTA en extra FAQ; alleen eigen bodywijziging, hubs niet tillen.
 G2_UPD='2026-12-02'
 G2_PAD={'/online-afspraken-plannen/':G2_UPD,'/websitebezoekers-herkennen/':G2_UPD}
+# Partners eerst (Dave 2-12-2026): op categoriepagina's staan tools met een goedgekeurde partnerlink bovenaan, met de tag Partner
+# en een groen vinkje. De keuzehulp blijft eerlijk. DR_PAD wordt na CAT gevuld (alleen categorieën met een partnertool).
+DR_UPD='2026-12-02'
+DR_PAD={}
+PTAG='<span class="ptag">Partner<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 10.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>'
+PNOOT_KORT='      <p class="pnoot">Sommige links zijn partnerlinks.</p>\n'
 VERDER_GIDS=('/gids/ai-veilig-gebruiken/','/gids/ai-beleid-opstellen/')
 PRIJS_UPD={'/gids/ai-veilig-gebruiken/':'2026-10-30'}  # NL-IP-prijscheck 30-10: bronnen ChatGPT/Claude opnieuw bekeken (opt-out-claims nagelezen), L7
 INBOUND_UPD={'/ai-tekst-schrijven/':'2026-11-05'}  # Verder lezen + /ai-presentatie-maken/ (techronde 5-11): zichtbare wijziging, L7
@@ -72,6 +78,7 @@ def nagelezen(t):
     b=sorted({BRON_BEKEKEN[u] for _,u in t['bronnen'] if u in BRON_BEKEKEN and BRON_BEKEKEN[u]!=kaartdatum(t)})
     return (f'; Nederlandse prijspagina bekeken op {d[0]}' if len(d)==1 else '')+(f'; prijspagina bekeken op {b[0]}' if len(b)==1 and not d else '')
 def byline(slug=None):
+    if slug in DR_PAD: return '      <p class="note">Redactie ToolMatch · gecontroleerd op 20 oktober 2026, bijgewerkt op 2 december 2026. Prijzen zoals de aanbieder ze vermeldt; wat de aanbieder je bij het afsluiten aanbiedt, gaat voor.</p>\n'  # partners eerst 2-12
     if slug in SALON_INLINK_PAD: return f'      <p class="note">Redactie ToolMatch · gecontroleerd op 20 oktober 2026, bijgewerkt op {BUILD_NL()}. Prijzen zoals de aanbieder ze vermeldt; wat de aanbieder je bij het afsluiten aanbiedt, gaat voor.</p>\n'  # inlink boekingssysteem salon (L7): datum = BUILD_DATE
     if slug in TRENGO_PAD and slug not in ('/keuzehulp/','/privacy/'):
         return f'      <p class="note">Redactie ToolMatch · gecontroleerd op 20 oktober 2026, bijgewerkt op {BUILD_NL()}. Prijzen zoals de aanbieder ze vermeldt; wat de aanbieder je bij het afsluiten aanbiedt, gaat voor.</p>\n'  # Trengo-partnerlink (L7): datum = BUILD_DATE
@@ -133,7 +140,7 @@ def datum_nl(iso): y,m,d=iso.split('-'); return f'{int(d)} {MAANDEN[int(m)-1]} {
 def kaart(t,past):
     pv=f'\n        <p class="priv">{E(t["privacy"])}</p>' if t.get('privacy') else ''
     return f'''      <article class="res tool" id="{t['id']}">
-        <h3>{LG(t['id'],32)}{E(t['naam'])}</h3>
+        <h3>{LG(t['id'],32)}{E(t['naam'])}{PTAG if PL.get(t['id']) else ''}</h3>
         <p>{E(t['wat'])}</p>
         <p><strong>Past als</strong> {past}</p>
         <dl class="facts">
@@ -149,7 +156,7 @@ def kaart(t,past):
       </article>
 '''
 def kort_tabel(ids,cap):
-    rows=''.join(f'''          <tr><th scope="row"><a href="#{i}">{LG(i)}{E(T[i]['naam'])}</a></th><td>{JN(T[i]['gratis'])}</td><td>{E(T[i]['prijs']) if T[i]['prijs'] else 'Niet gecontroleerd'}</td><td>{EUL.get(T[i]['eu'],'Niet gecontroleerd')}</td><td>{dpa(T[i])}</td></tr>
+    rows=''.join(f'''          <tr><th scope="row"><a href="#{i}">{LG(i)}{E(T[i]['naam'])}</a>{PTAG if PL.get(i) else ''}</th><td>{JN(T[i]['gratis'])}</td><td>{E(T[i]['prijs']) if T[i]['prijs'] else 'Niet gecontroleerd'}</td><td>{EUL.get(T[i]['eu'],'Niet gecontroleerd')}</td><td>{dpa(T[i])}</td></tr>
 ''' for i in ids)
     return f'''      {'<p>Opslag en verwerkersovereenkomst zijn opgaven van de genoemde aanbieders.</p>' if any(T[i].get('eu') in EUL or dpa(T[i]) != 'Onbekend' for i in ids) else ''}<div class="tbl" role="region" aria-label="{cap}" tabindex="0">
         <table>
@@ -396,18 +403,22 @@ def verder_lezen(slug):
 
 for c in CAT:
     c['tools']=alfa(c['tools'])
+    peerst=any(PL.get(i) for i,_ in c['tools'])
+    if peerst: DR_PAD[c['slug']]=DR_UPD  # partners eerst (Dave 2-12): rijen en kaarten worden na apply_plan in build.py verplaatst
     ids=[i for i,_ in c['tools']]
     ok=[i for i in ids if T[i]['prijs'] and T[i]['bronnen']]
     assert len(ok)>=3, c['slug']+' heeft minder dan 3 tools met gecontroleerde prijs'
     assert ok==ids, c['slug']+': alleen tools met gecontroleerde prijs op een categoriepagina'
     srcs=[tuple(b) for i in ids for b in T[i]['bronnen']]+[tuple(s) for s in c['src']]
-    body=c['intro']+'      <h2 id="overzicht">In het kort</h2>\n      <p>De tools staan op alfabetische volgorde, niet op rangorde. Welke past, hangt af van je situatie.</p>\n'+kort_tabel(ids,'Overzicht van de tools')
-    body+='      <h2 id="tools">De tools</h2>\n'+met_noot('      <div class="results">\n'+''.join(kaart(T[i],p) for i,p in c['tools'])+'      </div>\n')
+    volg='Partners staan bovenaan, met de tag Partner. Daarna de tools op alfabetische volgorde, niet op rangorde.' if peerst else 'De tools staan op alfabetische volgorde, niet op rangorde.'
+    body=c['intro']+f'      <h2 id="overzicht">In het kort</h2>\n      <p>{volg} Welke past, hangt af van je situatie.</p>\n'+kort_tabel(ids,'Overzicht van de tools')
+    blok=met_noot('      <div class="results">\n'+''.join(kaart(T[i],p) for i,p in c['tools'])+'      </div>\n')
+    body+='      <h2 id="tools">De tools</h2>\n'+(blok.replace(PNOOT,PNOOT_KORT) if peerst else blok)
     body+='      <h2 id="zo-kies-je">Zo kies je</h2>\n      <ul>\n'+''.join(f'        <li>{k}</li>\n' for k in c['kies'])+'      </ul>\n'
     body+=f'      <p>Nog niet zeker? {L("/keuzehulp/","Doe de keuzehulp")} en zie wat bij jouw situatie past.</p>\n' if c['slug']!='/ai-assistenten/' else ''
     body+=verder_lezen(c['slug'])+faq_html(c['faq'])+bronnen_html(srcs)+byline(c['slug'])
-    graph=[{"@type":"CollectionPage","@id":D+c['slug'],"url":D+c['slug'],"name":c['h1'],"description":c['desc'],"inLanguage":"nl-NL","isPartOf":{"@id":D+"/#website"},"publisher":ORG,"dateModified":G2_PAD.get(c['slug']) or SALON_INLINK_PAD.get(c['slug']) or (BUILD_ISO() if c['slug'] in TRENGO_PAD else CTA_NEUTRAAL_PAD.get(c['slug'])) or {'/automatiseren-zonder-code/':'2026-11-12','/ai-afbeeldingen-en-ontwerp/':'2026-11-16','/ai-assistenten/':'2026-11-17','/ai-data-analyse/':'2026-11-16','/ai-mail-en-offertes/':'2026-11-17','/ai-vertalen/':'2026-11-16','/ai-tekst-schrijven/':'2026-11-16','/ai-chatbot-website/':'2026-11-16','/online-afspraken-plannen/':'2026-11-17','/social-media-inplannen/':'2026-11-17','/ai-notuleren/':'2026-11-16'}.get(c['slug']) or MAKE_UPD.get(c['slug']) or (INBOUND_UPD.get(c['slug']) or LOGO_UPD.get(c['slug'])) or (NOTULY_UPD[c['slug']] if c['slug'] in NOTULY_UPD else VERDER_UPD if c['slug'] in VERDER else VALUTA_UPD.get(c['slug'],GC))},
-      {"@type":"ItemList","name":c['h1'],"itemListOrder":"https://schema.org/ItemListUnordered","itemListElement":[{"@type":"ListItem","position":n+1,"name":T[i]['naam'],"url":D+c['slug']+'#'+i} for n,i in enumerate(ids)]},
+    graph=[{"@type":"CollectionPage","@id":D+c['slug'],"url":D+c['slug'],"name":c['h1'],"description":c['desc'],"inLanguage":"nl-NL","isPartOf":{"@id":D+"/#website"},"publisher":ORG,"dateModified":DR_PAD.get(c['slug']) or G2_PAD.get(c['slug']) or SALON_INLINK_PAD.get(c['slug']) or (BUILD_ISO() if c['slug'] in TRENGO_PAD else CTA_NEUTRAAL_PAD.get(c['slug'])) or {'/automatiseren-zonder-code/':'2026-11-12','/ai-afbeeldingen-en-ontwerp/':'2026-11-16','/ai-assistenten/':'2026-11-17','/ai-data-analyse/':'2026-11-16','/ai-mail-en-offertes/':'2026-11-17','/ai-vertalen/':'2026-11-16','/ai-tekst-schrijven/':'2026-11-16','/ai-chatbot-website/':'2026-11-16','/online-afspraken-plannen/':'2026-11-17','/social-media-inplannen/':'2026-11-17','/ai-notuleren/':'2026-11-16'}.get(c['slug']) or MAKE_UPD.get(c['slug']) or (INBOUND_UPD.get(c['slug']) or LOGO_UPD.get(c['slug'])) or (NOTULY_UPD[c['slug']] if c['slug'] in NOTULY_UPD else VERDER_UPD if c['slug'] in VERDER else VALUTA_UPD.get(c['slug'],GC))},
+      {"@type":"ItemList","name":c['h1'],"itemListOrder":"https://schema.org/ItemListUnordered","itemListElement":[{"@type":"ListItem","position":n+1,"name":T[i]['naam'],"url":D+c['slug']+'#'+i} for n,i in enumerate([i for i in ids if PL.get(i)]+[i for i in ids if not PL.get(i)])]},
       crumbs_ld([('Home','/'),(c['crumb'],c['slug'])]),faq_ld(c['slug'],c['faq'])]
     zet(c['slug'],c['title'],c['desc'],c['crumb'],c['h1'],c['lead'],body,graph)
 

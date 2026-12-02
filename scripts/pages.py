@@ -112,7 +112,7 @@ write('disclaimer/index.html',page('/disclaimer/','Disclaimer | ToolMatch','Tool
       <p class="note">Redactie ToolMatch · bijgewerkt op {GCN}</p>'''))
 
 # ---------- partnerlinks ----------
-write('partnerlinks/index.html',page('/partnerlinks/','Partnerlinks: zo verdient ToolMatch geld','ToolMatch is gratis. Hoe verdienen we geld? Met partnerlinks die altijd herkenbaar zijn en nooit de volgorde of de keuzehulp beïnvloeden.',
+write('partnerlinks/index.html',page('/partnerlinks/','Partnerlinks: zo verdient ToolMatch geld','ToolMatch is gratis. Hoe verdienen we geld? Met partnerlinks die altijd herkenbaar zijn en nooit de keuzehulp beïnvloeden.',
  'Partnerlinks','Partnerlinks: zo verdienen we geld','ToolMatch is gratis en je hebt geen account nodig. Om de site te kunnen maken, kunnen we partnerlinks gebruiken. Hier lees je wat dat betekent.',f'''      <h2>Wat is een partnerlink?</h2>
       <p>Een partnerlink is een link naar een aanbieder waarbij ToolMatch een vergoeding kan krijgen als je via die link een abonnement neemt. Voor jou verandert de prijs daardoor niet.</p>
       <h2>Zo herken je ze</h2>
@@ -121,13 +121,13 @@ write('partnerlinks/index.html',page('/partnerlinks/','Partnerlinks: zo verdient
         <li>Zo'n link heeft in de code <code>rel="sponsored nofollow"</code>, zoals zoekmachines vragen.</li>
         <li>Alle andere links naar aanbieders zijn gewone links naar hun eigen site.</li>
       </ul>
-      <h2>Geen invloed op de volgorde</h2>
-      <p>De keuzehulp en onze vergelijkingen rekenen alleen met wat bij jouw situatie past: je doel, budget, team, privacy-eisen en techniek. De partnerlinks staan in een apart bestand dat de berekening niet gebruikt. Een aanbieder kan geen betere plek kopen.</p>
+      <h2>Geen invloed op de keuzehulp</h2>
+      <p>De keuzehulp rekent alleen met wat bij jouw situatie past: je doel, budget, team, privacy-eisen en techniek. De partnerlinks staan in een apart bestand dat de berekening niet gebruikt. In overzichten op categoriepagina's staan partners bovenaan, met de tag Partner.</p>
       <h2>Stand van zaken</h2>
-      <p>Sommige knoppen naar aanbieders zijn partnerlinks; direct daaronder staat dan de zin dat dat de volgorde nooit verandert. Alle andere links naar aanbieders zijn gewone links naar hun eigen site.</p>
+      <p>Sommige knoppen naar aanbieders zijn partnerlinks; direct daaronder staat dan een korte zin dat het om partnerlinks gaat. Alle andere links naar aanbieders zijn gewone links naar hun eigen site.</p>
       <h2>Vragen?</h2>
       <p>Mail naar <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>.</p>
-      <p class="note">Redactie ToolMatch · bijgewerkt op 28 oktober 2026</p>'''))
+      <p class="note">Redactie ToolMatch · bijgewerkt op 2 december 2026</p>'''))
 
 # ---------- 404 ----------
 write('404.html',page('/404.html','Pagina niet gevonden | ToolMatch','Deze pagina bestaat niet (meer). Ga naar de homepage of start de keuzehulp.','Niet gevonden','Pagina niet gevonden','Deze pagina bestaat niet (meer).','''      <p><a class="btn" href="/keuzehulp/">Start de keuzehulp</a></p>

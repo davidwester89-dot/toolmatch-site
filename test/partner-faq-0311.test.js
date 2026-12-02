@@ -13,8 +13,8 @@ test('partner-FAQ actueel op / en /over/', () => {
   assert.ok(readFileSync('ai-website-maken/index.html', 'utf8').includes('rel="sponsored nofollow noopener"'), 'de genoemde partnerlink bestaat');
   const sm = readFileSync('sitemap.xml', 'utf8');
   for (const [p, h] of [['/', home], ['/over/', over]]) {
-    assert.ok(sm.includes(`<loc>https://toolmatch.nl${p}</loc><lastmod>2026-11-03</lastmod>`), p);
-    assert.match(h, /bijgewerkt op 3 november 2026/, p);
+    assert.ok(sm.includes(`<loc>https://toolmatch.nl${p}</loc><lastmod>2026-12-02</lastmod>`), p); // partners eerst 2-12
+    assert.match(h, /bijgewerkt op 2 december 2026/, p);
   }
 });
 

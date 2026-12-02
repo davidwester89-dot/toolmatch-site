@@ -36,17 +36,15 @@ CONSENT_HASH=base64.b64encode(hashlib.sha256(CONSENT_SRC.encode()).digest()).dec
 CONSENT_TAG='<script>'+CONSENT_SRC+'</script>'
 CSP=f'''<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-{CONSENT_HASH}' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; object-src 'none'">'''
 MARK='<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0f6e6e"/><path d="M11 21.5l6 6 12-13" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 4.5l1.3 3.2 3.2 1.3-3.2 1.3L31 13.5l-1.3-3.2L26.5 9l3.2-1.3z" fill="#f0a83c"/></svg>'
-CONSENT_WALL=f'''<div id="consent" class="consent" role="dialog" aria-modal="true" aria-labelledby="consent-name consent-title" aria-describedby="consent-text">
+CONSENT_WALL='''<section id="consent" class="consent" aria-labelledby="consent-title" aria-describedby="consent-text">
   <div class="consent-in">
-    <div class="consent-brand">{MARK}<span id="consent-name" class="consent-name">Tool<b>Match</b></span></div>
-    <h2 id="consent-title">Cookies</h2>
-    <p id="consent-text">We gebruiken cookies om bezoeken te meten en de site te verbeteren. <a href="/privacy/#cookies">Privacy en cookies</a></p>
+    <p id="consent-text"><strong id="consent-title">Cookies</strong> Mogen we bezoeken meten met Google Analytics? Zonder toestemming plaatsen we geen statistiekcookies. <a href="/privacy/#cookies">Privacy en cookies</a></p>
     <div class="consent-btns">
+      <button type="button" class="consent-btn" data-c="no">Alleen essentieel</button>
       <button type="button" class="consent-btn" data-c="yes">Accepteren</button>
-      <button type="button" class="consent-btn consent-essential" data-c="no">Alleen essentieel</button>
     </div>
   </div>
-</div>
+</section>
 '''
 # BreadcrumbList voor de losse pagina's (Home › pagina), gelijk aan het zichtbare kruimelpad.
 BC_LOSSE={'/over/':'Over ToolMatch','/partnerlinks/':'Partnerlinks','/contact/':'Contact','/disclaimer/':'Disclaimer','/privacy/':'Privacy en cookies'}

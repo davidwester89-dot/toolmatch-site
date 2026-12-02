@@ -1,5 +1,5 @@
-// Cookiemuur en Google Analytics 4 voor toolmatch.nl (Metings-ID hieronder; data-ga op <body> overschrijft hem).
-// De muur staat in de HTML (role="dialog"). gtag.js wordt pas geladen na "Accepteren".
+// Cookiebanner en Google Analytics 4 voor toolmatch.nl (Metings-ID hieronder; data-ga op <body> overschrijft hem).
+// De banner staat in de HTML (geen muur, niets inert). gtag.js wordt pas geladen na "Accepteren".
 // Logica: ./lib/consent.js (getest). Eerste bezoek: Escape sluit niet. Na een keuze mag Escape wel.
 import { createConsent } from './lib/consent.js';
 
@@ -37,20 +37,11 @@ function setClass(name, on) {
   if (h && h.classList) h.classList.toggle(name, !!on);
 }
 
-function isWallChrome(el) {
-  return el === banner || !!(el && el.classList && el.classList.contains('consent-status'));
-}
-
-function pageRoots() {
-  if (!body || !body.children) return [];
-  return [...body.children].filter((el) => !isWallChrome(el));
-}
-
+// Banner, geen muur: niets wordt inert. Alleen ruimte onderaan zodat de footer bereikbaar blijft.
 function lockPage() {
   setClass('consent-open', true);
-  for (const el of pageRoots()) {
-    try { el.inert = true; } catch { /* oude browser of teststub */ }
-  }
+  const h = htmlRoot();
+  if (banner && h && h.style) h.style.setProperty('--consent-h', `${banner.offsetHeight}px`);
 }
 
 function unlockPage() {
@@ -85,27 +76,11 @@ function choose(ok) {
   close();
 }
 
-function focusables() {
-  if (!banner || !banner.querySelectorAll) return [];
-  return [...banner.querySelectorAll('a[href], button:not([disabled])')].filter((el) => !el.hasAttribute || !el.hasAttribute('disabled'));
-}
-
 function onKey(e) {
-  if (!banner || banner.hidden) return;
-  if (e.key === 'Escape') {
-    e.preventDefault();
-    // Eerste bezoek: niet wegklikken zonder keuze. Na een keuze (opnieuw geopend) wel.
-    if (consent.choice() != null) close();
-    return;
-  }
-  if (e.key !== 'Tab') return;
-  const f = focusables();
-  if (!f.length) return;
-  const first = f[0];
-  const last = f[f.length - 1];
-  const active = document.activeElement;
-  if (e.shiftKey && (active === first || !banner.contains(active))) { e.preventDefault(); last.focus(); }
-  else if (!e.shiftKey && active === last) { e.preventDefault(); first.focus(); }
+  // Opnieuw geopend (er is al een keuze): Escape sluit. Eerste bezoek: Escape doet niets; de banner blokkeert ook niets.
+  if (!banner || banner.hidden || e.key !== 'Escape' || consent.choice() == null) return;
+  e.preventDefault();
+  close();
 }
 
 function ensureStatus() {
@@ -128,17 +103,14 @@ function wire(el) {
 }
 
 function build() {
-  const el = document.createElement('div');
+  const el = document.createElement('section');
   el.id = 'consent';
   el.className = 'consent';
-  el.setAttribute('role', 'dialog');
-  el.setAttribute('aria-modal', 'true');
-  el.setAttribute('aria-labelledby', 'consent-name consent-title');
+  el.setAttribute('aria-labelledby', 'consent-title');
   el.setAttribute('aria-describedby', 'consent-text');
-  el.innerHTML = '<div class="consent-in"><div class="consent-brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0f6e6e"/><path d="M11 21.5l6 6 12-13" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 4.5l1.3 3.2 3.2 1.3-3.2 1.3L31 13.5l-1.3-3.2L26.5 9l3.2-1.3z" fill="#f0a83c"/></svg><span id="consent-name" class="consent-name">Tool<b>Match</b></span></div><h2 id="consent-title">Cookies</h2>'
-    + '<p id="consent-text">We gebruiken cookies om bezoeken te meten en de site te verbeteren. <a href="' + BASE + '/privacy/#cookies">Privacy en cookies</a></p>'
-    + '<div class="consent-btns"><button type="button" class="consent-btn" data-c="yes">Accepteren</button>'
-    + '<button type="button" class="consent-btn consent-essential" data-c="no">Alleen essentieel</button></div></div>';
+  el.innerHTML = '<div class="consent-in"><p id="consent-text"><strong id="consent-title">Cookies</strong> Mogen we bezoeken meten met Google Analytics? Zonder toestemming plaatsen we geen statistiekcookies. <a href="' + BASE + '/privacy/#cookies">Privacy en cookies</a></p>'
+    + '<div class="consent-btns"><button type="button" class="consent-btn" data-c="no">Alleen essentieel</button>'
+    + '<button type="button" class="consent-btn" data-c="yes">Accepteren</button></div></div>';
   wire(el);
   if (body && body.append) body.append(el);
   return el;
@@ -180,6 +152,7 @@ if (body) {
   if (!consent.enabled) hideWall();
   else {
     document.addEventListener('keydown', onKey);
+    if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') window.addEventListener('resize', () => { if (banner && !banner.hidden) lockPage(); });
     if (consent.init()) open(false);
     else hideWall();
     document.addEventListener('click', (e) => {

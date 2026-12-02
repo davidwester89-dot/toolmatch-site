@@ -70,12 +70,13 @@ test('GA alleen via consent.js (geen gtag inline), JSON-LD geldig', () => {
   assert.ok(read(join(ROOT, 'js/keuzehulp.js')).includes("from './consent.js'"));
 });
 
-test('cookiemuur in de layout, buiten main, Consent Mode standaard denied', () => {
+test('cookiebanner in de layout, buiten main, Consent Mode standaard denied', () => {
   const h = read(join(ROOT, 'index.html'));
   const main = h.slice(h.indexOf('<main'), h.indexOf('</main>'));
-  assert.equal(main.includes('role="dialog"'), false);
-  assert.match(h, /role="dialog"/);
-  assert.match(h, /aria-modal="true"/);
+  assert.equal(main.includes('id="consent"'), false);
+  // Cookiebanner (2-12-2026), geen muur: geen dialoog, aria-modal of inert.
+  assert.doesNotMatch(h, /role="dialog"|aria-modal|\binert\b/);
+  assert.match(h, /<section id="consent" class="consent" aria-labelledby="consent-title"/);
   assert.match(h, />Accepteren</);
   assert.match(h, />Alleen essentieel</);
   assert.equal(h.includes('>Weigeren<'), false);
@@ -96,17 +97,16 @@ test('cookiemuur in de layout, buiten main, Consent Mode standaard denied', () =
   assert.equal(priv.includes('Weigeren'), false);
 });
 
-test('cookiemuur toont het headerlogo en de sitenaam', () => {
-  const h = read(join(ROOT, 'index.html'));
-  const headerSvg = (h.match(/<header class="site">[\s\S]*?<a class="logo"[^>]*>(<svg[\s\S]*?<\/svg>)/) || [])[1];
-  assert.ok(headerSvg, 'headerlogo ontbreekt');
-  const at = h.indexOf('<div id="consent"');
-  const dialog = h.slice(at, h.indexOf('<script type="module"', at));
-  assert.ok(dialog.includes(headerSvg), 'dialooglogo wijkt af van het headerlogo');
-  assert.match(dialog, /aria-labelledby="consent-name consent-title"/);
-  assert.match(dialog, /<span id="consent-name" class="consent-name">Tool<b>Match<\/b><\/span>/);
-  assert.match(dialog, /<h2 id="consent-title">Cookies<\/h2>/);
-  assert.equal((dialog.match(/<svg /g) || []).length, 1);
+test('cookiebanner: Alleen essentieel en Accepteren even groot, zelfde class, op alle pagina\'s', () => {
+  for (const f of pages) {
+    const h = read(f);
+    if (!h.includes('id="consent"')) continue;
+    assert.match(h, /<button type="button" class="consent-btn" data-c="no">Alleen essentieel<\/button>\s*<button type="button" class="consent-btn" data-c="yes">Accepteren<\/button>/, f);
+  }
+  const css = read(join(ROOT, 'style.css'));
+  assert.match(css, /\.consent \.consent-btn\{[^}]*min-height:48px/);
+  assert.equal(/consent-essential/.test(css), false);
+  assert.equal(/setAttribute\('inert'|\.inert = true|'Tab'/.test(read(join(ROOT, 'js/consent.js'))), false);
 });
 
 test('externe links: noopener; partnerlinks nooit zonder sponsored', () => {

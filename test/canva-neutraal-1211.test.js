@@ -280,9 +280,11 @@ test('Zapier- en n8n-knoppen waren byte-gelijk tot 17-11; sinds 17-11 neutrale b
   assert.ok(auto.includes('<p class="go"><a href="https://n8n.io/" rel="noopener">Bron: n8n</a></p>'));
   assert.equal((auto.match(/data-vendor="(zapier|n8n)"/g) || []).length, 0);
   // Hele vergelijkingspagina blijft byte-gelijk, afgezien van nav, cookiemuur en het footerblok.
-  assert.equal(vs, metGedeeldeLayout(parentVs, vs));
+  // 2-12 sitecheck: partnerzin kort en datum 2-12; verder byte-gelijk.
+  const nootKort = (h) => h.replaceAll('Sommige links zijn partnerlinks; dat verandert de volgorde nooit.', 'Sommige links zijn partnerlinks.').replaceAll('"dateModified": "2026-11-10"', '"dateModified": "2026-12-02"').replaceAll('bijgewerkt op 10 november 2026', 'bijgewerkt op 2 december 2026');
+  assert.equal(vs, metGedeeldeLayout(nootKort(parentVs), vs));
   assert.match(vs, /pc=toolmatch/);
-  assert.match(vs, /"dateModified": "2026-11-10"/);
+  assert.match(vs, /"dateModified": "2026-12-02"/);
   // Keuzehulp: geen uitzondering per merk; Zapier en n8n vallen onder !o.partner (bronlink).
   assert.doesNotMatch(khJs, /t\.id === 'zapier'|t\.id === 'n8n'|includes\('zapier'|includes\('n8n'/);
   assert.equal(uitgaand(TOOLS.find((t) => t.id === 'zapier')).partner, false);
@@ -294,13 +296,13 @@ test('Zapier- en n8n-knoppen waren byte-gelijk tot 17-11; sinds 17-11 neutrale b
 
 test('L7: automatiseren 17-11 (Zapier/n8n-bronlink); gids, /gids/ en vs-Make blijven 10-11', () => {
   const sm = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.ok(sm.includes(`<loc>https://toolmatch.nl/automatiseren-zonder-code/</loc><lastmod>2026-11-18</lastmod>`));
+  assert.ok(sm.includes(`<loc>https://toolmatch.nl/automatiseren-zonder-code/</loc><lastmod>2026-12-02</lastmod>`));
   for (const p of ['/gids/canva-voor-ondernemers/', '/gids/', '/vergelijken/zapier-vs-make-vs-n8n/', '/vergelijken/']) {
     assert.ok(sm.includes(`<loc>https://toolmatch.nl${p}</loc><lastmod>${revisieDatum(p, '2026-11-10')}</lastmod>`), p);
   }
   const auto = readFileSync(join(ROOT, 'automatiseren-zonder-code/index.html'), 'utf8');
-  assert.match(auto, /"dateModified": "2026-11-18"/);
-  assert.match(auto, /bijgewerkt op 18 november 2026/);
+  assert.match(auto, /"dateModified": "2026-12-02"/); // 2-12: partnerzin kort
+  assert.match(auto, /bijgewerkt op 2 december 2026/);
   const gids = readFileSync(join(ROOT, 'gids/canva-voor-ondernemers/index.html'), 'utf8');
   const d = revisieDatum('/gids/canva-voor-ondernemers/', '2026-11-18');
   assert.match(gids, new RegExp(`"datePublished": "2026-11-10",\\s*"dateModified": "${d}"`));
@@ -324,8 +326,8 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
   assert.match(chatbot, /"dateModified": "2026-12-02"/); // partners eerst 2-12
   assert.match(chatbot, /bijgewerkt op 2 december 2026/);
   const site = readFileSync(join(ROOT, 'ai-website-maken/index.html'), 'utf8');
-  assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-11-18"/);
-  assert.match(site, /bijgewerkt op 18 november 2026/);
+  assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-12-02"/); // 2-12: partnerzin kort
+  assert.match(site, /bijgewerkt op 2 december 2026/);
   const leads = readFileSync(join(ROOT, 'websitebezoekers-herkennen/index.html'), 'utf8');
   assert.match(leads, /"dateModified": "2026-12-02"/); // Golf 2 (2-12)
   assert.match(leads, /bijgewerkt op 2 december 2026/);

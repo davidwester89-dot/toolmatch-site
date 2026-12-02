@@ -132,7 +132,7 @@ def partner_tekst(tid, txt):
     tgt='' if zelfde else ' target="_blank"'
     tab='' if zelfde else ' (opent in een nieuw tabblad)'
     return f'<a href="{E(p)}" rel="sponsored nofollow noopener"{tgt} data-cta="partner" aria-label="{E(txt)}{tab}">{E(txt)}</a>'
-PNOOT='      <p class="pnoot">Sommige links zijn partnerlinks; dat verandert de volgorde nooit.</p>\n'
+PNOOT='      <p class="pnoot">Sommige links zijn partnerlinks.</p>\n'
 def met_noot(blok):
     """Precies één partnerzin direct na een blok waarin een partnerlink (rel sponsored) staat; anders niets."""
     return blok+PNOOT if re.search(r'<a\s[^>]*rel="[^"]*\bsponsored\b',blok) else blok

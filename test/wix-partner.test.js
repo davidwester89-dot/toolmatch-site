@@ -23,7 +23,7 @@ test('Wix-CTA: exacte Impact-link, disclosure, sponsored/noopener en analytics-a
   assert.equal(cta[3], 'partner');
   assert.equal(cta[4], 'Naar de site van Wix (opent in een nieuw tabblad)');
   assert.equal(cta[5], 'Naar de site van Wix');
-  assert.equal(cta[6], 'Sommige links zijn partnerlinks; dat verandert de volgorde nooit.');
+  assert.equal(cta[6], 'Sommige links zijn partnerlinks.');
 });
 
 test('Wix-CTA: trackinglink alleen op die knop; overige links en de volgorde blijven', () => {

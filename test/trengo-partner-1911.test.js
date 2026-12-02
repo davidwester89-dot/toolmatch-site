@@ -17,7 +17,7 @@ const ROOT = new URL('..', import.meta.url).pathname;
 const PARENT = 'b9e47c3428ab854525d08faf911b8cecbe45dce2';
 const TRENGO = 'https://trengo.com/getdemo?kfl_ln=matchcheck-toolmatch';
 const REL = 'sponsored nofollow noopener';
-const NOOT = 'Sommige links zijn partnerlinks; dat verandert de volgorde nooit.';
+const NOOT = 'Sommige links zijn partnerlinks.';
 const amp = (u) => u.replace(/&/g, '&amp;');
 
 const skip = /^(\.git|node_modules|scripts|test|_site)$/;

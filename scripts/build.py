@@ -456,6 +456,8 @@ LASTMOD[CANVA]=BUILD_ISO()  # Canva-gids: privacy-URL-fix live op 19-11; alleen 
 LASTMOD['/privacy/']=PRIVACY_UPDATED  # cookiemuur: body van /privacy/ (L7); hubs niet tillen
 LASTMOD.update(G2_PAD)  # AEO + CRO Golf 2 (2-12): twee pagina's met eigen bodywijziging; hubs niet tillen
 LASTMOD.update(DR_PAD); LASTMOD.update({u:DR_UPD for u in ('/','/over/','/partnerlinks/')})  # partners eerst 2-12 (L7)
+NOOT_PAD={u:DR_UPD for u in ('/ai-presentatie-maken/','/ai-website-maken/','/automatiseren-zonder-code/','/vergelijken/zapier-vs-make-vs-n8n/')}
+LASTMOD.update(NOOT_PAD)  # sitecheck 2-12: partnerzin kort ('Sommige links zijn partnerlinks.'); bodywijziging (L7)
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{D}{u}</loc><lastmod>{LASTMOD.get(u,GC)}</lastmod></url>\n' for u in URLS)+'</urlset>\n')
 
 # GitHub Pages: vaste alias, geen artikel en niet in de sitemap.
@@ -496,3 +498,9 @@ def _partners_eerst(html):
 for _u in DR_PAD:
     _f=_u.strip('/')+'/index.html'
     _s=open(_f).read(); open(_f,'w').write(_partners_eerst(_s))
+# Sitecheck 2-12: datum mee met de korte partnerzin (na de bronankers, die op positie werken).
+for _u in NOOT_PAD:  # sitecheck 2-12: datum mee met de korte partnerzin
+    _f=_u.strip('/')+'/index.html'; _s=nuchter_html(open(_f).read(), vloer=DR_UPD); open(_f,'w').write(_s)
+_sm=open('sitemap.xml').read()
+for _u in NOOT_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+DR_UPD, _sm)
+open('sitemap.xml','w').write(_sm)

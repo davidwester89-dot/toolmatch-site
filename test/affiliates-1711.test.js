@@ -14,7 +14,7 @@ import { uitgaand, metNoot, PARTNERLINKS, PARTNERLINKS_ZELFDE_TAB, PARTNER_NOOT 
 const ROOT = new URL('..', import.meta.url).pathname;
 const PARENT = '31926c9c11f93808147d845b124b06526ea9bb49';
 const REL = 'sponsored nofollow noopener';
-const NOOT = 'Sommige links zijn partnerlinks; dat verandert de volgorde nooit.';
+const NOOT = 'Sommige links zijn partnerlinks.';
 const URLS = {
   calcom: 'https://refer.cal.com/toolmatch-egfa',
   metricool: 'https://i.mtr.cool/toolmatch',
@@ -129,26 +129,26 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
     '/social-media-inplannen/': revisieDatum('/social-media-inplannen/', '2026-11-17'),
     '/ai-assistenten/': revisieDatum('/ai-assistenten/', '2026-11-18'),
     '/ai-mail-en-offertes/': revisieDatum('/ai-mail-en-offertes/', '2026-11-18'),
-    '/ai-presentatie-maken/': '2026-11-18',
+    '/ai-presentatie-maken/': revisieDatum('/ai-presentatie-maken/', '2026-11-18'),
     '/keuzehulp/': revisieDatum('/keuzehulp/', '2026-11-18'),
     '/privacy/': '2026-11-30',
   };
   const stayed = {
-    '/automatiseren-zonder-code/': '2026-11-18',
+    '/automatiseren-zonder-code/': revisieDatum('/automatiseren-zonder-code/', '2026-11-18'),
     '/ai-afbeeldingen-en-ontwerp/': '2026-11-18',
     '/ai-data-analyse/': '2026-11-18',
     '/ai-vertalen/': '2026-11-18',
     '/ai-tekst-schrijven/': '2026-11-18',
     '/ai-chatbot-website/': revisieDatum('/ai-chatbot-website/', '2026-11-19'),
     '/ai-notuleren/': '2026-11-18',
-    '/ai-website-maken/': '2026-11-18',
+    '/ai-website-maken/': revisieDatum('/ai-website-maken/', '2026-11-18'),
     '/websitebezoekers-herkennen/': revisieDatum('/websitebezoekers-herkennen/', '2026-11-18'), // Golf 2 (2-12)
     '/gids/': '2026-11-10',
     '/gids/canva-voor-ondernemers/': '2026-11-19',
     '/gids/wat-kosten-ai-abonnementen/': '2026-10-30',
     '/vergelijken/': '2026-11-10',
     '/vergelijken/chatgpt-vs-gemini/': '2026-10-30',
-    '/vergelijken/zapier-vs-make-vs-n8n/': '2026-11-10',
+    '/vergelijken/zapier-vs-make-vs-n8n/': revisieDatum('/vergelijken/zapier-vs-make-vs-n8n/', '2026-11-10'),
     '/partnerlinks/': revisieDatum('/partnerlinks/', '2026-10-28'),
   };
   for (const [p, d] of Object.entries({ ...lifted, ...stayed })) {
@@ -169,7 +169,7 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
     ['social-media-inplannen/index.html', /"dateModified": "2026-12-02"/, /bijgewerkt op 2 december 2026/],
     ['ai-assistenten/index.html', /"dateModified": "2026-12-02"/, /bijgewerkt op 2 december 2026/],
     ['ai-mail-en-offertes/index.html', /"dateModified": "2026-12-02"/, /bijgewerkt op 2 december 2026/],
-    ['ai-presentatie-maken/index.html', /"datePublished": "2026-11-03",\s*"dateModified": "2026-11-18"/, /bijgewerkt op <time datetime="2026-11-18">18 november 2026<\/time>/],
+    ['ai-presentatie-maken/index.html', /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-02"/, /bijgewerkt op <time datetime="2026-12-02">2 december 2026<\/time>/], // 2-12: partnerzin kort
     ['keuzehulp/index.html', new RegExp(`"dateModified": "${revisieDatum('/keuzehulp/', '2026-11-18')}"`), new RegExp(`bijgewerkt op ${revisieDatumZichtbaar('/keuzehulp/', '2026-11-18')}`)],
     ['privacy/index.html', /"dateModified": "2026-11-30"/, /bijgewerkt op 30 november 2026/],
   ];

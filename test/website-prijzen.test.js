@@ -43,10 +43,10 @@ test('website-prijzen: standaard-/verlengprijs eerst (L1), bedragen zoals op de 
 });
 
 test('website-prijzen L7: dateModified, zichtbaar bijgewerkt en lastmod = 2026-11-18 (nuchter-stijlronde; JouwWeb-bronlink blijft); bronnen JouwWeb/Hostinger bekeken op 30 oktober 2026', () => {
-  assert.match(t, /"dateModified": "2026-11-18"/);
+  assert.match(t, /"dateModified": "2026-12-02"/); // 2-12: partnerzin kort
   assert.match(t, /"datePublished": "2026-10-27"/);
-  assert.match(t, /<p class="note">Redactie ToolMatch · gepubliceerd op 27 oktober 2026, bijgewerkt op 18 november 2026, bronnen bekeken op 26 oktober 2026, Hostinger en JouwWeb op 30 oktober 2026\./);
-  assert.ok(read('sitemap.xml').includes('<loc>https://toolmatch.nl/ai-website-maken/</loc><lastmod>2026-11-18</lastmod>'));
+  assert.match(t, /<p class="note">Redactie ToolMatch · gepubliceerd op 27 oktober 2026, bijgewerkt op 2 december 2026, bronnen bekeken op 26 oktober 2026, Hostinger en JouwWeb op 30 oktober 2026\./);
+  assert.ok(read('sitemap.xml').includes('<loc>https://toolmatch.nl/ai-website-maken/</loc><lastmod>2026-12-02</lastmod>'));
   for (const u of ['https://www.jouwweb.nl/prijzen', 'https://www.hostinger.com/nl/website-maken-met-ai', 'https://www.hostinger.com/nl/website-maken']) {
     assert.ok(t.includes(`<a href="${u}" rel="noopener">`) && new RegExp(u.replace(/[./]/g, '\\$&') + '" rel="noopener">[^<]+</a>, bekeken op 30 oktober 2026').test(t), u);
   }

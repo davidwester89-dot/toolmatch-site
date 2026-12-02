@@ -261,3 +261,6 @@ h3 .tlogo{width:32px;height:32px;vertical-align:-7px;margin-right:10px}
 @media(max-width:699px){.picks{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px}.pick{scroll-snap-align:start}}
 #klaar{padding:24px 0 56px}#klaar .cta-band .btn{background:#fff;color:var(--brand-d);border-color:#fff}
 @media(max-width:899px){.hero .hero-art{display:none}}
+
+/* Partnertag: label "Official Partner" (3-12) */
+.ptag::before{content:"Official";margin-right:.25em}

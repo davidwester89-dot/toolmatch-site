@@ -3,7 +3,7 @@
 # met rel="sponsored nofollow noopener" en de partnerzin eronder; anders een gewone link (rel="noopener"). Bronnen blijven gewone links.
 WL_PUB='2026-10-27'
 # Inhoudelijk gewijzigd na publicatie (partnerlink Hostinger): dateModified, lastmod en zichtbare bijwerkdatum.
-WL_UPD={'/ai-website-maken/':'2026-11-17','/websitebezoekers-herkennen/':G2_PAD['/websitebezoekers-herkennen/']}  # Golf 2 (2-12): direct antwoord + note-CTA
+WL_UPD={'/ai-website-maken/':'2026-11-17','/websitebezoekers-herkennen/':'2026-12-03'}  # 3-12: Leadinfo Official Partner (Daisycon 20609)  # Golf 2 (2-12): direct antwoord + note-CTA
 # eerder  # 16-11 WordPress.org- en Albacross-CTA neutraal; 17-11 JouwWeb/Leadinfo/Leadfeeder neutraal (L7). Hostinger/Wix blijven partnerknop
 WL_CHECK='26 oktober 2026'
 # Opnieuw bekeken op NL-IP op 30-10-2026 (site-checks/2026-10-30/tm-website-prijzen-details.md).
@@ -23,7 +23,9 @@ def wl_knop(vid,naam,url):
     p=PLP.get(vid)
     # 17-11: JouwWeb, Leadinfo en Leadfeeder: aanvraag loopt of is geblokkeerd, geen goedgekeurde partnerlink. Neutrale bronlink 'Bron: Merk'.
     if not p: return f'<p class="go"><a href="{E(url)}" rel="noopener">Bron: {E(naam)}</a></p>'
-    return met_noot(f'<p class="go"><a class="btn ghost" href="{E(p)}" rel="sponsored nofollow noopener" target="_blank" data-vendor="{vid}" data-cta="partner" aria-label="Naar de site van {E(naam)} (opent in een nieuw tabblad)">Naar de site van {E(naam)}</a></p>\n').rstrip('\n')
+    knop=f'<p class="go"><a class="btn ghost" href="{E(p)}" rel="sponsored nofollow noopener" target="_blank" data-vendor="{vid}" data-cta="partner" aria-label="Naar de site van {E(naam)} (opent in een nieuw tabblad)">Naar de site van {E(naam)}</a></p>\n'
+    # 3-12: Leadinfo krijgt de partnerzin pas in build.py (_leadinfo_eerst), na de positionele bronankers.
+    return knop.rstrip('\n') if vid=='leadinfo' else met_noot(knop).rstrip('\n')
 WLID={'Albacross':'albacross','Leadfeeder (Dealfront)':'leadfeeder','Leadinfo':'leadinfo','Hostinger':'hostinger','JouwWeb':'jouwweb','Wix':'wix','WordPress (zelf hosten)':'wordpress'}
 def wl_tabel(label,cols,rows,slug=None):
     th=''.join(f'<th scope="col">{LG(WLID[c])}{E(c)}</th>' for c in cols)
@@ -146,7 +148,7 @@ B_BODY=f'''      <h2 id="hoe-werkt-het">Hoe bedrijfsherkenning werkt</h2>
         <li><strong>Twijfel je over de grondslag</strong> (toestemming of gerechtvaardigd belang)? Vraag dan advies aan een jurist.</li>
       </ul>
       <h2 id="naast-elkaar">Naast elkaar</h2>
-      <p>De tools staan op alfabetische volgorde, niet op rangorde. Geen van de drie prijspagina's zegt of de prijs met of zonder btw is.</p>
+      <p>Geen van de drie prijspagina's zegt of de prijs met of zonder btw is.</p>
 {wl_tabel('Drie tools om websitebezoekers te herkennen naast elkaar',['Albacross','Leadfeeder (Dealfront)','Leadinfo'],[
  ('Gratis versie','Niet gezien op de prijspagina.','Ja, Lite: de laatste 100 bedrijven per maand, 7 dagen historie.','Niet gezien op de tarievenpagina.'),
  ('Proefperiode','14 dagen, zonder creditcard.','14 dagen, zonder creditcard.','14 dagen, zonder creditcard.'),
@@ -163,7 +165,7 @@ B_BODY=f'''      <h2 id="hoe-werkt-het">Hoe bedrijfsherkenning werkt</h2>
       <p>Leadfeeder is van Dealfront; de prijspagina van Dealfront stuurt door naar die van Leadfeeder. Lite is gratis, met de laatste 100 herkende bedrijven per maand en 7 dagen historie. Discover begint bij € 79 per maand bij jaarbetaling (€ 113 bij maandbetaling) voor maximaal 50 bedrijven per maand. In elk plan zitten onbeperkt gebruikers en websites. Contactgegevens van personen haal je met credits, vanaf Activate.</p>
       <p><strong>Past als</strong> je eerst gratis wilt zien welke bedrijven langskomen, met je hele team.</p>
       {wl_knop('leadfeeder','Leadfeeder','https://www.leadfeeder.com/')}
-      <h3 id="leadinfo">{LG('leadinfo',32)}Leadinfo</h3>
+      <h3 id="leadinfo">{LG('leadinfo',32)}Leadinfo{PTAG}</h3>
       <p>Leadinfo herkent bedrijven in real time en toont bedrijfsinformatie, bezochte pagina's en contactpersonen. Starter kost € 69 per maand bij jaarbetaling voor maximaal 50 bedrijven per maand, met 3 gebruikers. Scale (vanaf € 159) koppelt ook met HubSpot en Microsoft Dynamics. Na de gratis proefperiode van 14 dagen, waarvoor je geen creditcard nodig hebt, krijg je een voorstel op maat. Leadinfo geeft hosting in Ierland en ISO 27001-certificering op.</p>
       <p><strong>Past als</strong> je een Nederlandstalige tool zoekt met een verwerkersovereenkomst en hosting in de EU.</p>
       {wl_knop('leadinfo','Leadinfo','https://www.leadinfo.com/nl/')}

@@ -88,7 +88,7 @@ test('statisch: elke knop/data-cta/data-vendor/sponsored-link op de site is een 
     assert.doesNotMatch(src, /data-cta="outbound"/, f);
   }
   assert.equal(fout.join('\n'), '', fout.join('\n'));
-  assert.equal(betaald, 12, 'betaalde links: Make 2×, Hostinger, Wix, Cal.com, SimplyBook.me, Metricool, Gemini 3×, Trengo, NordVPN (3-12)');
+  assert.equal(betaald, 13, 'betaalde links: Make 2×, Hostinger, Wix, Cal.com, SimplyBook.me, Metricool, Gemini 3×, Trengo, NordVPN, Leadinfo (3-12)');
 });
 
 test('17-11 geneutraliseerde merken: Bron-link op de kaart, geen knop; Trengo is sindsdien partner', () => {
@@ -108,7 +108,7 @@ test('17-11 geneutraliseerde merken: Bron-link op de kaart, geen knop; Trengo is
       assert.doesNotMatch(h, new RegExp(`data-vendor="${id}"`), `${f} ${id}`);
     }
   }
-  const wl = { 'ai-website-maken/index.html': [['https://www.jouwweb.nl/', 'JouwWeb']], 'websitebezoekers-herkennen/index.html': [['https://www.leadfeeder.com/', 'Leadfeeder'], ['https://www.leadinfo.com/nl/', 'Leadinfo']] };
+  const wl = { 'ai-website-maken/index.html': [['https://www.jouwweb.nl/', 'JouwWeb']], 'websitebezoekers-herkennen/index.html': [['https://www.leadfeeder.com/', 'Leadfeeder']] }; // Leadinfo partner sinds 3-12 (Daisycon 20609)
   for (const [f, xs] of Object.entries(wl)) {
     const h = readFileSync(join(ROOT, f), 'utf8');
     for (const [u, n] of xs) assert.ok(h.includes(`<p class="go"><a href="${u}" rel="noopener">Bron: ${n}</a></p>`), `${f} ${n}`);

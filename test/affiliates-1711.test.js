@@ -131,7 +131,7 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
     '/ai-mail-en-offertes/': revisieDatum('/ai-mail-en-offertes/', '2026-11-18'),
     '/ai-presentatie-maken/': revisieDatum('/ai-presentatie-maken/', '2026-11-18'),
     '/keuzehulp/': revisieDatum('/keuzehulp/', '2026-11-18'),
-    '/privacy/': '2026-11-30',
+    '/privacy/': '2026-12-03',
   };
   const stayed = {
     '/automatiseren-zonder-code/': revisieDatum('/automatiseren-zonder-code/', '2026-11-18'),
@@ -171,7 +171,7 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
     ['ai-mail-en-offertes/index.html', /"dateModified": "2026-12-03"/, /bijgewerkt op 3 december 2026/], // euroteken 3-12
     ['ai-presentatie-maken/index.html', /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-03"/, /bijgewerkt op <time datetime="2026-12-03">3 december 2026<\/time>/], // 2-12: partnerzin kort
     ['keuzehulp/index.html', new RegExp(`"dateModified": "${revisieDatum('/keuzehulp/', '2026-11-18')}"`), new RegExp(`bijgewerkt op ${revisieDatumZichtbaar('/keuzehulp/', '2026-11-18')}`)],
-    ['privacy/index.html', /"dateModified": "2026-11-30"/, /bijgewerkt op 30 november 2026/],
+    ['privacy/index.html', /"dateModified": "2026-12-03"/, /bijgewerkt op 3 december 2026/],
   ];
   for (const [f, dm, bij] of vis) {
     const h = readFileSync(f, 'utf8');

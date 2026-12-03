@@ -160,6 +160,8 @@ if (body) {
       if (!t) return;
       if (t.matches && t.matches('[data-consent-open]')) { e.preventDefault(); open(true); return; }
       if (t.dataset && t.dataset.vendor) track('vendor_click', { vendor: t.dataset.vendor, page: location.pathname, position: t.dataset.pos, cta_type: t.dataset.cta });
+      // anonieme klikteller (geen cookies/IP; telt ook zonder toestemming): alleen site, pagina en partner
+      if (t.dataset && t.dataset.vendor) try { fetch('https://klikteller.matchteller.workers.dev/', { method: 'POST', body: JSON.stringify({ s: 'tm', p: location.pathname, l: t.dataset.vendor }), keepalive: true, credentials: 'omit', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' } }).catch(function () {}); } catch (err) {}
       if (t.dataset && t.dataset.tool) track('calculator_use', { tool_name: t.dataset.tool });
     });
     const tool = TOOLS[location.pathname];

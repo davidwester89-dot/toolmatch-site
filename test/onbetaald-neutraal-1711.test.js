@@ -127,7 +127,7 @@ test('17-11 geneutraliseerde merken: Bron-link op de kaart, geen knop; Trengo is
   const ouder = (p) => execFileSync('git', ['show', `${PARENT}:${p}`], { cwd: ROOT, encoding: 'utf8' });
   const blok = (s, naam) => (s.match(new RegExp(`export const ${naam} = \\{[\\s\\S]*?\\};`)) || [])[0];
   const pl = readFileSync(join(ROOT, 'js/lib/partnerlinks.js'), 'utf8');
-  const zonderNieuw = (s) => s.replace(/  nordvpn: '[^']+',\n/, ''); // NordVPN erbij 3-12 (partnerblogs)
+  const zonderNieuw = (s) => s.replace(/  nordvpn: '[^']+',\n/, '').replace(/  leadinfo: '[^']+',\n/, ''); // NordVPN en Leadinfo erbij 3-12 (partnerblogs, Daisycon 20609)
   assert.equal(zonderNieuw(blok(pl, 'PARTNERLINKS_PAGINA')), zonderNieuw(blok(ouder('js/lib/partnerlinks.js'), 'PARTNERLINKS_PAGINA')));
   // Stijlrelease 18-11 voegt alleen CFG.bodyOnlyHubs toe (geen datumvrijstelling); ALLOW_NAME, exempt en BEKEND_* blijven byte-gelijk.
   const BODY_ONLY = '  // Geen datumlift door alleen een gewijzigd kind; bij eigen body geldt de gewone L7-plicht.\n  bodyOnlyHubs: ["/gids/", "/vergelijken/"],\n';

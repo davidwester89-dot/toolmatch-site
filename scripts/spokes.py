@@ -289,7 +289,7 @@ cat('/online-afspraken-plannen/','Online afspraken laten plannen door klanten | 
  [('Wat is de beste gratis afsprakenplanner?','Calendly, Cal.com en SimplyBook.me hebben een gratis versie. Welke past, hangt af van wat je nodig hebt; wij zetten ze op alfabetische volgorde.'),
   ('Kunnen klanten vooraf betalen?','Bij SimplyBook.me kan dat volgens de aanbieder vanaf het Basic-abonnement. Bij de andere tools hebben we dat niet gecontroleerd.'),
   ('Krijgen klanten een herinnering?','De meeste planners sturen een bevestiging. Of herinneringen in jouw abonnement zitten, verschilt per tool en plan; check dat op de prijspagina.'),
-  ('Wat kost Calendly?','Calendly Standard kost €12 per gebruiker per maand bij maandelijks betalen en €10 per maand bij jaarbetaling. Calendly heeft ook een gratis versie. De prijspagina vermeldt niet of btw inbegrepen is.')])
+  ('Wat kost Calendly?','Calendly Standard kost € 12 per gebruiker per maand bij maandelijks betalen en € 10 per maand bij jaarbetaling. Calendly heeft ook een gratis versie. De prijspagina vermeldt niet of btw inbegrepen is.')])
 
 cat('/ai-afbeeldingen-en-ontwerp/','AI voor afbeeldingen, logo’s en presentaties | ToolMatch',
  'Beelden, een logo of een presentatie maken met AI. Vergelijk ontwerptools op wat de gratis versie kan, de prijs en of je het beeld zakelijk mag gebruiken.',
@@ -326,7 +326,7 @@ cat('/social-media-inplannen/','Social media inplannen: planners vergeleken | To
   '<strong>Plan, maar blijf reageren.</strong> Inplannen bespaart tijd, maar reacties op je posts moet je zelf blijven beantwoorden.'],
  [('Wat is de beste gratis social media planner?','Buffer en Metricool hebben een gratis versie. Let op: de gratis versie van Metricool is volgens de prijspagina zonder LinkedIn. Hootsuite heeft een gratis proefperiode; de betaalde plannen beginnen bij Standard.'),
   ('Kan ik LinkedIn-posts inplannen?','Buffer en Metricool noemen LinkedIn als kanaal; bij Metricool zit LinkedIn volgens de prijspagina niet in de gratis versie. Welke soorten posts precies kunnen, verschilt per tool.'),
-  ('Wat kost een social media planner?','Metricool Starter kost vanaf €16 per maand. Buffer Essentials reken je per kanaal per maand; dat bedrag en de prijs van Hootsuite Standard zie je op de prijspagina van de aanbieder. Zie de bronnen voor de details.')])
+  ('Wat kost een social media planner?','Metricool Starter kost vanaf € 16 per maand. Buffer Essentials reken je per kanaal per maand; dat bedrag en de prijs van Hootsuite Standard zie je op de prijspagina van de aanbieder. Zie de bronnen voor de details.')])
 
 cat('/automatiseren-zonder-code/','Automatiseren zonder code: Zapier, Make en meer | ToolMatch',
  'Terugkerend werk vanzelf laten gaan door je apps te koppelen, zonder code. Zie welke automatiseringstool past en hoe de kosten meegroeien met je taken.',
@@ -343,7 +343,7 @@ cat('/automatiseren-zonder-code/','Automatiseren zonder code: Zapier, Make en me
   '<strong>Kijk waar je gegevens langs gaan.</strong> n8n geeft EU-opslag (Frankfurt) op als het bedrijf host; bij Zapier en Power Automate hebben we de locatie niet gecontroleerd.'],
  [('Wat is no-code automatiseren?','Apps aan elkaar koppelen met een visuele bouwer, zonder te programmeren. Je kiest een trigger (als dit gebeurt) en een actie (doe dan dat).'),
   ('Is er een gratis automatiseringstool?','Zapier en Make hebben een gratis versie met beperkingen; Power Automate heeft een gratis proefversie van 30 dagen. n8n kun je volgens de aanbieder zelf hosten met de Community Edition; de door n8n gehoste versie is betaald.'),
-  ('Wat kost automatiseren?','Power Automate Premium kost €13,00 per gebruiker per maand bij jaarbetaling (excl. btw) en n8n Starter €20 per maand bij jaarbetaling, volgens de aanbieders. Het bedrag van Zapier Professional (750 taken) zie je op de prijspagina van Zapier. De prijs van Make konden we niet controleren.')])
+  ('Wat kost automatiseren?','Power Automate Premium kost € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw) en n8n Starter € 20 per maand bij jaarbetaling, volgens de aanbieders. Het bedrag van Zapier Professional (750 taken) zie je op de prijspagina van Zapier. De prijs van Make konden we niet controleren.')])
 
 cat('/ai-chatbot-website/','Chatbot voor je website: AI-tools vergeleken | ToolMatch',
  'Een AI-chatbot op je website die klantvragen beantwoordt. Vergelijk tools op prijs per gesprek of maand, Nederlands, overdracht naar een mens en AVG.',
@@ -358,7 +358,7 @@ cat('/ai-chatbot-website/','Chatbot voor je website: AI-tools vergeleken | ToolM
  ['<strong>Kijk hoe er gerekend wordt.</strong> Intercom noemt op de prijspagina naast een prijs per gebruiker ook een bedrag per opgeloste vraag van de AI-agent Fin. Trengo heeft een maandprijs met 10 gebruikers inbegrepen.',
   '<strong>Regel de overdracht.</strong> Zorg dat een klant altijd een mens kan bereiken.',
   '<strong>Vertel dat het een bot is.</strong> Zet in het chatvenster dat de klant met AI praat.'],
- [('Wat kost een AI-chatbot voor je website?','Trengo Boost kost €299 per maand bij jaarbetaling, met 10 gebruikers. Bij Tidio Starter en Intercom Essential (per gebruiker, plus een bedrag per opgeloste Fin-vraag) zie je het bedrag op de prijspagina van de aanbieder. Zie de bronnen.'),
+ [('Wat kost een AI-chatbot voor je website?','Trengo Boost kost € 299 per maand bij jaarbetaling, met 10 gebruikers. Bij Tidio Starter en Intercom Essential (per gebruiker, plus een bedrag per opgeloste Fin-vraag) zie je het bedrag op de prijspagina van de aanbieder. Zie de bronnen.'),
   ('Moet ik melden dat het een chatbot is?','Volgens de Autoriteit Persoonsgegevens moet je mensen vanaf augustus 2026 in bepaalde gevallen informeren dat ze met AI te maken hebben, bijvoorbeeld bij een chatbot of deepfake.'),
   ('Kan een chatbot Nederlands?','Dat verschilt per tool en hebben we niet gecontroleerd. Test het met echte vragen van je klanten.')],
  extra_src=[('Autoriteit Persoonsgegevens: Risicogroepen AI-verordening','https://www.autoriteitpersoonsgegevens.nl/themas/algoritmes-ai/ai-verordening/risicogroepen-ai-verordening')])
@@ -442,7 +442,7 @@ vs('/vergelijken/chatgpt-vs-copilot/','ChatGPT vs Copilot: verschil, prijs en ke
  ['ChatGPT','Copilot Business'],
  [('Wat het is','Losse AI-assistent van OpenAI, op web, desktop en mobiel.','AI-assistent in de Microsoft 365-apps, voor bedrijven die daar al in werken.'),
   ('Gratis instap','Ja, ChatGPT Free (met beperkingen).','Copilot Chat is zonder extra kosten beschikbaar bij geschikte Microsoft 365-plannen.'),
-  ('Betaald','Plus: €23 per maand (btw niet vermeld op de prijspagina).','€18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Alleen als invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement.'),
+  ('Betaald','Plus: € 23 per maand (btw niet vermeld op de prijspagina).','€ 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Alleen als invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement.'),
   ('Word, Excel en PowerPoint','Extensies voor Excel, Word, PowerPoint en Google Sheets: beperkt in Free, ja in Plus.','Ingebouwd in Word, Excel en PowerPoint.'),
   ('Outlook en Teams','Niet gecontroleerd.','Ingebouwd: mails opstellen en threads samenvatten in Outlook, samenvattingen van vergaderingen in Teams.'),
   ('Training op je invoer','Opt-out beschikbaar (Free, Go, Plus en Pro).','Microsoft gebruikt prompts en antwoorden niet om de modellen te trainen.'),
@@ -462,7 +462,7 @@ vs('/vergelijken/chatgpt-vs-copilot/','ChatGPT vs Copilot: verschil, prijs en ke
 ''')],
  [('Wat is het verschil tussen ChatGPT en Copilot?','ChatGPT is een losse AI-assistent. Copilot Business zit in Word, Excel, PowerPoint, Outlook en Teams en werkt met je werkgegevens in Microsoft 365.'),
   ('Is Copilot gratis?','Copilot Chat is volgens Microsoft zonder extra kosten beschikbaar bij geschikte Microsoft 365-plannen. Copilot in de apps zelf is een betaalde invoegtoepassing: Copilot Business.'),
-  ('Wat kost Copilot Business?','Copilot Business kost €18,20 per gebruiker per maand bij jaarbetaling, exclusief btw. Bij aanschaf tot en met 31 december 2026 geldt volgens Microsoft een actieprijs van €15,60 voor het eerste jaar.'),
+  ('Wat kost Copilot Business?','Copilot Business kost € 18,20 per gebruiker per maand bij jaarbetaling, exclusief btw. Bij aanschaf tot en met 31 december 2026 geldt volgens Microsoft een actieprijs van € 15,60 voor het eerste jaar.'),
   ('Wordt mijn invoer gebruikt om de AI te trainen?','Bij ChatGPT kun je dat uitzetten. Bij Copilot Business worden prompts en antwoorden volgens Microsoft niet gebruikt voor training.')],
  [CHATGPT_SRC,('Microsoft: Copilot voor kleine bedrijven','https://www.microsoft.com/nl-nl/microsoft-365/copilot/business'),AP_HULP])
 
@@ -473,7 +473,7 @@ vs('/vergelijken/chatgpt-vs-gemini/','ChatGPT vs Gemini: welke past bij je bedri
  ['ChatGPT','Gemini in Google Workspace'],
  [('Wat het is','Losse AI-assistent van OpenAI.','Gemini als onderdeel van Google Workspace (zakelijk).'),
   ('Gratis instap','Ja, ChatGPT Free (met beperkingen).','De gratis Gemini-app voor particulieren hebben we niet gecontroleerd. Workspace heeft een proefperiode van 14 dagen.'),
-  ('Betaald','Plus: €23 per maand (btw niet vermeld op de prijspagina).','Business Starter: €8,10 per gebruiker per maand, met een contract van 1 jaar €6,80, met Gemini in Gmail en chat met Gemini. Business Standard: €16,20 per gebruiker per maand, met een contract van 1 jaar €13,60, ook met Gemini in Documenten en Meet (NL-pagina van de aanbieder, bekeken op 26 oktober 2026).'),
+  ('Betaald','Plus: € 23 per maand (btw niet vermeld op de prijspagina).','Business Starter: € 8,10 per gebruiker per maand, met een contract van 1 jaar € 6,80, met Gemini in Gmail en chat met Gemini. Business Standard: € 16,20 per gebruiker per maand, met een contract van 1 jaar € 13,60, ook met Gemini in Documenten en Meet (NL-pagina van de aanbieder, bekeken op 26 oktober 2026).'),
   ('Gmail, Docs en Drive','Extensie voor Google Sheets; verder niet gecontroleerd.','Gemini in Gmail vanaf Starter; in Documenten en Meet vanaf Standard.'),
   ('Training op je invoer','Opt-out beschikbaar (Free, Go, Plus en Pro).','Niet gecontroleerd op de pagina\'s die we bekeken.'),
   ('Nederlands','Niet gemeten.','Niet gemeten.')],
@@ -487,7 +487,7 @@ vs('/vergelijken/chatgpt-vs-gemini/','ChatGPT vs Gemini: welke past bij je bedri
       </ul>
 ''')],
  [('Wat is het verschil tussen ChatGPT en Gemini?','ChatGPT is een losse AI-assistent. Gemini zit voor bedrijven in Google Workspace, onder meer in Gmail en, vanaf Business Standard, in Documenten en Meet.'),
-  ('Wat kost Gemini voor een bedrijf?','Gemini zit in Google Workspace. Business Starter kost €8,10 per gebruiker per maand, of €6,80 met een contract van 1 jaar. Business Standard kost €16,20, of €13,60 met een contract van 1 jaar. Zo staat het op de NL-pagina van Google, bekeken op 26 oktober 2026.'),
+  ('Wat kost Gemini voor een bedrijf?','Gemini zit in Google Workspace. Business Starter kost € 8,10 per gebruiker per maand, of € 6,80 met een contract van 1 jaar. Business Standard kost € 16,20, of € 13,60 met een contract van 1 jaar. Zo staat het op de NL-pagina van Google, bekeken op 26 oktober 2026.'),
   ('Schrijft Gemini goed Nederlands?','Dat hebben we niet gemeten. Probeer het met een echte tekst uit je werk, bijvoorbeeld in de proefperiode van Workspace.')],
  [CHATGPT_SRC,('Google Workspace voor bedrijven: abonnementen (NL-pagina van de aanbieder)','https://workspace.google.com/intl/nl/business/'),('Google Workspace: prijzen','https://workspace.google.com/intl/nl/pricing')])
 
@@ -498,8 +498,8 @@ vs('/vergelijken/chatgpt-vs-claude/','ChatGPT vs Claude: verschil voor onderneme
  ['ChatGPT','Claude'],
  [('Wat het is','AI-assistent van OpenAI.','AI-assistent van Anthropic.'),
   ('Gratis versie','Ja (met beperkingen).','Ja (met beperkingen).'),
-  ('Persoonlijk abonnement','Plus: €23 per maand (btw niet vermeld op de prijspagina).','Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw. Max vanaf €90 per maand, ook excl. btw.'),
-  ('Voor teams','ChatGPT Business; prijs niet gecontroleerd.','Team, voor 2 tot 150 gebruikers: €21,04 per gebruiker per maand bij maandelijks betalen, €18 bij jaarbetaling, excl. btw.'),
+  ('Persoonlijk abonnement','Plus: € 23 per maand (btw niet vermeld op de prijspagina).','Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw. Max vanaf € 90 per maand, ook excl. btw.'),
+  ('Voor teams','ChatGPT Business; prijs niet gecontroleerd.','Team, voor 2 tot 150 gebruikers: € 21,04 per gebruiker per maand bij maandelijks betalen, € 18 bij jaarbetaling, excl. btw.'),
   ('Kantoorsoftware','Extensies voor Excel, Word, PowerPoint en Google Sheets (beperkt in Free).','De prijspagina van Anthropic noemt Claude for Microsoft 365 en Claude for Microsoft Outlook vanaf Pro.'),
   ('Training op je invoer','Opt-out beschikbaar.','Opt-out bij Free, Pro en Max; Anthropic traint bij de zakelijke plannen standaard niet op je inhoud.'),
   ('Nederlands','Niet gemeten.','Niet gemeten.')],
@@ -507,13 +507,13 @@ vs('/vergelijken/chatgpt-vs-claude/','ChatGPT vs Claude: verschil voor onderneme
       <p>Werk je met lange documenten, probeer dan allebei met hetzelfde document. Hoe goed ze lange teksten verwerken of Nederlands schrijven, hebben we niet gemeten.</p>
 ''',
  [('Zo kies je',f'''      <ul>
-        <li><strong>Kies Claude</strong> als je voor een persoonlijk abonnement minder wilt betalen: Claude Pro kost €18 per maand (€15 bij jaarbetaling), exclusief btw; ChatGPT Plus kost €23 per maand, zonder vermelding van btw. Ook met 21% btw erbij is Claude Pro goedkoper (€21,78 per maand, onze rekensom). Kies Claude ook als je de koppeling met Microsoft 365 en Outlook wilt.</li>
+        <li><strong>Kies Claude</strong> als je voor een persoonlijk abonnement minder wilt betalen: Claude Pro kost € 18 per maand (€ 15 bij jaarbetaling), exclusief btw; ChatGPT Plus kost € 23 per maand, zonder vermelding van btw. Ook met 21% btw erbij is Claude Pro goedkoper (€ 21,78 per maand, onze rekensom). Kies Claude ook als je de koppeling met Microsoft 365 en Outlook wilt.</li>
         <li><strong>Kies ChatGPT</strong> als je ook de extensies voor Excel en Google Sheets wilt gebruiken.</li>
         <li><strong>Vooral schrijfwerk?</strong> Bekijk ook {L('/ai-tekst-schrijven/','tools speciaal voor teksten')}, en {L('/gids/wat-kosten-ai-abonnementen/','wat de abonnementen kosten')}.</li>
       </ul>
 ''')],
  [('Wat is het verschil tussen ChatGPT en Claude?','Allebei zijn het losse AI-assistenten. Ze verschillen vooral in prijs bij jaarbetaling, koppelingen met kantoorsoftware en de standaardinstellingen voor training.'),
-  ('Wat kost Claude per maand?','Claude Pro kost €18 per maand bij maandelijks betalen, of €15 per maand bij jaarbetaling (€180 vooraf). Anthropic noemt de prijzen exclusief btw.'),
+  ('Wat kost Claude per maand?','Claude Pro kost € 18 per maand bij maandelijks betalen, of € 15 per maand bij jaarbetaling (€ 180 vooraf). Anthropic noemt de prijzen exclusief btw.'),
   ('Gebruikt Claude mijn gesprekken voor training?','Bij Free, Pro en Max kun je dat uitzetten. Bij de zakelijke plannen traint Anthropic volgens de prijspagina standaard niet op je inhoud.')],
  [CHATGPT_SRC,('Claude Pricing','https://claude.com/pricing')])
 
@@ -524,7 +524,7 @@ vs('/vergelijken/zapier-vs-make-vs-n8n/','Zapier vs Make vs n8n: welke past bij 
  ['Zapier','Make','n8n'],
  [('Wat het is','Koppelt duizenden apps; snel te beginnen.','Visuele bouwer met veel controle over elke stap.','Automatiseren met AI-agents en code-stappen; ook zelf te hosten.'),
   ('Gratis versie','Ja (met beperkingen).','Ja: 1.000 credits per maand.','Zelf hosten met de Community Edition; de door n8n gehoste versie is betaald.'),
-  ('Betaald vanaf','Professional, met 750 taken; het bedrag zie je op de prijspagina van Zapier.','Niet gecontroleerd.','Starter: €20 per maand bij jaarbetaling.'),
+  ('Betaald vanaf','Professional, met 750 taken; het bedrag zie je op de prijspagina van Zapier.','Niet gecontroleerd.','Starter: € 20 per maand bij jaarbetaling.'),
   ('Hoe het telt','Per taak.','Per credit.','Per uitvoering.'),
   ('Gegevens','Niet gecontroleerd.','Niet gecontroleerd.','In de EU (Frankfurt) als n8n host; zelf hosten kan ook.'),
   ('Instap (onze indeling)','Eenvoudig.','Gemiddeld.','Technisch.')],
@@ -540,7 +540,7 @@ vs('/vergelijken/zapier-vs-make-vs-n8n/','Zapier vs Make vs n8n: welke past bij 
       </ul>
 '''+met_noot(f'      <p class="go">{uit(T["make"])}</p>\n'))],
  [('Wat is goedkoper: Zapier of Make?','Dat hangt af van hoeveel taken je nodig hebt. Het bedrag van Zapier Professional (750 taken) zie je op de prijspagina van Zapier, dat van Make op de prijspagina van Make. Een taak bij Zapier en een credit bij Make zijn niet hetzelfde, dus reken met je eigen automatiseringen.'),
-  ('Is n8n gratis?','De Community Edition kun je volgens n8n zelf hosten. De versie die n8n voor je host, begint bij Starter: €20 per maand bij jaarbetaling.'),
+  ('Is n8n gratis?','De Community Edition kun je volgens n8n zelf hosten. De versie die n8n voor je host, begint bij Starter: € 20 per maand bij jaarbetaling.'),
   ('Waar staan mijn gegevens?','Bij n8n Cloud volgens de aanbieder in de EU (Frankfurt). Bij Zapier en Make hebben we de locatie niet gecontroleerd.')],
  [tuple(b) for i in ('zapier','make','n8n') for b in T[i]['bronnen']])
 
@@ -714,7 +714,7 @@ PRIJZEN=[('chatgpt','ChatGPT'),('claude','Claude'),('lechat','Le Chat'),('copilo
 prijsrows=''.join(f'''          <tr><th scope="row">{LG(i)}{E(n)}</th><td>{JN(T[i]['gratis'])}</td><td>{E(T[i]['prijs'])}</td><td>{', '.join(X(u,E(b)) for b,u in T[i]['bronnen'])}</td></tr>
 ''' for i,n in PRIJZEN)
 gids('/gids/wat-kosten-ai-abonnementen/','Wat kost ChatGPT Plus? AI-abonnementen 2026 | ToolMatch',
- 'ChatGPT Plus kost €23 per maand (btw niet vermeld), Claude Pro €18 excl. btw. Ook Copilot en Gemini, persoonlijk en zakelijk, met bron en datum per prijs.',
+ 'ChatGPT Plus kost € 23 per maand (btw niet vermeld), Claude Pro € 18 excl. btw. Ook Copilot en Gemini, privé en zakelijk, met bron en datum per prijs.',
  'Wat kosten AI-abonnementen','Wat kosten ChatGPT, Copilot en andere AI-tools?',
  'De prijzen van de bekende AI-assistenten op een rij, zoals de aanbieders ze vermelden. Met waar je op moet letten: valuta, btw, jaarbetaling en prijs per gebruiker.',
  f'''      <h2 id="prijzen">De prijzen op een rij</h2>
@@ -727,22 +727,22 @@ gids('/gids/wat-kosten-ai-abonnementen/','Wat kost ChatGPT Plus? AI-abonnementen
         </table>
       </div>
       <h2 id="chatgpt-claude-prijs">Wat kosten ChatGPT Plus en Claude Pro?</h2>
-      <p>ChatGPT Plus kost €23 per maand. Je betaalt Plus per maand; of er btw bij zit, staat niet op de prijspagina van OpenAI. Claude Pro kost €18 per maand bij maandelijks betalen, of €15 per maand bij jaarbetaling (€180 vooraf). Anthropic schrijft erbij: "Prices shown don’t include applicable tax." Die bedragen zijn dus exclusief btw. Zo stonden de prijzen op 30 oktober 2026 op de prijspagina's, bekeken vanuit Nederland.</p>
+      <p>ChatGPT Plus kost € 23 per maand. Je betaalt Plus per maand; of er btw bij zit, staat niet op de prijspagina van OpenAI. Claude Pro kost € 18 per maand bij maandelijks betalen, of € 15 per maand bij jaarbetaling (€ 180 vooraf). Anthropic schrijft erbij: "Prices shown don’t include applicable tax." Die bedragen zijn dus exclusief btw. Zo stonden de prijzen op 30 oktober 2026 op de prijspagina's, bekeken vanuit Nederland.</p>
       <h2 id="persoonlijk-zakelijk">Persoonlijk of zakelijk</h2>
       <p>Persoonlijke abonnementen zoals ChatGPT Plus en Claude Pro reken je per persoon. Zakelijke abonnementen zoals Copilot Business en Google Workspace reken je ook per gebruiker, maar daar horen beheer en afspraken over je gegevens bij. Werk je met klantgegevens, dan is een zakelijk abonnement vaak de betere keuze. Twijfel je tussen de twee bekendste? Lees {L('/vergelijken/chatgpt-vs-copilot/','ChatGPT of Copilot zakelijk')}.</p>
       <h2 id="let-op">Waar je op let</h2>
       <ul>
         <li><strong>Kijk naar de Nederlandse prijs.</strong> Sommige aanbieders tonen hun prijs in een andere munt, afhankelijk van waar je de pagina bekijkt. Wat je betaalt, zie je op de betaalpagina voordat je afrekent.</li>
         <li><strong>Met of zonder btw.</strong> Microsoft noemt de prijs van Copilot exclusief btw, DeepL de prijs van Individual inclusief btw. Anthropic noemt de prijs van Claude exclusief btw; OpenAI vermeldt bij ChatGPT niets over btw. Vergelijk dus niet zomaar.</li>
-        <li><strong>Jaarbetaling.</strong> "Per maand bij jaarbetaling" betekent dat je een jaar vooruit betaalt. Zonder jaarcontract is de prijs vaak hoger, zoals bij Google Workspace Business Starter: €8,10 per gebruiker per maand, met een contract van 1 jaar €6,80.</li>
+        <li><strong>Jaarbetaling.</strong> "Per maand bij jaarbetaling" betekent dat je een jaar vooruit betaalt. Zonder jaarcontract is de prijs vaak hoger, zoals bij Google Workspace Business Starter: € 8,10 per gebruiker per maand, met een contract van 1 jaar € 6,80.</li>
         <li><strong>Actieprijzen.</strong> Copilot Business heeft tot en met 31 december 2026 een actieprijs voor het eerste jaar. Daarna betaal je de normale prijs.</li>
         <li><strong>Per gebruiker.</strong> Met vijf mensen betaal je vijf keer. Kijk of iedereen echt een eigen abonnement nodig heeft.</li>
       </ul>
       <p>Welke assistent het beste past, lees je bij {L('/ai-assistenten/','welke assistent bij je past')}.</p>
 ''',
- [('Wat kost ChatGPT per maand?','Het betaalde abonnement voor één persoon heet ChatGPT Plus en kost €23 per maand; of daar btw bij zit, staat niet op de prijspagina. Plus betaal je per maand: jaarabonnementen noemt OpenAI alleen voor Business en Enterprise. Er is ook een gratis versie met beperkingen.'),
-  ('Wat kost Claude per maand?','Claude Pro kost €18 per maand bij maandelijks betalen, of €15 per maand bij jaarbetaling (€180 vooraf). Anthropic noemt de prijzen exclusief btw.'),
-  ('Wat kost Copilot per maand?','Copilot Business kost €18,20 per gebruiker per maand bij jaarbetaling, exclusief btw. Bij aanschaf tot en met 31 december 2026 geldt een actieprijs van €15,60 voor het eerste jaar.'),
+ [('Wat kost ChatGPT per maand?','Het betaalde abonnement voor één persoon heet ChatGPT Plus en kost € 23 per maand; of daar btw bij zit, staat niet op de prijspagina. Plus betaal je per maand: jaarabonnementen noemt OpenAI alleen voor Business en Enterprise. Er is ook een gratis versie met beperkingen.'),
+  ('Wat kost Claude per maand?','Claude Pro kost € 18 per maand bij maandelijks betalen, of € 15 per maand bij jaarbetaling (€ 180 vooraf). Anthropic noemt de prijzen exclusief btw.'),
+  ('Wat kost Copilot per maand?','Copilot Business kost € 18,20 per gebruiker per maand bij jaarbetaling, exclusief btw. Bij aanschaf tot en met 31 december 2026 geldt een actieprijs van € 15,60 voor het eerste jaar.'),
   ('Wat is het verschil tussen ChatGPT Plus en Business?','Plus is een persoonlijk abonnement. Business is voor teams, met beheer en zakelijke afspraken. De prijs van Business konden we op de prijspagina niet aflezen.')],
  [tuple(b) for i,_ in PRIJZEN for b in T[i]['bronnen']])
 
@@ -765,7 +765,7 @@ vt=dict(slug='/ai-vertalen/',title='AI-vertaaltools voor je bedrijf: DeepL en me
       <p>Google laat je met Translate ook bestanden en websites vertalen. De voorwaarden en wat er met je bestanden gebeurt, hebben we voor de gratis webversie niet gecontroleerd; daarom staat die hier niet als tool met prijs. Hoe goed een tool vertaalt, hebben we niet gemeten. Laat een belangrijke vertaling altijd nalezen door iemand die de taal goed kent.</p>
 ''',
  tools=[('chatgpt','je af en toe iets vertaalt en de vertaling meteen wilt laten aanpassen aan je doelgroep.'),
-  ('deepl','je regelmatig teksten en documenten vertaalt; DeepL biedt bij Individual geen training op je gegevens en 3 documentvertalingen per maand. Team kost €24,99 per gebruiker per maand bij jaarbetaling.'),
+  ('deepl','je regelmatig teksten en documenten vertaalt; DeepL biedt bij Individual geen training op je gegevens en 3 documentvertalingen per maand. Team kost € 24,99 per gebruiker per maand bij jaarbetaling.'),
   ('googlecloudtranslate','je vertalingen wilt inbouwen in je eigen website of software; daar heb je technische kennis voor nodig.'),
   ('lechat','je liever een Europese AI-assistent gebruikt om te vertalen.')],
  kies=['<strong>Wat vertaal je?</strong> Losse zinnen en mails kun je met elke tool vertalen. Voor hele documenten in dezelfde opmaak is een vertaaldienst handiger.',
@@ -773,7 +773,7 @@ vt=dict(slug='/ai-vertalen/',title='AI-vertaaltools voor je bedrijf: DeepL en me
   '<strong>Laat nalezen.</strong> Een vertaling voor een klant of je website laat je controleren door iemand die de taal goed kent.'],
  faq=[('Is DeepL beter dan Google Translate?','Dat hebben we niet gemeten. Vergelijk ze zelf met een echte tekst uit je werk. Voor zakelijk gebruik is ook belangrijk wat er met je tekst gebeurt: bij betaalde DeepL-abonnementen wordt je tekst volgens DeepL niet gebruikt voor training.'),
   ('Kan ik een heel document laten vertalen?','Ja. DeepL Individual heeft volgens DeepL 3 documentvertalingen per maand, en ook Google Translate kan volgens Google bestanden vertalen.'),
-  ('Wat kost DeepL voor een bedrijf?','DeepL Individual kost €7,49 per maand en Team €24,99 per gebruiker per maand, allebei bij jaarbetaling. Er is een gratis proefperiode van 30 dagen.')],
+  ('Wat kost DeepL voor een bedrijf?','DeepL Individual kost € 7,49 per maand en Team € 24,99 per gebruiker per maand, allebei bij jaarbetaling. Er is een gratis proefperiode van 30 dagen.')],
  src=[DEEPL_NL,('Google Translate: over','https://translate.google.com/intl/nl/about/')])
 c=vt; c['tools']=alfa(c['tools']); ids=[i for i,_ in c['tools']]
 assert all(T[i]['prijs'] for i in ids) and len(ids)>=3

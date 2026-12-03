@@ -31,7 +31,7 @@ test('Notuly: 5 tools in kaarten, tabel en ItemList, alfabetisch (nl)', () => {
 
 test('Notuly: prijzen en hosting zoals op notuly.nl (30-10), standaardprijs eerst, alleen euro', () => {
   const t = TOOLS.find((x) => x.id === 'notuly');
-  assert.equal(t.prijs, 'Pro: €13,49 per gebruiker per maand bij maandelijks betalen, €9,99 per maand bij jaarbetaling (€119,88 per jaar), incl. btw');
+  assert.equal(t.prijs, 'Pro: € 13,49 per gebruiker per maand bij maandelijks betalen, € 9,99 per maand bij jaarbetaling (€ 119,88 per jaar), incl. btw');
   assert.equal(t.prijsMaand, 13.49);
   assert.equal(Math.round(9.99 * 12 * 100) / 100, 119.88);
   assert.equal(t.eu, 'ja'); assert.equal(t.dpa, 'team'); assert.equal(t.gratis, true);
@@ -41,9 +41,9 @@ test('Notuly: prijzen en hosting zoals op notuly.nl (30-10), standaardprijs eers
 });
 
 test('L7 18-11: ai-notuleren dateModified, sitemap-lastmod en zichtbaar bijgewerkt op 18 november 2026 (nuchter-stijlronde; Amberscript/Notta/Otter.ai/tl;dv-bronlink blijft)', () => {
-  assert.match(html, /"dateModified": "2026-11-18"/);
-  assert.match(html, /<p class="note">Redactie ToolMatch · gecontroleerd op 20 oktober 2026, bijgewerkt op 18 november 2026/);
-  assert.ok(readFileSync('sitemap.xml', 'utf8').includes('<loc>https://toolmatch.nl/ai-notuleren/</loc><lastmod>2026-11-18</lastmod>'));
+  assert.match(html, /"dateModified": "2026-12-03"/);
+  assert.match(html, /<p class="note">Redactie ToolMatch · gecontroleerd op 20 oktober 2026, bijgewerkt op 3 december 2026/);
+  assert.ok(readFileSync('sitemap.xml', 'utf8').includes('<loc>https://toolmatch.nl/ai-notuleren/</loc><lastmod>2026-12-03</lastmod>'));
 });
 
 test('Notuly zit niet in de keuzehulp (doelen leeg): geen enkele uitkomst bevat notuly', () => {

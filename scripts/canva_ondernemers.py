@@ -2,7 +2,7 @@
 # Geen /blog/-map op ToolMatch: gids-pad (siteconventie). Wordt uitgevoerd door build.py na ai_presentatie.py.
 # Bedragen letterlijk van canva.com/nl_nl/abonnementen/ (NL-IP-capture 2-11-2026, maand/jaar-schakelaar):
 # site-checks/2026-11-02/wk45/src/canva_maand.txt + canva_pricing.txt.
-# Pro €12/maand, €110/jaar; Business €17/maand, €170/jaar per persoon. Maandprijs eerst (L1). Geen actie zonder einddatum (L4).
+# Pro € 12/maand, € 110/jaar; Business € 17/maand, € 170/jaar per persoon. Maandprijs eerst (L1). Geen actie zonder einddatum (L4).
 # Geen betaald Canva-affiliate: informatieve gids zonder commerciële CTA; alleen feitelijke bronlinks. /ai-presentatie-maken/ blijft multi-tool.
 CANVA='/gids/canva-voor-ondernemers/'
 CANVA_UPD='2026-11-10'
@@ -45,7 +45,7 @@ def canva_bronnen(srcs):
     return '      <h2 id="bronnen">Bronnen</h2>\n      <ul class="bronnen">\n'+''.join(f'        <li>{X(u,E(n))}</li>\n' for n,u in srcs)+'      </ul>\n'
 
 CANVA_FAQ=[
- ('Wat kost Canva Pro per maand?','Volgens de Nederlandse prijspagina van Canva kost Pro €12 per maand voor één persoon, of €110 per jaar bij jaarbetaling.'),
+ ('Wat kost Canva Pro per maand?','Volgens de Nederlandse prijspagina van Canva kost Pro € 12 per maand voor één persoon, of € 110 per jaar bij jaarbetaling.'),
  ('Is Canva Gratis genoeg voor een zzp’er?','Gratis bevat volgens Canva meer dan 1,6 miljoen sjablonen, 5 GB opslag en 1 merkmateriaal. Pro bevat volgens Canva premium content, meer merkmaterialen, social planning en meer AI.'),
  ('Wat is het verschil tussen Canva Pro en Business?','Pro is voor één persoon. Business is per persoon en voegt volgens Canva teambeheer, 100 merkmaterialen met goedkeuringen, Flourish, 500 GB opslag en meer AI-gebruik toe.'),
 ]
@@ -64,13 +64,13 @@ CANVA_BODY=f'''      <h2 id="free-vs-pro">Free vs Pro: wat je als zzp’er merkt
         <table>
           <thead><tr><th scope="col">Plan</th><th scope="col">Per maand</th><th scope="col">Per jaar</th><th scope="col">Voor wie</th></tr></thead>
           <tbody>
-          <tr><th scope="row">Gratis</th><td>€0</td><td>€0</td><td>Eén persoon</td></tr>
-          <tr><th scope="row">Pro</th><td>€12 per maand</td><td>€110 per jaar</td><td>Eén persoon</td></tr>
-          <tr><th scope="row">Business</th><td>€17 per maand per persoon</td><td>€170 per jaar per persoon</td><td>Particulieren en teams</td></tr>
+          <tr><th scope="row">Gratis</th><td>€ 0</td><td>€ 0</td><td>Eén persoon</td></tr>
+          <tr><th scope="row">Pro</th><td>€ 12 per maand</td><td>€ 110 per jaar</td><td>Eén persoon</td></tr>
+          <tr><th scope="row">Business</th><td>€ 17 per maand per persoon</td><td>€ 170 per jaar per persoon</td><td>Particulieren en teams</td></tr>
           </tbody>
         </table>
       </div>
-      <p><strong>Onze rekensom:</strong> Pro maandelijks een jaar lang is 12 × €12 = €144; bij jaarbetaling €110. Business voor twee personen maandelijks: 2 × €17 × 12 = €408; bij jaarbetaling 2 × €170 = €340. Canva noemt op de prijspagina “Bespaar vanaf 16%” bij jaarbetaling; wij rekenen alleen met de bedragen hierboven.</p>
+      <p><strong>Onze rekensom:</strong> Pro maandelijks een jaar lang is 12 × € 12 = € 144; bij jaarbetaling € 110. Business voor twee personen maandelijks: 2 × € 17 × 12 = € 408; bij jaarbetaling 2 × € 170 = € 340. Canva noemt op de prijspagina “Bespaar vanaf 16%” bij jaarbetaling; wij rekenen alleen met de bedragen hierboven.</p>
       <p>Andere AI-abonnementen (ChatGPT, Copilot, Gemini) staan in {L('/gids/wat-kosten-ai-abonnementen/','wat AI-abonnementen kosten')}.</p>
       <h2 id="privacy">Privacy en bedrijfsdata</h2>
       <p>In een ontwerp zetten zzp’ers vaak klantnamen, logo’s van opdrachtgevers of prijsvoorstellen. Canva heeft een privacybeleid; wat er precies met jouw bestanden gebeurt, lees je daar en in de voorwaarden van Canva. Zet persoonsgegevens of vertrouwelijke cijfers alleen in een tool als je weet wat de aanbieder ermee doet. Praktische stappen staan in {L('/gids/ai-veilig-gebruiken/','AI veilig gebruiken in je bedrijf')}.</p>
@@ -80,8 +80,8 @@ CANVA_BODY=f'''      <h2 id="free-vs-pro">Free vs Pro: wat je als zzp’er merkt
       <h2 id="zo-kies-je">Zo kies je</h2>
       <ul>
         <li><strong>Gratis</strong> bevat 5 GB opslag en één merkmateriaal voor onder meer posts en flyers.</li>
-        <li><strong>Pro</strong> bevat premium sjablonen, meer merkmaterialen, social planning en meer AI-gebruik — €12 per maand voor één persoon.</li>
-        <li><strong>Business</strong> bevat gedeelde merkmaterialen en goedkeuringen voor teams — €17 per maand per persoon.</li>
+        <li><strong>Pro</strong> bevat premium sjablonen, meer merkmaterialen, social planning en meer AI-gebruik — € 12 per maand voor één persoon.</li>
+        <li><strong>Business</strong> bevat gedeelde merkmaterialen en goedkeuringen voor teams — € 17 per maand per persoon.</li>
         <li><strong>Blijf bij Copilot of Gemini</strong> als je vooral in Office of Google Workspace werkt en geen aparte ontwerptool nodig hebt.</li>
       </ul>
       <p>Nog niet zeker welke tools bij jouw bedrijf passen? {L('/keuzehulp/','Doe de keuzehulp')}.</p>

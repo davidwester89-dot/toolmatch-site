@@ -27,8 +27,8 @@
         "unit": 13,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Starter: €19 per maand voor 5 uur (Pro: €29 per maand voor 10 uur)",
-        "after": "<a class=\"claim-source\" href=\"https://www.amberscript.com/en/pricing/\" rel=\"noopener\">Starter: €19 per maand voor 5 uur (Pro: €29 per maand voor 10 uur)</a>",
+        "before": "Starter: € 19 per maand voor 5 uur (Pro: € 29 per maand voor 10 uur)",
+        "after": "<a class=\"claim-source\" href=\"https://www.amberscript.com/en/pricing/\" rel=\"noopener\">Starter: € 19 per maand voor 5 uur (Pro: € 29 per maand voor 10 uur)</a>",
         "sources": [
           "https://www.amberscript.com/en/pricing/"
         ]
@@ -67,8 +67,8 @@
         "unit": 19,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Pro: €12 per maand; €110 per jaar voor één persoon",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Pro: €12 per maand; €110 per jaar voor één persoon</a>",
+        "before": "Pro: € 12 per maand; € 110 per jaar voor één persoon",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Pro: € 12 per maand; € 110 per jaar voor één persoon</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -97,8 +97,8 @@
         "unit": 25,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -127,8 +127,8 @@
         "unit": 31,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw",
-        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw</a>",
+        "before": "Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw",
+        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw</a>",
         "sources": [
           "https://claude.com/pricing"
         ]
@@ -147,8 +147,8 @@
         "unit": 37,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
+        "before": "Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/copilot/business"
         ]
@@ -177,8 +177,8 @@
         "unit": 43,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Individual: €7,49 per maand bij jaarbetaling (incl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">Individual: €7,49 per maand bij jaarbetaling (incl. btw)</a>",
+        "before": "Individual: € 7,49 per maand bij jaarbetaling (incl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">Individual: € 7,49 per maand bij jaarbetaling (incl. btw)</a>",
         "sources": [
           "https://www.deepl.com/nl/pro"
         ]
@@ -217,8 +217,8 @@
         "unit": 55,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Workspace Business Starter: €8,10 per gebruiker per maand; met een contract van 1 jaar €6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)",
-        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Workspace Business Starter: €8,10 per gebruiker per maand; met een contract van 1 jaar €6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)</a>",
+        "before": "Workspace Business Starter: € 8,10 per gebruiker per maand; met een contract van 1 jaar € 6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)",
+        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Workspace Business Starter: € 8,10 per gebruiker per maand; met een contract van 1 jaar € 6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)</a>",
         "sources": [
           "https://workspace.google.com/intl/nl/business/"
         ]
@@ -367,8 +367,8 @@
         "unit": 85,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Starter: €20 per maand bij jaarbetaling",
-        "after": "<a class=\"claim-source\" href=\"https://n8n.io/pricing/\" rel=\"noopener\">Starter: €20 per maand bij jaarbetaling</a>",
+        "before": "Starter: € 20 per maand bij jaarbetaling",
+        "after": "<a class=\"claim-source\" href=\"https://n8n.io/pricing/\" rel=\"noopener\">Starter: € 20 per maand bij jaarbetaling</a>",
         "sources": [
           "https://n8n.io/pricing/"
         ]
@@ -407,8 +407,8 @@
         "unit": 91,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Pro: €11,69 per maand bij maandelijks betalen, €7 per maand bij jaarbetaling (€83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)",
-        "after": "<a class=\"claim-source\" href=\"https://www.notta.ai/nl/pricing\" rel=\"noopener\">Pro: €11,69 per maand bij maandelijks betalen, €7 per maand bij jaarbetaling (€83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)</a>",
+        "before": "Pro: € 11,69 per maand bij maandelijks betalen, € 7 per maand bij jaarbetaling (€ 83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)",
+        "after": "<a class=\"claim-source\" href=\"https://www.notta.ai/nl/pricing\" rel=\"noopener\">Pro: € 11,69 per maand bij maandelijks betalen, € 7 per maand bij jaarbetaling (€ 83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)</a>",
         "sources": [
           "https://www.notta.ai/nl/pricing"
         ]
@@ -467,8 +467,8 @@
         "unit": 103,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Plus: €10 per maand bij jaarbetaling",
-        "after": "<a class=\"claim-source\" href=\"https://pitch.com/pricing\" rel=\"noopener\">Plus: €10 per maand bij jaarbetaling</a>",
+        "before": "Plus: € 10 per maand bij jaarbetaling",
+        "after": "<a class=\"claim-source\" href=\"https://pitch.com/pricing\" rel=\"noopener\">Plus: € 10 per maand bij jaarbetaling</a>",
         "sources": [
           "https://pitch.com/pricing"
         ]
@@ -487,8 +487,8 @@
         "unit": 109,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Premium: €13,00 per gebruiker per maand bij jaarbetaling (excl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing\" rel=\"noopener\">Premium: €13,00 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
+        "before": "Premium: € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing\" rel=\"noopener\">Premium: € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing"
         ]
@@ -517,8 +517,8 @@
         "unit": 115,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Pro: €12,10 per gebruiker per maand bij jaarbetaling (excl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-bi/pricing\" rel=\"noopener\">Pro: €12,10 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
+        "before": "Pro: € 12,10 per gebruiker per maand bij jaarbetaling (excl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-bi/pricing\" rel=\"noopener\">Pro: € 12,10 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/power-platform/products/power-bi/pricing"
         ]
@@ -587,8 +587,8 @@
         "unit": 127,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Pro: €18 per gebruiker per maand bij jaarbetaling (€29 maandelijks)",
-        "after": "<a class=\"claim-source\" href=\"https://tldv.io/pricing/\" rel=\"noopener\">Pro: €18 per gebruiker per maand bij jaarbetaling (€29 maandelijks)</a>",
+        "before": "Pro: € 18 per gebruiker per maand bij jaarbetaling (€ 29 maandelijks)",
+        "after": "<a class=\"claim-source\" href=\"https://tldv.io/pricing/\" rel=\"noopener\">Pro: € 18 per gebruiker per maand bij jaarbetaling (€ 29 maandelijks)</a>",
         "sources": [
           "https://tldv.io/pricing/"
         ]
@@ -617,8 +617,8 @@
         "unit": 133,
         "tag": "td",
         "kind": "choice fallback table: provider fact",
-        "before": "Boost: €299 per maand bij jaarbetaling, 10 gebruikers inbegrepen",
-        "after": "<a class=\"claim-source\" href=\"https://trengo.com/pricing\" rel=\"noopener\">Boost: €299 per maand bij jaarbetaling, 10 gebruikers inbegrepen</a>",
+        "before": "Boost: € 299 per maand bij jaarbetaling, 10 gebruikers inbegrepen",
+        "after": "<a class=\"claim-source\" href=\"https://trengo.com/pricing\" rel=\"noopener\">Boost: € 299 per maand bij jaarbetaling, 10 gebruikers inbegrepen</a>",
         "sources": [
           "https://trengo.com/pricing"
         ]
@@ -673,8 +673,8 @@
         "unit": 7,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -693,8 +693,8 @@
         "unit": 11,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw",
-        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw</a>",
+        "before": "Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw",
+        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw</a>",
         "sources": [
           "https://claude.com/pricing"
         ]
@@ -703,8 +703,8 @@
         "unit": 15,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
+        "before": "Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/copilot/business"
         ]
@@ -723,8 +723,8 @@
         "unit": 19,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Workspace Business Starter: €8,10 per gebruiker per maand; met een contract van 1 jaar €6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)",
-        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Workspace Business Starter: €8,10 per gebruiker per maand; met een contract van 1 jaar €6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)</a>",
+        "before": "Workspace Business Starter: € 8,10 per gebruiker per maand; met een contract van 1 jaar € 6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)",
+        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Workspace Business Starter: € 8,10 per gebruiker per maand; met een contract van 1 jaar € 6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)</a>",
         "sources": [
           "https://workspace.google.com/intl/nl/business/"
         ]
@@ -793,8 +793,8 @@
         "unit": 29,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -843,8 +843,8 @@
         "unit": 40,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw",
-        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw</a>",
+        "before": "Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw",
+        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw</a>",
         "sources": [
           "https://claude.com/pricing"
         ]
@@ -883,8 +883,8 @@
         "unit": 51,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
+        "before": "Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/copilot/business"
         ]
@@ -913,8 +913,8 @@
         "unit": 60,
         "tag": "p",
         "kind": "tool card: feature/plan/limit",
-        "before": "Gemini als onderdeel van Google Workspace: vanaf Business Starter in Gmail en als chat, vanaf Business Standard (€16,20 per gebruiker per maand, met een contract van 1 jaar €13,60) ook in Documenten en Meet.",
-        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Gemini als onderdeel van Google Workspace: vanaf Business Starter in Gmail en als chat, vanaf Business Standard (€16,20 per gebruiker per maand, met een contract van 1 jaar €13,60) ook in Documenten en Meet.</a>",
+        "before": "Gemini als onderdeel van Google Workspace: vanaf Business Starter in Gmail en als chat, vanaf Business Standard (€ 16,20 per gebruiker per maand, met een contract van 1 jaar € 13,60) ook in Documenten en Meet.",
+        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Gemini als onderdeel van Google Workspace: vanaf Business Starter in Gmail en als chat, vanaf Business Standard (€ 16,20 per gebruiker per maand, met een contract van 1 jaar € 13,60) ook in Documenten en Meet.</a>",
         "sources": [
           "https://workspace.google.com/intl/nl/business/"
         ]
@@ -933,8 +933,8 @@
         "unit": 63,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Workspace Business Starter: €8,10 per gebruiker per maand; met een contract van 1 jaar €6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)",
-        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Workspace Business Starter: €8,10 per gebruiker per maand; met een contract van 1 jaar €6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)</a>",
+        "before": "Workspace Business Starter: € 8,10 per gebruiker per maand; met een contract van 1 jaar € 6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)",
+        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Workspace Business Starter: € 8,10 per gebruiker per maand; met een contract van 1 jaar € 6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)</a>",
         "sources": [
           "https://workspace.google.com/intl/nl/business/"
         ]
@@ -1087,8 +1087,8 @@
         "unit": 7,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -1107,8 +1107,8 @@
         "unit": 11,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw",
-        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw</a>",
+        "before": "Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw",
+        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw</a>",
         "sources": [
           "https://claude.com/pricing"
         ]
@@ -1127,8 +1127,8 @@
         "unit": 15,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Individual: €7,49 per maand bij jaarbetaling (incl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">Individual: €7,49 per maand bij jaarbetaling (incl. btw)</a>",
+        "before": "Individual: € 7,49 per maand bij jaarbetaling (incl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">Individual: € 7,49 per maand bij jaarbetaling (incl. btw)</a>",
         "sources": [
           "https://www.deepl.com/nl/pro"
         ]
@@ -1197,8 +1197,8 @@
         "unit": 25,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -1237,8 +1237,8 @@
         "unit": 36,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw",
-        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw</a>",
+        "before": "Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw",
+        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw</a>",
         "sources": [
           "https://claude.com/pricing"
         ]
@@ -1287,8 +1287,8 @@
         "unit": 47,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Individual: €7,49 per maand bij jaarbetaling (incl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">Individual: €7,49 per maand bij jaarbetaling (incl. btw)</a>",
+        "before": "Individual: € 7,49 per maand bij jaarbetaling (incl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">Individual: € 7,49 per maand bij jaarbetaling (incl. btw)</a>",
         "sources": [
           "https://www.deepl.com/nl/pro"
         ]
@@ -1405,8 +1405,8 @@
         "unit": 7,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -1425,8 +1425,8 @@
         "unit": 11,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw",
-        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw</a>",
+        "before": "Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw",
+        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw</a>",
         "sources": [
           "https://claude.com/pricing"
         ]
@@ -1435,8 +1435,8 @@
         "unit": 15,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
+        "before": "Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/copilot/business"
         ]
@@ -1455,8 +1455,8 @@
         "unit": 19,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Workspace Business Starter: €8,10 per gebruiker per maand; met een contract van 1 jaar €6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)",
-        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Workspace Business Starter: €8,10 per gebruiker per maand; met een contract van 1 jaar €6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)</a>",
+        "before": "Workspace Business Starter: € 8,10 per gebruiker per maand; met een contract van 1 jaar € 6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)",
+        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Workspace Business Starter: € 8,10 per gebruiker per maand; met een contract van 1 jaar € 6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)</a>",
         "sources": [
           "https://workspace.google.com/intl/nl/business/"
         ]
@@ -1485,8 +1485,8 @@
         "unit": 25,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -1535,8 +1535,8 @@
         "unit": 36,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw",
-        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw</a>",
+        "before": "Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw",
+        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw</a>",
         "sources": [
           "https://claude.com/pricing"
         ]
@@ -1575,8 +1575,8 @@
         "unit": 47,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
+        "before": "Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/copilot/business"
         ]
@@ -1605,8 +1605,8 @@
         "unit": 56,
         "tag": "p",
         "kind": "tool card: feature/plan/limit",
-        "before": "Gemini als onderdeel van Google Workspace: vanaf Business Starter in Gmail en als chat, vanaf Business Standard (€16,20 per gebruiker per maand, met een contract van 1 jaar €13,60) ook in Documenten en Meet.",
-        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Gemini als onderdeel van Google Workspace: vanaf Business Starter in Gmail en als chat, vanaf Business Standard (€16,20 per gebruiker per maand, met een contract van 1 jaar €13,60) ook in Documenten en Meet.</a>",
+        "before": "Gemini als onderdeel van Google Workspace: vanaf Business Starter in Gmail en als chat, vanaf Business Standard (€ 16,20 per gebruiker per maand, met een contract van 1 jaar € 13,60) ook in Documenten en Meet.",
+        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Gemini als onderdeel van Google Workspace: vanaf Business Starter in Gmail en als chat, vanaf Business Standard (€ 16,20 per gebruiker per maand, met een contract van 1 jaar € 13,60) ook in Documenten en Meet.</a>",
         "sources": [
           "https://workspace.google.com/intl/nl/business/"
         ]
@@ -1625,8 +1625,8 @@
         "unit": 59,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Workspace Business Starter: €8,10 per gebruiker per maand; met een contract van 1 jaar €6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)",
-        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Workspace Business Starter: €8,10 per gebruiker per maand; met een contract van 1 jaar €6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)</a>",
+        "before": "Workspace Business Starter: € 8,10 per gebruiker per maand; met een contract van 1 jaar € 6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)",
+        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/business/\" rel=\"noopener\">Workspace Business Starter: € 8,10 per gebruiker per maand; met een contract van 1 jaar € 6,80 (NL-pagina van de aanbieder, bekeken op 26 oktober 2026)</a>",
         "sources": [
           "https://workspace.google.com/intl/nl/business/"
         ]
@@ -1661,8 +1661,8 @@
         "unit": 7,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Starter: €19 per maand voor 5 uur (Pro: €29 per maand voor 10 uur)",
-        "after": "<a class=\"claim-source\" href=\"https://www.amberscript.com/en/pricing/\" rel=\"noopener\">Starter: €19 per maand voor 5 uur (Pro: €29 per maand voor 10 uur)</a>",
+        "before": "Starter: € 19 per maand voor 5 uur (Pro: € 29 per maand voor 10 uur)",
+        "after": "<a class=\"claim-source\" href=\"https://www.amberscript.com/en/pricing/\" rel=\"noopener\">Starter: € 19 per maand voor 5 uur (Pro: € 29 per maand voor 10 uur)</a>",
         "sources": [
           "https://www.amberscript.com/en/pricing/"
         ]
@@ -1701,8 +1701,8 @@
         "unit": 11,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Pro: €11,69 per maand bij maandelijks betalen, €7 per maand bij jaarbetaling (€83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)",
-        "after": "<a class=\"claim-source\" href=\"https://www.notta.ai/nl/pricing\" rel=\"noopener\">Pro: €11,69 per maand bij maandelijks betalen, €7 per maand bij jaarbetaling (€83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)</a>",
+        "before": "Pro: € 11,69 per maand bij maandelijks betalen, € 7 per maand bij jaarbetaling (€ 83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)",
+        "after": "<a class=\"claim-source\" href=\"https://www.notta.ai/nl/pricing\" rel=\"noopener\">Pro: € 11,69 per maand bij maandelijks betalen, € 7 per maand bij jaarbetaling (€ 83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)</a>",
         "sources": [
           "https://www.notta.ai/nl/pricing"
         ]
@@ -1721,8 +1721,8 @@
         "unit": 15,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Pro: €13,49 per gebruiker per maand bij maandelijks betalen, €9,99 per maand bij jaarbetaling (€119,88 per jaar), incl. btw",
-        "after": "<a class=\"claim-source\" href=\"https://notuly.nl/prijzen\" rel=\"noopener\">Pro: €13,49 per gebruiker per maand bij maandelijks betalen, €9,99 per maand bij jaarbetaling (€119,88 per jaar), incl. btw</a>",
+        "before": "Pro: € 13,49 per gebruiker per maand bij maandelijks betalen, € 9,99 per maand bij jaarbetaling (€ 119,88 per jaar), incl. btw",
+        "after": "<a class=\"claim-source\" href=\"https://notuly.nl/prijzen\" rel=\"noopener\">Pro: € 13,49 per gebruiker per maand bij maandelijks betalen, € 9,99 per maand bij jaarbetaling (€ 119,88 per jaar), incl. btw</a>",
         "sources": [
           "https://notuly.nl/prijzen"
         ]
@@ -1781,8 +1781,8 @@
         "unit": 23,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Pro: €18 per gebruiker per maand bij jaarbetaling (€29 maandelijks)",
-        "after": "<a class=\"claim-source\" href=\"https://tldv.io/pricing/\" rel=\"noopener\">Pro: €18 per gebruiker per maand bij jaarbetaling (€29 maandelijks)</a>",
+        "before": "Pro: € 18 per gebruiker per maand bij jaarbetaling (€ 29 maandelijks)",
+        "after": "<a class=\"claim-source\" href=\"https://tldv.io/pricing/\" rel=\"noopener\">Pro: € 18 per gebruiker per maand bij jaarbetaling (€ 29 maandelijks)</a>",
         "sources": [
           "https://tldv.io/pricing/"
         ]
@@ -1821,8 +1821,8 @@
         "unit": 29,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Starter: €19 per maand voor 5 uur (Pro: €29 per maand voor 10 uur)",
-        "after": "<a class=\"claim-source\" href=\"https://www.amberscript.com/en/pricing/\" rel=\"noopener\">Starter: €19 per maand voor 5 uur (Pro: €29 per maand voor 10 uur)</a>",
+        "before": "Starter: € 19 per maand voor 5 uur (Pro: € 29 per maand voor 10 uur)",
+        "after": "<a class=\"claim-source\" href=\"https://www.amberscript.com/en/pricing/\" rel=\"noopener\">Starter: € 19 per maand voor 5 uur (Pro: € 29 per maand voor 10 uur)</a>",
         "sources": [
           "https://www.amberscript.com/en/pricing/"
         ]
@@ -1891,8 +1891,8 @@
         "unit": 41,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Pro: €11,69 per maand bij maandelijks betalen, €7 per maand bij jaarbetaling (€83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)",
-        "after": "<a class=\"claim-source\" href=\"https://www.notta.ai/nl/pricing\" rel=\"noopener\">Pro: €11,69 per maand bij maandelijks betalen, €7 per maand bij jaarbetaling (€83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)</a>",
+        "before": "Pro: € 11,69 per maand bij maandelijks betalen, € 7 per maand bij jaarbetaling (€ 83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)",
+        "after": "<a class=\"claim-source\" href=\"https://www.notta.ai/nl/pricing\" rel=\"noopener\">Pro: € 11,69 per maand bij maandelijks betalen, € 7 per maand bij jaarbetaling (€ 83,99 per jaar); btw niet vermeld (NL-pagina van de aanbieder, bekeken op 30 oktober 2026)</a>",
         "sources": [
           "https://www.notta.ai/nl/pricing"
         ]
@@ -1931,8 +1931,8 @@
         "unit": 51,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Pro: €13,49 per gebruiker per maand bij maandelijks betalen, €9,99 per maand bij jaarbetaling (€119,88 per jaar), incl. btw",
-        "after": "<a class=\"claim-source\" href=\"https://notuly.nl/prijzen\" rel=\"noopener\">Pro: €13,49 per gebruiker per maand bij maandelijks betalen, €9,99 per maand bij jaarbetaling (€119,88 per jaar), incl. btw</a>",
+        "before": "Pro: € 13,49 per gebruiker per maand bij maandelijks betalen, € 9,99 per maand bij jaarbetaling (€ 119,88 per jaar), incl. btw",
+        "after": "<a class=\"claim-source\" href=\"https://notuly.nl/prijzen\" rel=\"noopener\">Pro: € 13,49 per gebruiker per maand bij maandelijks betalen, € 9,99 per maand bij jaarbetaling (€ 119,88 per jaar), incl. btw</a>",
         "sources": [
           "https://notuly.nl/prijzen"
         ]
@@ -2021,8 +2021,8 @@
         "unit": 73,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Pro: €18 per gebruiker per maand bij jaarbetaling (€29 maandelijks)",
-        "after": "<a class=\"claim-source\" href=\"https://tldv.io/pricing/\" rel=\"noopener\">Pro: €18 per gebruiker per maand bij jaarbetaling (€29 maandelijks)</a>",
+        "before": "Pro: € 18 per gebruiker per maand bij jaarbetaling (€ 29 maandelijks)",
+        "after": "<a class=\"claim-source\" href=\"https://tldv.io/pricing/\" rel=\"noopener\">Pro: € 18 per gebruiker per maand bij jaarbetaling (€ 29 maandelijks)</a>",
         "sources": [
           "https://tldv.io/pricing/"
         ]
@@ -2102,8 +2102,8 @@
         "unit": 15,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Standard: €12 per gebruiker per maand bij maandelijks betalen, €10 per maand bij jaarbetaling (EUR gekozen op de prijspagina; btw niet vermeld)",
-        "after": "<a class=\"claim-source\" href=\"https://calendly.com/pricing\" rel=\"noopener\">Standard: €12 per gebruiker per maand bij maandelijks betalen, €10 per maand bij jaarbetaling (EUR gekozen op de prijspagina; btw niet vermeld)</a>",
+        "before": "Standard: € 12 per gebruiker per maand bij maandelijks betalen, € 10 per maand bij jaarbetaling (EUR gekozen op de prijspagina; btw niet vermeld)",
+        "after": "<a class=\"claim-source\" href=\"https://calendly.com/pricing\" rel=\"noopener\">Standard: € 12 per gebruiker per maand bij maandelijks betalen, € 10 per maand bij jaarbetaling (EUR gekozen op de prijspagina; btw niet vermeld)</a>",
         "sources": [
           "https://calendly.com/pricing"
         ]
@@ -2222,8 +2222,8 @@
         "unit": 45,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Standard: €12 per gebruiker per maand bij maandelijks betalen, €10 per maand bij jaarbetaling (EUR gekozen op de prijspagina; btw niet vermeld)",
-        "after": "<a class=\"claim-source\" href=\"https://calendly.com/pricing\" rel=\"noopener\">Standard: €12 per gebruiker per maand bij maandelijks betalen, €10 per maand bij jaarbetaling (EUR gekozen op de prijspagina; btw niet vermeld)</a>",
+        "before": "Standard: € 12 per gebruiker per maand bij maandelijks betalen, € 10 per maand bij jaarbetaling (EUR gekozen op de prijspagina; btw niet vermeld)",
+        "after": "<a class=\"claim-source\" href=\"https://calendly.com/pricing\" rel=\"noopener\">Standard: € 12 per gebruiker per maand bij maandelijks betalen, € 10 per maand bij jaarbetaling (EUR gekozen op de prijspagina; btw niet vermeld)</a>",
         "sources": [
           "https://calendly.com/pricing"
         ]
@@ -2320,8 +2320,8 @@
         "unit": 8,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Pro: €12 per maand; €110 per jaar voor één persoon",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Pro: €12 per maand; €110 per jaar voor één persoon</a>",
+        "before": "Pro: € 12 per maand; € 110 per jaar voor één persoon",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Pro: € 12 per maand; € 110 per jaar voor één persoon</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -2340,8 +2340,8 @@
         "unit": 12,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -2390,8 +2390,8 @@
         "unit": 20,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Plus: €10 per maand bij jaarbetaling",
-        "after": "<a class=\"claim-source\" href=\"https://pitch.com/pricing\" rel=\"noopener\">Plus: €10 per maand bij jaarbetaling</a>",
+        "before": "Plus: € 10 per maand bij jaarbetaling",
+        "after": "<a class=\"claim-source\" href=\"https://pitch.com/pricing\" rel=\"noopener\">Plus: € 10 per maand bij jaarbetaling</a>",
         "sources": [
           "https://pitch.com/pricing"
         ]
@@ -2430,8 +2430,8 @@
         "unit": 26,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Pro: €12 per maand; €110 per jaar voor één persoon",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Pro: €12 per maand; €110 per jaar voor één persoon</a>",
+        "before": "Pro: € 12 per maand; € 110 per jaar voor één persoon",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Pro: € 12 per maand; € 110 per jaar voor één persoon</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -2470,8 +2470,8 @@
         "unit": 36,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -2570,8 +2570,8 @@
         "unit": 59,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Plus: €10 per maand bij jaarbetaling",
-        "after": "<a class=\"claim-source\" href=\"https://pitch.com/pricing\" rel=\"noopener\">Plus: €10 per maand bij jaarbetaling</a>",
+        "before": "Plus: € 10 per maand bij jaarbetaling",
+        "after": "<a class=\"claim-source\" href=\"https://pitch.com/pricing\" rel=\"noopener\">Plus: € 10 per maand bij jaarbetaling</a>",
         "sources": [
           "https://pitch.com/pricing"
         ]
@@ -2607,8 +2607,8 @@
         "unit": 8,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Starter: €20 per maand bij jaarbetaling",
-        "after": "<a class=\"claim-source\" href=\"https://n8n.io/pricing/\" rel=\"noopener\">Starter: €20 per maand bij jaarbetaling</a>",
+        "before": "Starter: € 20 per maand bij jaarbetaling",
+        "after": "<a class=\"claim-source\" href=\"https://n8n.io/pricing/\" rel=\"noopener\">Starter: € 20 per maand bij jaarbetaling</a>",
         "sources": [
           "https://n8n.io/pricing/"
         ]
@@ -2627,8 +2627,8 @@
         "unit": 12,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Premium: €13,00 per gebruiker per maand bij jaarbetaling (excl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing\" rel=\"noopener\">Premium: €13,00 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
+        "before": "Premium: € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing\" rel=\"noopener\">Premium: € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing"
         ]
@@ -2687,8 +2687,8 @@
         "unit": 22,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Starter: €20 per maand bij jaarbetaling",
-        "after": "<a class=\"claim-source\" href=\"https://n8n.io/pricing/\" rel=\"noopener\">Starter: €20 per maand bij jaarbetaling</a>",
+        "before": "Starter: € 20 per maand bij jaarbetaling",
+        "after": "<a class=\"claim-source\" href=\"https://n8n.io/pricing/\" rel=\"noopener\">Starter: € 20 per maand bij jaarbetaling</a>",
         "sources": [
           "https://n8n.io/pricing/"
         ]
@@ -2737,8 +2737,8 @@
         "unit": 34,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Premium: €13,00 per gebruiker per maand bij jaarbetaling (excl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing\" rel=\"noopener\">Premium: €13,00 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
+        "before": "Premium: € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing\" rel=\"noopener\">Premium: € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing"
         ]
@@ -2799,8 +2799,8 @@
         "unit": 60,
         "tag": "p",
         "kind": "reviewed multi-provider body/FAQ claim",
-        "before": "Power Automate Premium kost €13,00 per gebruiker per maand bij jaarbetaling (excl. btw) en n8n Starter €20 per maand bij jaarbetaling, volgens de aanbieders. Het bedrag van Zapier Professional (750 taken) zie je op de prijspagina van Zapier. De prijs van Make konden we niet controleren.",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing\" rel=\"noopener\">Power Automate Premium</a> kost €13,00 per gebruiker per maand bij jaarbetaling (excl. btw) en <a class=\"claim-source\" href=\"https://n8n.io/pricing/\" rel=\"noopener\">n8n</a> Starter €20 per maand bij jaarbetaling, volgens de aanbieders. Het bedrag van <a class=\"claim-source\" href=\"https://zapier.com/pricing\" rel=\"noopener\">Zapier</a> Professional (750 taken) zie je op de prijspagina van Zapier. De prijs van Make konden we niet controleren.",
+        "before": "Power Automate Premium kost € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw) en n8n Starter € 20 per maand bij jaarbetaling, volgens de aanbieders. Het bedrag van Zapier Professional (750 taken) zie je op de prijspagina van Zapier. De prijs van Make konden we niet controleren.",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing\" rel=\"noopener\">Power Automate Premium</a> kost € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw) en <a class=\"claim-source\" href=\"https://n8n.io/pricing/\" rel=\"noopener\">n8n</a> Starter € 20 per maand bij jaarbetaling, volgens de aanbieders. Het bedrag van <a class=\"claim-source\" href=\"https://zapier.com/pricing\" rel=\"noopener\">Zapier</a> Professional (750 taken) zie je op de prijspagina van Zapier. De prijs van Make konden we niet controleren.",
         "sources": [
           "https://www.microsoft.com/nl-nl/power-platform/products/power-automate/pricing",
           "https://n8n.io/pricing/",
@@ -2877,8 +2877,8 @@
         "unit": 15,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Boost: €299 per maand bij jaarbetaling, 10 gebruikers inbegrepen",
-        "after": "<a class=\"claim-source\" href=\"https://trengo.com/pricing\" rel=\"noopener\">Boost: €299 per maand bij jaarbetaling, 10 gebruikers inbegrepen</a>",
+        "before": "Boost: € 299 per maand bij jaarbetaling, 10 gebruikers inbegrepen",
+        "after": "<a class=\"claim-source\" href=\"https://trengo.com/pricing\" rel=\"noopener\">Boost: € 299 per maand bij jaarbetaling, 10 gebruikers inbegrepen</a>",
         "sources": [
           "https://trengo.com/pricing"
         ]
@@ -2997,8 +2997,8 @@
         "unit": 43,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Boost: €299 per maand bij jaarbetaling, 10 gebruikers inbegrepen",
-        "after": "<a class=\"claim-source\" href=\"https://trengo.com/pricing\" rel=\"noopener\">Boost: €299 per maand bij jaarbetaling, 10 gebruikers inbegrepen</a>",
+        "before": "Boost: € 299 per maand bij jaarbetaling, 10 gebruikers inbegrepen",
+        "after": "<a class=\"claim-source\" href=\"https://trengo.com/pricing\" rel=\"noopener\">Boost: € 299 per maand bij jaarbetaling, 10 gebruikers inbegrepen</a>",
         "sources": [
           "https://trengo.com/pricing"
         ]
@@ -3018,8 +3018,8 @@
         "unit": 58,
         "tag": "p",
         "kind": "reviewed multi-provider body/FAQ claim",
-        "before": "Trengo Boost kost €299 per maand bij jaarbetaling, met 10 gebruikers. Bij Tidio Starter en Intercom Essential (per gebruiker, plus een bedrag per opgeloste Fin-vraag) zie je het bedrag op de prijspagina van de aanbieder. Zie de bronnen.",
-        "after": "<a class=\"claim-source\" href=\"https://trengo.com/pricing\" rel=\"noopener\">Trengo Boost</a> kost €299 per maand bij jaarbetaling, met 10 gebruikers. Bij <a class=\"claim-source\" href=\"https://www.tidio.com/pricing/\" rel=\"noopener\">Tidio Starter</a> en <a class=\"claim-source\" href=\"https://www.intercom.com/pricing\" rel=\"noopener\">Intercom Essential</a> (per gebruiker, plus een bedrag per opgeloste Fin-vraag) zie je het bedrag op de prijspagina van de aanbieder. Zie de bronnen.",
+        "before": "Trengo Boost kost € 299 per maand bij jaarbetaling, met 10 gebruikers. Bij Tidio Starter en Intercom Essential (per gebruiker, plus een bedrag per opgeloste Fin-vraag) zie je het bedrag op de prijspagina van de aanbieder. Zie de bronnen.",
+        "after": "<a class=\"claim-source\" href=\"https://trengo.com/pricing\" rel=\"noopener\">Trengo Boost</a> kost € 299 per maand bij jaarbetaling, met 10 gebruikers. Bij <a class=\"claim-source\" href=\"https://www.tidio.com/pricing/\" rel=\"noopener\">Tidio Starter</a> en <a class=\"claim-source\" href=\"https://www.intercom.com/pricing\" rel=\"noopener\">Intercom Essential</a> (per gebruiker, plus een bedrag per opgeloste Fin-vraag) zie je het bedrag op de prijspagina van de aanbieder. Zie de bronnen.",
         "sources": [
           "https://trengo.com/pricing",
           "https://www.tidio.com/pricing/",
@@ -3046,8 +3046,8 @@
         "unit": 7,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -3056,8 +3056,8 @@
         "unit": 11,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
+        "before": "Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/copilot/business"
         ]
@@ -3106,8 +3106,8 @@
         "unit": 19,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Pro: €12,10 per gebruiker per maand bij jaarbetaling (excl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-bi/pricing\" rel=\"noopener\">Pro: €12,10 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
+        "before": "Pro: € 12,10 per gebruiker per maand bij jaarbetaling (excl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-bi/pricing\" rel=\"noopener\">Pro: € 12,10 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/power-platform/products/power-bi/pricing"
         ]
@@ -3136,8 +3136,8 @@
         "unit": 25,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -3176,8 +3176,8 @@
         "unit": 36,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: €18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
+        "before": "Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business: € 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/copilot/business"
         ]
@@ -3276,8 +3276,8 @@
         "unit": 58,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Pro: €12,10 per gebruiker per maand bij jaarbetaling (excl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-bi/pricing\" rel=\"noopener\">Pro: €12,10 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
+        "before": "Pro: € 12,10 per gebruiker per maand bij jaarbetaling (excl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/power-platform/products/power-bi/pricing\" rel=\"noopener\">Pro: € 12,10 per gebruiker per maand bij jaarbetaling (excl. btw)</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/power-platform/products/power-bi/pricing"
         ]
@@ -3385,8 +3385,8 @@
         "unit": 7,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina).",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/nl-NL/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina).</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina).",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/nl-NL/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina).</a>",
         "sources": [
           "https://chatgpt.com/nl-NL/pricing"
         ]
@@ -3395,8 +3395,8 @@
         "unit": 8,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "€18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Alleen als invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement.",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">€18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs €15,60 voor het eerste jaar. Alleen als invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement.</a>",
+        "before": "€ 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Alleen als invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement.",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">€ 18,20 per gebruiker per maand bij jaarbetaling (excl. btw); bij aanschaf tot en met 31-12-2026 actieprijs € 15,60 voor het eerste jaar. Alleen als invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement.</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/copilot/business"
         ]
@@ -3508,8 +3508,8 @@
         "unit": 25,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "Copilot Business kost €18,20 per gebruiker per maand bij jaarbetaling, exclusief btw. Bij aanschaf tot en met 31 december 2026 geldt volgens Microsoft een actieprijs van €15,60 voor het eerste jaar.",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business kost €18,20 per gebruiker per maand bij jaarbetaling, exclusief btw. Bij aanschaf tot en met 31 december 2026 geldt volgens Microsoft een actieprijs van €15,60 voor het eerste jaar.</a>",
+        "before": "Copilot Business kost € 18,20 per gebruiker per maand bij jaarbetaling, exclusief btw. Bij aanschaf tot en met 31 december 2026 geldt volgens Microsoft een actieprijs van € 15,60 voor het eerste jaar.",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Copilot Business kost € 18,20 per gebruiker per maand bij jaarbetaling, exclusief btw. Bij aanschaf tot en met 31 december 2026 geldt volgens Microsoft een actieprijs van € 15,60 voor het eerste jaar.</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/copilot/business"
         ]
@@ -3586,8 +3586,8 @@
         "unit": 8,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina).",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/nl-NL/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina).</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina).",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/nl-NL/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina).</a>",
         "sources": [
           "https://chatgpt.com/nl-NL/pricing"
         ]
@@ -3596,8 +3596,8 @@
         "unit": 9,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw. Max vanaf €90 per maand, ook excl. btw.",
-        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: €18 per maand bij maandelijks betalen, €15 per maand bij jaarbetaling (€180 per jaar), excl. btw. Max vanaf €90 per maand, ook excl. btw.</a>",
+        "before": "Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw. Max vanaf € 90 per maand, ook excl. btw.",
+        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Pro: € 18 per maand bij maandelijks betalen, € 15 per maand bij jaarbetaling (€ 180 per jaar), excl. btw. Max vanaf € 90 per maand, ook excl. btw.</a>",
         "sources": [
           "https://claude.com/pricing"
         ]
@@ -3616,8 +3616,8 @@
         "unit": 11,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Team, voor 2 tot 150 gebruikers: €21,04 per gebruiker per maand bij maandelijks betalen, €18 bij jaarbetaling, excl. btw.",
-        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Team, voor 2 tot 150 gebruikers: €21,04 per gebruiker per maand bij maandelijks betalen, €18 bij jaarbetaling, excl. btw.</a>",
+        "before": "Team, voor 2 tot 150 gebruikers: € 21,04 per gebruiker per maand bij maandelijks betalen, € 18 bij jaarbetaling, excl. btw.",
+        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Team, voor 2 tot 150 gebruikers: € 21,04 per gebruiker per maand bij maandelijks betalen, € 18 bij jaarbetaling, excl. btw.</a>",
         "sources": [
           "https://claude.com/pricing"
         ]
@@ -3666,8 +3666,8 @@
         "unit": 18,
         "tag": "li",
         "kind": "reviewed multi-provider body/FAQ claim",
-        "before": "<strong>Kies Claude</strong> als je voor een persoonlijk abonnement minder wilt betalen: Claude Pro kost €18 per maand (€15 bij jaarbetaling), exclusief btw; ChatGPT Plus kost €23 per maand, zonder vermelding van btw. Ook met 21% btw erbij is Claude Pro goedkoper (€21,78 per maand, onze rekensom). Kies Claude ook als je de koppeling met Microsoft 365 en Outlook wilt.",
-        "after": "<strong>Kies <a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Claude</a></strong> als je voor een persoonlijk abonnement minder wilt betalen: Claude Pro kost €18 per maand (€15 bij jaarbetaling), exclusief btw; <a class=\"claim-source\" href=\"https://chatgpt.com/nl-NL/pricing\" rel=\"noopener\">ChatGPT Plus</a> kost €23 per maand, zonder vermelding van btw. Ook met 21% btw erbij is Claude Pro goedkoper (€21,78 per maand, onze rekensom). Kies Claude ook als je de koppeling met Microsoft 365 en Outlook wilt.",
+        "before": "<strong>Kies Claude</strong> als je voor een persoonlijk abonnement minder wilt betalen: Claude Pro kost € 18 per maand (€ 15 bij jaarbetaling), exclusief btw; ChatGPT Plus kost € 23 per maand, zonder vermelding van btw. Ook met 21% btw erbij is Claude Pro goedkoper (€ 21,78 per maand, onze rekensom). Kies Claude ook als je de koppeling met Microsoft 365 en Outlook wilt.",
+        "after": "<strong>Kies <a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Claude</a></strong> als je voor een persoonlijk abonnement minder wilt betalen: Claude Pro kost € 18 per maand (€ 15 bij jaarbetaling), exclusief btw; <a class=\"claim-source\" href=\"https://chatgpt.com/nl-NL/pricing\" rel=\"noopener\">ChatGPT Plus</a> kost € 23 per maand, zonder vermelding van btw. Ook met 21% btw erbij is Claude Pro goedkoper (€ 21,78 per maand, onze rekensom). Kies Claude ook als je de koppeling met Microsoft 365 en Outlook wilt.",
         "sources": [
           "https://claude.com/pricing",
           "https://chatgpt.com/nl-NL/pricing"
@@ -3687,8 +3687,8 @@
         "unit": 22,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "Claude Pro kost €18 per maand bij maandelijks betalen, of €15 per maand bij jaarbetaling (€180 vooraf). Anthropic noemt de prijzen exclusief btw.",
-        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Claude Pro kost €18 per maand bij maandelijks betalen, of €15 per maand bij jaarbetaling (€180 vooraf). Anthropic noemt de prijzen exclusief btw.</a>",
+        "before": "Claude Pro kost € 18 per maand bij maandelijks betalen, of € 15 per maand bij jaarbetaling (€ 180 vooraf). Anthropic noemt de prijzen exclusief btw.",
+        "after": "<a class=\"claim-source\" href=\"https://claude.com/pricing\" rel=\"noopener\">Claude Pro kost € 18 per maand bij maandelijks betalen, of € 15 per maand bij jaarbetaling (€ 180 vooraf). Anthropic noemt de prijzen exclusief btw.</a>",
         "sources": [
           "https://claude.com/pricing"
         ]
@@ -3836,8 +3836,8 @@
         "unit": 7,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -3856,8 +3856,8 @@
         "unit": 11,
         "tag": "td",
         "kind": "summary table: provider fact",
-        "before": "Individual: €7,49 per maand bij jaarbetaling (incl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">Individual: €7,49 per maand bij jaarbetaling (incl. btw)</a>",
+        "before": "Individual: € 7,49 per maand bij jaarbetaling (incl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">Individual: € 7,49 per maand bij jaarbetaling (incl. btw)</a>",
         "sources": [
           "https://www.deepl.com/nl/pro"
         ]
@@ -3936,8 +3936,8 @@
         "unit": 25,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Plus: €23 per maand (btw niet vermeld op de prijspagina)",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: €23 per maand (btw niet vermeld op de prijspagina)</a>",
+        "before": "Plus: € 23 per maand (btw niet vermeld op de prijspagina)",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\">Plus: € 23 per maand (btw niet vermeld op de prijspagina)</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]
@@ -3966,8 +3966,8 @@
         "unit": 34,
         "tag": "p",
         "kind": "tool card: feature/plan/limit",
-        "before": "<strong>Past als</strong> je regelmatig teksten en documenten vertaalt; DeepL biedt bij Individual geen training op je gegevens en 3 documentvertalingen per maand. Team kost €24,99 per gebruiker per maand bij jaarbetaling.",
-        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\"><strong>Past als</strong> je regelmatig teksten en documenten vertaalt; DeepL biedt bij Individual geen training op je gegevens en 3 documentvertalingen per maand. Team kost €24,99 per gebruiker per maand bij jaarbetaling.</a>",
+        "before": "<strong>Past als</strong> je regelmatig teksten en documenten vertaalt; DeepL biedt bij Individual geen training op je gegevens en 3 documentvertalingen per maand. Team kost € 24,99 per gebruiker per maand bij jaarbetaling.",
+        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\"><strong>Past als</strong> je regelmatig teksten en documenten vertaalt; DeepL biedt bij Individual geen training op je gegevens en 3 documentvertalingen per maand. Team kost € 24,99 per gebruiker per maand bij jaarbetaling.</a>",
         "sources": [
           "https://www.deepl.com/nl/pro"
         ]
@@ -3986,8 +3986,8 @@
         "unit": 36,
         "tag": "dd",
         "kind": "tool card: feature/plan/limit",
-        "before": "Individual: €7,49 per maand bij jaarbetaling (incl. btw)",
-        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">Individual: €7,49 per maand bij jaarbetaling (incl. btw)</a>",
+        "before": "Individual: € 7,49 per maand bij jaarbetaling (incl. btw)",
+        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">Individual: € 7,49 per maand bij jaarbetaling (incl. btw)</a>",
         "sources": [
           "https://www.deepl.com/nl/pro"
         ]
@@ -4117,8 +4117,8 @@
         "unit": 72,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "DeepL Individual kost €7,49 per maand en Team €24,99 per gebruiker per maand, allebei bij jaarbetaling. Er is een gratis proefperiode van 30 dagen.",
-        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">DeepL Individual kost €7,49 per maand en Team €24,99 per gebruiker per maand, allebei bij jaarbetaling. Er is een gratis proefperiode van 30 dagen.</a>",
+        "before": "DeepL Individual kost € 7,49 per maand en Team € 24,99 per gebruiker per maand, allebei bij jaarbetaling. Er is een gratis proefperiode van 30 dagen.",
+        "after": "<a class=\"claim-source\" href=\"https://www.deepl.com/nl/pro\" rel=\"noopener\">DeepL Individual kost € 7,49 per maand en Team € 24,99 per gebruiker per maand, allebei bij jaarbetaling. Er is een gratis proefperiode van 30 dagen.</a>",
         "sources": [
           "https://www.deepl.com/nl/pro"
         ]
@@ -4223,8 +4223,8 @@
         "unit": 13,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Premium: €9,99 per maand (verlengprijs); de eerste 48 maanden €1,99 per maand (€95,52 vooraf), excl. btw.",
-        "after": "<a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">Premium: €9,99 per maand (verlengprijs); de eerste 48 maanden €1,99 per maand (€95,52 vooraf), excl. btw.</a>",
+        "before": "Premium: € 9,99 per maand (verlengprijs); de eerste 48 maanden € 1,99 per maand (€ 95,52 vooraf), excl. btw.",
+        "after": "<a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">Premium: € 9,99 per maand (verlengprijs); de eerste 48 maanden € 1,99 per maand (€ 95,52 vooraf), excl. btw.</a>",
         "sources": [
           "https://www.hostinger.com/nl/website-maken-met-ai"
         ]
@@ -4233,8 +4233,8 @@
         "unit": 14,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Lite: €5,50 per maand bij jaarbetaling, excl. btw.",
-        "after": "<a class=\"claim-source\" href=\"https://www.jouwweb.nl/prijzen\" rel=\"noopener\">Lite: €5,50 per maand bij jaarbetaling, excl. btw.</a>",
+        "before": "Lite: € 5,50 per maand bij jaarbetaling, excl. btw.",
+        "after": "<a class=\"claim-source\" href=\"https://www.jouwweb.nl/prijzen\" rel=\"noopener\">Lite: € 5,50 per maand bij jaarbetaling, excl. btw.</a>",
         "sources": [
           "https://www.jouwweb.nl/prijzen"
         ]
@@ -4243,8 +4243,8 @@
         "unit": 17,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Premium verlengt voor €9,99 per maand, voor dezelfde looptijd.",
-        "after": "<a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">Premium verlengt voor €9,99 per maand, voor dezelfde looptijd.</a>",
+        "before": "Premium verlengt voor € 9,99 per maand, voor dezelfde looptijd.",
+        "after": "<a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">Premium verlengt voor € 9,99 per maand, voor dezelfde looptijd.</a>",
         "sources": [
           "https://www.hostinger.com/nl/website-maken-met-ai"
         ]
@@ -4253,8 +4253,8 @@
         "unit": 18,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Het standaardtarief hierboven; domein na het eerste jaar €20 per jaar.",
-        "after": "<a class=\"claim-source\" href=\"https://www.jouwweb.nl/prijzen\" rel=\"noopener\">Het standaardtarief hierboven; domein na het eerste jaar €20 per jaar.</a>",
+        "before": "Het standaardtarief hierboven; domein na het eerste jaar € 20 per jaar.",
+        "after": "<a class=\"claim-source\" href=\"https://www.jouwweb.nl/prijzen\" rel=\"noopener\">Het standaardtarief hierboven; domein na het eerste jaar € 20 per jaar.</a>",
         "sources": [
           "https://www.jouwweb.nl/prijzen"
         ]
@@ -4353,8 +4353,8 @@
         "unit": 33,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "E-commerce bij Onbeperkt: €16,99 per maand; de eerste 48 maanden €2,99, excl. btw.",
-        "after": "<a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">E-commerce bij Onbeperkt: €16,99 per maand; de eerste 48 maanden €2,99, excl. btw.</a>",
+        "before": "E-commerce bij Onbeperkt: € 16,99 per maand; de eerste 48 maanden € 2,99, excl. btw.",
+        "after": "<a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">E-commerce bij Onbeperkt: € 16,99 per maand; de eerste 48 maanden € 2,99, excl. btw.</a>",
         "sources": [
           "https://www.hostinger.com/nl/website-maken-met-ai"
         ]
@@ -4473,8 +4473,8 @@
         "unit": 46,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "Hostinger verkoopt de AI Bouwer als pakket met hosting, domein en e-mail. Je beschrijft je idee, de AI maakt een eerste versie en met \"Ga live\" staat hij online. Premium is voor maximaal 3 websites; voor een webshop noemt Hostinger Onbeperkt. Premium kost €9,99 per maand (verlengprijs); de eerste 48 maanden €1,99 per maand (€95,52 vooraf). Onbeperkt kost €16,99 per maand; de eerste 48 maanden €2,99. Alles excl. btw.",
-        "after": "<a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">Hostinger verkoopt de AI Bouwer als pakket met hosting, domein en e-mail. Je beschrijft je idee, de AI maakt een eerste versie en met \"Ga live\" staat hij online. Premium is voor maximaal 3 websites; voor een webshop noemt Hostinger Onbeperkt. Premium kost €9,99 per maand (verlengprijs); de eerste 48 maanden €1,99 per maand (€95,52 vooraf). Onbeperkt kost €16,99 per maand; de eerste 48 maanden €2,99. Alles excl. btw.</a>",
+        "before": "Hostinger verkoopt de AI Bouwer als pakket met hosting, domein en e-mail. Je beschrijft je idee, de AI maakt een eerste versie en met \"Ga live\" staat hij online. Premium is voor maximaal 3 websites; voor een webshop noemt Hostinger Onbeperkt. Premium kost € 9,99 per maand (verlengprijs); de eerste 48 maanden € 1,99 per maand (€ 95,52 vooraf). Onbeperkt kost € 16,99 per maand; de eerste 48 maanden € 2,99. Alles excl. btw.",
+        "after": "<a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">Hostinger verkoopt de AI Bouwer als pakket met hosting, domein en e-mail. Je beschrijft je idee, de AI maakt een eerste versie en met \"Ga live\" staat hij online. Premium is voor maximaal 3 websites; voor een webshop noemt Hostinger Onbeperkt. Premium kost € 9,99 per maand (verlengprijs); de eerste 48 maanden € 1,99 per maand (€ 95,52 vooraf). Onbeperkt kost € 16,99 per maand; de eerste 48 maanden € 2,99. Alles excl. btw.</a>",
         "sources": [
           "https://www.hostinger.com/nl/website-maken-met-ai"
         ]
@@ -4483,8 +4483,8 @@
         "unit": 50,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "Lite (€5,50 per maand) toont advertenties op je site. Pro (€10 per maand) heeft een eigen mailbox en een webshop voor 10 producten, Business (€20 per maand) een webshop zonder limiet. Standaardtarieven bij jaarbetaling, exclusief btw. Je domeinnaam staat op jouw naam, zodat je hem later kunt verhuizen.",
-        "after": "<a class=\"claim-source\" href=\"https://www.jouwweb.nl/prijzen\" rel=\"noopener\">Lite (€5,50 per maand) toont advertenties op je site. Pro (€10 per maand) heeft een eigen mailbox en een webshop voor 10 producten, Business (€20 per maand) een webshop zonder limiet. Standaardtarieven bij jaarbetaling, exclusief btw. Je domeinnaam staat op jouw naam, zodat je hem later kunt verhuizen.</a>",
+        "before": "Lite (€ 5,50 per maand) toont advertenties op je site. Pro (€ 10 per maand) heeft een eigen mailbox en een webshop voor 10 producten, Business (€ 20 per maand) een webshop zonder limiet. Standaardtarieven bij jaarbetaling, exclusief btw. Je domeinnaam staat op jouw naam, zodat je hem later kunt verhuizen.",
+        "after": "<a class=\"claim-source\" href=\"https://www.jouwweb.nl/prijzen\" rel=\"noopener\">Lite (€ 5,50 per maand) toont advertenties op je site. Pro (€ 10 per maand) heeft een eigen mailbox en een webshop voor 10 producten, Business (€ 20 per maand) een webshop zonder limiet. Standaardtarieven bij jaarbetaling, exclusief btw. Je domeinnaam staat op jouw naam, zodat je hem later kunt verhuizen.</a>",
         "sources": [
           "https://www.jouwweb.nl/prijzen"
         ]
@@ -4535,8 +4535,8 @@
         "unit": 60,
         "tag": "li",
         "kind": "reviewed multi-provider body/FAQ claim",
-        "before": "<strong>Introductieprijs of verlengprijs.</strong> Een lage maandprijs geldt vaak alleen voor de eerste periode. Bij Hostinger Premium is de verlengprijs €9,99 per maand; voor 48 maanden is dat 48 × €9,99 = €479,52 (onze rekensom, excl. btw). De eerste 48 maanden betaal je met de introductieprijs €95,52 vooraf, excl. btw. Bij JouwWeb Pro is de standaardprijs €10 per maand, dus €120 per jaar (onze rekensom). Je domeinnaam kost €20 per jaar vanaf het tweede jaar; in het eerste jaar is hij gratis. Alle bedragen excl. btw.",
-        "after": "<strong>Introductieprijs of verlengprijs.</strong> Een lage maandprijs geldt vaak alleen voor de eerste periode. <a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">Bij Hostinger Premium is de verlengprijs €9,99 per maand; voor 48 maanden is dat 48 × €9,99 = €479,52 (onze rekensom, excl. btw). De eerste 48 maanden betaal je met de introductieprijs €95,52 vooraf, excl. btw. </a><a class=\"claim-source\" href=\"https://www.jouwweb.nl/prijzen\" rel=\"noopener\">Bij JouwWeb Pro is de standaardprijs €10 per maand, dus €120 per jaar (onze rekensom). Je domeinnaam kost €20 per jaar vanaf het tweede jaar; in het eerste jaar is hij gratis. Alle bedragen excl. btw.</a>",
+        "before": "<strong>Introductieprijs of verlengprijs.</strong> Een lage maandprijs geldt vaak alleen voor de eerste periode. Bij Hostinger Premium is de verlengprijs € 9,99 per maand; voor 48 maanden is dat 48 × € 9,99 = € 479,52 (onze rekensom, excl. btw). De eerste 48 maanden betaal je met de introductieprijs € 95,52 vooraf, excl. btw. Bij JouwWeb Pro is de standaardprijs € 10 per maand, dus € 120 per jaar (onze rekensom). Je domeinnaam kost € 20 per jaar vanaf het tweede jaar; in het eerste jaar is hij gratis. Alle bedragen excl. btw.",
+        "after": "<strong>Introductieprijs of verlengprijs.</strong> Een lage maandprijs geldt vaak alleen voor de eerste periode. <a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">Bij Hostinger Premium is de verlengprijs € 9,99 per maand; voor 48 maanden is dat 48 × € 9,99 = € 479,52 (onze rekensom, excl. btw). De eerste 48 maanden betaal je met de introductieprijs € 95,52 vooraf, excl. btw. </a><a class=\"claim-source\" href=\"https://www.jouwweb.nl/prijzen\" rel=\"noopener\">Bij JouwWeb Pro is de standaardprijs € 10 per maand, dus € 120 per jaar (onze rekensom). Je domeinnaam kost € 20 per jaar vanaf het tweede jaar; in het eerste jaar is hij gratis. Alle bedragen excl. btw.</a>",
         "sources": [
           "https://www.hostinger.com/nl/website-maken-met-ai",
           "https://www.jouwweb.nl/prijzen"
@@ -4579,8 +4579,8 @@
         "unit": 74,
         "tag": "p",
         "kind": "reviewed multi-provider body/FAQ claim",
-        "before": "Hostinger Premium kost €9,99 per maand (verlengprijs); de eerste 48 maanden €1,99 per maand (€95,52 vooraf). JouwWeb Lite €5,50 per maand bij jaarbetaling, beide exclusief btw. Bij Wix begin je met Light; de prijs daarvan zie je op de prijspagina van Wix.",
-        "after": "<a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">Hostinger Premium</a> kost €9,99 per maand (verlengprijs); de eerste 48 maanden €1,99 per maand (€95,52 vooraf). <a class=\"claim-source\" href=\"https://www.jouwweb.nl/prijzen\" rel=\"noopener\">JouwWeb Lite</a> €5,50 per maand bij jaarbetaling, beide exclusief btw. Bij <a class=\"claim-source\" href=\"https://nl.wix.com/pricing\" rel=\"noopener\">Wix</a> begin je met Light; de prijs daarvan zie je op de prijspagina van Wix.",
+        "before": "Hostinger Premium kost € 9,99 per maand (verlengprijs); de eerste 48 maanden € 1,99 per maand (€ 95,52 vooraf). JouwWeb Lite € 5,50 per maand bij jaarbetaling, beide exclusief btw. Bij Wix begin je met Light; de prijs daarvan zie je op de prijspagina van Wix.",
+        "after": "<a class=\"claim-source\" href=\"https://www.hostinger.com/nl/website-maken-met-ai\" rel=\"noopener\">Hostinger Premium</a> kost € 9,99 per maand (verlengprijs); de eerste 48 maanden € 1,99 per maand (€ 95,52 vooraf). <a class=\"claim-source\" href=\"https://www.jouwweb.nl/prijzen\" rel=\"noopener\">JouwWeb Lite</a> € 5,50 per maand bij jaarbetaling, beide exclusief btw. Bij <a class=\"claim-source\" href=\"https://nl.wix.com/pricing\" rel=\"noopener\">Wix</a> begin je met Light; de prijs daarvan zie je op de prijspagina van Wix.",
         "sources": [
           "https://www.hostinger.com/nl/website-maken-met-ai",
           "https://www.jouwweb.nl/prijzen",
@@ -4733,8 +4733,8 @@
         "unit": 24,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Starter: €59 per maand bij jaarbetaling (0 tot 50 bedrijven per maand).",
-        "after": "<a class=\"claim-source\" href=\"https://www.albacross.com/pricing/\" rel=\"noopener\">Starter: €59 per maand bij jaarbetaling (0 tot 50 bedrijven per maand).</a>",
+        "before": "Starter: € 59 per maand bij jaarbetaling (0 tot 50 bedrijven per maand).",
+        "after": "<a class=\"claim-source\" href=\"https://www.albacross.com/pricing/\" rel=\"noopener\">Starter: € 59 per maand bij jaarbetaling (0 tot 50 bedrijven per maand).</a>",
         "sources": [
           "https://www.albacross.com/pricing/"
         ]
@@ -4743,8 +4743,8 @@
         "unit": 25,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Discover: €79 per maand bij jaarbetaling, €113 bij maandbetaling (tot 50 bedrijven).",
-        "after": "<a class=\"claim-source\" href=\"https://www.leadfeeder.com/pricing/\" rel=\"noopener\">Discover: €79 per maand bij jaarbetaling, €113 bij maandbetaling (tot 50 bedrijven).</a>",
+        "before": "Discover: € 79 per maand bij jaarbetaling, € 113 bij maandbetaling (tot 50 bedrijven).",
+        "after": "<a class=\"claim-source\" href=\"https://www.leadfeeder.com/pricing/\" rel=\"noopener\">Discover: € 79 per maand bij jaarbetaling, € 113 bij maandbetaling (tot 50 bedrijven).</a>",
         "sources": [
           "https://www.leadfeeder.com/pricing/"
         ]
@@ -4753,8 +4753,8 @@
         "unit": 26,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Starter: €69 per maand bij jaarbetaling (0 tot 50 bedrijven).",
-        "after": "<a class=\"claim-source\" href=\"https://www.leadinfo.com/nl/tarieven/\" rel=\"noopener\">Starter: €69 per maand bij jaarbetaling (0 tot 50 bedrijven).</a>",
+        "before": "Starter: € 69 per maand bij jaarbetaling (0 tot 50 bedrijven).",
+        "after": "<a class=\"claim-source\" href=\"https://www.leadinfo.com/nl/tarieven/\" rel=\"noopener\">Starter: € 69 per maand bij jaarbetaling (0 tot 50 bedrijven).</a>",
         "sources": [
           "https://www.leadinfo.com/nl/tarieven/"
         ]
@@ -4783,8 +4783,8 @@
         "unit": 30,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Pipedrive vanaf Starter, HubSpot vanaf Professional (€149), Salesforce bij Organisation.",
-        "after": "<a class=\"claim-source\" href=\"https://www.albacross.com/pricing/\" rel=\"noopener\">Pipedrive vanaf Starter, HubSpot vanaf Professional (€149), Salesforce bij Organisation.</a>",
+        "before": "Pipedrive vanaf Starter, HubSpot vanaf Professional (€ 149), Salesforce bij Organisation.",
+        "after": "<a class=\"claim-source\" href=\"https://www.albacross.com/pricing/\" rel=\"noopener\">Pipedrive vanaf Starter, HubSpot vanaf Professional (€ 149), Salesforce bij Organisation.</a>",
         "sources": [
           "https://www.albacross.com/pricing/"
         ]
@@ -4803,8 +4803,8 @@
         "unit": 32,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Starter: handmatig naar je CRM. HubSpot en Microsoft Dynamics vanaf Scale (€159), Salesforce vanaf Pro (€359).",
-        "after": "<a class=\"claim-source\" href=\"https://www.leadinfo.com/nl/tarieven/\" rel=\"noopener\">Starter: handmatig naar je CRM. HubSpot en Microsoft Dynamics vanaf Scale (€159), Salesforce vanaf Pro (€359).</a>",
+        "before": "Starter: handmatig naar je CRM. HubSpot en Microsoft Dynamics vanaf Scale (€ 159), Salesforce vanaf Pro (€ 359).",
+        "after": "<a class=\"claim-source\" href=\"https://www.leadinfo.com/nl/tarieven/\" rel=\"noopener\">Starter: handmatig naar je CRM. HubSpot en Microsoft Dynamics vanaf Scale (€ 159), Salesforce vanaf Pro (€ 359).</a>",
         "sources": [
           "https://www.leadinfo.com/nl/tarieven/"
         ]
@@ -4823,8 +4823,8 @@
         "unit": 34,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Geverifieerde e-mail en telefoon vanaf Activate (vanaf €369 per maand).",
-        "after": "<a class=\"claim-source\" href=\"https://www.leadfeeder.com/pricing/\" rel=\"noopener\">Geverifieerde e-mail en telefoon vanaf Activate (vanaf €369 per maand).</a>",
+        "before": "Geverifieerde e-mail en telefoon vanaf Activate (vanaf € 369 per maand).",
+        "after": "<a class=\"claim-source\" href=\"https://www.leadfeeder.com/pricing/\" rel=\"noopener\">Geverifieerde e-mail en telefoon vanaf Activate (vanaf € 369 per maand).</a>",
         "sources": [
           "https://www.leadfeeder.com/pricing/"
         ]
@@ -4853,8 +4853,8 @@
         "unit": 39,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "Albacross zet automatische e-mail- en LinkedIn-reeksen met AI al in Starter en combineert die opvolging met het herkennen van bedrijven op je site. Starter kost €59 per maand bij jaarbetaling, Professional €149 per maand. Je kunt 14 dagen gratis proberen, zonder creditcard.",
-        "after": "<a class=\"claim-source\" href=\"https://www.albacross.com/pricing/\" rel=\"noopener\">Albacross zet automatische e-mail- en LinkedIn-reeksen met AI al in Starter en combineert die opvolging met het herkennen van bedrijven op je site. Starter kost €59 per maand bij jaarbetaling, Professional €149 per maand. Je kunt 14 dagen gratis proberen, zonder creditcard.</a>",
+        "before": "Albacross zet automatische e-mail- en LinkedIn-reeksen met AI al in Starter en combineert die opvolging met het herkennen van bedrijven op je site. Starter kost € 59 per maand bij jaarbetaling, Professional € 149 per maand. Je kunt 14 dagen gratis proberen, zonder creditcard.",
+        "after": "<a class=\"claim-source\" href=\"https://www.albacross.com/pricing/\" rel=\"noopener\">Albacross zet automatische e-mail- en LinkedIn-reeksen met AI al in Starter en combineert die opvolging met het herkennen van bedrijven op je site. Starter kost € 59 per maand bij jaarbetaling, Professional € 149 per maand. Je kunt 14 dagen gratis proberen, zonder creditcard.</a>",
         "sources": [
           "https://www.albacross.com/pricing/"
         ]
@@ -4873,8 +4873,8 @@
         "unit": 42,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "Leadfeeder is van Dealfront; de prijspagina van Dealfront stuurt door naar die van Leadfeeder. Lite is gratis, met de laatste 100 herkende bedrijven per maand en 7 dagen historie. Discover begint bij €79 per maand bij jaarbetaling (€113 bij maandbetaling) voor maximaal 50 bedrijven per maand. In elk plan zitten onbeperkt gebruikers en websites. Contactgegevens van personen haal je met credits, vanaf Activate.",
-        "after": "<a class=\"claim-source\" href=\"https://www.leadfeeder.com/pricing/\" rel=\"noopener\">Leadfeeder is van Dealfront; de prijspagina van Dealfront stuurt door naar die van Leadfeeder. Lite is gratis, met de laatste 100 herkende bedrijven per maand en 7 dagen historie. Discover begint bij €79 per maand bij jaarbetaling (€113 bij maandbetaling) voor maximaal 50 bedrijven per maand. In elk plan zitten onbeperkt gebruikers en websites. Contactgegevens van personen haal je met credits, vanaf Activate.</a>",
+        "before": "Leadfeeder is van Dealfront; de prijspagina van Dealfront stuurt door naar die van Leadfeeder. Lite is gratis, met de laatste 100 herkende bedrijven per maand en 7 dagen historie. Discover begint bij € 79 per maand bij jaarbetaling (€ 113 bij maandbetaling) voor maximaal 50 bedrijven per maand. In elk plan zitten onbeperkt gebruikers en websites. Contactgegevens van personen haal je met credits, vanaf Activate.",
+        "after": "<a class=\"claim-source\" href=\"https://www.leadfeeder.com/pricing/\" rel=\"noopener\">Leadfeeder is van Dealfront; de prijspagina van Dealfront stuurt door naar die van Leadfeeder. Lite is gratis, met de laatste 100 herkende bedrijven per maand en 7 dagen historie. Discover begint bij € 79 per maand bij jaarbetaling (€ 113 bij maandbetaling) voor maximaal 50 bedrijven per maand. In elk plan zitten onbeperkt gebruikers en websites. Contactgegevens van personen haal je met credits, vanaf Activate.</a>",
         "sources": [
           "https://www.leadfeeder.com/pricing/"
         ]
@@ -4893,8 +4893,8 @@
         "unit": 45,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "Leadinfo herkent bedrijven in real time en toont bedrijfsinformatie, bezochte pagina's en contactpersonen. Starter kost €69 per maand bij jaarbetaling voor maximaal 50 bedrijven per maand, met 3 gebruikers. Scale (vanaf €159) koppelt ook met HubSpot en Microsoft Dynamics. Na de gratis proefperiode van 14 dagen, waarvoor je geen creditcard nodig hebt, krijg je een voorstel op maat. Leadinfo geeft hosting in Ierland en ISO 27001-certificering op.",
-        "after": "<a class=\"claim-source\" href=\"https://www.leadinfo.com/nl/tarieven/\" rel=\"noopener\">Leadinfo herkent bedrijven in real time en toont bedrijfsinformatie, bezochte pagina's en contactpersonen. Starter kost €69 per maand bij jaarbetaling voor maximaal 50 bedrijven per maand, met 3 gebruikers. Scale (vanaf €159) koppelt ook met HubSpot en Microsoft Dynamics. Na de gratis proefperiode van 14 dagen, waarvoor je geen creditcard nodig hebt, krijg je een voorstel op maat. Leadinfo geeft hosting in Ierland en ISO 27001-certificering op.</a>",
+        "before": "Leadinfo herkent bedrijven in real time en toont bedrijfsinformatie, bezochte pagina's en contactpersonen. Starter kost € 69 per maand bij jaarbetaling voor maximaal 50 bedrijven per maand, met 3 gebruikers. Scale (vanaf € 159) koppelt ook met HubSpot en Microsoft Dynamics. Na de gratis proefperiode van 14 dagen, waarvoor je geen creditcard nodig hebt, krijg je een voorstel op maat. Leadinfo geeft hosting in Ierland en ISO 27001-certificering op.",
+        "after": "<a class=\"claim-source\" href=\"https://www.leadinfo.com/nl/tarieven/\" rel=\"noopener\">Leadinfo herkent bedrijven in real time en toont bedrijfsinformatie, bezochte pagina's en contactpersonen. Starter kost € 69 per maand bij jaarbetaling voor maximaal 50 bedrijven per maand, met 3 gebruikers. Scale (vanaf € 159) koppelt ook met HubSpot en Microsoft Dynamics. Na de gratis proefperiode van 14 dagen, waarvoor je geen creditcard nodig hebt, krijg je een voorstel op maat. Leadinfo geeft hosting in Ierland en ISO 27001-certificering op.</a>",
         "sources": [
           "https://www.leadinfo.com/nl/tarieven/"
         ]
@@ -4943,8 +4943,8 @@
         "unit": 52,
         "tag": "p",
         "kind": "reviewed multi-provider body/FAQ claim",
-        "before": "Voor het kleinste aantal bedrijven per maand: Albacross Starter €59, Leadinfo Starter €69 en Leadfeeder Discover €79, alle drie per maand bij jaarbetaling. Leadfeeder Lite is gratis, met de laatste 100 bedrijven per maand.",
-        "after": "Voor het kleinste aantal bedrijven per maand: <a class=\"claim-source\" href=\"https://www.albacross.com/pricing/\" rel=\"noopener\">Albacross Starter</a> €59, <a class=\"claim-source\" href=\"https://www.leadinfo.com/nl/tarieven/\" rel=\"noopener\">Leadinfo Starter</a> €69 en <a class=\"claim-source\" href=\"https://www.leadfeeder.com/pricing/\" rel=\"noopener\">Leadfeeder Discover</a> €79, alle drie per maand bij jaarbetaling. Leadfeeder Lite is gratis, met de laatste 100 bedrijven per maand.",
+        "before": "Voor het kleinste aantal bedrijven per maand: Albacross Starter € 59, Leadinfo Starter € 69 en Leadfeeder Discover € 79, alle drie per maand bij jaarbetaling. Leadfeeder Lite is gratis, met de laatste 100 bedrijven per maand.",
+        "after": "Voor het kleinste aantal bedrijven per maand: <a class=\"claim-source\" href=\"https://www.albacross.com/pricing/\" rel=\"noopener\">Albacross Starter</a> € 59, <a class=\"claim-source\" href=\"https://www.leadinfo.com/nl/tarieven/\" rel=\"noopener\">Leadinfo Starter</a> € 69 en <a class=\"claim-source\" href=\"https://www.leadfeeder.com/pricing/\" rel=\"noopener\">Leadfeeder Discover</a> € 79, alle drie per maand bij jaarbetaling. Leadfeeder Lite is gratis, met de laatste 100 bedrijven per maand.",
         "sources": [
           "https://www.albacross.com/pricing/",
           "https://www.leadinfo.com/nl/tarieven/",
@@ -5045,8 +5045,8 @@
         "unit": 11,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Pro: €12 per maand; €110 per jaar bij jaarbetaling.",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Pro: €12 per maand; €110 per jaar bij jaarbetaling.</a>",
+        "before": "Pro: € 12 per maand; € 110 per jaar bij jaarbetaling.",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Pro: € 12 per maand; € 110 per jaar bij jaarbetaling.</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5055,8 +5055,8 @@
         "unit": 12,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Microsoft 365 Personal: €10 per maand; €99 per jaar bij jaarbetaling.",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/buy/compare-all-microsoft-365-products\" rel=\"noopener\">Microsoft 365 Personal: €10 per maand; €99 per jaar bij jaarbetaling.</a>",
+        "before": "Microsoft 365 Personal: € 10 per maand; € 99 per jaar bij jaarbetaling.",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/buy/compare-all-microsoft-365-products\" rel=\"noopener\">Microsoft 365 Personal: € 10 per maand; € 99 per jaar bij jaarbetaling.</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/buy/compare-all-microsoft-365-products"
         ]
@@ -5075,8 +5075,8 @@
         "unit": 14,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Business: €17 per maand; €170 per jaar bij jaarbetaling.",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Business: €17 per maand; €170 per jaar bij jaarbetaling.</a>",
+        "before": "Business: € 17 per maand; € 170 per jaar bij jaarbetaling.",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Business: € 17 per maand; € 170 per jaar bij jaarbetaling.</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5085,8 +5085,8 @@
         "unit": 15,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Microsoft 365 Copilot Bedrijven: €21,84 per maand; €18,20 per maand bij jaarbetaling, excl. btw. Een invoegtoepassing bij een Microsoft 365-plan.",
-        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Microsoft 365 Copilot Bedrijven: €21,84 per maand; €18,20 per maand bij jaarbetaling, excl. btw. Een invoegtoepassing bij een Microsoft 365-plan.</a>",
+        "before": "Microsoft 365 Copilot Bedrijven: € 21,84 per maand; € 18,20 per maand bij jaarbetaling, excl. btw. Een invoegtoepassing bij een Microsoft 365-plan.",
+        "after": "<a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Microsoft 365 Copilot Bedrijven: € 21,84 per maand; € 18,20 per maand bij jaarbetaling, excl. btw. Een invoegtoepassing bij een Microsoft 365-plan.</a>",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/copilot/business"
         ]
@@ -5095,8 +5095,8 @@
         "unit": 16,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "Business Standard: €16,20 per maand; €13,60 per maand met een contract van 1 jaar.",
-        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/pricing\" rel=\"noopener\">Business Standard: €16,20 per maand; €13,60 per maand met een contract van 1 jaar.</a>",
+        "before": "Business Standard: € 16,20 per maand; € 13,60 per maand met een contract van 1 jaar.",
+        "after": "<a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/pricing\" rel=\"noopener\">Business Standard: € 16,20 per maand; € 13,60 per maand met een contract van 1 jaar.</a>",
         "sources": [
           "https://workspace.google.com/intl/nl/pricing"
         ]
@@ -5145,8 +5145,8 @@
         "unit": 22,
         "tag": "p",
         "kind": "reviewed multi-provider body/FAQ claim",
-        "before": "Bij Microsoft zit Copilot in PowerPoint in Microsoft 365 Personal, Family en Premium. Family kost €13 per maand of €129 per jaar bij jaarbetaling, maar daar is de AI alleen voor de eigenaar van het abonnement. Zakelijk is Copilot Bedrijven een invoegtoepassing: je hebt al een geschikt Microsoft 365 Business-abonnement nodig. Bij Google zit Gemini in Presentaties vanaf Business Standard.",
-        "after": "Bij <a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/buy/compare-all-microsoft-365-products\" rel=\"noopener\">Microsoft</a> zit Copilot in PowerPoint in Microsoft 365 Personal, Family en Premium. Family kost €13 per maand of €129 per jaar bij jaarbetaling, maar daar is de AI alleen voor de eigenaar van het abonnement. Zakelijk is Copilot Bedrijven een invoegtoepassing: je hebt al een geschikt Microsoft 365 Business-abonnement nodig. Bij <a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/pricing\" rel=\"noopener\">Google</a> zit Gemini in Presentaties vanaf Business Standard.",
+        "before": "Bij Microsoft zit Copilot in PowerPoint in Microsoft 365 Personal, Family en Premium. Family kost € 13 per maand of € 129 per jaar bij jaarbetaling, maar daar is de AI alleen voor de eigenaar van het abonnement. Zakelijk is Copilot Bedrijven een invoegtoepassing: je hebt al een geschikt Microsoft 365 Business-abonnement nodig. Bij Google zit Gemini in Presentaties vanaf Business Standard.",
+        "after": "Bij <a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/buy/compare-all-microsoft-365-products\" rel=\"noopener\">Microsoft</a> zit Copilot in PowerPoint in Microsoft 365 Personal, Family en Premium. Family kost € 13 per maand of € 129 per jaar bij jaarbetaling, maar daar is de AI alleen voor de eigenaar van het abonnement. Zakelijk is Copilot Bedrijven een invoegtoepassing: je hebt al een geschikt Microsoft 365 Business-abonnement nodig. Bij <a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/pricing\" rel=\"noopener\">Google</a> zit Gemini in Presentaties vanaf Business Standard.",
         "sources": [
           "https://www.microsoft.com/nl-nl/microsoft-365/buy/compare-all-microsoft-365-products",
           "https://workspace.google.com/intl/nl/pricing"
@@ -5156,8 +5156,8 @@
         "unit": 23,
         "tag": "p",
         "kind": "reviewed multi-provider body/FAQ claim",
-        "before": "<strong>Voorbeeld:</strong> drie mensen, een jaar lang. Bij maandelijks betalen: Canva Business 3 × €17 × 12 = €612, Google Workspace Business Standard 3 × €16,20 × 12 = €583,20 en Microsoft 365 Copilot Bedrijven 3 × €21,84 × 12 = €786,24 excl. btw. Met de jaarprijzen: 3 × €170 = €510, 3 × €13,60 × 12 = €489,60 en 3 × €18,20 × 12 = €655,20 excl. btw. Copilot Bedrijven komt bovenop je Microsoft 365-abonnement. Meer over het rekenen per gebruiker lees je in <a href=\"/gids/wat-kosten-ai-abonnementen/\">wat AI-abonnementen kosten</a>.",
-        "after": "<strong>Voorbeeld:</strong> drie mensen, een jaar lang. Bij maandelijks betalen: <a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Canva Business</a> 3 × €17 × 12 = €612, <a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/pricing\" rel=\"noopener\">Google Workspace</a> Business Standard 3 × €16,20 × 12 = €583,20 en <a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Microsoft 365</a> Copilot Bedrijven 3 × €21,84 × 12 = €786,24 excl. btw. Met de jaarprijzen: 3 × €170 = €510, 3 × €13,60 × 12 = €489,60 en 3 × €18,20 × 12 = €655,20 excl. btw. Copilot Bedrijven komt bovenop je Microsoft 365-abonnement. Meer over het rekenen per gebruiker lees je in <a href=\"/gids/wat-kosten-ai-abonnementen/\">wat AI-abonnementen kosten</a>.",
+        "before": "<strong>Voorbeeld:</strong> drie mensen, een jaar lang. Bij maandelijks betalen: Canva Business 3 × € 17 × 12 = € 612, Google Workspace Business Standard 3 × € 16,20 × 12 = € 583,20 en Microsoft 365 Copilot Bedrijven 3 × € 21,84 × 12 = € 786,24 excl. btw. Met de jaarprijzen: 3 × € 170 = € 510, 3 × € 13,60 × 12 = € 489,60 en 3 × € 18,20 × 12 = € 655,20 excl. btw. Copilot Bedrijven komt bovenop je Microsoft 365-abonnement. Meer over het rekenen per gebruiker lees je in <a href=\"/gids/wat-kosten-ai-abonnementen/\">wat AI-abonnementen kosten</a>.",
+        "after": "<strong>Voorbeeld:</strong> drie mensen, een jaar lang. Bij maandelijks betalen: <a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Canva Business</a> 3 × € 17 × 12 = € 612, <a class=\"claim-source\" href=\"https://workspace.google.com/intl/nl/pricing\" rel=\"noopener\">Google Workspace</a> Business Standard 3 × € 16,20 × 12 = € 583,20 en <a class=\"claim-source\" href=\"https://www.microsoft.com/nl-nl/microsoft-365/copilot/business\" rel=\"noopener\">Microsoft 365</a> Copilot Bedrijven 3 × € 21,84 × 12 = € 786,24 excl. btw. Met de jaarprijzen: 3 × € 170 = € 510, 3 × € 13,60 × 12 = € 489,60 en 3 × € 18,20 × 12 = € 655,20 excl. btw. Copilot Bedrijven komt bovenop je Microsoft 365-abonnement. Meer over het rekenen per gebruiker lees je in <a href=\"/gids/wat-kosten-ai-abonnementen/\">wat AI-abonnementen kosten</a>.",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/",
           "https://workspace.google.com/intl/nl/pricing",
@@ -5309,8 +5309,8 @@
         "unit": 9,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "€0",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€0</a>",
+        "before": "€ 0",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€ 0</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5319,8 +5319,8 @@
         "unit": 10,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "€0",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€0</a>",
+        "before": "€ 0",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€ 0</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5339,8 +5339,8 @@
         "unit": 12,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "€12 per maand",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€12 per maand</a>",
+        "before": "€ 12 per maand",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€ 12 per maand</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5349,8 +5349,8 @@
         "unit": 13,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "€110 per jaar",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€110 per jaar</a>",
+        "before": "€ 110 per jaar",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€ 110 per jaar</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5369,8 +5369,8 @@
         "unit": 15,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "€17 per maand per persoon",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€17 per maand per persoon</a>",
+        "before": "€ 17 per maand per persoon",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€ 17 per maand per persoon</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5379,8 +5379,8 @@
         "unit": 16,
         "tag": "td",
         "kind": "comparison table: provider fact",
-        "before": "€170 per jaar per persoon",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€170 per jaar per persoon</a>",
+        "before": "€ 170 per jaar per persoon",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">€ 170 per jaar per persoon</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5399,8 +5399,8 @@
         "unit": 18,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "<strong>Onze rekensom:</strong> Pro maandelijks een jaar lang is 12 × €12 = €144; bij jaarbetaling €110. Business voor twee personen maandelijks: 2 × €17 × 12 = €408; bij jaarbetaling 2 × €170 = €340. Canva noemt op de prijspagina “Bespaar vanaf 16%” bij jaarbetaling; wij rekenen alleen met de bedragen hierboven.",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\"><strong>Onze rekensom:</strong> Pro maandelijks een jaar lang is 12 × €12 = €144; bij jaarbetaling €110. Business voor twee personen maandelijks: 2 × €17 × 12 = €408; bij jaarbetaling 2 × €170 = €340. Canva noemt op de prijspagina “Bespaar vanaf 16%” bij jaarbetaling; wij rekenen alleen met de bedragen hierboven.</a>",
+        "before": "<strong>Onze rekensom:</strong> Pro maandelijks een jaar lang is 12 × € 12 = € 144; bij jaarbetaling € 110. Business voor twee personen maandelijks: 2 × € 17 × 12 = € 408; bij jaarbetaling 2 × € 170 = € 340. Canva noemt op de prijspagina “Bespaar vanaf 16%” bij jaarbetaling; wij rekenen alleen met de bedragen hierboven.",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\"><strong>Onze rekensom:</strong> Pro maandelijks een jaar lang is 12 × € 12 = € 144; bij jaarbetaling € 110. Business voor twee personen maandelijks: 2 × € 17 × 12 = € 408; bij jaarbetaling 2 × € 170 = € 340. Canva noemt op de prijspagina “Bespaar vanaf 16%” bij jaarbetaling; wij rekenen alleen met de bedragen hierboven.</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5439,8 +5439,8 @@
         "unit": 24,
         "tag": "li",
         "kind": "reviewed body/FAQ claim",
-        "before": "<strong>Pro</strong> bevat premium sjablonen, meer merkmaterialen, social planning en meer AI-gebruik — €12 per maand voor één persoon.",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\"><strong>Pro</strong> bevat premium sjablonen, meer merkmaterialen, social planning en meer AI-gebruik — €12 per maand voor één persoon.</a>",
+        "before": "<strong>Pro</strong> bevat premium sjablonen, meer merkmaterialen, social planning en meer AI-gebruik — € 12 per maand voor één persoon.",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\"><strong>Pro</strong> bevat premium sjablonen, meer merkmaterialen, social planning en meer AI-gebruik — € 12 per maand voor één persoon.</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5449,8 +5449,8 @@
         "unit": 25,
         "tag": "li",
         "kind": "reviewed body/FAQ claim",
-        "before": "<strong>Business</strong> bevat gedeelde merkmaterialen en goedkeuringen voor teams — €17 per maand per persoon.",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\"><strong>Business</strong> bevat gedeelde merkmaterialen en goedkeuringen voor teams — €17 per maand per persoon.</a>",
+        "before": "<strong>Business</strong> bevat gedeelde merkmaterialen en goedkeuringen voor teams — € 17 per maand per persoon.",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\"><strong>Business</strong> bevat gedeelde merkmaterialen en goedkeuringen voor teams — € 17 per maand per persoon.</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]
@@ -5459,8 +5459,8 @@
         "unit": 28,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "Volgens de Nederlandse prijspagina van Canva kost Pro €12 per maand voor één persoon, of €110 per jaar bij jaarbetaling.",
-        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Volgens de Nederlandse prijspagina van Canva kost Pro €12 per maand voor één persoon, of €110 per jaar bij jaarbetaling.</a>",
+        "before": "Volgens de Nederlandse prijspagina van Canva kost Pro € 12 per maand voor één persoon, of € 110 per jaar bij jaarbetaling.",
+        "after": "<a class=\"claim-source\" href=\"https://www.canva.com/nl_nl/abonnementen/\" rel=\"noopener\">Volgens de Nederlandse prijspagina van Canva kost Pro € 12 per maand voor één persoon, of € 110 per jaar bij jaarbetaling.</a>",
         "sources": [
           "https://www.canva.com/nl_nl/abonnementen/"
         ]

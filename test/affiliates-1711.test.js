@@ -135,19 +135,19 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
   };
   const stayed = {
     '/automatiseren-zonder-code/': revisieDatum('/automatiseren-zonder-code/', '2026-11-18'),
-    '/ai-afbeeldingen-en-ontwerp/': '2026-11-18',
-    '/ai-data-analyse/': '2026-11-18',
-    '/ai-vertalen/': '2026-11-18',
-    '/ai-tekst-schrijven/': '2026-11-18',
+    '/ai-afbeeldingen-en-ontwerp/': revisieDatum('/ai-afbeeldingen-en-ontwerp/', '2026-11-18'),
+    '/ai-data-analyse/': revisieDatum('/ai-data-analyse/', '2026-11-18'),
+    '/ai-vertalen/': revisieDatum('/ai-vertalen/', '2026-11-18'),
+    '/ai-tekst-schrijven/': revisieDatum('/ai-tekst-schrijven/', '2026-11-18'),
     '/ai-chatbot-website/': revisieDatum('/ai-chatbot-website/', '2026-11-19'),
-    '/ai-notuleren/': '2026-11-18',
+    '/ai-notuleren/': revisieDatum('/ai-notuleren/', '2026-11-18'),
     '/ai-website-maken/': revisieDatum('/ai-website-maken/', '2026-11-18'),
     '/websitebezoekers-herkennen/': revisieDatum('/websitebezoekers-herkennen/', '2026-11-18'), // Golf 2 (2-12)
     '/gids/': '2026-11-10',
     '/gids/canva-voor-ondernemers/': '2026-11-19',
-    '/gids/wat-kosten-ai-abonnementen/': '2026-10-30',
+    '/gids/wat-kosten-ai-abonnementen/': revisieDatum('/gids/wat-kosten-ai-abonnementen/', '2026-10-30'),
     '/vergelijken/': '2026-11-10',
-    '/vergelijken/chatgpt-vs-gemini/': '2026-10-30',
+    '/vergelijken/chatgpt-vs-gemini/': revisieDatum('/vergelijken/chatgpt-vs-gemini/', '2026-10-30'),
     '/vergelijken/zapier-vs-make-vs-n8n/': revisieDatum('/vergelijken/zapier-vs-make-vs-n8n/', '2026-11-10'),
     '/partnerlinks/': revisieDatum('/partnerlinks/', '2026-10-28'),
   };
@@ -166,9 +166,9 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
   const vis = [
     ['online-afspraken-plannen/index.html', new RegExp(`"dateModified": "${revisieDatum('/online-afspraken-plannen/', '2026-11-18')}"`), new RegExp(`bijgewerkt op ${revisieDatumZichtbaar('/online-afspraken-plannen/', '2026-11-18')}`)],
     // partners eerst 2-12: deze drie categoriepagina's dragen nu 2 december
-    ['social-media-inplannen/index.html', /"dateModified": "2026-12-02"/, /bijgewerkt op 2 december 2026/],
-    ['ai-assistenten/index.html', /"dateModified": "2026-12-02"/, /bijgewerkt op 2 december 2026/],
-    ['ai-mail-en-offertes/index.html', /"dateModified": "2026-12-02"/, /bijgewerkt op 2 december 2026/],
+    ['social-media-inplannen/index.html', /"dateModified": "2026-12-03"/, /bijgewerkt op 3 december 2026/], // euroteken 3-12
+    ['ai-assistenten/index.html', /"dateModified": "2026-12-03"/, /bijgewerkt op 3 december 2026/], // euroteken 3-12
+    ['ai-mail-en-offertes/index.html', /"dateModified": "2026-12-03"/, /bijgewerkt op 3 december 2026/], // euroteken 3-12
     ['ai-presentatie-maken/index.html', /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-03"/, /bijgewerkt op <time datetime="2026-12-03">3 december 2026<\/time>/], // 2-12: partnerzin kort
     ['keuzehulp/index.html', new RegExp(`"dateModified": "${revisieDatum('/keuzehulp/', '2026-11-18')}"`), new RegExp(`bijgewerkt op ${revisieDatumZichtbaar('/keuzehulp/', '2026-11-18')}`)],
     ['privacy/index.html', /"dateModified": "2026-11-30"/, /bijgewerkt op 30 november 2026/],

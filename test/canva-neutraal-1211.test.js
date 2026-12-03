@@ -81,10 +81,10 @@ test('Canva, Power Automate, Copilot, Power BI en de 12 vendors van 16-11 staan 
   const copilot = TOOLS.find((t) => t.id === 'copilot');
   const powerbi = TOOLS.find((t) => t.id === 'powerbi');
   assert.equal(canva.url, 'https://www.canva.com/');
-  assert.equal(canva.prijs, 'Pro: €12 per maand; €110 per jaar voor één persoon');
+  assert.equal(canva.prijs, 'Pro: € 12 per maand; € 110 per jaar voor één persoon');
   assert.equal(pa.naam, 'Power Automate');
   assert.equal(pa.url, 'https://www.microsoft.com/nl-nl/power-platform/products/power-automate');
-  assert.equal(pa.prijs, 'Premium: €13,00 per gebruiker per maand bij jaarbetaling (excl. btw)');
+  assert.equal(pa.prijs, 'Premium: € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw)');
   assert.equal(copilot.naam, 'Copilot Business');
   assert.equal(copilot.url, 'https://www.microsoft.com/nl-nl/microsoft-365/copilot/business');
   assert.equal(powerbi.naam, 'Power BI');
@@ -281,7 +281,7 @@ test('Zapier- en n8n-knoppen waren byte-gelijk tot 17-11; sinds 17-11 neutrale b
   assert.equal((auto.match(/data-vendor="(zapier|n8n)"/g) || []).length, 0);
   // Hele vergelijkingspagina blijft byte-gelijk, afgezien van nav, cookiemuur en het footerblok.
   // 2-12 sitecheck: partnerzin kort en datum 2-12; verder byte-gelijk.
-  const nootKort = (h) => h.replaceAll('Sommige links zijn partnerlinks; dat verandert de volgorde nooit.', 'Sommige links zijn partnerlinks.').replaceAll('"dateModified": "2026-11-10"', '"dateModified": "2026-12-03"').replaceAll('bijgewerkt op 10 november 2026', 'bijgewerkt op 3 december 2026');
+  const nootKort = (h0) => { const h = h0.replace(/€(?=\d)/g, '€ '); /* stijlregel € 25, 3-12 */ return h.replaceAll('Sommige links zijn partnerlinks; dat verandert de volgorde nooit.', 'Sommige links zijn partnerlinks.').replaceAll('"dateModified": "2026-11-10"', '"dateModified": "2026-12-03"').replaceAll('bijgewerkt op 10 november 2026', 'bijgewerkt op 3 december 2026'); };
   assert.equal(vs, metGedeeldeLayout(nootKort(parentVs), vs));
   assert.match(vs, /pc=toolmatch/);
   assert.match(vs, /"dateModified": "2026-12-03"/);
@@ -315,22 +315,22 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
     assert.ok(sm.includes(`<loc>https://toolmatch.nl${p}</loc><lastmod>${revisieDatum(p, '2026-11-16')}</lastmod>`), p);
   }
   const a = readFileSync(join(ROOT, 'ai-afbeeldingen-en-ontwerp/index.html'), 'utf8');
-  assert.match(a, /"dateModified": "2026-11-18"/);
-  assert.match(a, /bijgewerkt op 18 november 2026/);
+  assert.match(a, /"dateModified": "2026-12-03"/);
+  assert.match(a, /bijgewerkt op 3 december 2026/);
   for (const f of ['ai-data-analyse/index.html', 'ai-vertalen/index.html', 'ai-tekst-schrijven/index.html', 'ai-notuleren/index.html']) {
     const h = readFileSync(join(ROOT, f), 'utf8');
-    assert.match(h, /"dateModified": "2026-11-18"/, f);
-    assert.match(h, /bijgewerkt op 18 november 2026/, f);
+    assert.match(h, /"dateModified": "2026-12-03"/, f);
+    assert.match(h, /bijgewerkt op 3 december 2026/, f);
   }
   const chatbot = readFileSync(join(ROOT, 'ai-chatbot-website/index.html'), 'utf8');
-  assert.match(chatbot, /"dateModified": "2026-12-02"/); // partners eerst 2-12
-  assert.match(chatbot, /bijgewerkt op 2 december 2026/);
+  assert.match(chatbot, /"dateModified": "2026-12-03"/); // partners eerst 2-12
+  assert.match(chatbot, /bijgewerkt op 3 december 2026/);
   const site = readFileSync(join(ROOT, 'ai-website-maken/index.html'), 'utf8');
   assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-12-03"/); // 2-12: partnerzin kort
   assert.match(site, /bijgewerkt op 3 december 2026/);
   const leads = readFileSync(join(ROOT, 'websitebezoekers-herkennen/index.html'), 'utf8');
-  assert.match(leads, /"dateModified": "2026-12-02"/); // Golf 2 (2-12)
-  assert.match(leads, /bijgewerkt op 2 december 2026/);
+  assert.match(leads, /"dateModified": "2026-12-03"/); // Golf 2 (2-12)
+  assert.match(leads, /bijgewerkt op 3 december 2026/);
 });
 
 const V12 = [

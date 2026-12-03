@@ -1,6 +1,6 @@
 import { withoutClaimSources } from './claim-source-helper.mjs';
 import { revisieDatum, normaliseerStijl } from './nuchter-datums-helper.mjs'; // Exacte latere stijlrevisie; geen ranking- of datumgate uitgezet.
-// /ai-website-maken/ na 31-10-2026: JouwWeb-actie (t/m 31-10, eerste 12 maanden 50%, Lite €2,75) eraf; prijzen Hostinger en JouwWeb
+// /ai-website-maken/ na 31-10-2026: JouwWeb-actie (t/m 31-10, eerste 12 maanden 50%, Lite € 2,75) eraf; prijzen Hostinger en JouwWeb
 // op 30-10 opnieuw bekeken op NL-IP (site-checks/2026-10-30/tm-website-prijzen-details.md). L1, L4, L7 (paginadatum 2026-11-07 na de Wix-partnerknop).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -24,22 +24,22 @@ const t = withoutClaimSources(read('ai-website-maken/index.html'));
 
 test('website-prijzen: geen actie die vóór de pushdatum eindigt (L4)', () => {
   assert.deepEqual(verlopen(t), []);
-  assert.doesNotMatch(t, /€2,75|€59,88|12 × €4,99|de helft/);
+  assert.doesNotMatch(t, /€ 2,75|€ 59,88|12 × € 4,99|de helft/);
 });
 
 test('website-prijzen: zelftest verlopen()', () => {
-  assert.equal(verlopen('<p>Tot en met 31-10-2026 de eerste 12 maanden €2,75.</p>').length, 1);
+  assert.equal(verlopen('<p>Tot en met 31-10-2026 de eerste 12 maanden € 2,75.</p>').length, 1);
   assert.equal(verlopen('<p>tot en met 31 oktober 2026 betaal je de helft</p>').length, 1);
   assert.equal(verlopen('<p>actieprijs t/m 31-12-2026</p>').length, 0);
   assert.equal(verlopen('<p>Actie t/m 31-10-2026</p>', '2026-10-31').length, 0);
 });
 
 test('website-prijzen: standaard-/verlengprijs eerst (L1), bedragen zoals op de bron 30-10', () => {
-  assert.match(t, /<td>Lite: €5,50 per maand bij jaarbetaling, excl\. btw\.<\/td>/);
-  assert.match(t, /Lite \(€5,50 per maand\)[^<]*Pro \(€10 per maand\)[^<]*Business \(€20 per maand\)[^<]*Standaardtarieven bij jaarbetaling, exclusief btw\./);
-  assert.match(t, /Premium: €9,99 per maand \(verlengprijs\); de eerste 48 maanden €1,99 per maand \(€95,52 vooraf\), excl\. btw\./);
-  assert.match(t, /Onbeperkt kost €16,99 per maand; de eerste 48 maanden €2,99/);
-  assert.match(t, /Bij JouwWeb Pro is de standaardprijs €10 per maand, dus €120 per jaar \(onze rekensom\)\./);
+  assert.match(t, /<td>Lite: € 5,50 per maand bij jaarbetaling, excl\. btw\.<\/td>/);
+  assert.match(t, /Lite \(€ 5,50 per maand\)[^<]*Pro \(€ 10 per maand\)[^<]*Business \(€ 20 per maand\)[^<]*Standaardtarieven bij jaarbetaling, exclusief btw\./);
+  assert.match(t, /Premium: € 9,99 per maand \(verlengprijs\); de eerste 48 maanden € 1,99 per maand \(€ 95,52 vooraf\), excl\. btw\./);
+  assert.match(t, /Onbeperkt kost € 16,99 per maand; de eerste 48 maanden € 2,99/);
+  assert.match(t, /Bij JouwWeb Pro is de standaardprijs € 10 per maand, dus € 120 per jaar \(onze rekensom\)\./);
 });
 
 test('website-prijzen L7: dateModified, zichtbaar bijgewerkt en lastmod = 2026-11-18 (nuchter-stijlronde; JouwWeb-bronlink blijft); bronnen JouwWeb/Hostinger bekeken op 30 oktober 2026', () => {

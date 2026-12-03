@@ -222,10 +222,10 @@ Q1=f'''  <div class="wrap qwrap"><div class="hero-q"><p class="hero-q-step">Vraa
 HPICKS=[
 ('calcom','Afspraken laten inplannen','Cal.com','Gratis versie voor één persoon',['Plannen voor teams','Klanten kiezen zelf een moment'],'/online-afspraken-plannen/','Bekijk Cal.com'),
 ('simplybook','Boekingen voor je salon','SimplyBook.me','Gratis versie',['Eigen boekingswebsite','In hogere plannen ook betalingen en aanbetalingen'],'/boekingssysteem-salon/','Bekijk SimplyBook.me'),
-('metricool','Social media inplannen','Metricool','Gratis versie voor één merk',['Plannen en analyseren','Starter: vanaf €16 per maand bij jaarbetaling'],'/social-media-inplannen/','Bekijk Metricool'),
+('metricool','Social media inplannen','Metricool','Gratis versie voor één merk',['Plannen en analyseren','Starter: vanaf € 16 per maand bij jaarbetaling'],'/social-media-inplannen/','Bekijk Metricool'),
 ('make','Werk automatiseren','Make','Gratis versie',['Visuele bouwer voor automatiseringen','Veel controle over elke stap'],'/automatiseren-zonder-code/','Bekijk Make'),
-('gemini','AI in Gmail en Documenten','Gemini in Google Workspace','Business Starter: €8,10 per gebruiker per maand',['Vanaf Business Starter in Gmail en als chat','Vanaf Business Standard ook in Documenten en Meet'],'/ai-assistenten/','Bekijk Gemini'),
-('trengo','Eén inbox voor klantcontact','Trengo','Boost: €299 per maand bij jaarbetaling',['Mail, WhatsApp, chat en social in één inbox','10 gebruikers inbegrepen'],'/ai-chatbot-website/','Bekijk Trengo'),
+('gemini','AI in Gmail en Documenten','Gemini in Google Workspace','Business Starter: € 8,10 per gebruiker per maand',['Vanaf Business Starter in Gmail en als chat','Vanaf Business Standard ook in Documenten en Meet'],'/ai-assistenten/','Bekijk Gemini'),
+('trengo','Eén inbox voor klantcontact','Trengo','Boost: € 299 per maand bij jaarbetaling',['Mail, WhatsApp, chat en social in één inbox','10 gebruikers inbegrepen'],'/ai-chatbot-website/','Bekijk Trengo'),
 ]
 def _hpick(i,sit,naam,prijs,pts,pag,knop):
     # Knop naar de vergelijking: daar staat de partner vooraan, met partnerknop en partnerzin (geen extra uitgaande links op home).
@@ -458,6 +458,8 @@ LASTMOD.update(G2_PAD)  # AEO + CRO Golf 2 (2-12): twee pagina's met eigen bodyw
 LASTMOD.update(DR_PAD); LASTMOD.update({u:DR_UPD for u in ('/','/over/','/partnerlinks/')})  # partners eerst 2-12 (L7)
 NOOT_UPD='2026-12-03'  # live na middernacht
 NOOT_PAD={u:NOOT_UPD for u in ('/ai-presentatie-maken/','/ai-website-maken/','/automatiseren-zonder-code/','/vergelijken/zapier-vs-make-vs-n8n/')}
+# Stijlregel 3-12 (Dave): euroteken met spatie (€ 25); bodywijziging op deze pagina's (L7), zelfde datummechaniek als NOOT_PAD.
+NOOT_PAD.update({u:NOOT_UPD for u in ('/','/ai-afbeeldingen-en-ontwerp/','/ai-assistenten/','/ai-chatbot-website/','/ai-data-analyse/','/ai-mail-en-offertes/','/ai-notuleren/','/ai-tekst-schrijven/','/ai-vertalen/','/gids/wat-kosten-ai-abonnementen/','/online-afspraken-plannen/','/social-media-inplannen/','/vergelijken/chatgpt-vs-claude/','/vergelijken/chatgpt-vs-copilot/','/vergelijken/chatgpt-vs-gemini/','/websitebezoekers-herkennen/')})
 LASTMOD.update(NOOT_PAD)  # sitecheck 2-12: partnerzin kort ('Sommige links zijn partnerlinks.'); bodywijziging (L7)
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{D}{u}</loc><lastmod>{LASTMOD.get(u,GC)}</lastmod></url>\n' for u in URLS)+'</urlset>\n')
 
@@ -501,7 +503,7 @@ for _u in DR_PAD:
     _s=open(_f).read(); open(_f,'w').write(_partners_eerst(_s))
 # Sitecheck 2-12: datum mee met de korte partnerzin (na de bronankers, die op positie werken).
 for _u in NOOT_PAD:  # sitecheck 2-12: datum mee met de korte partnerzin
-    _f=_u.strip('/')+'/index.html'; _s=nuchter_html(open(_f).read(), vloer=NOOT_UPD); open(_f,'w').write(_s)
+    _f=(_u.strip('/')+'/' if _u!='/' else '')+'index.html'; _s=nuchter_html(open(_f).read(), vloer=NOOT_UPD); open(_f,'w').write(_s)
 _sm=open('sitemap.xml').read()
 for _u in NOOT_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+NOOT_UPD, _sm)
 open('sitemap.xml','w').write(_sm)

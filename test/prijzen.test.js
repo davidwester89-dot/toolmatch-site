@@ -15,11 +15,11 @@
 //    Een promozin is goed als:
 //      a) vóór het eerste promowoord in dezelfde zin een van de woorden standaard…, verleng…, regulier…, normaal, daarna staat, of een bedrag
 //         in een eerder zinsdeel (zinsdelen gescheiden door ; ( ) of komma+spatie). Een bedrag in hetzelfde zinsdeel als het promowoord
-//         ('je betaalt €95,52 voor de eerste 48 maanden') is zelf de actieprijs en telt niet als standaardprijs; of
+//         ('je betaalt € 95,52 voor de eerste 48 maanden') is zelf de actieprijs en telt niet als standaardprijs; of
 //      b) de vorige zin in hetzelfde blok een bedrag noemt zonder promowoord (de standaardprijs staat er net voor), en de promozin
 //         niet met een nieuw onderwerp begint ('Bij <Hoofdletter>…', zoals 'Bij JouwWeb Pro …').
 // R3 Rekensom (L3). '(N × €X)', 'N x €X', 'N×€X' (ook decimale komma en punt als duizendtal). Het totaal is het bedrag direct na
-//    '= ' achter de som, of anders het bedrag direct vóór '(N × €X)' (zoals '€59,88 (12 × €4,99)'). Staat er geen totaal, dan geen oordeel.
+//    '= ' achter de som, of anders het bedrag direct vóór '(N × €X)' (zoals '€ 59,88 (12 × € 4,99)'). Staat er geen totaal, dan geen oordeel.
 //    Het totaal moet tot op de cent gelijk zijn aan N × X.
 // R4 og:image: hoogstens één property="og:image" per pagina (og:image:width e.d. tellen niet).
 // Uitbreiding 30-10 (vrijdagreview, SEO-specialist; review SC):
@@ -30,7 +30,7 @@
 //    'kortingscode', 'black friday' of 'sale' moet in dezelfde zin een einddatum noemen ('t/m 31-12-2026', 'tot en met 31 december 2026',
 //    'geldig tot …', 'loopt tot …'). Vaste kortingen bij jaarbetaling/jaarabonnement/onderwijs/non-profit tellen niet. Ligt de einddatum
 //    vóór PUSH_DATE (standaard vandaag, Europe/Amsterdam), dan is de actie verlopen en faalt de test ook; dat geldt voor elke zin met
-//    een bedrag en een einddatum ('Tot en met 31-10-2026 de eerste 12 maanden €2,75'), ook zonder actiewoord.
+//    een bedrag en een einddatum ('Tot en met 31-10-2026 de eerste 12 maanden € 2,75'), ook zonder actiewoord.
 //
 // BEKEND: overtredingen die al in de build stonden toen deze test kwam (26-10, op 45151e3). Ze staan hier expliciet zodat de
 // suite groen blijft, maar elke nieuwe overtreding faalt (R1: 79 bedragen/woorden op 18 pagina's; R2: geen).
@@ -57,9 +57,9 @@ const FIXTURE_HTML = `<!doctype html>
 </head>
 <body>
 <p>Pro kost $12 per maand, of 10 dollar bij jaarbetaling (USD).</p>
-<table><tr><td>Introprijs €1,99 per maand de eerste 12 maanden, daarna €9,99 per maand.</td></tr></table>
-<p>Bij Voorbeeld Pro geldt een actieprijs van €5 per maand; de standaardprijs is €10 per maand.</p>
-<p>Drie licenties kosten samen €40 (3 × €10).</p>
+<table><tr><td>Introprijs € 1,99 per maand de eerste 12 maanden, daarna € 9,99 per maand.</td></tr></table>
+<p>Bij Voorbeeld Pro geldt een actieprijs van € 5 per maand; de standaardprijs is € 10 per maand.</p>
+<p>Drie licenties kosten samen € 40 (3 × € 10).</p>
 </body>
 </html>
 `;
@@ -146,7 +146,7 @@ export function acties(h, peil = vandaag()) {
   const hits = [];
   for (const u of blokken(h).concat(ldStrings(h).map((x) => x.v))) for (const z of zinnen(u)) {
     const a = z.match(ACTIE);
-    // Elke zin met een bedrag en een einddatum ('Tot en met 31-10-2026 de eerste 12 maanden €2,75') telt als tijdelijke prijs.
+    // Elke zin met een bedrag en een einddatum ('Tot en met 31-10-2026 de eerste 12 maanden € 2,75') telt als tijdelijke prijs.
     if (!BEDRAG_OF_PCT.test(z) || (!a && !EIND.test(z)) || (a && /^korting/i.test(a[1]) && VAST.test(z))) continue;
     const e = z.match(EIND);
     if (!e) { if (a) hits.push(`zonder einddatum: ${z.slice(0, 90)}`); continue; }
@@ -226,17 +226,17 @@ test('prijzen R5 (L4): actie/korting met bedrag noemt een einddatum die nog niet
 test('prijzen R1+/R2+/R5: fullwidth ＄, prijzen in div/span en acties zonder einddatum vallen op (zelftest)', () => {
   assert.ok(valuta('<html lang="nl"><body><div>Pro kost ＄12 per maand</div></body></html>').includes('＄12'));
   assert.ok(valuta('<html lang="nl"><body><span>Pro: ﹩9</span></body></html>').includes('﹩9'));
-  assert.ok(volgorde('<body><div class="card"><span>Actieprijs €5 per maand</span>, daarna onbekend.</div></body>').length === 1, 'R2 in div/span');
-  assert.ok(volgorde('<body><div><span>Standaardprijs €10 per maand.</span> <span>Actieprijs €5 per maand.</span></div></body>').length === 0, 'R2 goed in div');
+  assert.ok(volgorde('<body><div class="card"><span>Actieprijs € 5 per maand</span>, daarna onbekend.</div></body>').length === 1, 'R2 in div/span');
+  assert.ok(volgorde('<body><div><span>Standaardprijs € 10 per maand.</span> <span>Actieprijs € 5 per maand.</span></div></body>').length === 0, 'R2 goed in div');
   assert.equal(acties('<body><div>Tijdelijk 20% korting op Pro.</div></body>', '2026-11-02').length, 1);
-  assert.equal(acties('<body><p>Welkomstactie: €9,95 per maand.</p></body>', '2026-11-02').length, 1);
-  assert.equal(acties('<body><span>Actieprijs €15,60 bij aanschaf tot en met 31 december 2026.</span></body>', '2026-11-02').length, 0);
-  assert.match(acties('<body><p>Met de actie t/m 31-10-2026 betaal je €59,88.</p></body>', '2026-11-02')[0], /verlopen 2026-10-31/);
-  assert.equal(acties('<body><p>Bij jaarbetaling krijg je 20% korting: €96 per jaar.</p></body>', '2026-11-02').length, 0);
+  assert.equal(acties('<body><p>Welkomstactie: € 9,95 per maand.</p></body>', '2026-11-02').length, 1);
+  assert.equal(acties('<body><span>Actieprijs € 15,60 bij aanschaf tot en met 31 december 2026.</span></body>', '2026-11-02').length, 0);
+  assert.match(acties('<body><p>Met de actie t/m 31-10-2026 betaal je € 59,88.</p></body>', '2026-11-02')[0], /verlopen 2026-10-31/);
+  assert.equal(acties('<body><p>Bij jaarbetaling krijg je 20% korting: € 96 per jaar.</p></body>', '2026-11-02').length, 0);
 });
 
 test('prijzen: inline JavaScript met $ telt niet als valuta', () => {
-  const h = '<html lang="nl"><body><p>Prijs €10</p><script>const s = `${a}`; $(".x").hide();</script><a onclick="$(this)">x</a></body></html>';
+  const h = '<html lang="nl"><body><p>Prijs € 10</p><script>const s = `${a}`; $(".x").hide();</script><a onclick="$(this)">x</a></body></html>';
   assert.deepEqual(valuta(h), []);
 });
 

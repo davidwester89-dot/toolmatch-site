@@ -35,6 +35,8 @@ export const LATERE_REVISIE = {
   // 2-12 sitecheck: partnerzin kort ('Sommige links zijn partnerlinks.').
   '/ai-presentatie-maken/': '2026-12-03', '/ai-website-maken/': '2026-12-03', '/automatiseren-zonder-code/': '2026-12-03', '/vergelijken/zapier-vs-make-vs-n8n/': '2026-12-03',
 };
+// 3-12 stijlregel euroteken met spatie (Dave): bodywijziging op deze pagina's.
+for (const p of ['/', '/ai-afbeeldingen-en-ontwerp/', '/ai-assistenten/', '/ai-chatbot-website/', '/ai-data-analyse/', '/ai-mail-en-offertes/', '/ai-notuleren/', '/ai-tekst-schrijven/', '/ai-vertalen/', '/gids/wat-kosten-ai-abonnementen/', '/online-afspraken-plannen/', '/social-media-inplannen/', '/vergelijken/chatgpt-vs-claude/', '/vergelijken/chatgpt-vs-copilot/', '/vergelijken/chatgpt-vs-gemini/', '/websitebezoekers-herkennen/']) LATERE_REVISIE[p] = '2026-12-03';
 export const revisieDatum = (pad, vorige) => {
   const kandidaten = [vorige, STIJL_PADEN.has(pad) ? '2026-11-18' : null, TRENGO_PADEN.has(pad) ? TRENGO_DATUM : null, LATERE_REVISIE[pad]].filter(Boolean);
   return kandidaten.sort().at(-1);
@@ -73,5 +75,6 @@ export const normaliseerStijl = (code) => code.split('\n').map((regel) => STIJL_
 // Normaliseer alleen die ene prijsregel zodat ranking-tests match.js strikt blijven toetsen.
 const SIMPLYBOOK_PRIJS_OUD = "Basic; betalingen en aanbetalingen vanaf Standard (de bedragen zie je op de prijspagina van SimplyBook.me)";
 const SIMPLYBOOK_PRIJS_NIEUW = "Basic; betalingen, aanbetalingen en fooien bij het Basic-plan (de bedragen zie je op de prijspagina van SimplyBook.me)";
-export const normaliseerSimplybookPrijs = (code) => code.replaceAll(SIMPLYBOOK_PRIJS_OUD, SIMPLYBOOK_PRIJS_NIEUW);
+// Stijlregel 3-12-2026 (Dave): euroteken met spatie (€ 25). Geen feitelijke of rankingwijziging, dus hier gelijkgetrokken.
+export const normaliseerSimplybookPrijs = (code) => code.replaceAll(SIMPLYBOOK_PRIJS_OUD, SIMPLYBOOK_PRIJS_NIEUW).replace(/€ (?=\d)/g, '€');
 export const normaliseerStijlEnFeiten = (code) => normaliseerSimplybookPrijs(normaliseerStijl(code));

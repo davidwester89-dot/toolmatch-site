@@ -17,12 +17,12 @@ test('canva-ondernemers: title, meta, byline Organization, één og:image', () =
 });
 
 test('canva-ondernemers: maandprijs eerst (L1), exacte bedragen, alleen euro, geen actie zonder einddatum', () => {
-  for (const s of ['€12 per maand', '€110 per jaar', '€17 per maand per persoon', '€170 per jaar per persoon', '12 × €12 = €144', '2 × €17 × 12 = €408', '2 × €170 = €340']) {
+  for (const s of ['€ 12 per maand', '€ 110 per jaar', '€ 17 per maand per persoon', '€ 170 per jaar per persoon', '12 × € 12 = € 144', '2 × € 17 × 12 = € 408', '2 × € 170 = € 340']) {
     assert.ok(tekst.includes(s), s);
   }
   // Maand vóór jaar in dezelfde zin/rij voor Pro
-  const iM = tekst.indexOf('€12 per maand');
-  const iJ = tekst.indexOf('€110 per jaar');
+  const iM = tekst.indexOf('€ 12 per maand');
+  const iJ = tekst.indexOf('€ 110 per jaar');
   assert.ok(iM >= 0 && iJ > iM, 'maandprijs vóór jaarprijs');
   assert.doesNotMatch(tekst, /\$|USD|dollar/i);
   assert.doesNotMatch(main, /sponsored|disclaimer|Wester/i);

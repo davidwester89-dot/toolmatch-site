@@ -1,6 +1,6 @@
 import { withoutClaimSources } from './claim-source-helper.mjs';
 // Testgat L11 (SC 28-10, review 3616ca7): mutaties in scripts/pages.py die het interne budgetgetal tonen
-// (S1 '(budget 20)', S2 '(€20)', S3 prijsMaandBron in de keuzehulp-tabel) gaven 0 fails. prijsMaand is een intern budgetgetal
+// (S1 '(budget 20)', S2 '(€ 20)', S3 prijsMaandBron in de keuzehulp-tabel) gaven 0 fails. prijsMaand is een intern budgetgetal
 // voor de budgetvraag en wordt NOOIT getoond (js/lib/tools.js). Deze test bewaakt dat op de build:
 //  1. de prijscel van elke tool in de keuzehulp-tabel is precies tool.prijs (of 'Niet gecontroleerd'), niets erbij;
 //  2. in geen enkel blok (tr/li/dd/p/div/td) dat een tool met prijsMaandBron 'intern' noemt staat dat getal als bedrag/budget;
@@ -67,7 +67,7 @@ test('intern budgetgetal: geen prijsMaand/budgetgetal/bronlabel als zichtbare te
   assert.deepEqual(fout, []);
   // zelftest: de drie SC-mutaties
   assert.ok(toontGetal('Plus (het bedrag zie je op de prijspagina van OpenAI) (budget 20)', 20));
-  assert.ok(toontGetal('Plus (het bedrag zie je op de prijspagina van OpenAI) (€20)', 20));
+  assert.ok(toontGetal('Plus (het bedrag zie je op de prijspagina van OpenAI) (€ 20)', 20));
   assert.ok(toontGetal('Pro (€ 14,99 per maand)', 14.99));
   assert.ok(!toontGetal('ChatGPT bestaat sinds 2022 en heeft 200 miljoen gebruikers', 20));
 });

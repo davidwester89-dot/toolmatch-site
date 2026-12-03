@@ -429,6 +429,7 @@ exec(open('scripts/website_leads.py').read())
 exec(open('scripts/ai_presentatie.py').read())
 exec(open('scripts/canva_ondernemers.py').read())
 exec(open('scripts/boekingssysteem_salon.py').read())
+exec(open('scripts/nordvpn_ondernemers.py').read())
 URLS+=SPOKES
 # Pagina's met schema-update 26-10: Article image (vergelijken/gids) en BreadcrumbList (losse pagina's).
 LASTMOD={u:'2026-10-26' for u in URLS if u in BC_LOSSE or (u.startswith(('/vergelijken/','/gids/')) and u not in ('/vergelijken/','/gids/'))}
@@ -461,6 +462,8 @@ NOOT_UPD='2026-12-03'  # live na middernacht
 NOOT_PAD={u:NOOT_UPD for u in ('/ai-presentatie-maken/','/ai-website-maken/','/automatiseren-zonder-code/','/vergelijken/zapier-vs-make-vs-n8n/')}
 # Stijlregel 3-12 (Dave): euroteken met spatie (€ 25); bodywijziging op deze pagina's (L7), zelfde datummechaniek als NOOT_PAD.
 NOOT_PAD.update({u:NOOT_UPD for u in ('/','/ai-afbeeldingen-en-ontwerp/','/ai-assistenten/','/ai-chatbot-website/','/ai-data-analyse/','/ai-mail-en-offertes/','/ai-notuleren/','/ai-tekst-schrijven/','/ai-vertalen/','/gids/wat-kosten-ai-abonnementen/','/online-afspraken-plannen/','/social-media-inplannen/','/vergelijken/chatgpt-vs-claude/','/vergelijken/chatgpt-vs-copilot/','/vergelijken/chatgpt-vs-gemini/','/websitebezoekers-herkennen/')})
+NOOT_PAD['/gids/ai-veilig-gebruiken/']=NOOT_UPD  # 3-12 inlink naar /gids/nordvpn-voor-ondernemers/ (bodywijziging, L7)
+LASTMOD.update(NVPN_PAD)  # nieuwe gids NordVPN + hub /gids/ (nieuwe kaart) 3-12 (L7)
 LASTMOD.update(NOOT_PAD)  # sitecheck 2-12: partnerzin kort ('Sommige links zijn partnerlinks.'); bodywijziging (L7)
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{D}{u}</loc><lastmod>{LASTMOD.get(u,GC)}</lastmod></url>\n' for u in URLS)+'</urlset>\n')
 

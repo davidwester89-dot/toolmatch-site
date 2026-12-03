@@ -399,6 +399,7 @@ test('Make/Hostinger/Wix: knoppen byte-gelijk aan parent', () => {
   const parentPl = execFileSync('git', ['show', `${PARENT_NEUTRAAL}:js/lib/partnerlinks.js`], { cwd: ROOT, encoding: 'utf8' });
   const nowPl = readFileSync(join(ROOT, 'js/lib/partnerlinks.js'), 'utf8');
   const pagina = (s) => (s.match(/export const PARTNERLINKS_PAGINA = \{[\s\S]*?\};/) || [])[0];
-  assert.equal(pagina(nowPl), pagina(parentPl), 'PARTNERLINKS_PAGINA (Hostinger/Wix) ongewijzigd');
+  const zonderNieuw = (s) => s.replace(/  nordvpn: '[^']+',\n/, ''); // NordVPN erbij 3-12 (partnerblogs)
+  assert.equal(zonderNieuw(pagina(nowPl)), zonderNieuw(pagina(parentPl)), 'PARTNERLINKS_PAGINA (Hostinger/Wix) ongewijzigd');
   assert.match(parentPl, /make: 'https:\/\/www\.make\.com\/en\/register\?pc=toolmatch'/);
 });

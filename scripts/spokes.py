@@ -637,7 +637,7 @@ gids('/gids/ai-veilig-gebruiken/','ChatGPT en AI veilig gebruiken in je bedrijf 
       <h2 id="koppelingen">Let op koppelingen</h2>
       <p>Koppel je apps met een tool als {L('/vergelijken/zapier-vs-make-vs-n8n/','Zapier, Make of n8n')}, dan gaan je gegevens via die tool. Ook daarvoor heb je dan afspraken nodig. n8n biedt hosting in de EU (Frankfurt) of zelf hosten; bij de andere twee hebben we de locatie niet gecontroleerd.</p>
       <h2 id="vastleggen">Leg het vast</h2>
-      <p>Spreek met je team af welke tools mogen en welke gegevens nooit in een AI-tool gaan, en {L('/gids/ai-beleid-opstellen/','leg het vast in een AI-beleid')}. De Autoriteit Persoonsgegevens heeft ook een hulpmiddel gepubliceerd om in te schatten of je generatieve AI kunt en mag inzetten.</p>
+      <p>Spreek met je team af welke tools mogen en welke gegevens nooit in een AI-tool gaan, en {L('/gids/ai-beleid-opstellen/','leg het vast in een AI-beleid')}. De Autoriteit Persoonsgegevens heeft ook een hulpmiddel gepubliceerd om in te schatten of je generatieve AI kunt en mag inzetten. Werkt je team vaak op de wifi van een hotel, de trein of een klant, spreek dan ook af dat iedereen een VPN gebruikt. Wat dat kost, lees je in {L('/gids/nordvpn-voor-ondernemers/','NordVPN voor ondernemers')}.</p>
       <p>Begin je net met AI? Volg dan {L('/gids/ai-gebruiken-in-je-bedrijf/','het stappenplan voor AI in je bedrijf')}. Als startpunt kun je {L('/gids/prompts-voor-ondernemers/','de voorbeeldprompts voor ondernemers')} gebruiken.</p>
 ''',
  [('Mag ik klantgegevens in ChatGPT zetten?','Alleen als je weet wat er met die gegevens gebeurt en je afspraken hebt gemaakt met de aanbieder, zoals een verwerkersovereenkomst. Is dat niet geregeld, haal persoonsgegevens dan weg.'),

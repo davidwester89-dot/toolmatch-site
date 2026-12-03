@@ -77,7 +77,7 @@ test('L7 10-11: nieuwe gids en hub /gids/ blijven 10-11; ontwerp-hub en keuzehul
   assert.match(H, new RegExp(`bijgewerkt op <time datetime="${d}">${nl}<\\/time>`));
   const hub = readFileSync('gids/index.html', 'utf8');
   assert.ok(hub.includes('href="/gids/canva-voor-ondernemers/"'));
-  assert.match(hub, /"dateModified": "2026-11-10"/);
+  assert.match(hub, new RegExp(`"dateModified": "${revisieDatum('/gids/', '2026-11-10')}"`));
   const a = readFileSync('ai-afbeeldingen-en-ontwerp/index.html', 'utf8');
   assert.ok(a.includes('href="/gids/canva-voor-ondernemers/"'));
 });

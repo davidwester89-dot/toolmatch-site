@@ -88,7 +88,7 @@ test('statisch: elke knop/data-cta/data-vendor/sponsored-link op de site is een 
     assert.doesNotMatch(src, /data-cta="outbound"/, f);
   }
   assert.equal(fout.join('\n'), '', fout.join('\n'));
-  assert.equal(betaald, 11, 'betaalde links: Make 2×, Hostinger, Wix, Cal.com, SimplyBook.me, Metricool, Gemini 3×, Trengo');
+  assert.equal(betaald, 12, 'betaalde links: Make 2×, Hostinger, Wix, Cal.com, SimplyBook.me, Metricool, Gemini 3×, Trengo, NordVPN (3-12)');
 });
 
 test('17-11 geneutraliseerde merken: Bron-link op de kaart, geen knop; Trengo is sindsdien partner', () => {
@@ -127,7 +127,8 @@ test('17-11 geneutraliseerde merken: Bron-link op de kaart, geen knop; Trengo is
   const ouder = (p) => execFileSync('git', ['show', `${PARENT}:${p}`], { cwd: ROOT, encoding: 'utf8' });
   const blok = (s, naam) => (s.match(new RegExp(`export const ${naam} = \\{[\\s\\S]*?\\};`)) || [])[0];
   const pl = readFileSync(join(ROOT, 'js/lib/partnerlinks.js'), 'utf8');
-  assert.equal(blok(pl, 'PARTNERLINKS_PAGINA'), blok(ouder('js/lib/partnerlinks.js'), 'PARTNERLINKS_PAGINA'));
+  const zonderNieuw = (s) => s.replace(/  nordvpn: '[^']+',\n/, ''); // NordVPN erbij 3-12 (partnerblogs)
+  assert.equal(zonderNieuw(blok(pl, 'PARTNERLINKS_PAGINA')), zonderNieuw(blok(ouder('js/lib/partnerlinks.js'), 'PARTNERLINKS_PAGINA')));
   // Stijlrelease 18-11 voegt alleen CFG.bodyOnlyHubs toe (geen datumvrijstelling); ALLOW_NAME, exempt en BEKEND_* blijven byte-gelijk.
   const BODY_ONLY = '  // Geen datumlift door alleen een gewijzigd kind; bij eigen body geldt de gewone L7-plicht.\n  bodyOnlyHubs: ["/gids/", "/vergelijken/"],\n';
   const cfgNu = readFileSync(join(ROOT, 'scripts/l7.config.mjs'), 'utf8');

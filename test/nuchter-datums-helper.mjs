@@ -37,6 +37,8 @@ export const LATERE_REVISIE = {
 };
 // 3-12 stijlregel euroteken met spatie (Dave): bodywijziging op deze pagina's.
 for (const p of ['/', '/ai-afbeeldingen-en-ontwerp/', '/ai-assistenten/', '/ai-chatbot-website/', '/ai-data-analyse/', '/ai-mail-en-offertes/', '/ai-notuleren/', '/ai-tekst-schrijven/', '/ai-vertalen/', '/gids/wat-kosten-ai-abonnementen/', '/online-afspraken-plannen/', '/social-media-inplannen/', '/vergelijken/chatgpt-vs-claude/', '/vergelijken/chatgpt-vs-copilot/', '/vergelijken/chatgpt-vs-gemini/', '/websitebezoekers-herkennen/']) LATERE_REVISIE[p] = '2026-12-03';
+// 3-12 partnerblog NordVPN: nieuwe gids, kaart op hub /gids/ en inlink op ai-veilig-gebruiken (bodywijziging).
+LATERE_REVISIE['/gids/'] = '2026-12-03'; LATERE_REVISIE['/gids/ai-veilig-gebruiken/'] = '2026-12-03';
 export const revisieDatum = (pad, vorige) => {
   const kandidaten = [vorige, STIJL_PADEN.has(pad) ? '2026-11-18' : null, TRENGO_PADEN.has(pad) ? TRENGO_DATUM : null, LATERE_REVISIE[pad]].filter(Boolean);
   return kandidaten.sort().at(-1);

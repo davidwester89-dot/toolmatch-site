@@ -2,6 +2,7 @@
 // plus /boekingssysteem-salon/ en inlink op /online-afspraken-plannen/.
 // datePublished Canva blijft 10-11. Hub /gids/ niet tillen.
 import { test } from 'node:test';
+import { revisieDatum } from './nuchter-datums-helper.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
@@ -21,8 +22,8 @@ test('L7 19-11: lastmod 19-11 alleen op de gewijzigde pagina’s (Canva, Trengo,
   const sm = readFileSync('sitemap.xml', 'utf8');
   const last19 = [...sm.matchAll(/<loc>https:\/\/toolmatch\.nl([^<]*)<\/loc><lastmod>2026-11-19<\/lastmod>/g)].map((m) => m[1]);
   assert.deepEqual(last19.sort(), [...VERWACHT_1911].sort());
-  assert.ok(sm.includes('<loc>https://toolmatch.nl/gids/</loc><lastmod>2026-11-10</lastmod>'));
+  assert.ok(sm.includes(`<loc>https://toolmatch.nl/gids/</loc><lastmod>${revisieDatum('/gids/', '2026-11-10')}</lastmod>`));
   const hub = readFileSync('gids/index.html', 'utf8');
-  assert.match(hub, /"dateModified": "2026-11-10"/);
+  assert.match(hub, new RegExp(`"dateModified": "${revisieDatum('/gids/', '2026-11-10')}"`));
   assert.doesNotMatch(hub, /datetime="2026-11-19"/);
 });

@@ -264,3 +264,6 @@ h3 .tlogo{width:32px;height:32px;vertical-align:-7px;margin-right:10px}
 
 /* Partnertag: label "Official Partner" (3-12) */
 .ptag::before{content:"Official";margin-right:.25em}
+
+/* 3-12-2026: geen kleine bron-/uitlegtekstjes zichtbaar (bronregels, Bronnen-blokken, "(onze indeling)", onderschriften). */
+p.src,ul.bronnen,#bronnen,dd>small,figcaption{display:none!important}

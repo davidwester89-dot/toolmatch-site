@@ -25,7 +25,9 @@ export const PARTNERLINKS_ZELFDE_TAB = ['gemini'];
 // Hostinger: Daisycon-campagne 16780, goedgekeurd op 27-10-2026.
 // Wix: Impact Dutch WSB, contract 25616, ad 2152480. Link exact uit het portaal; niet aanpassen.
 // NordVPN: Daisycon-campagne 13179, goedgekeurd 3-12-2026; tekstlink 'Nordvpn.net' (li 1646269), redirect getest 3-12. Alleen op /gids/nordvpn-voor-ondernemers/.
+// Leadinfo: Daisycon-campagne 20609, goedgekeurd 3-12-2026 (CPL €25-135). Deeplink wordt genegeerd, landt op home. Op /websitebezoekers-herkennen/ (Official Partner, bovenaan).
 export const PARTNERLINKS_PAGINA = {
+  leadinfo: 'https://glp8.net/c/?si=20609&li=1873842&wi=440699&ws=&dl=nl%2Ftarieven%2F',
   hostinger: 'https://jf79.net/c/?si=16780&li=1722914&wi=440699&ws=&dl=nl%2Fwebsite-maken-met-ai',
   wix: 'https://wix.pxf.io/c/7989613/2152480/25616?trafcat=wsb',
   nordvpn: 'https://lt45.net/c/?si=13179&li=1646269&wi=440699&ws=',

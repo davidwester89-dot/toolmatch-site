@@ -490,6 +490,22 @@ exec(open('scripts/nuchter_datums.py').read())
 # Reviewed source anchors on the actual claims; source lists and schema stay intact.
 from claim_sources import apply_plan
 apply_plan()
+# 3-12: Leadinfo (Official Partner) eerst op /websitebezoekers-herkennen/: kolom in de tabel en toolblok. Na apply_plan, want de bronankers werken op positie.
+def _leadinfo_eerst():
+    f='websitebezoekers-herkennen/index.html'; h=open(f,encoding='utf-8').read()
+    a=h.index('      <h3 id="albacross">'); l=h.index('      <h3 id="leadinfo">'); e=h.index('      <h2 id="opvolgen">')
+    h=h[:a]+h[l:e]+h[a:l]+h[e:]
+    k=h.index('data-vendor="leadinfo"'); k=h.index('</p>\n',k)+5
+    if not h[k:].startswith(PNOOT): h=h[:k]+PNOOT+h[k:]
+    i=h.index('<table class="vs">'); j=h.index('</table>',i); t=h[i:j]
+    def rij(m):
+        cel=re.findall(r'<t[hd][ >].*?</t[hd]>',m.group(2),flags=re.S)
+        assert len(cel)==4, cel
+        return m.group(1)+cel[0]+cel[3]+cel[1]+cel[2]+m.group(3)
+    t,n=re.subn(r'(<tr>)(.*?)(</tr>)',rij,t,flags=re.S)
+    assert n>=8, n
+    open(f,'w',encoding='utf-8').write(h[:i]+t+h[j:])
+_leadinfo_eerst()
 # Partners eerst (Dave 2-12): na de bronankers (die op positie werken) partnerrijen en partnerkaarten bovenaan zetten,
 # daarna de rest in de bestaande alfabetische volgorde. Alleen categoriepagina's in DR_PAD.
 def _partners_eerst(html):

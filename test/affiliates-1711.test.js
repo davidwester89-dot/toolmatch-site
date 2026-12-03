@@ -169,7 +169,7 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
     ['social-media-inplannen/index.html', /"dateModified": "2026-12-02"/, /bijgewerkt op 2 december 2026/],
     ['ai-assistenten/index.html', /"dateModified": "2026-12-02"/, /bijgewerkt op 2 december 2026/],
     ['ai-mail-en-offertes/index.html', /"dateModified": "2026-12-02"/, /bijgewerkt op 2 december 2026/],
-    ['ai-presentatie-maken/index.html', /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-02"/, /bijgewerkt op <time datetime="2026-12-02">2 december 2026<\/time>/], // 2-12: partnerzin kort
+    ['ai-presentatie-maken/index.html', /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-03"/, /bijgewerkt op <time datetime="2026-12-03">3 december 2026<\/time>/], // 2-12: partnerzin kort
     ['keuzehulp/index.html', new RegExp(`"dateModified": "${revisieDatum('/keuzehulp/', '2026-11-18')}"`), new RegExp(`bijgewerkt op ${revisieDatumZichtbaar('/keuzehulp/', '2026-11-18')}`)],
     ['privacy/index.html', /"dateModified": "2026-11-30"/, /bijgewerkt op 30 november 2026/],
   ];

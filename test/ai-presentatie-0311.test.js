@@ -43,10 +43,10 @@ test('ai-presentatie: bronnen alleen naam + link, zonder datum', () => {
 
 test('L7: /ai-presentatie-maken/ datePublished 3-11, dateModified 17-11 (Gemini-partnerlink); ontwerp-hub 17-11 (Pitch-CTA neutraal)', () => {
   const sm = readFileSync('sitemap.xml', 'utf8');
-  assert.ok(sm.includes(`<loc>https://toolmatch.nl/ai-presentatie-maken/</loc><lastmod>2026-12-02</lastmod>`));
+  assert.ok(sm.includes(`<loc>https://toolmatch.nl/ai-presentatie-maken/</loc><lastmod>2026-12-03</lastmod>`));
   assert.ok(sm.includes(`<loc>https://toolmatch.nl/ai-afbeeldingen-en-ontwerp/</loc><lastmod>2026-11-18</lastmod>`), 'hub 16-11');
-  assert.match(H, /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-02"/); // 2-12: partnerzin kort
-  assert.match(H, /bijgewerkt op <time datetime="2026-12-02">2 december 2026<\/time>/);
+  assert.match(H, /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-03"/); // 2-12: partnerzin kort
+  assert.match(H, /bijgewerkt op <time datetime="2026-12-03">3 december 2026<\/time>/);
   const a = readFileSync('ai-afbeeldingen-en-ontwerp/index.html', 'utf8');
   assert.match(a, /"dateModified": "2026-11-18"/);
   assert.match(a, /bijgewerkt op 18 november 2026/);

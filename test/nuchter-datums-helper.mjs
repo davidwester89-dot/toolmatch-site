@@ -33,7 +33,7 @@ export const LATERE_REVISIE = {
   '/ai-assistenten/': '2026-12-02', '/ai-chatbot-website/': '2026-12-02', '/ai-mail-en-offertes/': '2026-12-02',
   '/social-media-inplannen/': '2026-12-02', '/': '2026-12-02', '/over/': '2026-12-02', '/partnerlinks/': '2026-12-02',
   // 2-12 sitecheck: partnerzin kort ('Sommige links zijn partnerlinks.').
-  '/ai-presentatie-maken/': '2026-12-02', '/ai-website-maken/': '2026-12-02', '/automatiseren-zonder-code/': '2026-12-02', '/vergelijken/zapier-vs-make-vs-n8n/': '2026-12-02',
+  '/ai-presentatie-maken/': '2026-12-03', '/ai-website-maken/': '2026-12-03', '/automatiseren-zonder-code/': '2026-12-03', '/vergelijken/zapier-vs-make-vs-n8n/': '2026-12-03',
 };
 export const revisieDatum = (pad, vorige) => {
   const kandidaten = [vorige, STIJL_PADEN.has(pad) ? '2026-11-18' : null, TRENGO_PADEN.has(pad) ? TRENGO_DATUM : null, LATERE_REVISIE[pad]].filter(Boolean);

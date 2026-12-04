@@ -33,6 +33,8 @@ jobs:
         run: python3 scripts/build.py && git status --porcelain && test -z "$(git status --porcelain)"
       - name: Publieke bestanden verzamelen
         run: python3 scripts/assemble.py _site
+      - name: Merklogo's in CTA-knoppen
+        run: node scripts/merklogos.mjs _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

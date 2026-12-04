@@ -88,7 +88,7 @@ test('statisch: elke knop/data-cta/data-vendor/sponsored-link op de site is een 
     assert.doesNotMatch(src, /data-cta="outbound"/, f);
   }
   assert.equal(fout.join('\n'), '', fout.join('\n'));
-  assert.equal(betaald, 13, 'betaalde links: Make 2×, Hostinger, Wix, Cal.com, SimplyBook.me, Metricool, Gemini 3×, Trengo, NordVPN, Leadinfo (3-12)');
+  assert.equal(betaald, 16, 'betaalde links: Make 2×, Hostinger, Wix, Cal.com, SimplyBook.me, Metricool, Gemini 3×, Trengo, NordVPN, Leadinfo (3-12), Leadinfo prijs 3× (4-12)');
 });
 
 test('17-11 geneutraliseerde merken: Bron-link op de kaart, geen knop; Trengo is sindsdien partner', () => {

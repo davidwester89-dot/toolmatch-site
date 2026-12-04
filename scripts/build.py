@@ -430,6 +430,7 @@ exec(open('scripts/ai_presentatie.py').read())
 exec(open('scripts/canva_ondernemers.py').read())
 exec(open('scripts/boekingssysteem_salon.py').read())
 exec(open('scripts/nordvpn_ondernemers.py').read())
+exec(open('scripts/leadinfo_prijs.py').read())
 URLS+=SPOKES
 # Pagina's met schema-update 26-10: Article image (vergelijken/gids) en BreadcrumbList (losse pagina's).
 LASTMOD={u:'2026-10-26' for u in URLS if u in BC_LOSSE or (u.startswith(('/vergelijken/','/gids/')) and u not in ('/vergelijken/','/gids/'))}
@@ -463,6 +464,7 @@ NOOT_PAD={u:NOOT_UPD for u in ('/ai-presentatie-maken/','/ai-website-maken/','/a
 # Stijlregel 3-12 (Dave): euroteken met spatie (€ 25); bodywijziging op deze pagina's (L7), zelfde datummechaniek als NOOT_PAD.
 NOOT_PAD.update({u:NOOT_UPD for u in ('/','/ai-afbeeldingen-en-ontwerp/','/ai-assistenten/','/ai-chatbot-website/','/ai-data-analyse/','/ai-mail-en-offertes/','/ai-notuleren/','/ai-tekst-schrijven/','/ai-vertalen/','/gids/wat-kosten-ai-abonnementen/','/online-afspraken-plannen/','/social-media-inplannen/','/vergelijken/chatgpt-vs-claude/','/vergelijken/chatgpt-vs-copilot/','/vergelijken/chatgpt-vs-gemini/','/websitebezoekers-herkennen/')})
 NOOT_PAD['/gids/ai-veilig-gebruiken/']=NOOT_UPD  # 3-12 inlink naar /gids/nordvpn-voor-ondernemers/ (bodywijziging, L7)
+LASTMOD.update(LIP_PAD)  # nieuwe gids Leadinfo prijs 4-12 (hub en inlinks volgen in leadinfo_inlinks)
 LASTMOD.update(NVPN_PAD)  # nieuwe gids NordVPN + hub /gids/ (nieuwe kaart) 3-12 (L7)
 LASTMOD.update(NOOT_PAD)  # sitecheck 2-12: partnerzin kort ('Sommige links zijn partnerlinks.'); bodywijziging (L7)
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{D}{u}</loc><lastmod>{LASTMOD.get(u,GC)}</lastmod></url>\n' for u in URLS)+'</urlset>\n')
@@ -527,3 +529,4 @@ for _u in NOOT_PAD:  # sitecheck 2-12: datum mee met de korte partnerzin
 _sm=open('sitemap.xml').read()
 for _u in NOOT_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+NOOT_UPD, _sm)
 open('sitemap.xml','w').write(_sm)
+leadinfo_inlinks()  # 4-12 partnerblog Leadinfo: hubkaart, inlinks en datum (na NOOT-datums)

@@ -296,13 +296,13 @@ test('Zapier- en n8n-knoppen waren byte-gelijk tot 17-11; sinds 17-11 neutrale b
 
 test('L7: automatiseren 17-11 (Zapier/n8n-bronlink); gids, /gids/ en vs-Make blijven 10-11', () => {
   const sm = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.ok(sm.includes(`<loc>https://toolmatch.nl/automatiseren-zonder-code/</loc><lastmod>2026-12-03</lastmod>`));
+  assert.ok(sm.includes(`<loc>https://toolmatch.nl/automatiseren-zonder-code/</loc><lastmod>2026-12-04</lastmod>`)); // 4-12 aitoolmatch-sectie
   for (const p of ['/gids/canva-voor-ondernemers/', '/gids/', '/vergelijken/zapier-vs-make-vs-n8n/', '/vergelijken/']) {
     assert.ok(sm.includes(`<loc>https://toolmatch.nl${p}</loc><lastmod>${revisieDatum(p, '2026-11-10')}</lastmod>`), p);
   }
   const auto = readFileSync(join(ROOT, 'automatiseren-zonder-code/index.html'), 'utf8');
-  assert.match(auto, /"dateModified": "2026-12-03"/); // 2-12: partnerzin kort
-  assert.match(auto, /bijgewerkt op 3 december 2026/);
+  assert.match(auto, /"dateModified": "2026-12-04"/); // 2-12: partnerzin kort; 4-12 aitoolmatch-sectie
+  assert.match(auto, /bijgewerkt op 4 december 2026/);
   const gids = readFileSync(join(ROOT, 'gids/canva-voor-ondernemers/index.html'), 'utf8');
   const d = revisieDatum('/gids/canva-voor-ondernemers/', '2026-11-18');
   assert.match(gids, new RegExp(`"datePublished": "2026-11-10",\\s*"dateModified": "${d}"`));
@@ -323,8 +323,8 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
     assert.match(h, /bijgewerkt op 3 december 2026/, f);
   }
   const chatbot = readFileSync(join(ROOT, 'ai-chatbot-website/index.html'), 'utf8');
-  assert.match(chatbot, /"dateModified": "2026-12-03"/); // partners eerst 2-12
-  assert.match(chatbot, /bijgewerkt op 3 december 2026/);
+  assert.match(chatbot, /"dateModified": "2026-12-04"/); // partners eerst 2-12; 4-12 aitoolmatch-sectie
+  assert.match(chatbot, /bijgewerkt op 4 december 2026/);
   const site = readFileSync(join(ROOT, 'ai-website-maken/index.html'), 'utf8');
   assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-12-03"/); // 2-12: partnerzin kort
   assert.match(site, /bijgewerkt op 3 december 2026/);

@@ -51,8 +51,8 @@ test('ai-chatbot-website: Trengo is partnerknop met rel en partnerzin; Tidio bli
   assert.doesNotMatch(h, /data-vendor="tidio"/);
   assert.doesNotMatch(h, /Bron: Trengo/);
   assert.doesNotMatch(h, /heydessa|dessa\.ai/i);
-  assert.match(h, /"dateModified": "2026-12-03"/); // partners eerst 2-12, euroteken 3-12
-  assert.match(h, /bijgewerkt op 3 december 2026/);
+  assert.match(h, /"dateModified": "2026-12-04"/); // partners eerst 2-12, euroteken 3-12, aitoolmatch-sectie 4-12
+  assert.match(h, /bijgewerkt op 4 december 2026/);
 });
 
 test('onbetaalde merken blijven bronlink; geen Dessa; partnerzin alleen bij sponsored', () => {

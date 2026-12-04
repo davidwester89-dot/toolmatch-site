@@ -41,6 +41,8 @@ for (const p of ['/', '/ai-afbeeldingen-en-ontwerp/', '/ai-assistenten/', '/ai-c
 LATERE_REVISIE['/gids/'] = '2026-12-03'; LATERE_REVISIE['/gids/ai-veilig-gebruiken/'] = '2026-12-03';
 // 4-12 partnerblog Leadinfo prijs: kaart op hub /gids/ en inlinks op websitebezoekers-herkennen en crm-klein-bedrijf (bodywijziging).
 for (const p of ['/gids/', '/websitebezoekers-herkennen/', '/crm-klein-bedrijf/']) LATERE_REVISIE[p] = '2026-12-04';
+// 4-12 kruisbestuiving naar aitoolmatch.nl: eigen sectie vóór 'Verder lezen' (bodywijziging).
+for (const p of ['/ai-chatbot-website/', '/ai-mail-en-offertes/', '/automatiseren-zonder-code/', '/ai-assistenten/']) LATERE_REVISIE[p] = '2026-12-04';
 export const revisieDatum = (pad, vorige) => {
   const kandidaten = [vorige, STIJL_PADEN.has(pad) ? '2026-11-18' : null, TRENGO_PADEN.has(pad) ? TRENGO_DATUM : null, LATERE_REVISIE[pad]].filter(Boolean);
   return kandidaten.sort().at(-1);

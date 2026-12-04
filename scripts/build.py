@@ -431,6 +431,7 @@ exec(open('scripts/canva_ondernemers.py').read())
 exec(open('scripts/boekingssysteem_salon.py').read())
 exec(open('scripts/nordvpn_ondernemers.py').read())
 exec(open('scripts/leadinfo_prijs.py').read())
+exec(open('scripts/aitoolmatch_links.py').read())
 URLS+=SPOKES
 # Pagina's met schema-update 26-10: Article image (vergelijken/gids) en BreadcrumbList (losse pagina's).
 LASTMOD={u:'2026-10-26' for u in URLS if u in BC_LOSSE or (u.startswith(('/vergelijken/','/gids/')) and u not in ('/vergelijken/','/gids/'))}
@@ -530,3 +531,4 @@ _sm=open('sitemap.xml').read()
 for _u in NOOT_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+NOOT_UPD, _sm)
 open('sitemap.xml','w').write(_sm)
 leadinfo_inlinks()  # 4-12 partnerblog Leadinfo: hubkaart, inlinks en datum (na NOOT-datums)
+aitoolmatch_inlinks()  # 4-12 kruisbestuiving naar aitoolmatch.nl (na leadinfo_inlinks)

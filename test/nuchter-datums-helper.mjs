@@ -43,6 +43,8 @@ LATERE_REVISIE['/gids/'] = '2026-12-03'; LATERE_REVISIE['/gids/ai-veilig-gebruik
 for (const p of ['/gids/', '/websitebezoekers-herkennen/', '/crm-klein-bedrijf/']) LATERE_REVISIE[p] = '2026-12-04';
 // 4-12 kruisbestuiving naar aitoolmatch.nl: eigen sectie vóór 'Verder lezen' (bodywijziging).
 for (const p of ['/ai-chatbot-website/', '/ai-mail-en-offertes/', '/automatiseren-zonder-code/', '/ai-assistenten/']) LATERE_REVISIE[p] = '2026-12-04';
+// 6-12 SEO/AEO-ronde: direct antwoord als lead op /social-media-inplannen/ (bodywijziging).
+LATERE_REVISIE['/social-media-inplannen/'] = '2026-12-06';
 export const revisieDatum = (pad, vorige) => {
   const kandidaten = [vorige, STIJL_PADEN.has(pad) ? '2026-11-18' : null, TRENGO_PADEN.has(pad) ? TRENGO_DATUM : null, LATERE_REVISIE[pad]].filter(Boolean);
   return kandidaten.sort().at(-1);

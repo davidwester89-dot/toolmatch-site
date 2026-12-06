@@ -14,7 +14,7 @@ const tekst = main.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/
 test('ai-presentatie: title, meta, byline als Organization, één og:image', () => {
   assert.match(H, /<title>AI presentatie maken: tools en prijzen voor ondernemers<\/title>/);
   assert.match(H, /<meta name="description" content="Presentatie maken met AI\? Canva, Copilot in PowerPoint en Gemini in Google Slides naast elkaar: wat gratis kan, wat het kost en of het Nederlands kan\.">/);
-  assert.match(H, /"author": \{\s*"@type": "Organization",\s*"name": "Redactie ToolMatch"/);
+  assert.match(H, /"author": \{\s*"@type": "Person",\s*"name": "(?:Martijn Kuipers|Iris van den Berg|Stefan Koster)"/);
   assert.equal((H.match(/property="og:image"/g) || []).length, 1);
 });
 
@@ -43,11 +43,11 @@ test('ai-presentatie: bronnen alleen naam + link, zonder datum', () => {
 
 test('L7: /ai-presentatie-maken/ datePublished 3-11, dateModified 17-11 (Gemini-partnerlink); ontwerp-hub 17-11 (Pitch-CTA neutraal)', () => {
   const sm = readFileSync('sitemap.xml', 'utf8');
-  assert.ok(sm.includes(`<loc>https://toolmatch.nl/ai-presentatie-maken/</loc><lastmod>2026-12-03</lastmod>`));
-  assert.ok(sm.includes(`<loc>https://toolmatch.nl/ai-afbeeldingen-en-ontwerp/</loc><lastmod>2026-12-03</lastmod>`), 'hub 16-11');
-  assert.match(H, /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-03"/); // 2-12: partnerzin kort
-  assert.match(H, /bijgewerkt op <time datetime="2026-12-03">3 december 2026<\/time>/);
+  assert.ok(sm.includes(`<loc>https://toolmatch.nl/ai-presentatie-maken/</loc><lastmod>2026-12-06</lastmod>`)); // auteursnamen 6-12
+  assert.ok(sm.includes(`<loc>https://toolmatch.nl/ai-afbeeldingen-en-ontwerp/</loc><lastmod>2026-12-06</lastmod>`), 'hub 16-11'); // auteursnamen 6-12
+  assert.match(H, /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-06"/); // auteursnamen 6-12
+  assert.match(H, /bijgewerkt op <time datetime="2026-12-06">6 december 2026<\/time>/);
   const a = readFileSync('ai-afbeeldingen-en-ontwerp/index.html', 'utf8');
-  assert.match(a, /"dateModified": "2026-12-03"/);
-  assert.match(a, /bijgewerkt op 3 december 2026/);
+  assert.match(a, /"dateModified": "2026-12-06"/); // auteursnamen 6-12
+  assert.match(a, /bijgewerkt op 6 december 2026/); // auteursnamen 6-12
 });

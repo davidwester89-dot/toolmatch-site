@@ -45,6 +45,9 @@ for (const p of ['/gids/', '/websitebezoekers-herkennen/', '/crm-klein-bedrijf/'
 for (const p of ['/ai-chatbot-website/', '/ai-mail-en-offertes/', '/automatiseren-zonder-code/', '/ai-assistenten/']) LATERE_REVISIE[p] = '2026-12-04';
 // 6-12 SEO/AEO-ronde: direct antwoord als lead op /social-media-inplannen/ (bodywijziging).
 LATERE_REVISIE['/social-media-inplannen/'] = '2026-12-06';
+// 6-12 auteursnamen (Dave): byline 'Door <naam>' i.p.v. 'Redactie ToolMatch' (bodywijziging op deze pagina's).
+export const AUTEUR_TEST = new Set(['/', '/keuzehulp/', '/over/', '/partnerlinks/', '/disclaimer/', '/privacy/', '/ai-assistenten/', '/ai-mail-en-offertes/', '/ai-notuleren/', '/crm-klein-bedrijf/', '/online-afspraken-plannen/', '/ai-afbeeldingen-en-ontwerp/', '/automatiseren-zonder-code/', '/ai-chatbot-website/', '/ai-data-analyse/', '/vergelijken/chatgpt-vs-copilot/', '/vergelijken/chatgpt-vs-gemini/', '/vergelijken/chatgpt-vs-claude/', '/vergelijken/zapier-vs-make-vs-n8n/', '/vergelijken/', '/gids/ai-gebruiken-in-je-bedrijf/', '/gids/ai-veilig-gebruiken/', '/gids/ai-act-ondernemers/', '/gids/ai-beleid-opstellen/', '/gids/wat-kosten-ai-abonnementen/', '/ai-vertalen/', '/gids/prompts-voor-ondernemers/', '/gids/', '/ai-website-maken/', '/ai-presentatie-maken/', '/gids/canva-voor-ondernemers/', '/boekingssysteem-salon/', '/gids/nordvpn-voor-ondernemers/', '/gids/leadinfo-prijs/']);
+for (const p of AUTEUR_TEST) LATERE_REVISIE[p] = '2026-12-06';
 export const revisieDatum = (pad, vorige) => {
   const kandidaten = [vorige, STIJL_PADEN.has(pad) ? '2026-11-18' : null, TRENGO_PADEN.has(pad) ? TRENGO_DATUM : null, LATERE_REVISIE[pad]].filter(Boolean);
   return kandidaten.sort().at(-1);

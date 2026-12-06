@@ -38,7 +38,7 @@ test('L7 29-10: de 13 gewijzigde pagina\'s hebben dateModified, sitemap-lastmod 
   for (const p of ['gids/ai-beleid-opstellen']) {
     const t = readFileSync(`${p}/index.html`, 'utf8');
     assert.match(t, new RegExp(`"dateModified": "${revisieDatum(`/${p}/`, '2026-10-29')}"`), p);
-    assert.match(t, /<p class="note">Redactie ToolMatch · [^<]*gecontroleerd op 20 oktober 2026, bijgewerkt op 18 november 2026/, p);
+    assert.match(t, /<p class="note">Door (?:Martijn Kuipers|Iris van den Berg|Stefan Koster) · [^<]*gecontroleerd op 20 oktober 2026, bijgewerkt op 6 december 2026/, p); // auteursnamen 6-12
     assert.ok(sm.includes(`<loc>https://toolmatch.nl/${p}/</loc><lastmod>${revisieDatum(`/${p}/`, '2026-10-29')}</lastmod>`), p);
   }
 });

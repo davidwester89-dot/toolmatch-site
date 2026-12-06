@@ -91,8 +91,8 @@ test('schema: juiste types per paginatype, geen reviews of ratings, FAQ zichtbaa
   }
 });
 
-test('byline Redactie ToolMatch, BoekhoudMatch-verwijzing in de tekst alleen op de homepage, geen fiscale woorden op nieuwe pagina’s', () => {
-  for (const p of ALL) assert.ok(read(p).includes('Redactie ToolMatch'), p);
+test('byline met auteursnaam (geen Redactie ToolMatch), BoekhoudMatch-verwijzing in de tekst alleen op de homepage, geen fiscale woorden op nieuwe pagina’s', () => {
+  for (const p of ALL) assert.ok(!read(p).includes('Redactie ToolMatch'), p); // auteursnamen 6-12
   // De zusterlink in de footer staat op elke pagina. De inhoudelijke verwijzing blijft alleen op de homepage.
   const mainOf = (f) => (readFileSync(f, 'utf8').split('<main')[1] || '').split('</main>')[0];
   const bm = pages.filter((f) => mainOf(f).includes('boekhoudmatch.nl'));

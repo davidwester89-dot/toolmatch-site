@@ -131,7 +131,7 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
     '/ai-mail-en-offertes/': revisieDatum('/ai-mail-en-offertes/', '2026-11-18'),
     '/ai-presentatie-maken/': revisieDatum('/ai-presentatie-maken/', '2026-11-18'),
     '/keuzehulp/': revisieDatum('/keuzehulp/', '2026-11-18'),
-    '/privacy/': '2026-12-03',
+    '/privacy/': revisieDatum('/privacy/', '2026-12-03'),
   };
   const stayed = {
     '/automatiseren-zonder-code/': revisieDatum('/automatiseren-zonder-code/', '2026-11-18'),
@@ -144,9 +144,9 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
     '/ai-website-maken/': revisieDatum('/ai-website-maken/', '2026-11-18'),
     '/websitebezoekers-herkennen/': revisieDatum('/websitebezoekers-herkennen/', '2026-11-18'), // Golf 2 (2-12)
     '/gids/': revisieDatum('/gids/', '2026-11-10'),
-    '/gids/canva-voor-ondernemers/': '2026-11-19',
+    '/gids/canva-voor-ondernemers/': revisieDatum('/gids/canva-voor-ondernemers/', '2026-11-19'),
     '/gids/wat-kosten-ai-abonnementen/': revisieDatum('/gids/wat-kosten-ai-abonnementen/', '2026-10-30'),
-    '/vergelijken/': '2026-11-10',
+    '/vergelijken/': revisieDatum('/vergelijken/', '2026-11-10'),
     '/vergelijken/chatgpt-vs-gemini/': revisieDatum('/vergelijken/chatgpt-vs-gemini/', '2026-10-30'),
     '/vergelijken/zapier-vs-make-vs-n8n/': revisieDatum('/vergelijken/zapier-vs-make-vs-n8n/', '2026-11-10'),
     '/partnerlinks/': revisieDatum('/partnerlinks/', '2026-10-28'),
@@ -167,11 +167,11 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
     ['online-afspraken-plannen/index.html', new RegExp(`"dateModified": "${revisieDatum('/online-afspraken-plannen/', '2026-11-18')}"`), new RegExp(`bijgewerkt op ${revisieDatumZichtbaar('/online-afspraken-plannen/', '2026-11-18')}`)],
     // partners eerst 2-12: deze drie categoriepagina's dragen nu 2 december
     ['social-media-inplannen/index.html', /"dateModified": "2026-12-06"/, /bijgewerkt op 6 december 2026/], // euroteken 3-12, AEO-lead 6-12
-    ['ai-assistenten/index.html', /"dateModified": "2026-12-04"/, /bijgewerkt op 4 december 2026/], // euroteken 3-12, aitoolmatch-sectie 4-12
-    ['ai-mail-en-offertes/index.html', /"dateModified": "2026-12-04"/, /bijgewerkt op 4 december 2026/], // euroteken 3-12, aitoolmatch-sectie 4-12
-    ['ai-presentatie-maken/index.html', /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-03"/, /bijgewerkt op <time datetime="2026-12-03">3 december 2026<\/time>/], // 2-12: partnerzin kort
+    ['ai-assistenten/index.html', /"dateModified": "2026-12-06"/, /bijgewerkt op 6 december 2026/] /* auteursnamen 6-12 */, // euroteken 3-12, aitoolmatch-sectie 4-12
+    ['ai-mail-en-offertes/index.html', /"dateModified": "2026-12-06"/, /bijgewerkt op 6 december 2026/] /* auteursnamen 6-12 */, // euroteken 3-12, aitoolmatch-sectie 4-12
+    ['ai-presentatie-maken/index.html', /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-06"/, /bijgewerkt op <time datetime="2026-12-06">6 december 2026<\/time>/] /* auteursnamen 6-12 */, // 2-12: partnerzin kort
     ['keuzehulp/index.html', new RegExp(`"dateModified": "${revisieDatum('/keuzehulp/', '2026-11-18')}"`), new RegExp(`bijgewerkt op ${revisieDatumZichtbaar('/keuzehulp/', '2026-11-18')}`)],
-    ['privacy/index.html', /"dateModified": "2026-12-03"/, /bijgewerkt op 3 december 2026/],
+    ['privacy/index.html', /"dateModified": "2026-12-06"/, /ijgewerkt op 6 december 2026/] /* auteursnamen 6-12 */,
   ];
   for (const [f, dm, bij] of vis) {
     const h = readFileSync(f, 'utf8');

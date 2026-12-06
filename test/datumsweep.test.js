@@ -46,7 +46,7 @@ test('datumsweep: intro en byline noemen dezelfde controledatum (gids wat-kosten
     const h = read(p);
     const intro = h.match(/<p>Gecontroleerd op (\d+ oktober 2026); de europrijzen van ([^<]+) hebben we op 26 oktober 2026 nagelezen op hun Nederlandse prijspagina\./);
     assert.ok(intro, p + ' intro');
-    const by = h.match(/<p class="note">Redactie ToolMatch · [^<]*gecontroleerd op (\d+ oktober 2026)/);
+    const by = h.match(/<p class="note">Door (?:Martijn Kuipers|Iris van den Berg|Stefan Koster) · [^<]*gecontroleerd op (\d+ oktober 2026)/);
     assert.equal(intro[1], by[1], p);
   }
 });

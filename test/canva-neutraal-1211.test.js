@@ -317,7 +317,7 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
   const a = readFileSync(join(ROOT, 'ai-afbeeldingen-en-ontwerp/index.html'), 'utf8');
   assert.match(a, /"dateModified": "2026-12-03"/);
   assert.match(a, /bijgewerkt op 3 december 2026/);
-  for (const f of ['ai-data-analyse/index.html', 'ai-vertalen/index.html', 'ai-tekst-schrijven/index.html', 'ai-notuleren/index.html']) {
+  for (const f of ['ai-data-analyse/index.html', 'ai-vertalen/index.html', 'ai-notuleren/index.html']) { // ai-tekst-schrijven: audit 6-12, zie verder-lezen.test.js
     const h = readFileSync(join(ROOT, f), 'utf8');
     assert.match(h, /"dateModified": "2026-12-03"/, f);
     assert.match(h, /bijgewerkt op 3 december 2026/, f);
@@ -329,8 +329,8 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
   assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-12-03"/); // 2-12: partnerzin kort
   assert.match(site, /bijgewerkt op 3 december 2026/);
   const leads = readFileSync(join(ROOT, 'websitebezoekers-herkennen/index.html'), 'utf8');
-  assert.match(leads, /"dateModified": "2026-12-04"/); // Golf 2 (2-12); 4-12 inlink Leadinfo prijs
-  assert.match(leads, /bijgewerkt op 4 december 2026/);
+  assert.match(leads, /"dateModified": "2026-12-06"/); // Golf 2 (2-12); 4-12 inlink Leadinfo prijs; 6-12 audit (H2 zoekterm)
+  assert.match(leads, /bijgewerkt op 6 december 2026/);
 });
 
 const V12 = [

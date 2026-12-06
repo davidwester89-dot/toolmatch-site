@@ -433,6 +433,7 @@ exec(open('scripts/nordvpn_ondernemers.py').read())
 exec(open('scripts/leadinfo_prijs.py').read())
 exec(open('scripts/aitoolmatch_links.py').read())
 exec(open('scripts/aeo_0612.py').read())
+exec(open('scripts/audit_0612.py').read())
 URLS+=SPOKES
 # Pagina's met schema-update 26-10: Article image (vergelijken/gids) en BreadcrumbList (losse pagina's).
 LASTMOD={u:'2026-10-26' for u in URLS if u in BC_LOSSE or (u.startswith(('/vergelijken/','/gids/')) and u not in ('/vergelijken/','/gids/'))}
@@ -534,3 +535,4 @@ open('sitemap.xml','w').write(_sm)
 leadinfo_inlinks()  # 4-12 partnerblog Leadinfo: hubkaart, inlinks en datum (na NOOT-datums)
 aitoolmatch_inlinks()  # 4-12 kruisbestuiving naar aitoolmatch.nl (na leadinfo_inlinks)
 aeo_0612()  # 6-12 SEO/AEO-ronde: titels + direct antwoord (na aitoolmatch_inlinks)
+audit_0612()  # 6-12 audit: exacte zoektermen + AI Tool Match-blok op AI-teksten (na aeo_0612)

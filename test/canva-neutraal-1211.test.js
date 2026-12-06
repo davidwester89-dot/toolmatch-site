@@ -64,7 +64,8 @@ const metGedeeldeLayout = (html, huidig) => {
   return metMobielMenu(html)
     .replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/, g.csp)
     .replace('<script src="/js/nav.js" defer></script>\n', `<script src="/js/nav.js" defer></script>\n${g.stub}\n`)
-    .replace('</footer>\n', `</footer>\n${g.wall}`);
+    .replace('</footer>\n', `</footer>\n${g.wall}`)
+    .replace(/<div class="net">[\s\S]*?<\/ul>\n    <\/div>/, () => (huidig.match(/<div class="net">[\s\S]*?<\/ul>\n    <\/div>/) || [''])[0]); // audit 6-12: netwerkfooter alleen verwant + Matchcheck
 };
 
 const ZAPIER_GO = '<p class="go"><a class="btn ghost" href="https://zapier.com/" rel="noopener" target="_blank" data-vendor="zapier" data-cta="outbound" aria-label="Naar de site van Zapier (opent in een nieuw tabblad)">Naar de site van Zapier</a></p>';

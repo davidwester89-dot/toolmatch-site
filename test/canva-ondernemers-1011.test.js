@@ -11,7 +11,7 @@ const tekst = main.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/
 test('canva-ondernemers: title, meta, byline Organization, één og:image', () => {
   assert.match(H, /<title>Canva voor ondernemers: Free vs Pro en prijzen<\/title>/);
   assert.match(H, /<meta name="description" content="Canva Free vs Pro voor zzp’ers: templates, merkkit, prijzen in euro van Canva, en wanneer Copilot of Gemini genoeg is voor social en presentaties\.">/);
-  assert.match(H, /"author": \{\s*"@type": "Organization",\s*"name": "Redactie ToolMatch"/);
+  assert.match(H, /"author": \{\s*"@type": "Person",\s*"name": "(?:Martijn Kuipers|Iris van den Berg|Stefan Koster)"/);
   assert.equal((H.match(/property="og:image"/g) || []).length, 1);
   assert.ok(H.includes('<link rel="canonical" href="https://toolmatch.nl/gids/canva-voor-ondernemers/">'));
 });
@@ -72,7 +72,7 @@ test('L7 10-11: nieuwe gids en hub /gids/ blijven 10-11; ontwerp-hub en keuzehul
     assert.ok(sm.includes(`<loc>https://toolmatch.nl${p}</loc><lastmod>${revisieDatum(p, '2026-11-10')}</lastmod>`), p);
   }
   const d = revisieDatum('/gids/canva-voor-ondernemers/', '2026-11-18');
-  const nl = `${Number(d.slice(8))} november ${d.slice(0, 4)}`;
+  const nl = `${Number(d.slice(8))} ${['oktober', 'november', 'december'][Number(d.slice(5, 7)) - 10]} ${d.slice(0, 4)}`; // auteursnamen 6-12: december mogelijk
   assert.match(H, new RegExp(`"datePublished": "2026-11-10",\\s*"dateModified": "${d}"`));
   assert.match(H, new RegExp(`bijgewerkt op <time datetime="${d}">${nl}<\\/time>`));
   const hub = readFileSync('gids/index.html', 'utf8');

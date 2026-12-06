@@ -3,6 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { revisieDatum } from './nuchter-datums-helper.mjs';
 
 const OUD = /Er kunnen partnerlinks op de site komen|Komen er partnerlinks/;
 test('partner-FAQ actueel op / en /over/', () => {
@@ -13,8 +14,8 @@ test('partner-FAQ actueel op / en /over/', () => {
   assert.ok(readFileSync('ai-website-maken/index.html', 'utf8').includes('rel="sponsored nofollow noopener"'), 'de genoemde partnerlink bestaat');
   const sm = readFileSync('sitemap.xml', 'utf8');
   for (const [p, h] of [['/', home], ['/over/', over]]) {
-    assert.ok(sm.includes(`<loc>https://toolmatch.nl${p}</loc><lastmod>${p === '/' ? '2026-12-03' : '2026-12-02'}</lastmod>`), p); // partners eerst 2-12; home 3-12 euroteken
-    assert.match(h, p === '/' ? /bijgewerkt op 3 december 2026/ : /bijgewerkt op 2 december 2026/, p);
+    assert.ok(sm.includes(`<loc>https://toolmatch.nl${p}</loc><lastmod>${revisieDatum(p, p === '/' ? '2026-12-03' : '2026-12-02')}</lastmod>`), p); // partners eerst 2-12; home 3-12 euroteken
+    assert.match(h, /ijgewerkt op 6 december 2026/, p); // auteursnamen 6-12
   }
 });
 

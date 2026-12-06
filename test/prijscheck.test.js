@@ -28,7 +28,7 @@ test('prijscheck L7: gewijzigde pagina\'s op 30-10, bronnen bekeken op 30 oktobe
   for (const p of ['gids/ai-veilig-gebruiken', 'gids/wat-kosten-ai-abonnementen', 'vergelijken/chatgpt-vs-claude', 'vergelijken/chatgpt-vs-copilot', 'vergelijken/chatgpt-vs-gemini']) {
     const t = read(`${p}/index.html`);
     assert.match(t, new RegExp(`"dateModified": "${revisieDatum(`/${p}/`, '2026-10-30')}"`), p);
-    assert.match(t, new RegExp(`<p class="note">Redactie ToolMatch · [^<]*bijgewerkt op ${({ '2026-11-18': '18 november 2026', '2026-12-03': '3 december 2026' })[revisieDatum(`/${p}/`, '2026-10-30')] || '30 oktober 2026'}`), p);
+    assert.match(t, new RegExp(`<p class="note">Door (?:Martijn Kuipers|Iris van den Berg|Stefan Koster) · [^<]*bijgewerkt op ${({ '2026-11-18': '18 november 2026', '2026-12-03': '3 december 2026', '2026-12-06': '6 december 2026' })[revisieDatum(`/${p}/`, '2026-10-30')] || '30 oktober 2026'}`), p);
     assert.ok(sm.includes(`<loc>https://toolmatch.nl/${p}/</loc><lastmod>${revisieDatum(`/${p}/`, '2026-10-30')}</lastmod>`), p);
     assert.match(t, /https:\/\/chatgpt\.com\/nl-NL\/pricing" rel="noopener">ChatGPT: Prijzen<\/a>, bekeken op 30 oktober 2026|chatgpt\.com\/pricing" rel="noopener">[^<]+<\/a>, bekeken op 30 oktober 2026/, p);
   }

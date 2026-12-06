@@ -828,5 +828,5 @@ hub('/gids/','Gidsen: AI veilig en slim gebruiken | ToolMatch',
  'Praktische gidsen voor ondernemers: AI veilig gebruiken, wat de AI Act van je vraagt, een AI-beleid opstellen en wat AI-abonnementen echt kosten.',
  'Gidsen','Gidsen: AI veilig en slim gebruiken',
  'Praktische uitleg voor ondernemers: hoe je begint met AI, hoe je gegevens veilig houdt, wat de wet vraagt en wat het kost.',
- '''      <p>Onze gidsen zijn geschreven door Redactie ToolMatch, op basis van officiële bronnen en de sites van aanbieders. Bij elke gids staan de bronnen en de datum waarop we ze bekeken.</p>
+ '''      <p>Onze gidsen zijn gebaseerd op officiële bronnen en de sites van aanbieders. Bij elke gids staan de bronnen en de datum waarop we ze bekeken.</p>
 ''',[(g['slug'],g['h1'],g['lead']) for g in GIDS])

@@ -41,9 +41,9 @@ test('Notuly: prijzen en hosting zoals op notuly.nl (30-10), standaardprijs eers
 });
 
 test('L7 18-11: ai-notuleren dateModified, sitemap-lastmod en zichtbaar bijgewerkt op 18 november 2026 (nuchter-stijlronde; Amberscript/Notta/Otter.ai/tl;dv-bronlink blijft)', () => {
-  assert.match(html, /"dateModified": "2026-12-03"/);
-  assert.match(html, /<p class="note">Redactie ToolMatch · gecontroleerd op 20 oktober 2026, bijgewerkt op 3 december 2026/);
-  assert.ok(readFileSync('sitemap.xml', 'utf8').includes('<loc>https://toolmatch.nl/ai-notuleren/</loc><lastmod>2026-12-03</lastmod>'));
+  assert.match(html, /"dateModified": "2026-12-06"/); // auteursnamen 6-12
+  assert.match(html, /<p class="note">Door (?:Martijn Kuipers|Iris van den Berg|Stefan Koster) · gecontroleerd op 20 oktober 2026, bijgewerkt op 6 december 2026/); // auteursnamen 6-12
+  assert.ok(readFileSync('sitemap.xml', 'utf8').includes('<loc>https://toolmatch.nl/ai-notuleren/</loc><lastmod>2026-12-06</lastmod>')); // auteursnamen 6-12
 });
 
 test('Notuly zit niet in de keuzehulp (doelen leeg): geen enkele uitkomst bevat notuly', () => {

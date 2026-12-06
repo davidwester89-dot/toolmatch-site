@@ -111,7 +111,7 @@ FOOT_T=f'''<footer class="site">
     <div class="cols">
       <div>
         <a class="logo" href="/" aria-label="ToolMatch, naar de homepage">{MARK}<span>Tool<b>Match</b></span></a>
-        <p>De juiste (AI-)tools voor ondernemers: onafhankelijk, met echte kosten en privacy als criterium. Door Redactie ToolMatch.</p>
+        <p>De juiste (AI-)tools voor ondernemers: onafhankelijk, met echte kosten en privacy als criterium.</p>
       </div>
       <nav aria-label="Over ToolMatch">
         <p class="fh">ToolMatch</p>
@@ -188,7 +188,7 @@ FAQ=[
 ('Mag ik gegevens van klanten in een AI-tool zetten?','Dat hangt af van de tool en van wat je erin zet. Gaat het om persoonsgegevens, dan geldt de AVG en ben jij verantwoordelijk voor wat ermee gebeurt. Kijk daarom of de aanbieder een verwerkersovereenkomst biedt, waar de gegevens worden opgeslagen en of je invoer wordt gebruikt om het AI-model te trainen. Twijfel je, laat persoonsgegevens dan weg.'),
 ]
 ld={"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":D+"/#organization","name":"ToolMatch","alternateName":"Redactie ToolMatch","url":D+"/","logo":D+"/favicon.svg","email":"info@toolmatch.nl","description":"Onafhankelijke Nederlandse site die ondernemers helpt de juiste (AI-)tools te kiezen.","contactPoint":{"@type":"ContactPoint","email":"info@toolmatch.nl","contactType":"customer support","availableLanguage":"nl"}},
+{"@type":"Organization","@id":D+"/#organization","name":"ToolMatch","url":D+"/","logo":D+"/favicon.svg","email":"info@toolmatch.nl","description":"Onafhankelijke Nederlandse site die ondernemers helpt de juiste (AI-)tools te kiezen.","contactPoint":{"@type":"ContactPoint","email":"info@toolmatch.nl","contactType":"customer support","availableLanguage":"nl"}},
 {"@type":"WebSite","@id":D+"/#website","url":D+"/","name":"ToolMatch","description":"De juiste (AI-)tools voor ondernemers.","inLanguage":"nl-NL","publisher":{"@id":D+"/#organization"}},
 {"@type":"FAQPage","@id":D+"/#faq","inLanguage":"nl-NL","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":re.sub(r'<[^>]+>','',a)}} for q,a in FAQ]}]}
 LD='<script type="application/ld+json">\n'+json.dumps(ld,ensure_ascii=False,indent=1)+'\n</script>\n'
@@ -404,7 +404,7 @@ PRIV=f'''      <h2 id="cookies">Cookies en statistieken</h2>
 
       <p class="note">Redactie ToolMatch · bijgewerkt op {PRIVACY_NL()}</p>'''
 OVER='''      <h2>Wie we zijn</h2>
-      <p>ToolMatch wordt gemaakt door Redactie ToolMatch. We zoeken uit wat tools echt doen, wat ze per maand kosten en hoe ze met je gegevens omgaan. Dat zetten we in gewone taal op een rij, voor ondernemers die zelf hun tools kiezen: van zzp'ers tot kleine teams.</p>
+      <p>Bij ToolMatch zoeken we uit wat tools echt doen, wat ze per maand kosten en hoe ze met je gegevens omgaan. Dat zetten we in gewone taal op een rij, voor ondernemers die zelf hun tools kiezen: van zzp'ers tot kleine teams.</p>
 
       <h2>Zo werken we</h2>
       <ul>
@@ -419,7 +419,7 @@ OVER='''      <h2>Wie we zijn</h2>
 
       <p class="note">Redactie ToolMatch · bijgewerkt op 2 december 2026</p>'''
 open('privacy/index.html','w').write(sub('/privacy/','Privacy en cookies | ToolMatch','Hoe ToolMatch met je gegevens omgaat: statistieken alleen na Accepteren, en je keuze 12 maanden in browser en cookie.','Privacy en cookies','Privacy en cookies','ToolMatch verzamelt zo min mogelijk. Tot je een keuze maakt plaatsen we geen cookies en meten we niets.',PRIV))
-open('over/index.html','w').write(sub('/over/','Over ToolMatch: wie we zijn en hoe we werken','ToolMatch helpt ondernemers de juiste (AI-)tools kiezen. Lees hoe Redactie ToolMatch werkt: onafhankelijk, met echte prijzen en privacy als criterium.','Over ToolMatch','Over ToolMatch','ToolMatch helpt ondernemers de juiste (AI-)tools te kiezen, zonder geld en tijd te verspillen aan abonnementen die niet bij hun werk passen.',OVER))
+open('over/index.html','w').write(sub('/over/','Over ToolMatch: wie we zijn en hoe we werken','ToolMatch helpt ondernemers de juiste (AI-)tools kiezen. Lees hoe ToolMatch werkt: onafhankelijk, met echte prijzen en privacy als criterium.','Over ToolMatch','Over ToolMatch','ToolMatch helpt ondernemers de juiste (AI-)tools te kiezen, zonder geld en tijd te verspillen aan abonnementen die niet bij hun werk passen.',OVER))
 exec(open('scripts/pages.py').read())
 exec(open('scripts/spokes.py').read())
 exec(open('scripts/website_leads.py').read())
@@ -431,6 +431,7 @@ exec(open('scripts/leadinfo_prijs.py').read())
 exec(open('scripts/aitoolmatch_links.py').read())
 exec(open('scripts/aeo_0612.py').read())
 exec(open('scripts/audit_0612.py').read())
+exec(open('scripts/auteurs_0612.py').read())
 URLS+=SPOKES
 # Pagina's met schema-update 26-10: Article image (vergelijken/gids) en BreadcrumbList (losse pagina's).
 LASTMOD={u:'2026-10-26' for u in URLS if u in BC_LOSSE or (u.startswith(('/vergelijken/','/gids/')) and u not in ('/vergelijken/','/gids/'))}
@@ -533,3 +534,4 @@ leadinfo_inlinks()  # 4-12 partnerblog Leadinfo: hubkaart, inlinks en datum (na 
 aitoolmatch_inlinks()  # 4-12 kruisbestuiving naar aitoolmatch.nl (na leadinfo_inlinks)
 aeo_0612()  # 6-12 SEO/AEO-ronde: titels + direct antwoord (na aitoolmatch_inlinks)
 audit_0612()  # 6-12 audit: exacte zoektermen + AI Tool Match-blok op AI-teksten (na aeo_0612)
+auteurs_0612()  # 6-12 auteursnamen i.p.v. Redactie ToolMatch (laatste stap)

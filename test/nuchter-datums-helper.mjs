@@ -86,3 +86,6 @@ const SIMPLYBOOK_PRIJS_NIEUW = "Basic; betalingen, aanbetalingen en fooien bij h
 // Stijlregel 3-12-2026 (Dave): euroteken met spatie (€ 25). Geen feitelijke of rankingwijziging, dus hier gelijkgetrokken.
 export const normaliseerSimplybookPrijs = (code) => code.replaceAll(SIMPLYBOOK_PRIJS_OUD, SIMPLYBOOK_PRIJS_NIEUW).replace(/€ (?=\d)/g, '€');
 export const normaliseerStijlEnFeiten = (code) => normaliseerSimplybookPrijs(normaliseerStijl(code));
+// 6-12 audit: exacte zoekterm als H2 (websitebezoekers) en AI Tool Match-blok + title (ai-tekst-schrijven), bodywijziging.
+LATERE_REVISIE['/websitebezoekers-herkennen/'] = '2026-12-06';
+LATERE_REVISIE['/ai-tekst-schrijven/'] = '2026-12-06';

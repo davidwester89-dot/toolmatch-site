@@ -177,8 +177,8 @@ CAT=[]
 def cat(slug,title,desc,crumb,h1,lead,intro,tools,kies,faq,extra_src=(),na=''):
     CAT.append(dict(slug=slug,title=title,desc=desc,crumb=crumb,h1=h1,lead=lead,intro=intro,tools=tools,kies=kies,faq=faq,src=list(extra_src),na=na))
 
-cat('/ai-assistenten/','ChatGPT-alternatief kiezen: AI-assistenten | ToolMatch',
- 'De bekende AI-assistenten naast elkaar voor zakelijk gebruik: wat ze kosten, waar je gegevens staan en welke past bij Microsoft 365 of Google.',
+cat('/ai-assistenten/','AI-assistent kiezen: ChatGPT en alternatieven | ToolMatch',
+ 'Welke AI-assistent past bij je bedrijf? ChatGPT, Claude, Copilot, Gemini en Le Chat: prijs per gebruiker en of het in Microsoft 365 of Google past.',
  'AI-assistenten','AI-assistenten: ChatGPT en de alternatieven',
  'ChatGPT is de bekendste, maar niet de enige. Hier staan de algemene AI-assistenten naast elkaar: wat ze kosten, waar ze in je werk passen en wat er met je gegevens gebeurt.',
  f'''      <p>Een AI-assistent is een chatbot voor algemeen werk: een tekst opzetten, een lang document samenvatten, een idee uitwerken of een vraag uitzoeken. De grote verschillen zitten zelden in wat ze kunnen, maar in <strong>waar ze in je werk zitten</strong> (in Microsoft 365, in Google Workspace of als losse app), <strong>wat het per gebruiker kost</strong> en <strong>wat er met je invoer gebeurt</strong>.</p>
@@ -254,8 +254,8 @@ cat('/ai-notuleren/','AI-notulist kiezen: notuleren en transcriptie | ToolMatch'
   ('Mag ik een meeting opnemen met AI?','Vertel deelnemers vooraf dat je opneemt en waarvoor. In een opname staan persoonsgegevens, dus dan geldt ook de AVG.'),
   ('Is er een gratis AI-notulist?','Notta, Notuly, Otter en tl;dv hebben een gratis versie met beperkingen; bij Notuly zijn dat 3 gesprekken per maand. Bij Amberscript zagen we geen gratis versie op de prijspagina.')])
 
-cat('/crm-klein-bedrijf/','CRM voor een klein bedrijf: gratis en betaald | ToolMatch',
- 'Een eenvoudig CRM voor je klantgegevens, contactmomenten en offertes. Vergelijk gratis en betaalde CRM-systemen voor kleine bedrijven op prijs en limieten.',
+cat('/crm-klein-bedrijf/','CRM voor kleine bedrijven en zzp, ook gratis | ToolMatch',
+ 'Een eenvoudig CRM-systeem voor je kleine bedrijf of als zzp\'er: HubSpot, Pipedrive en Zoho naast elkaar. Welke is gratis en wat kost betaald per gebruiker?',
  'CRM','CRM voor een klein bedrijf',
  'Klantgegevens, contactmomenten en lopende offertes op één plek. Voor een klein bedrijf of zzp\'er is een eenvoudig CRM vaak genoeg. Dit zijn de opties.',
  f'''      <p>Een CRM is een adresboek met geheugen: wie je klanten zijn, wanneer je ze sprak en welke offertes nog openstaan. Voor een klein bedrijf is de belangrijkste vraag vaak niet welk systeem het meeste kan, maar <strong>hoeveel mensen het gebruiken</strong> en <strong>of je met een gratis versie begint</strong>.</p>
@@ -345,8 +345,8 @@ cat('/automatiseren-zonder-code/','Automatiseren zonder code: Zapier, Make en me
   ('Is er een gratis automatiseringstool?','Zapier en Make hebben een gratis versie met beperkingen; Power Automate heeft een gratis proefversie van 30 dagen. n8n kun je volgens de aanbieder zelf hosten met de Community Edition; de door n8n gehoste versie is betaald.'),
   ('Wat kost automatiseren?','Power Automate Premium kost € 13,00 per gebruiker per maand bij jaarbetaling (excl. btw) en n8n Starter € 20 per maand bij jaarbetaling, volgens de aanbieders. Het bedrag van Zapier Professional (750 taken) zie je op de prijspagina van Zapier. De prijs van Make konden we niet controleren.')])
 
-cat('/ai-chatbot-website/','Chatbot voor je website: AI-tools vergeleken | ToolMatch',
- 'Een AI-chatbot op je website die klantvragen beantwoordt. Vergelijk tools op prijs per gesprek of maand, Nederlands, overdracht naar een mens en AVG.',
+cat('/ai-chatbot-website/','Chatbot op je website: kosten en tools | ToolMatch',
+ 'Wat kost een chatbot op je website? Trengo, Intercom en Tidio naast elkaar: per maand, per gebruiker of per opgeloste vraag, en overdracht naar een mens.',
  'Chatbot op je website','Een AI-chatbot voor je website',
  'Een chatbot die veelgestelde vragen beantwoordt, ook buiten kantoortijd. Dit zijn de tools, en zo rekenen ze: per maand, per gebruiker of per opgeloste vraag.',
  f'''      <p>Een AI-chatbot op je website beantwoordt vragen op basis van je eigen informatie, zoals je veelgestelde vragen of je helpcenter. Kan de bot iets niet, dan moet de vraag bij een mens terechtkomen. Dat kan via een gedeelde inbox, of je kunt {L('/automatiseren-zonder-code/','vragen doorzetten naar je mail of CRM')}.</p>

@@ -12,7 +12,7 @@ AUD6_VERVANG={
 }
 AUD6_BLOK={
  '/ai-tekst-schrijven/':('Teksten in jouw eigen stijl laten maken',
-   'Een algemene schrijftool kent jouw producten, prijzen en schrijfstijl niet. Wil je een tool die dat wel doet, zoals productteksten voor je webshop of woningteksten voor makelaars? Bij <a href="https://aitoolmatch.nl/" rel="noopener">AI Tool Match</a> laat je zo’n tool op maat maken, vanaf €950 en met eerst een gratis demo.'),
+   'Een algemene schrijftool kent jouw producten, prijzen en schrijfstijl niet. Wil je een tool die dat wel doet, zoals productteksten voor je webshop of woningteksten voor makelaars? Bij <a href="https://aitoolmatch.nl/" rel="noopener">AI Tool Match</a> laat je zo’n tool op maat maken, vanaf €895 en met eerst een gratis demo.'),
 }
 AUD6_PAD=set(AUD6_VERVANG)|set(AUD6_BLOK)
 def audit_0612():

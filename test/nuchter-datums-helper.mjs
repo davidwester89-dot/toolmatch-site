@@ -92,3 +92,6 @@ export const normaliseerStijlEnFeiten = (code) => normaliseerSimplybookPrijs(nor
 // 6-12 audit: exacte zoekterm als H2 (websitebezoekers) en AI Tool Match-blok + title (ai-tekst-schrijven), bodywijziging.
 LATERE_REVISIE['/websitebezoekers-herkennen/'] = '2026-12-06';
 LATERE_REVISIE['/ai-tekst-schrijven/'] = '2026-12-06';
+// 12-12 AITM-prijs in de kruislink (€950 -> €895): bodywijziging op deze twee pagina's.
+LATERE_REVISIE['/ai-mail-en-offertes/'] = '2026-12-12';
+LATERE_REVISIE['/ai-tekst-schrijven/'] = '2026-12-12';

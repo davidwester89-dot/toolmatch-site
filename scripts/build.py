@@ -535,3 +535,11 @@ aitoolmatch_inlinks()  # 4-12 kruisbestuiving naar aitoolmatch.nl (na leadinfo_i
 aeo_0612()  # 6-12 SEO/AEO-ronde: titels + direct antwoord (na aitoolmatch_inlinks)
 audit_0612()  # 6-12 audit: exacte zoektermen + AI Tool Match-blok op AI-teksten (na aeo_0612)
 auteurs_0612()  # 6-12 auteursnamen i.p.v. Redactie ToolMatch (laatste stap)
+# 12-12 AITM-prijs in de kruislink (vanaf €895): bodywijziging, dus datum en lastmod 12-12 op deze twee pagina's.
+PRIJS1212_UPD='2026-12-12'
+for _u in ('/ai-mail-en-offertes/','/ai-tekst-schrijven/'):
+    _f=_u.strip('/')+'/index.html'; _h=open(_f,encoding='utf-8').read()
+    open(_f,'w',encoding='utf-8').write(nuchter_html(_h, vloer=PRIJS1212_UPD))
+_sm=open('sitemap.xml').read()
+for _u in ('/ai-mail-en-offertes/','/ai-tekst-schrijven/'): _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+PRIJS1212_UPD, _sm)
+open('sitemap.xml','w').write(_sm)

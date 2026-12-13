@@ -284,7 +284,8 @@ test('Zapier- en n8n-knoppen waren byte-gelijk tot 17-11; sinds 17-11 neutrale b
   // 2-12 sitecheck: partnerzin kort en datum 2-12; verder byte-gelijk.
   const nootKort = (h0) => { const h = h0.replace(/€(?=\d)/g, '€ '); /* stijlregel € 25, 3-12 */ return h.replaceAll('Sommige links zijn partnerlinks; dat verandert de volgorde nooit.', 'Sommige links zijn partnerlinks.').replaceAll('"dateModified": "2026-11-10"', '"dateModified": "2026-12-03"').replaceAll('bijgewerkt op 10 november 2026', 'bijgewerkt op 3 december 2026'); };
   // Auteursnamen 6-12: byline, schema-auteur en datum terug naar de vorige stand; verder byte-gelijk.
-  const vsOud = vs.replace(/Door (?:Martijn Kuipers|Iris van den Berg|Stefan Koster) · /g, 'Redactie ToolMatch · ').replace(/"author": \{\n(\s*)"@type": "Person",\n\s*"name": "[^"]+"\n(\s*)\}/, (m, a, b) => `"author": {\n${a}"@type": "Organization",\n${a}"name": "Redactie ToolMatch",\n${a}"@id": "https://toolmatch.nl/#organization"\n${b}}`).replaceAll('2026-12-06', '2026-12-03').replaceAll('6 december 2026', '3 december 2026');
+  // Favicon-tags 13-12: .ico en apple-touch-icon erbij; verder byte-gelijk.
+  const vsOud = vs.replace('<link rel="icon" href="/favicon.ico" sizes="32x32">\n', '').replace('<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n', '').replace(/Door (?:Martijn Kuipers|Iris van den Berg|Stefan Koster) · /g, 'Redactie ToolMatch · ').replace(/"author": \{\n(\s*)"@type": "Person",\n\s*"name": "[^"]+"\n(\s*)\}/, (m, a, b) => `"author": {\n${a}"@type": "Organization",\n${a}"name": "Redactie ToolMatch",\n${a}"@id": "https://toolmatch.nl/#organization"\n${b}}`).replaceAll('2026-12-06', '2026-12-03').replaceAll('6 december 2026', '3 december 2026');
   assert.equal(vsOud, metGedeeldeLayout(nootKort(parentVs).replace(' Door Redactie ToolMatch.</p>', '</p>'), vsOud));
   assert.match(vs, /pc=toolmatch/);
   assert.match(vs, /"dateModified": "2026-12-06"/); // auteursnamen 6-12

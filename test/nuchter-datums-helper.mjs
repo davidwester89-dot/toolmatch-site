@@ -97,3 +97,5 @@ LATERE_REVISIE['/ai-mail-en-offertes/'] = '2026-12-12';
 LATERE_REVISIE['/ai-tekst-schrijven/'] = '2026-12-12';
 // 14-12 partnerblog SimplyBook.me prijzen: kaart op hub /gids/, inlinks op salon en afspraken, gratis plan 10 boekingen (bodywijziging).
 for (const p of ['/gids/', '/boekingssysteem-salon/', '/online-afspraken-plannen/', '/gids/simplybook-prijzen/']) LATERE_REVISIE[p] = '2026-12-14';
+// 14-12 taalronde: "€ 895" in de AITM-kruislink en "voor maximaal" (Leadinfo, NordVPN), bodywijziging.
+for (const p of ['/ai-mail-en-offertes/', '/ai-tekst-schrijven/', '/gids/leadinfo-prijs/', '/gids/nordvpn-voor-ondernemers/']) LATERE_REVISIE[p] = '2026-12-14';

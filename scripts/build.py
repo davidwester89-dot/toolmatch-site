@@ -548,3 +548,12 @@ _sm=open('sitemap.xml').read()
 for _u in ('/ai-mail-en-offertes/','/ai-tekst-schrijven/'): _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+PRIJS1212_UPD, _sm)
 open('sitemap.xml','w').write(_sm)
 simplybook_inlinks()  # 14-12 partnerblog SimplyBook.me: hubkaart, inlinks, feitcorrectie en datum (laatste stap)
+# 14-12 taalronde: "€ 895" (AITM-kruislink) en "voor maximaal" (Leadinfo, NordVPN): bodywijziging, dus datum en lastmod 14-12 (laatste stap).
+TAAL1412_UPD='2026-12-14'
+TAAL1412_PAD=('/ai-mail-en-offertes/','/ai-tekst-schrijven/','/gids/leadinfo-prijs/','/gids/nordvpn-voor-ondernemers/')
+for _u in TAAL1412_PAD:
+    _f=_u.strip('/')+'/index.html'; _h=open(_f,encoding='utf-8').read()
+    open(_f,'w',encoding='utf-8').write(nuchter_html(_h, vloer=TAAL1412_UPD))
+_sm=open('sitemap.xml').read()
+for _u in TAAL1412_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+TAAL1412_UPD, _sm)
+open('sitemap.xml','w').write(_sm)

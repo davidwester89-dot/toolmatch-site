@@ -137,6 +137,8 @@ test('external tool buttons carry an aria-label with vendor, product and new-tab
       const tab = zelfdeTab ? '' : ' (opent in een nieuw tabblad)';
       const want = (prod.startsWith(v + ' ') ? `Naar de site van ${prod}` : `Naar de site van ${v}${t.vendor && prod !== v ? ` (${prod})` : ''}`) + tab;
       const zicht = m[0] && h.slice(h.indexOf(m[0]) + m[0].length).split('<')[0];
+      // 14-12: partnerblogs in /gids/ hebben beschrijvende CTA-teksten met de merknaam; label = zichtbare tekst + tabmelding (label-in-name).
+      if (/^gids\/[^/]+\/index\.html$/.test(f) && /data-cta="partner"/.test(m[0]) && zicht.includes(v) && m[0].includes(`aria-label="${ent(zicht + tab)}"`)) { n++; continue; }
       assert.ok(want.startsWith(zicht), 'label-in-name: ' + zicht + ' / ' + want);
       assert.ok(!/\([^)]*\(/.test(want), 'nested parentheses: ' + want);
       assert.ok(m[0].includes(`aria-label="${ent(want)}"`), f + ' ' + m[1] + ' ' + m[0]);

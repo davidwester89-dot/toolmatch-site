@@ -20,7 +20,7 @@ NVPN_BODY=f'''      <h2 id="waarom">Waarom een VPN als ondernemer</h2>
       <p>Je werkt in de trein, in een hotel of bij een klant op het gastnetwerk. Op zo’n openbaar netwerk kun je niet zien wie er meekijkt. Een VPN versleutelt de verbinding tussen je laptop of telefoon en de VPN-server. Zo blijven je mail, je boekhouding en de bestanden van klanten buiten bereik van anderen op hetzelfde netwerk.</p>
       <p>Een VPN vervangt geen goede wachtwoorden of tweestapsverificatie. Het is een extra laag voor als je buiten je eigen kantoor werkt. Welke gegevens je beter helemaal niet in online tools zet, lees je in {L('/gids/ai-veilig-gebruiken/','AI veilig gebruiken in je bedrijf')}.</p>
       <h2 id="abonnementen">De drie abonnementen</h2>
-      <p>NordVPN heeft drie abonnementen. In alle drie zit de VPN voor tot 10 apparaten tegelijk, bescherming tegen scams en phishing en een melding als je e-mailadres in een datalek opduikt.</p>
+      <p>NordVPN heeft drie abonnementen. In alle drie zit de VPN voor maximaal 10 apparaten tegelijk, bescherming tegen scams en phishing en een melding als je e-mailadres in een datalek opduikt.</p>
       <ul>
         <li><strong>Basic:</strong> alleen de VPN met de basisbescherming. Genoeg als je vooral veilig wilt werken op openbare wifi.</li>
         <li><strong>Complete:</strong> daarbovenop antivirus, een advertentie- en trackerblocker, een wachtwoordmanager en 1 TB versleutelde cloudopslag. Volgens NordVPN het populairste abonnement.</li>
@@ -42,7 +42,7 @@ NVPN_BODY=f'''      <h2 id="waarom">Waarom een VPN als ondernemer</h2>
 '''+met_noot(f'''      <div class="results">
       <article class="res">
         <h3>NordVPN{PTAG}</h3>
-        <p>VPN voor tot 10 apparaten, met 30 dagen geld-terug-garantie.</p>
+        <p>VPN voor maximaal 10 apparaten, met 30 dagen geld-terug-garantie.</p>
         <p>{NV_KNOP}</p>
       </article>
       </div>

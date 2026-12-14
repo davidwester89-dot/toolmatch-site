@@ -11,7 +11,7 @@ def LI_KNOP(tekst,pos):
     return f'<a class="btn" href="{E(_LI_PL)}" rel="sponsored nofollow noopener" target="_blank" data-vendor="leadinfo" data-cta="partner" data-pos="{pos}" aria-label="{tekst} (opent in een nieuw tabblad)">{tekst}</a>'
 
 LIP_FAQ=[
- ('Wat kost Leadinfo per maand?','Starter kost € 69 per maand bij jaarlijkse betaling, voor tot 50 herkende bedrijven per maand. Scale begint bij € 159, Pro bij € 359.'),
+ ('Wat kost Leadinfo per maand?','Starter kost € 69 per maand bij jaarlijkse betaling, voor maximaal 50 herkende bedrijven per maand. Scale begint bij € 159, Pro bij € 359.'),
  ('Kan ik Leadinfo gratis proberen?','Ja, 14 dagen, zonder creditcard.'),
  ('Ziet Leadinfo ook particulieren?','Nee. Leadinfo herkent alleen bedrijven. Bezoek van thuis en via internetproviders valt weg.'),
  ('Telt een bedrijf dat vaker terugkomt dubbel?','Nee, een bedrijf telt één keer per maand, ook als het vaker terugkomt.'),

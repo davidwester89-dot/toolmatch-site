@@ -285,10 +285,11 @@ test('Zapier- en n8n-knoppen waren byte-gelijk tot 17-11; sinds 17-11 neutrale b
   const nootKort = (h0) => { const h = h0.replace(/€(?=\d)/g, '€ '); /* stijlregel € 25, 3-12 */ return h.replaceAll('Sommige links zijn partnerlinks; dat verandert de volgorde nooit.', 'Sommige links zijn partnerlinks.').replaceAll('"dateModified": "2026-11-10"', '"dateModified": "2026-12-03"').replaceAll('bijgewerkt op 10 november 2026', 'bijgewerkt op 3 december 2026'); };
   // Auteursnamen 6-12: byline, schema-auteur en datum terug naar de vorige stand; verder byte-gelijk.
   // Favicon-tags 13-12: .ico en apple-touch-icon erbij; verder byte-gelijk.
-  const vsOud = vs.replace('<link rel="icon" href="/favicon.ico" sizes="32x32">\n', '').replace('<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n', '').replace(/Door (?:Martijn Kuipers|Iris van den Berg|Stefan Koster) · /g, 'Redactie ToolMatch · ').replace(/"author": \{\n(\s*)"@type": "Person",\n\s*"name": "[^"]+"\n(\s*)\}/, (m, a, b) => `"author": {\n${a}"@type": "Organization",\n${a}"name": "Redactie ToolMatch",\n${a}"@id": "https://toolmatch.nl/#organization"\n${b}}`).replaceAll('2026-12-06', '2026-12-03').replaceAll('6 december 2026', '3 december 2026');
+  // 15-12: inlink naar de Make-gids en datum 15-12 terug naar de vorige stand.
+  const vsOud = vs.replace(' Hoe je met Make begint, staat in <a href="/gids/make-voor-ondernemers/">Make voor ondernemers</a>.', '').replaceAll('2026-12-15', '2026-12-06').replaceAll('15 december 2026', '6 december 2026').replace('<link rel="icon" href="/favicon.ico" sizes="32x32">\n', '').replace('<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n', '').replace(/Door (?:Martijn Kuipers|Iris van den Berg|Stefan Koster) · /g, 'Redactie ToolMatch · ').replace(/"author": \{\n(\s*)"@type": "Person",\n\s*"name": "[^"]+"\n(\s*)\}/, (m, a, b) => `"author": {\n${a}"@type": "Organization",\n${a}"name": "Redactie ToolMatch",\n${a}"@id": "https://toolmatch.nl/#organization"\n${b}}`).replaceAll('2026-12-06', '2026-12-03').replaceAll('6 december 2026', '3 december 2026');
   assert.equal(vsOud, metGedeeldeLayout(nootKort(parentVs).replace(' Door Redactie ToolMatch.</p>', '</p>'), vsOud));
   assert.match(vs, /pc=toolmatch/);
-  assert.match(vs, /"dateModified": "2026-12-06"/); // auteursnamen 6-12
+  assert.match(vs, /"dateModified": "2026-12-15"/); // inlink Make-gids 15-12
   // Keuzehulp: geen uitzondering per merk; Zapier en n8n vallen onder !o.partner (bronlink).
   assert.doesNotMatch(khJs, /t\.id === 'zapier'|t\.id === 'n8n'|includes\('zapier'|includes\('n8n'/);
   assert.equal(uitgaand(TOOLS.find((t) => t.id === 'zapier')).partner, false);
@@ -300,13 +301,13 @@ test('Zapier- en n8n-knoppen waren byte-gelijk tot 17-11; sinds 17-11 neutrale b
 
 test('L7: automatiseren 17-11 (Zapier/n8n-bronlink); gids, /gids/ en vs-Make blijven 10-11', () => {
   const sm = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.ok(sm.includes(`<loc>https://toolmatch.nl/automatiseren-zonder-code/</loc><lastmod>2026-12-06</lastmod>`)); // 4-12 aitoolmatch-sectie // auteursnamen 6-12
+  assert.ok(sm.includes(`<loc>https://toolmatch.nl/automatiseren-zonder-code/</loc><lastmod>2026-12-15</lastmod>`)); // 15-12 inlink Make-gids; 4-12 aitoolmatch-sectie // auteursnamen 6-12
   for (const p of ['/gids/canva-voor-ondernemers/', '/gids/', '/vergelijken/zapier-vs-make-vs-n8n/', '/vergelijken/']) {
     assert.ok(sm.includes(`<loc>https://toolmatch.nl${p}</loc><lastmod>${revisieDatum(p, '2026-11-10')}</lastmod>`), p);
   }
   const auto = readFileSync(join(ROOT, 'automatiseren-zonder-code/index.html'), 'utf8');
-  assert.match(auto, /"dateModified": "2026-12-06"/); // 2-12: partnerzin kort; 4-12 aitoolmatch-sectie // auteursnamen 6-12
-  assert.match(auto, /bijgewerkt op 6 december 2026/); // auteursnamen 6-12
+  assert.match(auto, /"dateModified": "2026-12-15"/); // 15-12 inlink Make-gids
+  assert.match(auto, /bijgewerkt op 15 december 2026/);
   const gids = readFileSync(join(ROOT, 'gids/canva-voor-ondernemers/index.html'), 'utf8');
   const d = revisieDatum('/gids/canva-voor-ondernemers/', '2026-11-18');
   assert.match(gids, new RegExp(`"datePublished": "2026-11-10",\\s*"dateModified": "${d}"`));

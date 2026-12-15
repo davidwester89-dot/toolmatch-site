@@ -83,7 +83,7 @@ test('Make-partnerlink: href en rel op de vergelijking, de categoriepagina en de
   assert.match(blok, /href="https:\/\/n8n\.io\/" rel="noopener"/);
   assert.doesNotMatch(kh, /pc=toolmatch/);
 
-  const elders = paginas().filter((p) => !p.endsWith('vergelijken/zapier-vs-make-vs-n8n/index.html') && !p.endsWith('automatiseren-zonder-code/index.html'));
+  const elders = paginas().filter((p) => !p.endsWith('vergelijken/zapier-vs-make-vs-n8n/index.html') && !p.endsWith('automatiseren-zonder-code/index.html') && !p.endsWith('gids/make-voor-ondernemers/index.html')); // 15-12: Make-gids is de partnerblog
   for (const p of elders) assert.doesNotMatch(readFileSync(p, 'utf8'), /pc=toolmatch/, p);
 });
 
@@ -110,10 +110,10 @@ test('Make-partnerlink: volgorde en datums blijven', () => {
   assert.doesNotMatch(readFileSync('js/lib/tools.js', 'utf8'), /pc=toolmatch|sponsored/);
 
   assert.match(vs, /"datePublished": "2026-10-20"/);
-  assert.match(vs, /"dateModified": "2026-12-06"/); // 2-12: partnerzin kort // auteursnamen 6-12
-  assert.match(vs, /bijgewerkt op 6 december 2026/); // auteursnamen 6-12
-  assert.match(auto, /"dateModified": "2026-12-06"/);  // 2-12: partnerzin kort; 4-12 aitoolmatch-sectie // auteursnamen 6-12
-  assert.match(auto, /bijgewerkt op 6 december 2026/); // auteursnamen 6-12
+  assert.match(vs, /"dateModified": "2026-12-15"/); // inlink Make-gids 15-12
+  assert.match(vs, /bijgewerkt op 15 december 2026/);
+  assert.match(auto, /"dateModified": "2026-12-15"/);  // inlink Make-gids 15-12
+  assert.match(auto, /bijgewerkt op 15 december 2026/);
   assert.match(kh, new RegExp(`"dateModified": "${revisieDatum('/keuzehulp/', '2026-11-18')}"`));
   assert.match(kh, new RegExp(`bijgewerkt op ${revisieDatumZichtbaar('/keuzehulp/', '2026-11-18')}`));
   const hub = readFileSync('vergelijken/index.html', 'utf8');
@@ -124,8 +124,8 @@ test('Make-partnerlink: volgorde en datums blijven', () => {
   assert.match(priv, /ijgewerkt op 6 december 2026/);
   assert.match(priv, /<h2>Links naar aanbieders<\/h2>\n      <p>Klik je door naar een aanbieder of neem je daar een abonnement, dan geldt de privacyverklaring van die aanbieder\.<\/p>\n      <p>Partnerlinks worden bij de knoppen vermeld\. Sommige lopen via een affiliatenetwerk \(Daisycon of Impact\)\. Dat netwerk plaatst op zijn eigen domein een cookie of klik-ID, om vast te leggen dat je via ToolMatch kwam\. Andere partnerlinks gaan rechtstreeks naar de aanbieder \(nu Make, Cal\.com, Metricool en SimplyBook\.me, via een trackingcode in de link\); dan kan de aanbieder zelf op het eigen domein een cookie of klik-ID zetten\. Sluit je iets af, dan kunnen wij daardoor een vergoeding krijgen\. Het netwerk of de aanbieder is zelf verantwoordelijk voor die gegevens; zie het privacybeleid van <a href="https:\/\/daisycon\.com\/en\/legal-information\/privacy-policy\/" rel="noopener">Daisycon<\/a>, <a href="https:\/\/impact\.com\/privacy-policy\/" rel="noopener">Impact<\/a>, <a href="https:\/\/www\.make\.com\/en\/privacy-notice" rel="noopener">Make<\/a>, <a href="https:\/\/cal\.com\/privacy" rel="noopener">Cal\.com<\/a>, <a href="https:\/\/metricool\.com\/privacy-policy\/" rel="noopener">Metricool<\/a> en <a href="https:\/\/simplybook\.me\/en\/policy" rel="noopener">SimplyBook\.me<\/a>\.<\/p>/);
   assert.doesNotMatch(priv, /pc=toolmatch/);
-  assert.ok(sm.includes('<loc>https://toolmatch.nl/vergelijken/zapier-vs-make-vs-n8n/</loc><lastmod>2026-12-06</lastmod>')); // auteursnamen 6-12
-  assert.ok(sm.includes('<loc>https://toolmatch.nl/automatiseren-zonder-code/</loc><lastmod>2026-12-06</lastmod>')); // 2-12: partnerzin kort; 4-12 aitoolmatch-sectie // auteursnamen 6-12
+  assert.ok(sm.includes('<loc>https://toolmatch.nl/vergelijken/zapier-vs-make-vs-n8n/</loc><lastmod>2026-12-15</lastmod>')); // inlink Make-gids 15-12
+  assert.ok(sm.includes('<loc>https://toolmatch.nl/automatiseren-zonder-code/</loc><lastmod>2026-12-15</lastmod>')); // 15-12 inlink Make-gids; 2-12: partnerzin kort; 4-12 aitoolmatch-sectie // auteursnamen 6-12
   assert.ok(sm.includes('<loc>https://toolmatch.nl/vergelijken/</loc><lastmod>2026-12-06</lastmod>')); // auteursnamen 6-12
   assert.ok(sm.includes(`<loc>https://toolmatch.nl/keuzehulp/</loc><lastmod>${revisieDatum('/keuzehulp/', '2026-11-18')}</lastmod>`));
   assert.ok(sm.includes('<loc>https://toolmatch.nl/privacy/</loc><lastmod>2026-12-06</lastmod>')); // auteursnamen 6-12

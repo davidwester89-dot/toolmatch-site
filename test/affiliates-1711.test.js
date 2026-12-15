@@ -167,7 +167,7 @@ test('L7 17-11: alleen pagina\'s met bodywijziging; hubs niet gelift; lastmod ni
     ['online-afspraken-plannen/index.html', new RegExp(`"dateModified": "${revisieDatum('/online-afspraken-plannen/', '2026-11-18')}"`), new RegExp(`bijgewerkt op ${revisieDatumZichtbaar('/online-afspraken-plannen/', '2026-11-18')}`)],
     // partners eerst 2-12: deze drie categoriepagina's dragen nu 2 december
     ['social-media-inplannen/index.html', /"dateModified": "2026-12-06"/, /bijgewerkt op 6 december 2026/], // euroteken 3-12, AEO-lead 6-12
-    ['ai-assistenten/index.html', /"dateModified": "2026-12-06"/, /bijgewerkt op 6 december 2026/] /* auteursnamen 6-12 */, // euroteken 3-12, aitoolmatch-sectie 4-12
+    ['ai-assistenten/index.html', /"dateModified": "2026-12-15"/, /bijgewerkt op 15 december 2026/] /* partnerblog Gemini 15-12 */ /* auteursnamen 6-12 */, // euroteken 3-12, aitoolmatch-sectie 4-12
     ['ai-mail-en-offertes/index.html', /"dateModified": "2026-12-14"/, /bijgewerkt op 14 december 2026/] /* taalronde 14-12 */ /* auteursnamen 6-12 */, // euroteken 3-12, aitoolmatch-sectie 4-12
     ['ai-presentatie-maken/index.html', /"datePublished": "2026-11-03",\s*"dateModified": "2026-12-06"/, /bijgewerkt op <time datetime="2026-12-06">6 december 2026<\/time>/] /* auteursnamen 6-12 */, // 2-12: partnerzin kort
     ['keuzehulp/index.html', new RegExp(`"dateModified": "${revisieDatum('/keuzehulp/', '2026-11-18')}"`), new RegExp(`bijgewerkt op ${revisieDatumZichtbaar('/keuzehulp/', '2026-11-18')}`)],

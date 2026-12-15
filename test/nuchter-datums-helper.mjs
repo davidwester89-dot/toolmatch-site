@@ -99,3 +99,5 @@ LATERE_REVISIE['/ai-tekst-schrijven/'] = '2026-12-12';
 for (const p of ['/gids/', '/boekingssysteem-salon/', '/online-afspraken-plannen/', '/gids/simplybook-prijzen/']) LATERE_REVISIE[p] = '2026-12-14';
 // 14-12 taalronde: "€ 895" in de AITM-kruislink en "voor maximaal" (Leadinfo, NordVPN), bodywijziging.
 for (const p of ['/ai-mail-en-offertes/', '/ai-tekst-schrijven/', '/gids/leadinfo-prijs/', '/gids/nordvpn-voor-ondernemers/']) LATERE_REVISIE[p] = '2026-12-14';
+// 15-12 partnerblogs Make + Gemini in Google Workspace: hubkaarten op /gids/ en inlinks (bodywijziging).
+for (const p of ['/gids/', '/automatiseren-zonder-code/', '/vergelijken/zapier-vs-make-vs-n8n/', '/ai-assistenten/', '/vergelijken/chatgpt-vs-gemini/', '/gids/wat-kosten-ai-abonnementen/', '/gids/make-voor-ondernemers/', '/gids/gemini-google-workspace-prijs/']) LATERE_REVISIE[p] = '2026-12-15';

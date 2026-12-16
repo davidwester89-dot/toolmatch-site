@@ -1,0 +1,49 @@
+# ToolMatch
+
+> Welke (AI-)tools heb je als ondernemer echt nodig? ToolMatch helpt je kiezen op wat je doet, wat het per maand kost en waar je gegevens staan.
+
+Website: https://toolmatch.nl/
+
+## Belangrijkste pagina's
+- [Keuzehulp: welke (AI-)tool past bij jou?](https://toolmatch.nl/keuzehulp/): Beantwoord 5 vragen en zie welke (AI-)tools passen bij je doel, budget, team en privacy-eisen. Gratis, zonder account, met bronnen.
+- [AI-assistent kiezen: ChatGPT en alternatieven](https://toolmatch.nl/ai-assistenten/): Welke AI-assistent past bij je bedrijf? ChatGPT, Claude, Copilot, Gemini en Le Chat: prijs per gebruiker en of het in Microsoft 365 of Google past.
+- [AI tekst schrijven in het Nederlands: tools](https://toolmatch.nl/ai-tekst-schrijven/): Welke AI-tool schrijft goed Nederlands voor je website, blog of LinkedIn? Vergelijk schrijfassistenten op prijs, kwaliteit van het Nederlands en privacy.
+- [AI voor offertes en zakelijke mail: welke tool?](https://toolmatch.nl/ai-mail-en-offertes/): Sneller een offerte, voorstel of zakelijke mail opstellen met AI. Zie welke tools in Outlook of Google Mail werken, wat ze kosten en wat je zelf moet checken.
+- [AI-notulist kiezen: notuleren en transcriptie](https://toolmatch.nl/ai-notuleren/): Meetings laten notuleren met AI, in Teams of aan tafel. Vergelijk AI-notulisten op Nederlands, waar je opnames staan, verwerkersovereenkomst en prijs.
+- [CRM voor kleine bedrijven en zzp, ook gratis](https://toolmatch.nl/crm-klein-bedrijf/): Een eenvoudig CRM-systeem voor je kleine bedrijf of als zzp'er: HubSpot, Pipedrive en Zoho naast elkaar. Welke is gratis en wat kost betaald per gebruiker?
+- [Online afsprakenplanner vergelijken](https://toolmatch.nl/online-afspraken-plannen/): Laat klanten zelf een afspraak kiezen in je agenda. Vergelijk tools voor online afspraken plannen op koppelingen, herinneringen, betalen vooraf en prijs.
+- [AI voor afbeeldingen, logo’s en presentaties](https://toolmatch.nl/ai-afbeeldingen-en-ontwerp/): Beelden, een logo of een presentatie maken met AI. Vergelijk ontwerptools op wat de gratis versie kan, de prijs en of je het beeld zakelijk mag gebruiken.
+- [Social media inplannen: 3 planners vergeleken](https://toolmatch.nl/social-media-inplannen/): Je posts voor LinkedIn, Instagram en Facebook vooruit inplannen. Vergelijk social media planners op kanalen, gratis versie, AI-hulp en prijs per maand.
+- [Automatiseren zonder code: Zapier, Make en meer](https://toolmatch.nl/automatiseren-zonder-code/): Terugkerend werk vanzelf laten gaan door je apps te koppelen, zonder code. Zie welke automatiseringstool past en hoe de kosten meegroeien met je taken.
+- [Chatbot op je website: kosten en tools](https://toolmatch.nl/ai-chatbot-website/): Wat kost een chatbot op je website? Trengo, Intercom en Tidio naast elkaar: per maand, per gebruiker of per opgeloste vraag, en overdracht naar een mens.
+- [AI voor data-analyse en dashboards: welke tool?](https://toolmatch.nl/ai-data-analyse/): Je cijfers laten analyseren met AI of in een dashboard zetten. Vergelijk ChatGPT, Looker Studio en Power BI op prijs, koppelingen en benodigde kennis.
+- [ChatGPT vs Copilot: verschil, prijs en keuze](https://toolmatch.nl/vergelijken/chatgpt-vs-copilot/): ChatGPT of Copilot Business voor je bedrijf? We zetten prijs, koppeling met Word, Outlook en Teams, en wat er met je gegevens gebeurt naast elkaar.
+- [ChatGPT vs Gemini: welke past bij je bedrijf?](https://toolmatch.nl/vergelijken/chatgpt-vs-gemini/): ChatGPT of Google Gemini? Vergelijk prijs, wat de gratis versie kan, koppeling met Google Mail, Docs en Drive, en hoe goed beide Nederlands schrijven.
+- [ChatGPT vs Claude: verschil voor ondernemers](https://toolmatch.nl/vergelijken/chatgpt-vs-claude/): ChatGPT of Claude? We vergelijken de prijs per maand, schrijven in het Nederlands, werken met lange documenten en de zakelijke abonnementen.
+- [Zapier vs Make vs n8n: welke past bij jou?](https://toolmatch.nl/vergelijken/zapier-vs-make-vs-n8n/): Zapier, Make of n8n? Vergelijk gemak, prijs per taak of operatie, waar je gegevens staan en wat je zelf moet beheren als je n8n zelf host.
+- [AI-tools vergelijken: alle vergelijkingen](https://toolmatch.nl/vergelijken/): Alle vergelijkingen van ToolMatch op een rij: ChatGPT tegen Copilot, Gemini en Claude, en Zapier tegen Make en n8n. Met prijzen, bronnen en datum.
+- [AI-vertaaltools voor je bedrijf: DeepL en meer](https://toolmatch.nl/ai-vertalen/): Zakelijke teksten en documenten vertalen met AI. Vergelijk DeepL, Google Translate en AI-assistenten op kwaliteit, privacy van je bestanden en prijs.
+- [Gidsen: AI veilig en slim gebruiken](https://toolmatch.nl/gids/): Praktische gidsen voor ondernemers: AI veilig gebruiken, wat de AI Act van je vraagt, een AI-beleid opstellen en wat AI-abonnementen echt kosten.
+- [Website maken met AI: 4 opties vergeleken](https://toolmatch.nl/ai-website-maken/): Een website maken met AI? Hostinger, JouwWeb, Wix en WordPress naast elkaar: prijs per maand, verlengprijs, looptijd, domein, e-mail en webshop.
+- [Wie bezoekt mijn website? Bedrijven herkennen](https://toolmatch.nl/websitebezoekers-herkennen/): Welke bedrijven bezoeken je website? Zo werken Albacross, Leadfeeder en Leadinfo, wat ze per maand kosten en wat de AVG van je vraagt.
+- [AI presentatie maken: tools en prijzen voor ondernemers](https://toolmatch.nl/ai-presentatie-maken/): Presentatie maken met AI? Canva, Copilot in PowerPoint en Gemini in Google Slides naast elkaar: wat gratis kan, wat het kost en of het Nederlands kan.
+- [Boekingssysteem salon: zo kies je voor kapper of beauty](https://toolmatch.nl/boekingssysteem-salon/): Een boekingssysteem voor je salon kiezen? Waar je op let: online boeken via je website, herinneringen tegen no-shows, aanbetaling en kosten per maand.
+
+## Gidsen
+- [AI gebruiken in je bedrijf: een stappenplan](https://toolmatch.nl/gids/ai-gebruiken-in-je-bedrijf/): Zo begin je met AI in je bedrijf: kies de taken die tijd kosten, test met echt werk, regel privacy en houd de abonnementen klein. Met praktijkvoorbeelden.
+- [ChatGPT en AI veilig gebruiken in je bedrijf](https://toolmatch.nl/gids/ai-veilig-gebruiken/): Wat mag je wel en niet in ChatGPT of Copilot typen? Zo zet je training uit, kies je een zakelijk abonnement en regel je een verwerkersovereenkomst.
+- [AI Act voor ondernemers: wat moet je regelen?](https://toolmatch.nl/gids/ai-act-ondernemers/): Wat vraagt de AI-verordening van jou als je AI-tools gebruikt? Over AI-geletterdheid, de data uit de wet en wat een klein bedrijf echt moet doen.
+- [AI-beleid opstellen, met voorbeeld](https://toolmatch.nl/gids/ai-beleid-opstellen/): Een kort AI-beleid voor je team: welke tools mogen, welke gegevens nooit in een AI-tool gaan en wie controleert. Met een voorbeeld dat je kunt aanpassen.
+- [Wat kost ChatGPT Plus? AI-abonnementen 2026](https://toolmatch.nl/gids/wat-kosten-ai-abonnementen/): ChatGPT Plus kost € 23 per maand (btw niet vermeld), Claude Pro € 18 excl. btw. Ook Copilot en Gemini, privé en zakelijk, met bron en datum per prijs.
+- [AI-prompts voor ondernemers: voorbeelden](https://toolmatch.nl/gids/prompts-voor-ondernemers/): Kant-en-klare prompts voor je werk: een offertemail, een LinkedIn-post, een samenvatting van een meeting. Kopieer, pas aan en controleer het resultaat.
+- [Canva voor ondernemers: Free vs Pro en prijzen](https://toolmatch.nl/gids/canva-voor-ondernemers/): Canva Free vs Pro voor zzp’ers: templates, merkkit, prijzen in euro van Canva, en wanneer Copilot of Gemini genoeg is voor social en presentaties.
+- [NordVPN voor ondernemers: abonnementen en prijzen](https://toolmatch.nl/gids/nordvpn-voor-ondernemers/): NordVPN voor zzp’ers en kleine bedrijven: wat Basic, Complete en Ultimate Max bieden, wat ze per maand en per jaar kosten en wanneer NordLayer beter past.
+- [Leadinfo prijs: wat kost het en voor wie is het?](https://toolmatch.nl/gids/leadinfo-prijs/): Wat kost Leadinfo per maand? De pakketten Starter, Scale en Pro uitgelegd, wat je per pakket krijgt en voor welk bedrijf het loont.
+- [SimplyBook.me prijzen: welk pakket past bij je bedrijf?](https://toolmatch.nl/gids/simplybook-prijzen/): Wat kost SimplyBook.me? Gratis, Basic, Standaard en Premium naast elkaar, met het aantal boekingen per maand en voor wie elk pakket past.
+- [Make voor ondernemers: zo automatiseer je zonder code](https://toolmatch.nl/gids/make-voor-ondernemers/): Wat is Make en wat kost automatiseren? De pakketten Free, Core, Pro en Teams, hoe credits werken en drie voorbeelden voor een klein bedrijf.
+- [Gemini in Google Workspace: wat kost het per gebruiker?](https://toolmatch.nl/gids/gemini-google-workspace-prijs/): Wat kost Google Workspace met Gemini? Business Starter, Standard en Plus per gebruiker, welke AI je krijgt en welk pakket past bij een klein bedrijf.
+- [Cal.com: gratis of betaald, wat heb je nodig?](https://toolmatch.nl/gids/cal-com-gratis-of-betaald/): Is Cal.com gratis? Wat de gratis versie kan, wanneer je Teams nodig hebt en hoe Cal.com zich verhoudt tot Calendly.
+- [Metricool prijzen: gratis, Starter of Advanced?](https://toolmatch.nl/gids/metricool-prijzen/): Wat kost Metricool? De gratis versie, Starter en Advanced in euro, wat je per pakket krijgt en welk pakket past bij een klein bedrijf.
+
+## Over deze site
+- [Over ToolMatch: wie we zijn en hoe we werken](https://toolmatch.nl/over/): ToolMatch helpt ondernemers de juiste (AI-)tools kiezen. Lees hoe ToolMatch werkt: onafhankelijk, met echte prijzen en privacy als criterium.

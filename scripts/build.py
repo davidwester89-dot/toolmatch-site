@@ -563,3 +563,4 @@ for _u in TAAL1412_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[
 open('sitemap.xml','w').write(_sm)
 partnerblogs_1512_inlinks()  # 15-12 partnerblogs Make + Gemini Workspace: hubkaarten, inlinks en datum (laatste stap)
 partnerblogs_1612_inlinks()  # 16-12 partnerblogs Cal.com + Metricool: hubkaarten, inlinks en datum (laatste stap)
+subprocess.run(['node', 'scripts/llms.mjs', '.'], check=True)  # llms.txt voor AI-antwoordmachines uit sitemap + titles (XXL AEO-ronde 17-12-2026)

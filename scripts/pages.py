@@ -136,4 +136,4 @@ write('404.html',page('/404.html','Pagina niet gevonden | ToolMatch','Deze pagin
 # ---------- sitemap + robots ----------
 URLS=['/','/keuzehulp/','/over/','/partnerlinks/','/contact/','/disclaimer/','/privacy/']
 _sm=('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{D}{u}</loc><lastmod>{GC}</lastmod></url>\n' for u in URLS)+'</urlset>\n')
-write('robots.txt',f'User-agent: *\nAllow: /\n\nSitemap: {D}/sitemap.xml\n')
+write('robots.txt',f'User-agent: *\nAllow: /\n\n# AI-zoekmachines en antwoordmachines zijn welkom\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nAllow: /\n\nSitemap: {D}/sitemap.xml\n')

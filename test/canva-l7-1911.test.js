@@ -12,10 +12,10 @@ const VERWACHT_1911 = new Set(['/keuzehulp/', PAD, '/boekingssysteem-salon/']); 
 
 test('Canva-gids: datePublished blijft 10-11; dateModified, bijgewerkt en lastmod zijn 19-11', () => {
   const h = readFileSync('gids/canva-voor-ondernemers/index.html', 'utf8');
-  assert.match(h, /"datePublished": "2026-11-10",\s*"dateModified": "2026-12-06"/); // auteursnamen 6-12
-  assert.match(h, /bijgewerkt op <time datetime="2026-12-06">6 december 2026<\/time>/);
+  assert.match(h, /"datePublished": "2026-11-10",\s*"dateModified": "2026-12-16"/); // inlink Metricool-gids 16-12; auteursnamen 6-12
+  assert.match(h, /bijgewerkt op <time datetime="2026-12-16">16 december 2026<\/time>/);
   const sm = readFileSync('sitemap.xml', 'utf8');
-  assert.ok(sm.includes(`<loc>https://toolmatch.nl${PAD}</loc><lastmod>${AUTEUR_TEST.has(PAD) ? '2026-12-06' : D}</lastmod>`)); // auteursnamen 6-12
+  assert.ok(sm.includes(`<loc>https://toolmatch.nl${PAD}</loc><lastmod>${AUTEUR_TEST.has(PAD) ? revisieDatum(PAD, '2026-12-06') : D}</lastmod>`)); // auteursnamen 6-12
 });
 
 test('L7 19-11: lastmod 19-11 alleen op de gewijzigde pagina’s (Canva, Trengo, salon + inlink); hub /gids/ blijft 10-11', () => {

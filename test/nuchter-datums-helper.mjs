@@ -101,3 +101,5 @@ for (const p of ['/gids/', '/boekingssysteem-salon/', '/online-afspraken-plannen
 for (const p of ['/ai-mail-en-offertes/', '/ai-tekst-schrijven/', '/gids/leadinfo-prijs/', '/gids/nordvpn-voor-ondernemers/']) LATERE_REVISIE[p] = '2026-12-14';
 // 15-12 partnerblogs Make + Gemini in Google Workspace: hubkaarten op /gids/ en inlinks (bodywijziging).
 for (const p of ['/gids/', '/automatiseren-zonder-code/', '/vergelijken/zapier-vs-make-vs-n8n/', '/ai-assistenten/', '/vergelijken/chatgpt-vs-gemini/', '/gids/wat-kosten-ai-abonnementen/', '/gids/make-voor-ondernemers/', '/gids/gemini-google-workspace-prijs/']) LATERE_REVISIE[p] = '2026-12-15';
+// 16-12 partnerblogs Cal.com + Metricool: hubkaarten op /gids/ en inlinks (bodywijziging).
+for (const p of ['/gids/', '/online-afspraken-plannen/', '/social-media-inplannen/', '/gids/canva-voor-ondernemers/', '/gids/cal-com-gratis-of-betaald/', '/gids/metricool-prijzen/']) LATERE_REVISIE[p] = '2026-12-16';

@@ -44,6 +44,8 @@ Website: https://toolmatch.nl/
 - [Gemini in Google Workspace: wat kost het per gebruiker?](https://toolmatch.nl/gids/gemini-google-workspace-prijs/): Wat kost Google Workspace met Gemini? Business Starter, Standard en Plus per gebruiker, welke AI je krijgt en welk pakket past bij een klein bedrijf.
 - [Cal.com: gratis of betaald, wat heb je nodig?](https://toolmatch.nl/gids/cal-com-gratis-of-betaald/): Is Cal.com gratis? Wat de gratis versie kan, wanneer je Teams nodig hebt en hoe Cal.com zich verhoudt tot Calendly.
 - [Metricool prijzen: gratis, Starter of Advanced?](https://toolmatch.nl/gids/metricool-prijzen/): Wat kost Metricool? De gratis versie, Starter en Advanced in euro, wat je per pakket krijgt en welk pakket past bij een klein bedrijf.
+- [Trengo prijzen: wat kost een gedeelde inbox?](https://toolmatch.nl/gids/trengo-prijzen/): Wat kost Trengo? Base, Boost en Pro per maand, hoeveel gesprekken en gebruikers erin zitten en wanneer AI en automatisering lonen.
+- [Hostinger vs Wix: welke AI-websitebouwer past bij jou?](https://toolmatch.nl/gids/hostinger-vs-wix/): Hostinger of Wix voor je bedrijfswebsite? Prijzen na de actieperiode, wat de AI doet, webshopmogelijkheden en voor wie elk past.
 
 ## Over deze site
 - [Over ToolMatch: wie we zijn en hoe we werken](https://toolmatch.nl/over/): ToolMatch helpt ondernemers de juiste (AI-)tools kiezen. Lees hoe ToolMatch werkt: onafhankelijk, met echte prijzen en privacy als criterium.

@@ -328,11 +328,11 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
     assert.match(h, /bijgewerkt op 6 december 2026/, f); // auteursnamen 6-12
   }
   const chatbot = readFileSync(join(ROOT, 'ai-chatbot-website/index.html'), 'utf8');
-  assert.match(chatbot, /"dateModified": "2026-12-06"/); // auteursnamen 6-12 // partners eerst 2-12; 4-12 aitoolmatch-sectie
-  assert.match(chatbot, /bijgewerkt op 6 december 2026/); // auteursnamen 6-12
+  assert.match(chatbot, /"dateModified": "2026-12-17"/); // inlink Trengo-gids 17-12; auteursnamen 6-12 // partners eerst 2-12; 4-12 aitoolmatch-sectie
+  assert.match(chatbot, /bijgewerkt op 17 december 2026/); // inlink Trengo-gids 17-12; auteursnamen 6-12
   const site = readFileSync(join(ROOT, 'ai-website-maken/index.html'), 'utf8');
-  assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-12-06"/); // auteursnamen 6-12
-  assert.match(site, /bijgewerkt op 6 december 2026/); // auteursnamen 6-12
+  assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-12-17"/); // inlink Hostinger vs Wix 17-12; auteursnamen 6-12
+  assert.match(site, /bijgewerkt op 17 december 2026/); // inlink Hostinger vs Wix 17-12; auteursnamen 6-12
   const leads = readFileSync(join(ROOT, 'websitebezoekers-herkennen/index.html'), 'utf8');
   assert.match(leads, /"dateModified": "2026-12-06"/); // Golf 2 (2-12); 4-12 inlink Leadinfo prijs; 6-12 audit (H2 zoekterm)
   assert.match(leads, /bijgewerkt op 6 december 2026/);

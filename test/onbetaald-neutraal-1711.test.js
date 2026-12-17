@@ -88,7 +88,7 @@ test('statisch: elke knop/data-cta/data-vendor/sponsored-link op de site is een 
     assert.doesNotMatch(src, /data-cta="outbound"/, f);
   }
   assert.equal(fout.join('\n'), '', fout.join('\n'));
-  assert.equal(betaald, 31, 'betaalde links: Make 2×, Hostinger, Wix, Cal.com, SimplyBook.me, Metricool, Gemini 3×, Trengo, NordVPN, Leadinfo (3-12), Leadinfo prijs 3× (4-12), SimplyBook.me prijzen 3× (14-12), Make 3× + Google Workspace 3× (15-12), Cal.com 3× + Metricool 3× (16-12)');
+  assert.equal(betaald, 40, 'betaalde links: Make 2×, Hostinger, Wix, Cal.com, SimplyBook.me, Metricool, Gemini 3×, Trengo, NordVPN, Leadinfo (3-12), Leadinfo prijs 3× (4-12), SimplyBook.me prijzen 3× (14-12), Make 3× + Google Workspace 3× (15-12), Cal.com 3× + Metricool 3× (16-12), Trengo 3× + Hostinger 3× + Wix 3× (17-12)');
 });
 
 test('17-11 geneutraliseerde merken: Bron-link op de kaart, geen knop; Trengo is sindsdien partner', () => {

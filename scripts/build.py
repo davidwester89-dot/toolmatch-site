@@ -566,4 +566,13 @@ open('sitemap.xml','w').write(_sm)
 partnerblogs_1512_inlinks()  # 15-12 partnerblogs Make + Gemini Workspace: hubkaarten, inlinks en datum (laatste stap)
 partnerblogs_1612_inlinks()  # 16-12 partnerblogs Cal.com + Metricool: hubkaarten, inlinks en datum (laatste stap)
 partnerblogs_1712_inlinks()  # 17-12 partnerblogs Trengo + Hostinger vs Wix: hubkaarten, inlinks en datum (laatste stap)
+# 18-12 taalronde: Trengo-gids "Hoe je offertes en mails sneller beantwoordt, lees je in": bodywijziging, dus datum en lastmod 18-12 (na partnerblogs).
+TAAL1812_UPD='2026-12-18'
+TAAL1812_PAD=('/gids/trengo-prijzen/',)
+for _u in TAAL1812_PAD:
+    _f=_u.strip('/')+'/index.html'; _h=open(_f,encoding='utf-8').read()
+    open(_f,'w',encoding='utf-8').write(nuchter_html(_h, vloer=TAAL1812_UPD))
+_sm=open('sitemap.xml').read()
+for _u in TAAL1812_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+TAAL1812_UPD, _sm)
+open('sitemap.xml','w').write(_sm)
 subprocess.run(['node', 'scripts/llms.mjs', '.'], check=True)  # llms.txt voor AI-antwoordmachines uit sitemap + titles (XXL AEO-ronde 17-12-2026)

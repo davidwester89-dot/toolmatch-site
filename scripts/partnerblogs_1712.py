@@ -48,7 +48,7 @@ TRP_BODY=_knopblok(TR_KNOP('Vraag een demo van Trengo aan','boven'))+'''      <h
       </ul>
       <h2 id="loont">Wanneer loont Trengo?</h2>
       <p>Beantwoord je alleen een paar mails per dag, dan is je gewone mailbox genoeg. Trengo loont als meerdere mensen klantvragen beantwoorden en die via verschillende kanalen binnenkomen. Dan scheelt het zoeken, dubbel antwoorden en vergeten berichten.</p>
-      <p>Wil je vooral dat een chatbot op je website vragen opvangt? Kijk dan ook naar {L('/ai-chatbot-website/','een chatbot op je website')}. Wil je klantgegevens en verkoopkansen bijhouden, lees dan {L('/crm-klein-bedrijf/','een CRM voor een klein bedrijf')}. Offertes en mails sneller beantwoorden lees je in {L('/ai-mail-en-offertes/','AI voor mail en offertes')}.</p>
+      <p>Wil je vooral dat een chatbot op je website vragen opvangt? Kijk dan ook naar {L('/ai-chatbot-website/','een chatbot op je website')}. Wil je klantgegevens en verkoopkansen bijhouden, lees dan {L('/crm-klein-bedrijf/','een CRM voor een klein bedrijf')}. Hoe je offertes en mails sneller beantwoordt, lees je in {L('/ai-mail-en-offertes/','AI voor mail en offertes')}.</p>
 '''+_knopblok(TR_KNOP('Vraag een demo van Trengo aan','slot'))
 _tt='Trengo prijzen: wat kost een gedeelde inbox voor klantenservice?'
 _td='Wat kost Trengo? Base, Boost en Pro per maand, hoeveel gesprekken en gebruikers erin zitten en wanneer AI en automatisering lonen.'

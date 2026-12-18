@@ -105,3 +105,4 @@ for (const p of ['/gids/', '/automatiseren-zonder-code/', '/vergelijken/zapier-v
 for (const p of ['/gids/', '/online-afspraken-plannen/', '/social-media-inplannen/', '/gids/canva-voor-ondernemers/', '/gids/cal-com-gratis-of-betaald/', '/gids/metricool-prijzen/']) LATERE_REVISIE[p] = '2026-12-16';
 // 17-12 partnerblogs Trengo + Hostinger vs Wix: hubkaarten op /gids/ en inlinks (bodywijziging).
 for (const p of ['/gids/', '/ai-chatbot-website/', '/ai-website-maken/', '/gids/trengo-prijzen/', '/gids/hostinger-vs-wix/']) LATERE_REVISIE[p] = '2026-12-17';
+LATERE_REVISIE['/gids/trengo-prijzen/'] = '2026-12-18'; // taalronde 18-12

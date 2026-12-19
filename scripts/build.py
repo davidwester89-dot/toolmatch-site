@@ -575,4 +575,13 @@ for _u in TAAL1812_PAD:
 _sm=open('sitemap.xml').read()
 for _u in TAAL1812_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+TAAL1812_UPD, _sm)
 open('sitemap.xml','w').write(_sm)
+# Taalronde 19-12: 'Lees daarover meer in' (gemini-google-workspace-prijs)
+TAAL1912_UPD='2026-12-19'
+TAAL1912_PAD=('/gids/gemini-google-workspace-prijs/',)
+for _u in TAAL1912_PAD:
+    _f=_u.strip('/')+'/index.html'; _h=open(_f,encoding='utf-8').read()
+    open(_f,'w',encoding='utf-8').write(nuchter_html(_h, vloer=TAAL1912_UPD))
+_sm=open('sitemap.xml').read()
+for _u in TAAL1912_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+TAAL1912_UPD, _sm)
+open('sitemap.xml','w').write(_sm)
 subprocess.run(['node', 'scripts/llms.mjs', '.'], check=True)  # llms.txt voor AI-antwoordmachines uit sitemap + titles (XXL AEO-ronde 17-12-2026)

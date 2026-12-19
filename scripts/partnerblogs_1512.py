@@ -95,7 +95,7 @@ GWP_BODY=_knopblok(GW_KNOP('Probeer Google Workspace 14 dagen gratis','boven'))+
         <li><strong>Gemini-app:</strong> een chat zoals ChatGPT. Google gebruikt je bedrijfsgegevens niet om de AI te trainen.</li>
       </ul>
       <h2 id="kiezen">Welk pakket past?</h2>
-      <p><strong>Starter</strong> is genoeg als je vooral zakelijke mail en een AI-chat zoekt. <strong>Standard</strong> is voor de meeste kleine bedrijven de beste keuze: veel meer opslag, Gemini in al je documenten, gesprekken opnemen en een eigen afsprakenpagina. Die laatste kan een losse planningstool vervangen. Lees daarover {L('/online-afspraken-plannen/','online afspraken laten inplannen')}.</p>
+      <p><strong>Starter</strong> is genoeg als je vooral zakelijke mail en een AI-chat zoekt. <strong>Standard</strong> is voor de meeste kleine bedrijven de beste keuze: veel meer opslag, Gemini in al je documenten, gesprekken opnemen en een eigen afsprakenpagina. Die laatste kan een losse planningstool vervangen. Lees daarover meer in {L('/online-afspraken-plannen/','online afspraken laten inplannen')}.</p>
       <p><strong>Plus</strong> is pas nodig als je extra beveiliging of archivering moet regelen.</p>
       <h2 id="vergelijken">Gemini of ChatGPT?</h2>
       <p>Werk je al in Gmail en Google Drive, dan zit Gemini er gewoon bij. Gebruik je Microsoft 365, dan ligt Copilot meer voor de hand. Het verschil lees je in {L('/vergelijken/chatgpt-vs-gemini/','ChatGPT vs Gemini')} en in {L('/ai-assistenten/','AI-assistenten')}. Wat alle AI-abonnementen samen kosten, zie je in {L('/gids/wat-kosten-ai-abonnementen/','wat AI-abonnementen kosten')}.</p>

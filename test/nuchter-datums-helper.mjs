@@ -107,3 +107,4 @@ for (const p of ['/gids/', '/online-afspraken-plannen/', '/social-media-inplanne
 for (const p of ['/gids/', '/ai-chatbot-website/', '/ai-website-maken/', '/gids/trengo-prijzen/', '/gids/hostinger-vs-wix/']) LATERE_REVISIE[p] = '2026-12-17';
 LATERE_REVISIE['/gids/trengo-prijzen/'] = '2026-12-18'; // taalronde 18-12
 LATERE_REVISIE['/gids/gemini-google-workspace-prijs/'] = '2026-12-19'; // taalronde 19-12
+LATERE_REVISIE['/gids/leadinfo-prijs/'] = '2026-12-20'; // taalronde 20-12

@@ -434,6 +434,7 @@ exec(open('scripts/simplybook_prijzen.py').read())
 exec(open('scripts/partnerblogs_1512.py').read())
 exec(open('scripts/partnerblogs_1612.py').read())
 exec(open('scripts/partnerblogs_1712.py').read())
+exec(open('scripts/crm_blog_2112.py').read())
 exec(open('scripts/aitoolmatch_links.py').read())
 exec(open('scripts/aeo_0612.py').read())
 exec(open('scripts/audit_0612.py').read())
@@ -471,6 +472,7 @@ NOOT_PAD={u:NOOT_UPD for u in ('/ai-presentatie-maken/','/ai-website-maken/','/a
 # Stijlregel 3-12 (Dave): euroteken met spatie (€ 25); bodywijziging op deze pagina's (L7), zelfde datummechaniek als NOOT_PAD.
 NOOT_PAD.update({u:NOOT_UPD for u in ('/','/ai-afbeeldingen-en-ontwerp/','/ai-assistenten/','/ai-chatbot-website/','/ai-data-analyse/','/ai-mail-en-offertes/','/ai-notuleren/','/ai-tekst-schrijven/','/ai-vertalen/','/gids/wat-kosten-ai-abonnementen/','/online-afspraken-plannen/','/social-media-inplannen/','/vergelijken/chatgpt-vs-claude/','/vergelijken/chatgpt-vs-copilot/','/vergelijken/chatgpt-vs-gemini/','/websitebezoekers-herkennen/')})
 NOOT_PAD['/gids/ai-veilig-gebruiken/']=NOOT_UPD  # 3-12 inlink naar /gids/nordvpn-voor-ondernemers/ (bodywijziging, L7)
+LASTMOD.update(CRMB_PAD)  # nieuwe gids Wat is een CRM-systeem 21-12 (hub en inlink volgen in crm_blog_2112_inlinks)
 LASTMOD.update(PB1712_PAD)  # nieuwe gidsen Trengo + Hostinger vs Wix 17-12 (hub en inlinks volgen in partnerblogs_1712_inlinks)
 LASTMOD.update(PB1612_PAD)  # nieuwe gidsen Cal.com + Metricool 16-12 (hub en inlinks volgen in partnerblogs_1612_inlinks)
 LASTMOD.update(PB1512_PAD)  # nieuwe gidsen Make + Gemini Workspace 15-12 (hub en inlinks volgen in partnerblogs_1512_inlinks)
@@ -566,6 +568,7 @@ open('sitemap.xml','w').write(_sm)
 partnerblogs_1512_inlinks()  # 15-12 partnerblogs Make + Gemini Workspace: hubkaarten, inlinks en datum (laatste stap)
 partnerblogs_1612_inlinks()  # 16-12 partnerblogs Cal.com + Metricool: hubkaarten, inlinks en datum (laatste stap)
 partnerblogs_1712_inlinks()  # 17-12 partnerblogs Trengo + Hostinger vs Wix: hubkaarten, inlinks en datum (laatste stap)
+crm_blog_2112_inlinks()  # 21-12 gids Wat is een CRM-systeem: hubkaart, inlink en datum (na 17-12, want de kaart volgt op Hostinger vs Wix)
 # 18-12 taalronde: Trengo-gids "Hoe je offertes en mails sneller beantwoordt, lees je in": bodywijziging, dus datum en lastmod 18-12 (na partnerblogs).
 TAAL1812_UPD='2026-12-18'
 TAAL1812_PAD=('/gids/trengo-prijzen/',)
@@ -592,5 +595,15 @@ for _u in TAAL2012_PAD:
     open(_f,'w',encoding='utf-8').write(nuchter_html(_h, vloer=TAAL2012_UPD))
 _sm=open('sitemap.xml').read()
 for _u in TAAL2012_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+TAAL2012_UPD, _sm)
+open('sitemap.xml','w').write(_sm)
+# Zoekvolume 21-12 (regel Dave): /websitebezoekers-herkennen/ title/H1 op 'websitebezoekers identificeren' en 'welke bedrijven bezoeken
+# je website' (GSC 90 d), FAQ 'Hoe kan ik websitebezoekers identificeren?' en 'Wat kost Leadinfo?'. L7.
+ZOEK2112_UPD='2026-12-21'
+ZOEK2112_PAD=('/websitebezoekers-herkennen/',)
+for _u in ZOEK2112_PAD:
+    _f=_u.strip('/')+'/index.html'; _h=open(_f,encoding='utf-8').read()
+    open(_f,'w',encoding='utf-8').write(nuchter_html(_h, vloer=ZOEK2112_UPD))
+_sm=open('sitemap.xml').read()
+for _u in ZOEK2112_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+ZOEK2112_UPD, _sm)
 open('sitemap.xml','w').write(_sm)
 subprocess.run(['node', 'scripts/llms.mjs', '.'], check=True)  # llms.txt voor AI-antwoordmachines uit sitemap + titles (XXL AEO-ronde 17-12-2026)

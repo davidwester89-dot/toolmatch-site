@@ -334,8 +334,8 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
   assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-12-17"/); // inlink Hostinger vs Wix 17-12; auteursnamen 6-12
   assert.match(site, /bijgewerkt op 17 december 2026/); // inlink Hostinger vs Wix 17-12; auteursnamen 6-12
   const leads = readFileSync(join(ROOT, 'websitebezoekers-herkennen/index.html'), 'utf8');
-  assert.match(leads, /"dateModified": "2026-12-06"/); // Golf 2 (2-12); 4-12 inlink Leadinfo prijs; 6-12 audit (H2 zoekterm)
-  assert.match(leads, /bijgewerkt op 6 december 2026/);
+  assert.match(leads, /"dateModified": "2026-12-21"/); // 21-12 zoekvolume (title/H1/FAQ); eerder 6-12 audit (H2 zoekterm)
+  assert.match(leads, /bijgewerkt op 21 december 2026/);
 });
 
 const V12 = [

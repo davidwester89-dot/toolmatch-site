@@ -25,7 +25,7 @@ Website: https://toolmatch.nl/
 - [AI-vertaaltools voor je bedrijf: DeepL en meer](https://toolmatch.nl/ai-vertalen/): Zakelijke teksten en documenten vertalen met AI. Vergelijk DeepL, Google Translate en AI-assistenten op kwaliteit, privacy van je bestanden en prijs.
 - [Gidsen: AI veilig en slim gebruiken](https://toolmatch.nl/gids/): Praktische gidsen voor ondernemers: AI veilig gebruiken, wat de AI Act van je vraagt, een AI-beleid opstellen en wat AI-abonnementen echt kosten.
 - [Website maken met AI: 4 opties vergeleken](https://toolmatch.nl/ai-website-maken/): Een website maken met AI? Hostinger, JouwWeb, Wix en WordPress naast elkaar: prijs per maand, verlengprijs, looptijd, domein, e-mail en webshop.
-- [Wie bezoekt mijn website? Bedrijven herkennen](https://toolmatch.nl/websitebezoekers-herkennen/): Welke bedrijven bezoeken je website? Zo werken Albacross, Leadfeeder en Leadinfo, wat ze per maand kosten en wat de AVG van je vraagt.
+- [Websitebezoekers identificeren: wie bezoekt mijn website?](https://toolmatch.nl/websitebezoekers-herkennen/): Welke bedrijven bezoeken je website? Zo werken Albacross, Leadfeeder en Leadinfo, wat ze per maand kosten en wat de AVG van je vraagt.
 - [AI presentatie maken: tools en prijzen voor ondernemers](https://toolmatch.nl/ai-presentatie-maken/): Presentatie maken met AI? Canva, Copilot in PowerPoint en Gemini in Google Slides naast elkaar: wat gratis kan, wat het kost en of het Nederlands kan.
 - [Boekingssysteem salon: zo kies je voor kapper of beauty](https://toolmatch.nl/boekingssysteem-salon/): Een boekingssysteem voor je salon kiezen? Waar je op let: online boeken via je website, herinneringen tegen no-shows, aanbetaling en kosten per maand.
 
@@ -46,6 +46,7 @@ Website: https://toolmatch.nl/
 - [Metricool prijzen: gratis, Starter of Advanced?](https://toolmatch.nl/gids/metricool-prijzen/): Wat kost Metricool? De gratis versie, Starter en Advanced in euro, wat je per pakket krijgt en welk pakket past bij een klein bedrijf.
 - [Trengo prijzen: wat kost een gedeelde inbox?](https://toolmatch.nl/gids/trengo-prijzen/): Wat kost Trengo? Base, Boost en Pro per maand, hoeveel gesprekken en gebruikers erin zitten en wanneer AI en automatisering lonen.
 - [Hostinger vs Wix: welke AI-websitebouwer past bij jou?](https://toolmatch.nl/gids/hostinger-vs-wix/): Hostinger of Wix voor je bedrijfswebsite? Prijzen na de actieperiode, wat de AI doet, webshopmogelijkheden en voor wie elk past.
+- [Wat is een CRM-systeem? Betekenis en voorbeelden](https://toolmatch.nl/gids/wat-is-een-crm-systeem/): Wat is een CRM-systeem en wat betekent CRM? Wat het doet, wanneer je het nodig hebt, welke soorten er zijn en wat een CRM voor een klein bedrijf kost.
 
 ## Over deze site
 - [Over ToolMatch: wie we zijn en hoe we werken](https://toolmatch.nl/over/): ToolMatch helpt ondernemers de juiste (AI-)tools kiezen. Lees hoe ToolMatch werkt: onafhankelijk, met echte prijzen en privacy als criterium.

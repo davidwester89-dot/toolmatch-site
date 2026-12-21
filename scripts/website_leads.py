@@ -3,7 +3,7 @@
 # met rel="sponsored nofollow noopener" en de partnerzin eronder; anders een gewone link (rel="noopener"). Bronnen blijven gewone links.
 WL_PUB='2026-10-27'
 # Inhoudelijk gewijzigd na publicatie (partnerlink Hostinger): dateModified, lastmod en zichtbare bijwerkdatum.
-WL_UPD={'/ai-website-maken/':'2026-11-17','/websitebezoekers-herkennen/':'2026-12-03'}  # 3-12: Leadinfo Official Partner (Daisycon 20609)  # Golf 2 (2-12): direct antwoord + note-CTA
+WL_UPD={'/ai-website-maken/':'2026-11-17','/websitebezoekers-herkennen/':'2026-12-03'}  # 21-12 zoekvolume-lift: zie ZOEK2112 in build.py  # 3-12: Leadinfo Official Partner (Daisycon 20609)  # Golf 2 (2-12): direct antwoord + note-CTA
 # eerder  # 16-11 WordPress.org- en Albacross-CTA neutraal; 17-11 JouwWeb/Leadinfo/Leadfeeder neutraal (L7). Hostinger/Wix blijven partnerknop
 WL_CHECK='26 oktober 2026'
 # Opnieuw bekeken op NL-IP op 30-10-2026 (site-checks/2026-10-30/tm-website-prijzen-details.md).
@@ -176,9 +176,11 @@ B_BODY=f'''      <h2 id="hoe-werkt-het">Hoe bedrijfsherkenning werkt</h2>
 B_FAQ=[('Kan ik zien wie mijn website bezoekt?','Je ziet bedrijven, geen namen van bezoekers. Tools als Leadinfo koppelen het IP-adres aan een bedrijf. Leadinfo zegt ruwweg 30% van de bezoekers als bedrijf te herkennen.'),
  ('Mag ik websitebezoekers herkennen onder de AVG?','Dat hangt af van hoe je de tool gebruikt. Volgens de Autoriteit Persoonsgegevens kan een IP-adres een persoonsgegeven zijn, en informatie over een klein bedrijf ook iets zeggen over de eigenaar. Informeer bezoekers in je privacyverklaring. Leadinfo raadt zelf aan om toestemming te vragen voordat de trackingcode actief wordt.'),
  ('Wat kost een tool om websitebezoekers te herkennen?','Voor het kleinste aantal bedrijven per maand: Albacross Starter € 59, Leadinfo Starter € 69 en Leadfeeder Discover € 79, alle drie per maand bij jaarbetaling. Leadfeeder Lite is gratis, met de laatste 100 bedrijven per maand.'),
- ('Is er een gratis proefperiode?','Ja, alle drie de tools noemen een proefperiode van 14 dagen. Alle drie zeggen dat je daarvoor geen creditcard nodig hebt.')]
-wl_zet('/websitebezoekers-herkennen/','Wie bezoekt mijn website? Bedrijven herkennen | ToolMatch',
+ ('Is er een gratis proefperiode?','Ja, alle drie de tools noemen een proefperiode van 14 dagen. Alle drie zeggen dat je daarvoor geen creditcard nodig hebt.'),
+ ('Hoe kan ik websitebezoekers identificeren?','Je plaatst de trackingcode van een tool als Leadinfo, Albacross of Leadfeeder op je website. De tool zoekt bij elk bezoek het IP-adres op en koppelt het aan een bedrijf. In een dashboard zie je daarna welke bedrijven langskwamen en welke pagina\'s ze bekeken.'),
+ ('Wat kost Leadinfo?','Leadinfo Starter kost € 69 per maand bij jaarbetaling, voor maximaal 50 bedrijven per maand en 3 gebruikers. Scale begint bij € 159 en Pro bij € 359 per maand. Je kunt 14 dagen gratis proberen, zonder creditcard.')]
+wl_zet('/websitebezoekers-herkennen/','Websitebezoekers identificeren: wie bezoekt mijn website?',
  'Welke bedrijven bezoeken je website? Zo werken Albacross, Leadfeeder en Leadinfo, wat ze per maand kosten en wat de AVG van je vraagt.',
- 'Websitebezoekers herkennen','Websitebezoekers herkennen als B2B-leads',
+ 'Websitebezoekers herkennen','Websitebezoekers herkennen: welke bedrijven bezoeken je website?',
  'Welke bedrijven je website bezoeken, zie je met een tool als Albacross, Leadfeeder of Leadinfo. Die koppelt het IP-adres van een bezoek aan een bedrijf; namen van personen zie je niet. Betaald begin je bij Albacross Starter (€ 59), Leadfeeder Discover (€ 79) of Leadinfo Starter (€ 69), per maand bij jaarbetaling. Leadfeeder Lite is gratis.',
  f'''      <p class="note"><strong>Direct verder:</strong> zet herkende bedrijven in een {L('/crm-klein-bedrijf/','CRM voor je klantgegevens')}, of {L('/keuzehulp/','doe de keuzehulp')} voor de tool die bij je past.</p>\n'''+B_BODY,B_FAQ,[AB,LF,LI_T,LI_AVG,LI_IP,AP_PG,AP_CK])

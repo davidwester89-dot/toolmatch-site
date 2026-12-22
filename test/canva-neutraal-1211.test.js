@@ -324,8 +324,9 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
   assert.match(a, /bijgewerkt op 6 december 2026/); // auteursnamen 6-12
   for (const f of ['ai-data-analyse/index.html', 'ai-vertalen/index.html', 'ai-notuleren/index.html']) { // ai-tekst-schrijven: audit 6-12, zie verder-lezen.test.js
     const h = readFileSync(join(ROOT, f), 'utf8');
-    assert.match(h, /"dateModified": "2026-12-06"/, f); // auteursnamen 6-12
-    assert.match(h, /bijgewerkt op 6 december 2026/, f); // auteursnamen 6-12
+    const aeo = f.startsWith('ai-data-analyse'); // AEO 22-12: extra FAQ
+    assert.match(h, aeo ? /"dateModified": "2026-12-22"/ : /"dateModified": "2026-12-06"/, f); // auteursnamen 6-12
+    assert.match(h, aeo ? /bijgewerkt op 22 december 2026/ : /bijgewerkt op 6 december 2026/, f); // auteursnamen 6-12
   }
   const chatbot = readFileSync(join(ROOT, 'ai-chatbot-website/index.html'), 'utf8');
   assert.match(chatbot, /"dateModified": "2026-12-17"/); // inlink Trengo-gids 17-12; auteursnamen 6-12 // partners eerst 2-12; 4-12 aitoolmatch-sectie
@@ -334,8 +335,8 @@ test('L7: pagina\'s van de 12 vendors (16-11) staan sinds de onbetaald-neutraal-
   assert.match(site, /"datePublished": "2026-10-27",\s*"dateModified": "2026-12-17"/); // inlink Hostinger vs Wix 17-12; auteursnamen 6-12
   assert.match(site, /bijgewerkt op 17 december 2026/); // inlink Hostinger vs Wix 17-12; auteursnamen 6-12
   const leads = readFileSync(join(ROOT, 'websitebezoekers-herkennen/index.html'), 'utf8');
-  assert.match(leads, /"dateModified": "2026-12-21"/); // 21-12 zoekvolume (title/H1/FAQ); eerder 6-12 audit (H2 zoekterm)
-  assert.match(leads, /bijgewerkt op 21 december 2026/);
+  assert.match(leads, /"dateModified": "2026-12-22"/); // 21-12 zoekvolume (title/H1/FAQ); eerder 6-12 audit (H2 zoekterm)
+  assert.match(leads, /bijgewerkt op 22 december 2026/);
 });
 
 const V12 = [

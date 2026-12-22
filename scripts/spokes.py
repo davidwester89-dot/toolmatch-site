@@ -379,7 +379,9 @@ cat('/ai-data-analyse/','AI voor data-analyse en dashboards: welke tool? | ToolM
   '<strong>Controleer de uitkomst.</strong> Een AI kan een berekening verkeerd doen. Reken belangrijke cijfers na.'],
  [('Kan ChatGPT een Excel-bestand analyseren?','ChatGPT noemt op de prijspagina ook extensies voor Excel en Google Sheets. Controleer de uitkomsten altijd zelf.'),
   ('Is Looker Studio gratis?','Ja, Looker Studio is gratis. Voor Looker Studio Pro betaal je per gebruiker per project per maand; het bedrag zie je op de pagina van Google.'),
-  ('Wat is het verschil tussen Power BI en Looker Studio?','Power BI is van Microsoft en past bij Excel en Microsoft 365. Looker Studio is van Google en past bij Sheets en Analytics. Allebei hebben ze een gratis instap.')])
+  ('Wat is het verschil tussen Power BI en Looker Studio?','Power BI is van Microsoft en past bij Excel en Microsoft 365. Looker Studio is van Google en past bij Sheets en Analytics. Allebei hebben ze een gratis instap.'),
+  # AEO 22-12: GSC-vraag op pos 6.
+  ('Hoe maak ik van klantdata een overzichtelijk dashboard zonder data-analist?','Begin klein. Zet je klantdata in één spreadsheet en haal namen en adressen eruit. Kies drie tot vijf cijfers die je elke week wilt zien, zoals omzet per klantgroep of nieuwe klanten per maand. Koppel de spreadsheet daarna aan Looker Studio (gratis, werkt met Google Sheets) of Power BI (past bij Excel) en zet per cijfer één grafiek neer.')])
 
 # Verder lezen: per categoriepagina 3 verwante categoriepagina's (gewone interne links, geen rangorde).
 VL_TXT={'/ai-assistenten/':'AI-assistenten: ChatGPT en de alternatieven','/ai-tekst-schrijven/':'AI-tools voor Nederlandse teksten',

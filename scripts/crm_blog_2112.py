@@ -26,7 +26,7 @@ CRMB_BODY=f'''      <p class="note"><strong>Direct verder:</strong> drie CRM's v
         <li><strong>Overzicht.</strong> Hoeveel offertes openstaan, wat ze waard zijn en welke klanten lang niets hoorden.</li>
       </ul>
       <h2 id="nodig">Wanneer heb je een CRM nodig?</h2>
-      <p>Een CRM loont als je klanten door je vingers glippen. Dat merk je aan offertes die je vergeet na te bellen, of aan collega's die niet weten wat een klant al heeft gehoord. Ook als je zoekt in oude mails om te zien wat je hebt afgesproken.</p>
+      <p>Een CRM loont als je klanten door je vingers glippen. Dat merk je aan offertes die je vergeet na te bellen, of aan collega's die niet weten wat een klant al heeft gehoord. Je merkt het ook als je in oude mails moet zoeken wat je hebt afgesproken.</p>
       <p>Heb je een paar vaste klanten en weinig nieuwe aanvragen, dan is een spreadsheet vaak genoeg. Begin dan daar, en stap over als het onoverzichtelijk wordt.</p>
       <h2 id="soorten">Welke soorten CRM zijn er?</h2>
       <ul>

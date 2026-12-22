@@ -111,3 +111,4 @@ LATERE_REVISIE['/gids/leadinfo-prijs/'] = '2026-12-20'; // taalronde 20-12
 LATERE_REVISIE['/websitebezoekers-herkennen/'] = '2026-12-21'; // zoekvolume 21-12
 // 21-12 zoekvolume: gids Wat is een CRM-systeem, hubkaart op /gids/ en inlink op /crm-klein-bedrijf/ (bodywijziging).
 for (const p of ['/gids/', '/crm-klein-bedrijf/', '/gids/wat-is-een-crm-systeem/']) LATERE_REVISIE[p] = '2026-12-21';
+LATERE_REVISIE['/gids/wat-is-een-crm-systeem/'] = '2026-12-22'; // taalronde 22-12

@@ -608,7 +608,7 @@ for _u in ZOEK2112_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[
 open('sitemap.xml','w').write(_sm)
 # Taalronde 22-12: volledige zin op /gids/wat-is-een-crm-systeem/ ('Je merkt het ook als je in oude mails moet zoeken'). L7.
 TAAL2212_UPD='2026-12-22'
-TAAL2212_PAD=('/gids/wat-is-een-crm-systeem/',)
+TAAL2212_PAD=('/gids/wat-is-een-crm-systeem/','/ai-mail-en-offertes/','/ai-tekst-schrijven/')  # laatste twee: AITM-prijs in de kruislink vanaf € 99 per maand (Dave 22-12)
 for _u in TAAL2212_PAD:
     _f=_u.strip('/')+'/index.html'; _h=open(_f,encoding='utf-8').read()
     open(_f,'w',encoding='utf-8').write(nuchter_html(_h, vloer=TAAL2212_UPD))

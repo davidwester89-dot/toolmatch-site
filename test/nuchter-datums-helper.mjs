@@ -115,3 +115,4 @@ LATERE_REVISIE['/gids/wat-is-een-crm-systeem/'] = '2026-12-22'; // taalronde 22-
 for (const p of ['/ai-mail-en-offertes/', '/ai-tekst-schrijven/']) LATERE_REVISIE[p] = '2026-12-22'; // AITM-prijs in de kruislink: vanaf € 99 per maand (Dave 22-12)
 // 22-12 AEO: FAQ-antwoorden op vragen uit GSC (bodywijziging).
 for (const p of ['/websitebezoekers-herkennen/', '/ai-data-analyse/']) LATERE_REVISIE[p] = '2026-12-22';
+for (const p of ['/ai-mail-en-offertes/', '/websitebezoekers-herkennen/']) LATERE_REVISIE[p] = '2026-12-23'; // taalronde 23-12

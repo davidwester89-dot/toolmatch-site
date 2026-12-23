@@ -229,7 +229,7 @@ cat('/ai-mail-en-offertes/','AI voor offertes en zakelijke mail: welke tool? | T
   ('chatgpt','je een losse assistent wilt die met elk mailprogramma werkt, via kopiëren en plakken.'),
   ('claude','je een losse assistent wilt; de prijspagina van Anthropic noemt Claude for Microsoft Outlook vanaf Pro.')],
  ['<strong>Werk vanuit een eigen voorbeeld.</strong> Geef de tool een eerdere offerte of mail die goed werkte, zonder klantgegevens, en vraag om dezelfde opbouw.',
-  '<strong>Laat bedragen en afspraken staan.</strong> Laat AI de tekst schrijven, maar zet prijzen, data en voorwaarden er zelf in. Zo voorkom je dat er een verkeerd bedrag in je offerte belandt.',
+  '<strong>Houd bedragen en afspraken in eigen hand.</strong> Laat AI de tekst schrijven, maar zet prijzen, data en voorwaarden er zelf in. Zo voorkom je dat er een verkeerd bedrag in je offerte belandt.',
   f'<strong>Volg op.</strong> Een offerte die je verstuurt, wil je ook terugzien. Met een CRM kun je {L("/crm-klein-bedrijf/","offertes opvolgen")} en zie je welke nog openstaan.'],
  [('Kan AI een offerte voor mij maken?','AI kan de tekst opzetten: de inleiding, de omschrijving van het werk en de afsluiting. De bedragen en afspraken moet je zelf invullen en controleren.'),
   ('Werkt Copilot ook in de gratis Outlook?','Copilot Business is een betaalde invoegtoepassing bij een geschikt Microsoft 365 Business-abonnement. Wat er in andere versies van Outlook zit, hebben we niet gecontroleerd.'),

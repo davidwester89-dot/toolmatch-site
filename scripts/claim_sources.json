@@ -4933,8 +4933,8 @@
         "unit": 51,
         "tag": "p",
         "kind": "reviewed body/FAQ claim",
-        "before": "Dat hangt af van hoe je de tool gebruikt. Volgens de Autoriteit Persoonsgegevens kan een IP-adres een persoonsgegeven zijn, en informatie over een klein bedrijf ook iets zeggen over de eigenaar. Informeer bezoekers in je privacyverklaring. Leadinfo raadt zelf aan om toestemming te vragen voordat de trackingcode actief wordt.",
-        "after": "<a class=\"claim-source\" href=\"https://www.leadinfo.com/nl/legal/avg/\" rel=\"noopener\">Dat hangt af van hoe je de tool gebruikt. Volgens de Autoriteit Persoonsgegevens kan een IP-adres een persoonsgegeven zijn, en informatie over een klein bedrijf ook iets zeggen over de eigenaar. Informeer bezoekers in je privacyverklaring. Leadinfo raadt zelf aan om toestemming te vragen voordat de trackingcode actief wordt.</a>",
+        "before": "Dat hangt af van hoe je de tool gebruikt. Volgens de Autoriteit Persoonsgegevens kan een IP-adres een persoonsgegeven zijn, en kan informatie over een klein bedrijf ook iets zeggen over de eigenaar. Informeer bezoekers in je privacyverklaring. Leadinfo raadt zelf aan om toestemming te vragen voordat de trackingcode actief wordt.",
+        "after": "<a class=\"claim-source\" href=\"https://www.leadinfo.com/nl/legal/avg/\" rel=\"noopener\">Dat hangt af van hoe je de tool gebruikt. Volgens de Autoriteit Persoonsgegevens kan een IP-adres een persoonsgegeven zijn, en kan informatie over een klein bedrijf ook iets zeggen over de eigenaar. Informeer bezoekers in je privacyverklaring. Leadinfo raadt zelf aan om toestemming te vragen voordat de trackingcode actief wordt.</a>",
         "sources": [
           "https://www.leadinfo.com/nl/legal/avg/"
         ]

@@ -5,7 +5,7 @@ ATM_UPD='2026-12-04'
 ATM_LINKS={
  '/ai-chatbot-website/':('Liever een chatbot die jouw bedrijf al kent?',
    'Geen zin om zelf een chatbottool in te richten? Bij <a href="https://aitoolmatch.nl/ai-chatbot-laten-maken/" rel="noopener">AI Tool Match</a> laat je een AI-chatbot op maat maken met de kennis van jouw bedrijf, voor een vaste prijs en met eerst een gratis demo. AI Tool Match hoort net als ToolMatch bij Matchcheck.'),
- '/ai-mail-en-offertes/':('Een offerte-tool op maat laten maken',
+ '/ai-mail-en-offertes/':('Een offertetool op maat laten maken',
    'Wil je dat AI offertes maakt met jouw eigen prijslijst en uurtarief? Bij <a href="https://aitoolmatch.nl/ai-voor-installateurs/" rel="noopener">AI Tool Match</a> laat je zo’n tool op maat bouwen, vanaf € 99 per maand en met eerst een gratis demo. AI Tool Match hoort net als ToolMatch bij Matchcheck.'),
  '/automatiseren-zonder-code/':('Liever laten bouwen dan zelf koppelen?',
    'Geen tijd om zelf automatiseringen te bouwen? Bij <a href="https://aitoolmatch.nl/" rel="noopener">AI Tool Match</a> laat je een AI-tool of koppeling op maat maken voor een vaste prijs, met eerst een gratis demo. Wat het kost, lees je op <a href="https://aitoolmatch.nl/wat-kost-een-ai-tool/" rel="noopener">wat kost een AI-tool</a>. AI Tool Match hoort net als ToolMatch bij Matchcheck.'),

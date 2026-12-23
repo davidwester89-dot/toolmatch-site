@@ -63,11 +63,12 @@ LIP_BODY=met_noot(f'''      <div class="results">
 ''')
 
 _lt='Leadinfo prijs: wat kost het en voor wie is het?'
-_ld='Wat kost Leadinfo per maand? De pakketten Starter, Scale en Pro uitgelegd, wat je per pakket krijgt en voor welk bedrijf het loont.'
+_ld='Leadinfo kost vanaf € 69 per maand (Starter, tot 50 bedrijven), Scale vanaf € 159 en Pro vanaf € 359, bij jaarbetaling. 14 dagen gratis proberen.'
+_ltitel='Leadinfo prijs en kosten: vanaf € 69 per maand'  # zoekvragen 'leadinfo prijzen/kosten' (zoekwoordenplan 21-12); prijzen leadinfo.com/nl/tarieven 24-12
 _lb=LIP_BODY+faq_html(LIP_FAQ)+f'      <p class="note">Redactie ToolMatch · bijgewerkt op <time datetime="{LIP_UPD}">4 december 2026</time></p>\n'
 _lg=[{"@type":"Article","@id":D+LIP+"#artikel","headline":_lt,"description":_ld,"inLanguage":"nl-NL","url":D+LIP,"mainEntityOfPage":D+LIP,"datePublished":LIP_UPD,"dateModified":LIP_UPD,"image":{"@type":"ImageObject","url":D+"/og.png","width":1200,"height":630},"author":{"@type":"Organization","name":"Redactie ToolMatch","@id":D+"/#organization"},"publisher":ORG},
   crumbs_ld([('Home','/'),('Gidsen','/gids/'),('Leadinfo prijs',LIP)]),faq_ld(LIP,LIP_FAQ)]
-write(LIP.strip('/')+'/index.html',page(LIP,_lt,_ld,'Leadinfo prijs',_lt,'Leadinfo laat zien welke bedrijven je website bezoeken, ook als ze geen formulier invullen. Wat dat kost, hangt af van hoeveel bedrijven je per maand ziet. Hier lees je wat elk pakket kost, wat erin zit en wanneer het loont.',_lb,wide=True,extra=ldscript(_lg)))
+write(LIP.strip('/')+'/index.html',page(LIP,_ltitel,_ld,'Leadinfo prijs',_lt,'Leadinfo laat zien welke bedrijven je website bezoeken, ook als ze geen formulier invullen. Wat dat kost, hangt af van hoeveel bedrijven je per maand ziet. Hier lees je wat elk pakket kost, wat erin zit en wanneer het loont.',_lb,wide=True,extra=ldscript(_lg)))
 SPOKES.append(LIP)
 
 def leadinfo_inlinks():

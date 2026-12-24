@@ -116,3 +116,4 @@ for (const p of ['/ai-mail-en-offertes/', '/ai-tekst-schrijven/']) LATERE_REVISI
 // 22-12 AEO: FAQ-antwoorden op vragen uit GSC (bodywijziging).
 for (const p of ['/websitebezoekers-herkennen/', '/ai-data-analyse/']) LATERE_REVISIE[p] = '2026-12-22';
 for (const p of ['/ai-mail-en-offertes/', '/websitebezoekers-herkennen/']) LATERE_REVISIE[p] = '2026-12-23'; // taalronde 23-12
+for (const p of ['/ai-assistenten/', '/online-afspraken-plannen/']) LATERE_REVISIE[p] = '2026-12-24'; // taalronde 24-12

@@ -773,8 +773,8 @@
         "unit": 27,
         "tag": "p",
         "kind": "tool card: feature/plan/limit",
-        "before": "<strong>Past als</strong> je een losse assistent wilt die los staat van je kantoorsoftware, met een gratis versie om te proberen.",
-        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\"><strong>Past als</strong> je een losse assistent wilt die los staat van je kantoorsoftware, met een gratis versie om te proberen.</a>",
+        "before": "<strong>Past als</strong> je een aparte assistent wilt die losstaat van je kantoorsoftware, met een gratis versie om te proberen.",
+        "after": "<a class=\"claim-source\" href=\"https://chatgpt.com/pricing\" rel=\"noopener\"><strong>Past als</strong> je een aparte assistent wilt die losstaat van je kantoorsoftware, met een gratis versie om te proberen.</a>",
         "sources": [
           "https://chatgpt.com/pricing"
         ]

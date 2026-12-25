@@ -15,7 +15,7 @@
   var FOTO = "/brand/mail-portret.png";
   var as = document.getElementById("assistent"), demo = document.querySelector(".demo");
   var naam = (as && as.getAttribute("data-naam")) || ((demo && demo.textContent.match(/homepage voor (.+?), gemaakt door/)) || [])[1] || "";
-  var site = !alg && !!demo; // websitevoorbeeld (anders: voorbeeld van een AI-tool)
+  var site = !alg && !!demo; // websitevoorbeeld (anders: voorbeeld van een tool)
   var h1 = document.querySelector("h1"), kop = h1 ? h1.textContent.trim().slice(0, 120) : "";
   var q = new URLSearchParams(location.search), utm = q.get("utm_source") || "";
   var ss = window.sessionStorage, KEY = alg ? "atmchat-alg" : "atmchat-" + slug;
@@ -42,7 +42,7 @@
   })();
 
   // kennis voor de AI (bedrijfsinformatie in de invoer van modus chat; kort houden, max. ~1.700 tekens)
-  var ALG = "ToolMatch (toolmatch.nl, uit Nederland) maakt websites en AI-tools op maat voor het mkb. De maker heet Dave.\n" +
+  var ALG = "ToolMatch (toolmatch.nl, uit Nederland) maakt websites en tools op maat voor het mkb. De maker heet Dave.\n" +
     "Rol: u bent de AI-assistent namens Dave, in een chat " + (alg ? "op toolmatch.nl, met een bezoeker die rondkijkt" : "op een voorbeeldpagina voor " + wieNaam) + ". Antwoord concreet met de feiten hieronder, ook met prijzen. Staat het antwoord hier niet, zeg dan dat Dave er zelf op terugkomt via de knop Vraag het Dave in deze chat (hij antwoordt per mail). U-vorm, rustig, zonder druk.\n";
   var CTX = site ?
     ALG + "Pagina: een nieuwe homepage voor " + wieNaam + ", gemaakt met teksten en foto's van hun huidige site.\n" +
@@ -53,7 +53,7 @@
     "Zekerheid: u ziet het voorbeeld voordat u bestelt en de prijs staat vast.\n" +
     "Bestellen: knop Ik wil bestellen in deze chat, afronden op de bestelpagina in hetzelfde tabblad. Contact: info@toolmatch.nl."
     :
-    ALG + (alg ? "Pagina: " + kop + ". Ook nieuwe websites: Website Zelf €179 per jaar of €19 per maand; Website Compleet €49 per maand, hosting inbegrepen; Website + AI €79 per maand; Website + AI + telefoon €149 per maand. AI-assistent op eigen site: vanaf €49 p/m (toolmatch.nl/assistent/).\n" : "Pagina: " + kop + ", een voorbeeld van een AI-tool op maat voor " + wieNaam + ".\n") +
+    ALG + (alg ? "Pagina: " + kop + ". Ook nieuwe websites: Website Zelf €179 per jaar of €19 per maand; Website Compleet €49 per maand, hosting inbegrepen; Website + AI €79 per maand; Website + AI + telefoon €149 per maand. AI-assistent op eigen site: vanaf €49 p/m (toolmatch.nl/assistent/).\n" : "Pagina: " + kop + ", een voorbeeld van een tool op maat voor " + wieNaam + ".\n") +
     "Pakketten excl. btw: Start €99 per maand (of €990 per jaar): één tool voor één taak, zoals op deze pagina, live in 5 werkdagen. Pro €249 per maand (of €2.490 per jaar): chatbot op de eigen site of koppeling met één eigen systeem (zoals dossier-, boekhoud- of agendapakket), live in 10 werkdagen. Ultra vanaf €590 per maand: meerdere taken, gebruikers, dashboard, 3 tot 6 weken. Of een specifiek systeem te koppelen is, bekijkt Dave bij de demo.\n" +
     "Werkwijze: binnen 48 uur een gratis werkende demo met eigen voorbeelden, zonder verplichting. Daarna een vaste prijs. Geen kosten vooraf: alleen een maandbedrag vanaf de livegang, minimaal 12 maanden. Twee correctierondes inbegrepen.\n" +
     "Privacy: AI-account op naam van de klant, gegevens in de EU, verwerkersovereenkomst. De tool maakt concepten; een mens leest altijd mee.\n" +
@@ -62,7 +62,7 @@
     "U loopt wel geen risico vooraf: u ziet het voorbeeld al voordat u bestelt, de eerste drie maanden zijn gratis en daarna is het maandelijks opzegbaar." :
     "U loopt wel geen risico vooraf: eerst een gratis demo met uw eigen voorbeelden, zonder verplichting. U betaalt pas na akkoord, de prijs staat vast en twee correctierondes zijn inbegrepen.");
 
-  var OPEN = alg ? "Benieuwd wat een AI-tool voor uw bedrijf kan doen? Stel gerust een vraag, ik help u verder." : "Wat vindt u van het voorbeeld voor " + wieNaam + "? Stel gerust een vraag, ik help u verder.";
+  var OPEN = alg ? "Benieuwd wat een tool voor uw bedrijf kan doen? Stel gerust een vraag, ik help u verder." : "Wat vindt u van het voorbeeld voor " + wieNaam + "? Stel gerust een vraag, ik help u verder.";
   var VERDER = site ?
     "Zo gaat het verder: u kiest Website Zelf of Website Compleet en rondt af op de bestelpagina, in dit tabblad. Daarna komt de site live op uw eigen domein, met uw logo, foto's en een werkend contactformulier. Iets anders in gedachten? Vraag het gerust." :
     "Zo gaat het verder: u kiest een pakket en vraagt de demo aan. Binnen 48 uur heeft u een werkende demo met uw eigen voorbeelden, gratis en zonder verplichting. Bevalt hij, dan krijgt u één vaste prijs en betaalt u pas bij akkoord.";

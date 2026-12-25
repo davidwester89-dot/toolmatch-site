@@ -1,4 +1,4 @@
-// Gratis demo (/demo/): website plakken → nieuwe website (sjabloon van de websitemaker) + AI-tool voor de branche.
+// Gratis demo (/demo/): website plakken → nieuwe website (sjabloon van de websitemaker) + tool voor de branche.
 // Scan en AI lopen via Worker atm-demo (niets bewaard). De demo zelf wordt 14 dagen bewaard via de gratis-voorbeeldmodule
 // (Worker mailsync, POST /gratis met bron "demo"); de link gaat per mail. ?d=<id> opent een bewaarde demo.
 (() => {
@@ -68,7 +68,7 @@ $("dm-volknop").addEventListener("click", vol);
 addEventListener("resize", schaal);
 
 // ---- laadscherm ----
-const STAPPEN = ["Je website openen", "Logo en merkkleuren bepalen", "Teksten en diensten lezen", "Foto's en contactgegevens verzamelen", "Je nieuwe website opbouwen", "Je AI-tool klaarzetten"];
+const STAPPEN = ["Je website openen", "Logo en merkkleuren bepalen", "Teksten en diensten lezen", "Foto's en contactgegevens verzamelen", "Je nieuwe website opbouwen", "Je tool klaarzetten"];
 let laadTimer = 0;
 const laadStart = () => {
   const ol = $("dm-stappen"); ol.innerHTML = STAPPEN.map(s => `<li>${s}</li>`).join(""); let i = 0;
@@ -78,7 +78,7 @@ const laadStart = () => {
   return async () => { clearInterval(laadTimer); for (i = Math.max(i, STAPPEN.length - 2); i <= STAPPEN.length; i++) { zet(); await new Promise(r => setTimeout(r, 450)); } $("dm-laad").hidden = true; };
 };
 
-// ---- AI-tool per branche ----
+// ---- Tool per branche ----
 const eerste = c => (String(c.diensten || "").split(",")[0] || "").trim();
 const inPlaats = c => c.plaats ? " in " + c.plaats : "";
 const TB = {
@@ -207,7 +207,7 @@ f.addEventListener("submit", async e => {
     kt("demo-gemaakt-" + bSel.value, "gemaakt", q.sterk ? "sterk" : "zwak");
     const gevonden = [q.logo && "je logo", (c.kleur) && "je kleuren", q.diensten && `${q.diensten} diensten`, q.fotos && `${q.fotos} foto's`, (c.scan.contact || {}).telefoon && "je contactgegevens"].filter(Boolean);
     const lijst = gevonden.length > 1 ? gevonden.slice(0, -1).join(", ") + " en " + gevonden.slice(-1) : gevonden[0] || "je teksten";
-    info(q.sterk ? `Overgenomen van je site: ${lijst}. Bekijk ook het tabblad <b>Je AI-tool</b>.` : `Overgenomen van je site: ${lijst}. We vonden ${!q.logo ? "geen logo" : q.fotos < 3 ? "weinig foto's" : "weinig diensten"} op je homepage. <a href="/website-maken/?demo=1">Vul het aan in de websitemaker</a> of laat ons de site voor je afmaken.`, !q.sterk);
+    info(q.sterk ? `Overgenomen van je site: ${lijst}. Bekijk ook het tabblad <b>Je tool</b>.` : `Overgenomen van je site: ${lijst}. We vonden ${!q.logo ? "geen logo" : q.fotos < 3 ? "weinig foto's" : "weinig diensten"} op je homepage. <a href="/website-maken/?demo=1">Vul het aan in de websitemaker</a> of laat ons de site voor je afmaken.`, !q.sterk);
     // link mailen (demo 14 dagen bewaard); lukt dat niet, dan blijft de demo gewoon op het scherm staan
     try {
       const rm = await fetch(GV, {method: "POST", credentials: "omit", headers: {"Content-Type": "text/plain"}, body: JSON.stringify({bron: "demo", naam: "", bedrijf: c.naam, email: mail, akkoord: true, toestemming: $("dm-tips").checked, website: $("dm-web").value, voorbeeld: pakket(c)})});
@@ -230,10 +230,10 @@ if (d && /^[a-f0-9]{32}$/.test(d)) {
   fetch(GV + "/" + d, {credentials: "omit"}).then(r => r.json()).then(j => {
     if (!j.ok) { meld("Deze demo is verlopen en automatisch gewist. Maak hierboven in 2 minuten een nieuwe.", true); return; }
     bewaardId = d; c = uitOpslag(j.voorbeeld); toon(); f.hidden = true; if (f.nextElementSibling) f.nextElementSibling.hidden = true;
-    info(`Dit is je demo. Hij blijft bewaard tot en met ${new Date(j.verloopt).toLocaleDateString("nl-NL", {day: "numeric", month: "long"})}. Bekijk ook het tabblad <b>Je AI-tool</b>.`);
+    info(`Dit is je demo. Hij blijft bewaard tot en met ${new Date(j.verloopt).toLocaleDateString("nl-NL", {day: "numeric", month: "long"})}. Bekijk ook het tabblad <b>Je tool</b>.`);
     kt("demo-bekijk", "bekijk");
     // vanuit de bestelbevestiging: de bestelde website direct op volledig scherm
-    if (qs.get("vol") || qs.get("utm_source") === "mail-bestelling") { vol(); const t = document.querySelector("#dm-vol .vb span"); if (t) t.textContent = "Je bestelde website" + (c && c.naam ? " · " + c.naam : ""); info("Dit is de website uit je bestelling. Bekijk ook het tabblad <b>Je AI-tool</b>."); }
+    if (qs.get("vol") || qs.get("utm_source") === "mail-bestelling") { vol(); const t = document.querySelector("#dm-vol .vb span"); if (t) t.textContent = "Je bestelde website" + (c && c.naam ? " · " + c.naam : ""); info("Dit is de website uit je bestelling. Bekijk ook het tabblad <b>Je tool</b>."); }
   }).catch(() => meld("Je demo laden lukte nu niet. Probeer het straks nog eens.", true));
 }
 // Voor testen zonder netwerk: window.__dmToon(scanResultaat, url)

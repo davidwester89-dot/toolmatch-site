@@ -244,6 +244,7 @@ if (form) form.addEventListener("submit", async e => {
   e.preventDefault();
   if (!form.checkValidity()) { msg.textContent = EN ? "Please fill in the required fields and tick the privacy box." : "Vul de verplichte velden in en vink de privacyverklaring aan."; msg.style.color = "#ff8a8a"; return; }
   const data = Object.fromEntries(new FormData(form));
+  delete data.soort; // alleen de keuzeknoppen op home; het veld pakket telt
   if (!data.bedrijf) data.bedrijf = (String(data.email || "").split("@")[1] || "-").slice(0, 80);
   // verbetervraag 19-12: naam is optioneel op /start-2027/; de Worker wil een naam, dus het deel voor de @
   if (!data.naam) data.naam = (String(data.email || "").split("@")[0] || "-").slice(0, 80);
@@ -257,7 +258,7 @@ if (form) form.addEventListener("submit", async e => {
     track("generate_lead", {branche: data.branche || "", pakket: data.pakket || ""});
     form.reset();
     msg.style.color = getComputedStyle(document.documentElement).getPropertyValue("--c-acc").trim()||"#1d7a3a";
-    msg.textContent = form.dataset.dank || (EN ? "Thank you! You'll hear from us within 48 hours, with your demo." : "Dank je! Je hoort binnen 48 uur van ons, met je demo.");
+    msg.textContent = form.dataset.dank || (/^Website/.test(data.pakket || "") ? (EN ? "Thank you! You'll hear from us within 1 working day." : "Dank je! Je hoort binnen 1 werkdag van ons.") : 0) || (EN ? "Thank you! You'll hear from us within 48 hours, with your demo." : "Dank je! Je hoort binnen 48 uur van ons, met je demo.");
   } catch (err) {
     msg.style.color = "#ff8a8a";
     msg.textContent = EN ? "Sending failed. Please try again later." : "Versturen lukte niet. Probeer het later nog eens.";
@@ -354,7 +355,7 @@ try {
     var t = document.createElement("span");
     var kort = window.innerWidth < 700;
     t.innerHTML = en
-      ? (kort ? '<b style="color:#5be07a">Start 2027 right:</b> first 3 months free. ' : '<b style="color:#5be07a">Start 2027 right:</b> order your website now and pay nothing for the first 3 months. Then €49 a month, cancel any month. ')
+      ? (kort ? '<b style="color:#5be07a">Start 2027 right:</b> first 3 months free. ' : '<b style="color:#5be07a">Start 2027 right:</b> order your website now and pay nothing for the first 3 months. Then $49 a month, cancel any month. ')
       : (kort ? '<b style="color:#5be07a">Start 2027 goed:</b> eerste 3 maanden gratis. ' : '<b style="color:#5be07a">Start 2027 goed:</b> bestel nu je website en betaal de eerste 3 maanden niets. Daarna €49 per maand, maandelijks opzegbaar. ');
     var a = document.createElement("a");
     a.href = en ? "/en/start-2027/" : (p.indexOf("/website-maken/") === 0 ? "#live" : "/website-maken/?start=1");

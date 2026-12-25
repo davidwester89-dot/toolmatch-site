@@ -1,0 +1,18 @@
+[
+ [
+  "const sheets = [...head.matchAll(/<link\\b[^>]*>/gi)].filter(m => /stylesheet/i.test(attr(m[0], \"rel\"))).map(m => abs(attr(m[0], \"href\"), base)).filter(Boolean);",
+  "const sheets = uniq([...head.matchAll(/<link\\b[^>]*>/gi)].filter(m => /stylesheet/i.test(attr(m[0], \"rel\")) && attr(m[0], \"href\").trim()).map(m => abs(attr(m[0], \"href\"), base)).filter(u => u && u.split(\"#\")[0] !== String(base).split(\"#\")[0]));"
+ ],
+ [
+  "const css = cssen.filter(Boolean).map(c => c.tekst).join(\"\\n\");",
+  "const css = cssen.filter(c => c && !/html/i.test(c.type) && !/^\\s*<(!doctype|html)/i.test(c.tekst)).map(c => c.tekst).join(\"\\n\").slice(0, 700000);"
+ ],
+ [
+  "const r = await scanSite(schoon(b.url, 200), { AI: env.AI, MODEL });",
+  "let r; try { r = await scanSite(schoon(b.url, 200), { AI: env.AI, MODEL }); } catch (e) { return json({ ok: false, fout: \"bereik\" }, 422); }"
+ ],
+ [
+  "\"#6ec1e4\", \"#61ce70\", \"#54595f\", \"#7a7a7a\", \"#cc3366\", \"#336699\"]);",
+  "\"#6ec1e4\", \"#61ce70\", \"#54595f\", \"#7a7a7a\", \"#cc3366\", \"#336699\",\n    // merkkleuren van sociale media en Google (deelknoppen, reviewwidgets) zijn niet de kleur van het bedrijf\n    \"#ea4335\", \"#4285f4\", \"#34a853\", \"#fbbc05\", \"#0077b5\", \"#0a66c2\", \"#3b5998\", \"#1877f2\", \"#1da1f2\", \"#25d366\", \"#e1306c\", \"#c13584\", \"#bd081c\", \"#e60023\",\n    // statuskleuren van Bootstrap (melding, fout, succes)\n    \"#d9534f\", \"#5cb85c\", \"#f0ad4e\", \"#5bc0de\", \"#dc3545\", \"#28a745\", \"#ffc107\", \"#17a2b8\", \"#198754\", \"#0dcaf0\"]);"
+ ]
+]

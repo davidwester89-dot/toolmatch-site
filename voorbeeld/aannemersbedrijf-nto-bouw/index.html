@@ -1,0 +1,64 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><title>Aannemersbedrijf NTO Bouw: voorbeeld nieuwe website</title>
+<style>:root{--k:#2b3a4a;--a:#e07b24}@font-face{font-family:Inter;src:url(/fonts/inter-400.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Inter;src:url(/fonts/inter-600.woff2) format("woff2");font-weight:600 800}
+@font-face{font-family:Archivo;src:url(/fonts/archivo-black.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,sans-serif;color:#1d2a22;background:#fff;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:400;line-height:1.12;letter-spacing:-.01em}
+.demo{background:#111;color:#eee;font-size:13px;text-align:center;padding:7px 12px}
+.nav{background:#fff;border-bottom:1px solid #e6ebe6;position:sticky;top:0;z-index:5}.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.logo{display:flex;gap:10px;align-items:center}.mark{width:40px;height:40px;border-radius:12px 2px 12px 2px;background:var(--k);color:#fff;display:grid;place-items:center;font-family:Archivo;font-size:21px}
+.name{font-family:Archivo;font-size:20px;color:var(--k);line-height:1}.name small{display:block;font:600 11px Inter;letter-spacing:.14em;text-transform:uppercase;color:#6d7a70;margin-top:4px}
+.nav nav{display:flex;gap:28px;font-weight:600;font-size:15px}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;border-radius:10px;padding:13px 20px;font-weight:700;font-size:15px;background:var(--a);color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.btn.ghost{background:transparent;color:var(--k);border:1.5px solid var(--k);box-shadow:none}.btn.light{background:#fff;color:var(--k)}
+.hero{background:linear-gradient(180deg,#f3f7f1,#fff)}.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 24px 72px}
+.kick{display:inline-block;background:#fff;border:1px solid #dfe7dc;border-radius:99px;padding:6px 13px;font-size:13.5px;font-weight:600;color:var(--k)}
+.hero h1{font-size:50px;margin:18px 0;color:#14231a}.hero h1 em{font-style:normal;color:var(--k)}
+.lead{font-size:18px;color:#46564b;max-width:34em}.cta{display:flex;gap:12px;margin:28px 0 20px;flex-wrap:wrap}
+.usp{list-style:none;display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:#46564b}.usp li:before{content:"✓ ";color:var(--k);font-weight:800}
+.heroimg{position:relative}.heroimg svg{width:100%;border-radius:22px;display:block;box-shadow:0 30px 60px rgba(20,40,25,.18)}
+.badge{position:absolute;left:-18px;bottom:26px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 12px 30px rgba(0,0,0,.14);font-size:13px}.badge b{display:block;font-size:14px}.badge span{color:#5d6b62}
+.feiten{background:var(--k);color:#fff}.feiten .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:30px 24px}
+.feit b{display:block;font-family:Archivo;font-size:32px;font-weight:400}.feit span{opacity:.85;font-size:14.5px}
+.sec{padding:80px 0}.sec.alt{background:#f5f8f3}.k{color:var(--a);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.sec h2{font-size:36px;margin:10px 0 36px;max-width:18em}
+.diensten{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.dienst{border:1px solid #e3e9e1;border-radius:16px;padding:24px;background:#fff}
+.dienst svg{color:var(--k);background:#eef4ec;border-radius:10px;padding:8px;width:40px;height:40px}.dienst h3{font-size:18px;margin:14px 0 8px}.dienst p{font-size:14.5px;color:#56645a}.dienst a{display:inline-block;margin-top:12px;font-weight:700;font-size:14px;color:var(--k)}
+.projs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.proj b{display:block;margin-top:12px}.proj span{color:#6b786e;font-size:14px}.pimg svg{width:100%;display:block;border-radius:16px}
+.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}.wie{color:#46564b}
+.stap{list-style:none;counter-reset:s;display:grid;gap:16px}.stap li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:4px 14px;background:#f5f8f3;border-radius:14px;padding:18px}
+.stap li:before{content:counter(s);grid-row:span 2;width:36px;height:36px;border-radius:50%;background:var(--k);color:#fff;display:grid;place-items:center;font-weight:800}.stap span{color:#56645a;font-size:14.5px}
+.band .wrap{background:var(--k);color:#fff;border-radius:22px;padding:40px 44px;display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:70px}.band h2{font-size:30px}.band p{opacity:.9}
+footer{background:#14231a;color:#c9d4cb;font-size:14.5px}footer .wrap{display:flex;justify-content:space-between;gap:24px;padding:36px 24px}footer b{color:#fff}
+@media(max-width:860px){.nav nav{display:none}.hero .wrap,.two{grid-template-columns:1fr}.hero h1{font-size:36px}.diensten,.projs{grid-template-columns:1fr 1fr}.feiten .wrap{grid-template-columns:1fr 1fr 1fr}.feit b{font-size:22px}.band .wrap{flex-direction:column;align-items:flex-start}.badge{left:10px}.nav .btn{padding:10px 14px;font-size:14px}}
+@media(max-width:520px){.diensten,.projs{grid-template-columns:1fr}.sec h2{font-size:28px}}
+.flip svg{transform:scaleX(-1)}
+.eigenlogo{height:50px;max-width:230px;width:auto;object-fit:contain;object-position:left center;display:block}.nav.donker{background:var(--k);border-color:transparent}.nav.donker nav a{color:#fff}
+.heroimg>img{width:100%!important;height:auto!important;aspect-ratio:4/3;border-radius:22px;box-shadow:0 30px 60px rgba(20,40,25,.18)}.pimg img{aspect-ratio:4/3;height:auto!important}
+</style></head><body>
+<div class="demo">Voorbeeld van een nieuwe homepage voor Aannemersbedrijf NTO Bouw, gemaakt door ToolMatch (voorheen AI Tool Match).</div>
+<header class="nav"><div class="wrap"><a class="logo" href="#"><img class="eigenlogo" src="https://ntobouw.nl/wp-content/uploads/2025/03/914d2448-161a-49a5-9409-ad233bd920bb-fotor-2025030311345.png" alt="Aannemersbedrijf NTO Bouw" referrerpolicy="no-referrer"></a>
+<nav><a href="#diensten">Diensten</a><a href="#diensten">Projecten</a><a href="#diensten">Werkwijze</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Vraag een offerte aan</a></div></header>
+<section class="hero"><div class="wrap"><div><span class="kick">Bouwbedrijf in Amsterdam</span>
+<h1>Bouwen en verbouwen in Amsterdam, <em>één aanspreekpunt</em></h1><p class="lead">Aanbouw, renovatie of nieuwbouw: vakkundig gebouwd, netjes opgeleverd en binnen de afgesproken prijs.</p>
+<div class="cta"><a class="btn" href="#contact">Vraag een offerte aan</a><a class="btn ghost" href="tel:0625232816">Bel 06 25232816</a></div>
+<ul class="usp"><li>Eigen vakmensen</li><li>Vaste prijs vooraf</li><li>Van plan tot oplevering</li></ul></div>
+<div class="heroimg"><img src="https://ntobouw.nl/wp-content/uploads/2023/09/rsz_1trap-zolder-04-99284888-fotor-20230912184336.png" alt="Aannemersbedrijf NTO Bouw" referrerpolicy="no-referrer" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><div class="badge"><b>Vrijblijvend advies</b><span>Plan een gesprek op locatie</span></div></div></div></section>
+<section class="feiten"><div class="wrap"><div class="feit"><b>Amsterdam</b><span>en omgeving</span></div><div class="feit"><b>24/7</b><span>online offerte aanvragen</span></div><div class="feit"><b>Mobiel</b><span>snel op elke telefoon</span></div></div></section>
+<section id="diensten" class="sec"><div class="wrap"><p class="k">Diensten</p><h2>Waar we u mee helpen</h2><div class="diensten"><div class="dienst"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ico"><path d="M5 12l5 5L20 7"/></svg><h3>Aanbouw en uitbouw</h3><p>Meer ruimte, zonder te verhuizen.</p><a href="#contact">Meer over aanbouw en uitbouw &rarr;</a></div><div class="dienst"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ico"><path d="M5 12l5 5L20 7"/></svg><h3>Renovatie</h3><p>Uw huis weer helemaal van deze tijd.</p><a href="#contact">Meer over renovatie &rarr;</a></div><div class="dienst"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ico"><path d="M5 12l5 5L20 7"/></svg><h3>Nieuwbouw</h3><p>Uw eigen woning, van tekening tot sleutel.</p><a href="#contact">Meer over nieuwbouw &rarr;</a></div><div class="dienst"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ico"><path d="M5 12l5 5L20 7"/></svg><h3>Onderhoud</h3><p>Kleine en grote klussen, goed geregeld.</p><a href="#contact">Meer over onderhoud &rarr;</a></div></div></div></section>
+<section id="werk" class="sec alt"><div class="wrap"><p class="k">Projecten</p><h2>Recent gebouwd</h2><div class="projs"><div class="proj"><div class="pimg"><img src="https://ntobouw.nl/wp-content/uploads/2022/08/kunststof-kozijnen-1024x699-1.jpg" alt="Recent gebouwd" referrerpolicy="no-referrer" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Recent gebouwd</b><span>Amsterdam</span></div></div></div></section>
+<section class="sec"><div class="wrap two"><div><p class="k">Zo werkt het</p><h2>Eenvoudig geregeld</h2></div>
+<ol class="stap"><li><b>Kennismaken</b><span>We komen langs en luisteren naar uw plannen.</span></li><li><b>Heldere offerte</b><span>U weet vooraf waar u aan toe bent.</span></li><li><b>Bouwen</b><span>Eén aanspreekpunt van start tot oplevering.</span></li></ol></div></section>
+<section id="assistent" data-b="aannemer" data-naam="Aannemersbedrijf NTO Bouw" data-tel="06 25232816"></section>
+<section id="contact" class="band"><div class="wrap"><div><h2>Plannen om te (ver)bouwen?</h2><p>Vraag vrijblijvend een offerte aan. We reageren binnen één werkdag.</p></div><a class="btn light" href="#">Vraag een offerte aan</a></div></section>
+<footer><div class="wrap"><div><b>Aannemersbedrijf NTO Bouw</b><br>Amsterdam<br>06 25232816</div><div>Amsterdam en omgeving</div></div></footer>
+<script>(function(){try{var u=new URLSearchParams(location.search).get("utm_source"),b=u?"utm-"+u.toLowerCase().replace(/[^a-z0-9.-]/g,"").slice(0,30):(document.referrer?"verwijzing":"direct"),w=innerWidth||1200,d=w<768?"mobiel":"desktop";fetch("https://meten.aitoolmatch.nl/",{method:"POST",keepalive:true,credentials:"omit",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({s:"atm",p:location.pathname,l:"voorbeeld-bekeken",t:"aitoolmatch.nl"+location.pathname,b:b,d:d,k:"-"})}).catch(function(){})}catch(e){}})();</script>
+<script src="/meet.js?v=1" defer></script>
+<script src="/voorbeeld/assistent.js?v=14" defer></script>
+</body></html>

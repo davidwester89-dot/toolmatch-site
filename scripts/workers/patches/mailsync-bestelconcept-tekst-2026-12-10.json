@@ -1,0 +1,6 @@
+[
+ [
+  "const m = crMail(r.email, \"Je bestelling staat nog klaar\", voornaam ? `Hoi ${voornaam},` : \"Hallo,\", [\n      `Je was bezig met je nieuwe website${voor}. We hebben je keuzes bewaard, dus je rondt het in een minuut af.`,\n      \"Twijfel je nog of heb je een vraag? Antwoord gewoon op deze mail, dan denk ik met je mee.\"\n    ], null, { knop: { tekst: \"Rond je bestelling af\", url: link } });",
+  "const m = crMail(r.email, \"Je website staat voor je klaar\", voornaam ? `Hoi ${voornaam},` : \"Hallo,\", [\n      `Je was bezig met je nieuwe website${voor}. Je keuzes staan voor je klaar, dus je kunt verder waar je was, wanneer het jou uitkomt.`,\n      \"Heb je een vraag? Antwoord gerust op deze mail.\"\n    ], null, { knop: { tekst: \"Verder waar je was\", url: link } });"
+ ]
+]

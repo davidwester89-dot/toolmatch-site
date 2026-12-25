@@ -1,0 +1,78 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Tool Match Chatbot 1.0.3\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: ai-tool-match-assistant\n"
+
+msgid "AI Assistant"
+msgstr "AI-assistent"
+
+msgid "Assistant code"
+msgstr "Assistentcode"
+
+msgid "Create my assistant"
+msgstr "Maak mijn assistent"
+
+msgid "Hide on mobile devices"
+msgstr "Verbergen op mobiel"
+
+msgid "Open the chat window automatically"
+msgstr "Chatvenster automatisch openen"
+
+msgid "Open your portal (conversations, leads, fixed answers)"
+msgstr "Open je portaal (gesprekken, leads, vaste antwoorden)"
+
+msgid "Options"
+msgstr "Opties"
+
+msgid ""
+"Paste your assistant code or the full embed line from your portal. The "
+"plugin takes the code from it."
+msgstr ""
+"Plak je assistentcode of de hele regel uit je portaal. De plugin haalt de "
+"code eruit."
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Step 1: create your assistant (1 minute)"
+msgstr "Stap 1: maak je assistent (1 minuut)"
+
+msgid ""
+"That assistant code is not valid. It is 10 characters, letters a-f and "
+"numbers, for example 3f9a1c07be."
+msgstr ""
+"Deze assistentcode klopt niet. De code heeft 10 tekens: letters a-f en "
+"cijfers, bijvoorbeeld 3f9a1c07be."
+
+msgid ""
+"The assistant is active on every page of your site. Open your site in a "
+"private window to see it."
+msgstr ""
+"De assistent staat op elke pagina van je site. Open je site in een "
+"privévenster om hem te zien."
+
+msgid ""
+"Your assistant is built from the public pages of this website. Try it first,"
+" then choose a plan. You get a 10-character assistant code."
+msgstr ""
+"Je assistent wordt gemaakt van de openbare pagina's van deze website. "
+"Probeer hem eerst uit en kies daarna een pakket. Je krijgt een assistentcode"
+" van 10 tekens."
+
+msgid "AI Tool Match Chatbot – AI Assistant for Customer Support & Leads"
+msgstr "AI Tool Match Chatbot – AI-assistent voor klantenservice en leads"
+
+msgid ""
+"AI chatbot that answers visitors 24/7 using your own website content and the"
+" fixed answers you add. No API key, no training, no made-up prices. Leads go"
+" straight to your inbox."
+msgstr ""
+"AI-chatbot die bezoekers dag en nacht antwoordt met de inhoud van je eigen "
+"website en de vaste antwoorden die je toevoegt. Geen API-sleutel, geen "
+"training, geen verzonnen prijzen. Leads direct in je mail."

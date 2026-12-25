@@ -168,7 +168,7 @@ async function check(host) {
     if (h.status > 0 && h.status < 520) r = h;
     else if (!host.startsWith("www.") && host.split(".").length === 2) { const w = await volg("https://www." + host + "/"); if (w.status > 0 && w.status < 520) r = w; }
   }
-  if (!r.status || r.status >= 520 || r.status === 404 || r.status === 410) return { ok: false, fout: r.traag ? "traag" : "bereik" };
+  if (!r.status || r.status >= 520 || r.status === 404 || r.status === 410) return { ok: false, fout: r.traag ? "traag" : "bereik", code: r.status };
   if (r.status !== 200) return { ok: false, fout: "geblokkeerd" };
   if (!/html/i.test(r.headers.get("Content-Type") || "html") || r.tekst.length < 50) return { ok: false, fout: "bereik" };
   if (r.tekst.length < 60000 && /<title>\s*(Just a moment|Attention Required|Een moment geduld|Access denied|Security check)/i.test(r.tekst)) return { ok: false, fout: "geblokkeerd" };

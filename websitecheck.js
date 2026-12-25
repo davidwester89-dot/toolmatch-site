@@ -65,10 +65,10 @@
     delen: ["Toont een foto bij delen", "Geen foto bij delen", () => "Deel je je link via WhatsApp of Facebook, dan is er geen gekozen foto ingesteld. Stel er een in."]
   };
   const FOUT = EN ? {
-    url: "Enter the address of a website, for example mycompany.com.", bereik: "We couldn't open this website. Check the address and try again.", traag: "This website took more than 10 seconds to respond, so we stopped. That is a problem in itself: visitors won't wait that long.",
+    url: "Enter the address of a website, for example mycompany.com.", bereik: "We couldn’t open this website. Is the address right? Then the site may be blocking automatic checks.", traag: "This website took more than 10 seconds to respond, so we stopped. That is a problem in itself: visitors won't wait that long.",
     geblokkeerd: "This website blocks automatic checks, so we can't give a fair result. That says nothing about its quality.", limiet: "You've done a lot of checks in a short time. Try again in an hour.", druk: "It's very busy right now. Try again tomorrow."
   } : {
-    url: "Vul het adres van een website in, bijvoorbeeld jouwbedrijf.nl.", bereik: "We konden deze website niet openen. Controleer het adres en probeer het opnieuw.", traag: "Deze website gaf na 10 seconden nog geen antwoord, dus zijn we gestopt. Dat is op zich al een probleem: zo lang wacht een bezoeker niet.",
+    url: "Vul het adres van een website in, bijvoorbeeld jouwbedrijf.nl.", bereik: "We konden deze website niet openen. Klopt het adres? Dan houdt de site automatische controles misschien tegen.", traag: "Deze website gaf na 10 seconden nog geen antwoord, dus zijn we gestopt. Dat is op zich al een probleem: zo lang wacht een bezoeker niet.",
     geblokkeerd: "Deze website houdt automatische controles tegen, dus een eerlijke uitslag lukt niet. Over de kwaliteit zegt dat niets.", limiet: "Je hebt veel checks gedaan in korte tijd. Probeer het over een uur opnieuw.", druk: "Het is nu erg druk. Probeer het morgen opnieuw."
   };
   const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x !== undefined) n.textContent = x; return n; };

@@ -1,5 +1,6 @@
 // ToolMatch websitecheck v1 (26-12-2026): leest alleen de homepage van een opgegeven domein en geeft per punt goed/letop/fout terug.
 // Draait op check.aitoolmatch.nl. Slaat niets op: alleen tellers (gehasht IP, verlopen vanzelf) en de uitslag 10 minuten in cache.
+// Binding: RL = ratelimit, 10 per 60 s (simple), namespace_id 2601.
 // De teksten bij de punten staan in /websitecheck.js op de site. Test: node scripts/workers/tm-websitecheck.test.mjs
 const ORIGINS = { "https://toolmatch.nl": 1, "https://www.toolmatch.nl": 1 };
 const UA = "Mozilla/5.0 (compatible; ToolMatch-websitecheck/1.0; +https://toolmatch.nl/website-check/)";
@@ -213,9 +214,12 @@ export default {
     const raw = await req.text(); if (raw.length > 1000) return json({ ok: false, fout: "url" }, 413);
     let b; try { b = JSON.parse(raw); } catch (e) { return json({ ok: false, fout: "url" }, 400); }
     const host = domein(b && b.url); if (!host) return json({ ok: false, fout: "url" }, 400);
+    // harde rem per minuut (binding RL, telt ook gelijktijdige verzoeken); de cachetellers hieronder begrenzen per uur en per dag
+    const ip = req.headers.get("CF-Connecting-IP") || "x";
+    if (env.RL && !(await env.RL.limit({ key: ip })).success) return json({ ok: false, fout: "limiet" }, 429);
     const nu = new Date().toISOString();
-    if (await tel("u/" + nu.slice(0, 13) + "/" + await hash((req.headers.get("CF-Connecting-IP") || "x") + "|tm-check-2026"), 3600) > PER_UUR) return json({ ok: false, fout: "limiet" }, 429);
-    const sleutel = new Request("https://check.aitoolmatch.nl/_uitslag/" + host), eerder = await caches.default.match(sleutel);
+    if (await tel("u/" + nu.slice(0, 13) + "/" + await hash(ip + "|tm-check-2026"), 3600) > PER_UUR) return json({ ok: false, fout: "limiet" }, 429);
+    const sleutel = new Request("https://check.aitoolmatch.nl/_uitslag2/" + host), eerder = await caches.default.match(sleutel);
     if (eerder) return json(await eerder.json());
     if (await tel("d/" + nu.slice(0, 10), 86400) > TOTAAL_DAG) return json({ ok: false, fout: "druk" }, 503);
     let uit; try { uit = await check(host); } catch (e) { uit = { ok: false, fout: "bereik" }; }

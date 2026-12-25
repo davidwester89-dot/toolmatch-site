@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Eén prijspagina (Dave 18-12-2026): /prijzen/ (NL, euro) en /en/pricing/ (EN, dollar).
 Alle routes op één plek: zelf starten, website met AI, tool op maat, losse extra's, wat wel/niet inbegrepen.
-Header/footer komen uit wat-kost-een-ai-tool (NL) en en/ai-tool-pricing (EN). Draai vanuit repo-root."""
+Header/footer komen uit wat-kost-een-ai-tool (NL) en en/ai-tool-pricing (EN). Draai vanuit repo-root.
+LET OP (25-12-2026): niet opnieuw draaien. scripts/een_prijs.py heeft de prijsblokken daarna vervangen; een nieuwe run zet de drie pakketten terug."""
 import re, json, os
 
 CSS = """<style>

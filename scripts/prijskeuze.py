@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Prijsoverzicht met keuze vooraf (Dave 13-12-2026): eerst 'chatbot op je website' (AI-assistent) of 'AI-tool op maat',
 daarna de pakketten. Vervangt het losse assistent-blok op home en prijspagina. Idempotent via marker.
-Draai vanuit repo-root: python3 scripts/prijskeuze.py  (EN-variant: keuze_en() in scripts/en_pages.py)"""
+Draai vanuit repo-root: python3 scripts/prijskeuze.py  (EN-variant: keuze_en() in scripts/en_pages.py)
+LET OP (25-12-2026): niet opnieuw draaien. scripts/een_prijs.py heeft de prijsblokken daarna vervangen; een nieuwe run zet de drie pakketten terug."""
 import re
 M = "<!--prijskeuze-1-->"
 CSS = ("<style>.pkeuze{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:26px 0 8px}"

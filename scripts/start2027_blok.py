@@ -6,11 +6,11 @@ ST = ("margin:26px auto;max-width:880px;padding:22px 24px;border-radius:18px;bac
 def blok(nl, href, href2):
     if nl:
         k, h, p, b, b2 = ("Startaanbod 2027", "Bestel nu je website en betaal de eerste 3 maanden niets",
-            "Wij maken je site af met je eigen teksten en foto's, met hosting en onderhoud erin. Na drie gratis maanden betaal je €49 per maand, of €79 met AI-assistent en offertetool erbij. Maandelijks opzegbaar, ook in de gratis maanden.",
+            "Wij maken je site af met je eigen teksten en foto's, met hosting en onderhoud erin. Na drie gratis maanden betaal je €49 per maand. Maandelijks opzegbaar, ook in de gratis maanden.",
             "Bestel met startaanbod", "Zo werkt het")
     else:
         k, h, p, b, b2 = ("Start 2027 offer", "Order your website now and pay nothing for the first 3 months",
-            "We finish your site with your own copy and photos, with hosting and maintenance included. After three free months you pay $49 a month, or $79 with the AI assistant and quote tool. Cancel any month, including the free months.",
+            "We finish your site with your own copy and photos, with hosting and maintenance included. After three free months you pay $49 a month. Cancel any month, including the free months.",
             "Claim the offer", "How it works")
     extra = ' data-wm-pakket="Website afmaken per maand"' if href.startswith("#") else ""
     return (f'<!--s27--><aside class="s27" style="{ST}"><p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#5be07a">{k}</p>'
@@ -20,10 +20,10 @@ def blok(nl, href, href2):
             f'<a href="{href2}" style="color:#5be07a;font-weight:600">{b2} →</a></p></aside><!--/s27-->')
 DOEL = [  # pagina, NL?, invoegen vóór dit stuk, knop, tweede link
     ("index.html", True, '<section class="plain" id="prijzen">', "/website-maken/?start=1", "/start-2027/"),
-    ("prijzen/index.html", True, "<h2>Kies hoe je begint</h2>", "/website-maken/?start=1", "/start-2027/"),
+    ("prijzen/index.html", True, "<h2>Wat heb je nodig?</h2>", "/website-maken/?start=1", "/start-2027/"),
     ("website-maken/index.html", True, '<h2 id="pakketten">', "#live", "/start-2027/"),
     ("en/index.html", False, '<section class="plain" id="pricing">', "/en/start-2027/#aanmelden", "/en/start-2027/"),
-    ("en/pricing/index.html", False, "<h2>Choose how you start</h2>", "/en/start-2027/#aanmelden", "/en/start-2027/"),
+    ("en/pricing/index.html", False, "<h2>What do you need?</h2>", "/en/start-2027/#aanmelden", "/en/start-2027/"),
     ("en/website-builder/index.html", False, '<h2 id="plans-done">', "/en/start-2027/#aanmelden", "/en/start-2027/"),
 ]
 for f, nl, voor, href, href2 in DOEL:

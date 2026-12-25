@@ -4,7 +4,8 @@ Volgorde: website (kop, wat erin zit, voorbeeld, werkwijze, prijzen, afspraken),
 Woordkeus (Dave 25-12): op toolmatch.nl geen "AI-tool", behalve op pagina's waar het een gezocht zoekwoord is.
 Zoekwoord home NL: "website laten maken" (1.000+ p/m, Ahrefs NL 20-12); EN: "small business website" (US).
 Eenmalige ombouw, idempotent via marker. Daarna de teksten gewoon in index.html en en/index.html aanpassen.
-Draai vanuit repo-root: python3 scripts/home_websites.py"""
+Draai vanuit repo-root: python3 scripts/home_websites.py
+LET OP (25-12-2026): niet opnieuw draaien. scripts/een_prijs.py heeft de prijsblokken daarna vervangen; een nieuwe run zet de drie pakketten terug."""
 import json, re
 
 M = "<!--home-websites-1-->"

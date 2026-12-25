@@ -119,8 +119,9 @@ if __name__ == '__main__':
     plaats('en/index.html', en, '<section class="plain" id="difference">')
     plaats(BASIS['nl'], blok('nl'), '<h2>Zo gaat het</h2>')
     plaats(BASIS['en'], blok('en'), '<h2>How it works</h2>')
-    c = Path('style.css'); s = re.sub(r'/\* Gemaakt werk \(Van Langen Art\) \*/.*', '', c.read_text(), flags=re.S)
-    c.write_text(s.rstrip('\n') + '\n' + CSS)
+    c = Path('style.css'); s = c.read_text()
+    if CSS not in s:  # nooit latere regels in style.css weghalen
+        c.write_text(s.rstrip('\n') + '\n' + CSS)
     sm = Path('sitemap.xml'); s = sm.read_text()
     if URL['nl'] not in s:
         alt = ''.join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{SITE}{URL[l]}"/>' for h, l in (('nl', 'nl'), ('en', 'en'), ('x-default', 'nl')))

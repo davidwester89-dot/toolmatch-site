@@ -616,11 +616,11 @@ PAGINAS.append(dict(
 
 PAGINAS.append(dict(
  lang='en', pad='/en/virtual-receptionist/', alt='/antwoordservice/', auteur='Maarten Schouten',
- title='AI virtual receptionist, 24/7, fixed price | ToolMatch',
- desc='An AI virtual receptionist for your business, 24/7: answers with your business name, takes the message and emails you. $99.95 a month.',
+ title='Online virtual receptionist, 24/7 for $99.95 | ToolMatch',
+ desc='An online virtual receptionist for small businesses: answers 24/7 with your business name, takes messages and emails you. $99.95 a month.',
  crumb='Virtual receptionist',
- h1='A virtual receptionist that answers day and night',
- answer='A virtual receptionist answers your phone and passes on the message. The AI receptionist from ToolMatch does it around the clock, weekends included: it answers with your business name, handles common questions, notes who called and why, and emails you straight away. Fixed price: $99.95 a month with 300 call minutes. You keep your own number.',
+ h1='Online virtual receptionist that answers day and night',
+ answer='An online virtual receptionist answers your phone and passes on the message, without anyone at a desk. The AI virtual receptionist from ToolMatch does it around the clock, weekends included: it answers with your business name, handles common questions, notes who called and why, and emails you straight away. Fixed price: $99.95 a month with 300 call minutes. You keep your own number.',
  voordelen=[('phone', '24/7', 'Nights, weekends and holidays.'),
             ('euro', 'No per-call fees', '$99.95 a month, 300 minutes.'),
             ('check', 'Straight to your inbox', 'Name, number, request and urgency.')],

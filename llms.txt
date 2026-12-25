@@ -23,6 +23,8 @@ Kernfeiten:
 - [Website laten maken zzp](https://toolmatch.nl/website-laten-maken-zzp/): website voor zzp'ers en kleine bedrijven
 - [Website onderhoud](https://toolmatch.nl/website-onderhoud/): hosting, updates en wijzigingen voor €49 per maand
 - [Website vernieuwen](https://toolmatch.nl/website-vernieuwen/): bestaande site vernieuwen zonder kosten vooraf
+- [Gratis website check](https://toolmatch.nl/website-check/): controleert gratis een homepage op telefoon, snelheid, veiligheid en Google, zonder e-mailadres
+- [Free website grader](https://toolmatch.nl/en/website-grader/): the same free homepage check in English
 - [Telefoonservice voor bedrijven](https://toolmatch.nl/telefoonservice-voor-bedrijven/): AI-telefoonservice, €99,95 per maand met 300 belminuten
 - [Antwoordservice](https://toolmatch.nl/antwoordservice/): 24/7 antwoordservice met vaste prijs
 - [Telefoon doorschakelen](https://toolmatch.nl/telefoon-doorschakelen/): codes en stappen voor iPhone en Android

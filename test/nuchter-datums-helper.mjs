@@ -117,3 +117,4 @@ for (const p of ['/ai-mail-en-offertes/', '/ai-tekst-schrijven/']) LATERE_REVISI
 for (const p of ['/websitebezoekers-herkennen/', '/ai-data-analyse/']) LATERE_REVISIE[p] = '2026-12-22';
 for (const p of ['/ai-mail-en-offertes/', '/websitebezoekers-herkennen/']) LATERE_REVISIE[p] = '2026-12-23'; // taalronde 23-12
 for (const p of ['/ai-assistenten/', '/online-afspraken-plannen/']) LATERE_REVISIE[p] = '2026-12-24'; // taalronde 24-12
+LATERE_REVISIE['/gids/ai-act-ondernemers/'] = '2026-12-25'; // taalronde 25-12

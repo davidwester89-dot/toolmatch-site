@@ -668,7 +668,7 @@ gids('/gids/ai-act-ondernemers/','AI Act voor ondernemers: wat moet je regelen? 
       <h2 id="hoog-risico">Hoog risico</h2>
       <p>Voor AI met een hoog risico gelden strengere regels, bijvoorbeeld voor AI die bedoeld is voor werving en selectie. Gebruik je zoiets, dan moet je onder meer zorgen voor menselijk toezicht en het systeem gebruiken volgens de gebruiksaanwijzing van de aanbieder. Het is je eigen verantwoordelijkheid om te beoordelen in welke risicogroep een systeem valt.</p>
       <h2 id="avg">En de AVG?</h2>
-      <p>De AI-verordening komt bovenop de AVG. Gaan er persoonsgegevens in een AI-tool, dan gelden ook de regels uit de AVG. Lees daarover {L('/gids/ai-veilig-gebruiken/','AVG en AI-tools')}.</p>
+      <p>De AI-verordening komt bovenop de AVG. Gaan er persoonsgegevens in een AI-tool, dan gelden ook de regels uit de AVG. Lees daarover meer in {L('/gids/ai-veilig-gebruiken/','AVG en AI-tools')}.</p>
 ''',
  [('Geldt de AI Act ook voor mijn kleine bedrijf?','Ja, de AI-verordening geldt ook voor organisaties die AI gebruiken, van overheid tot mkb. Voor de meeste kleine bedrijven gaat het vooral om AI-geletterdheid en transparantie.'),
   ('Wat is AI-geletterdheid?','Dat medewerkers genoeg weten en kunnen om AI verantwoord in te zetten. Organisaties die AI gebruiken, moeten daar volgens de Autoriteit Persoonsgegevens sinds 2 februari 2025 voor zorgen.'),

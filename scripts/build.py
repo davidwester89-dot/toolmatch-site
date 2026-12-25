@@ -634,4 +634,13 @@ for _u in TAAL2412_PAD:
 _sm=open('sitemap.xml').read()
 for _u in TAAL2412_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+TAAL2412_UPD, _sm)
 open('sitemap.xml','w').write(_sm)
+# Taalronde 25-12: 'Lees daarover meer in' (/gids/ai-act-ondernemers/). L7.
+TAAL2512_UPD='2026-12-25'
+TAAL2512_PAD=('/gids/ai-act-ondernemers/',)
+for _u in TAAL2512_PAD:
+    _f=_u.strip('/')+'/index.html'; _h=open(_f,encoding='utf-8').read()
+    open(_f,'w',encoding='utf-8').write(nuchter_html(_h, vloer=TAAL2512_UPD))
+_sm=open('sitemap.xml').read()
+for _u in TAAL2512_PAD: _sm=re.sub(r'(<loc>'+re.escape(D+_u)+r'</loc><lastmod>)[^<]+', lambda m: m[1]+TAAL2512_UPD, _sm)
+open('sitemap.xml','w').write(_sm)
 subprocess.run(['node', 'scripts/llms.mjs', '.'], check=True)  # llms.txt voor AI-antwoordmachines uit sitemap + titles (XXL AEO-ronde 17-12-2026)

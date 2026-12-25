@@ -261,7 +261,7 @@ if (form) form.addEventListener("submit", async e => {
     msg.textContent = form.dataset.dank || (/^Website/.test(data.pakket || "") ? (EN ? "Thank you! You'll hear from us within 1 working day." : "Dank je! Je hoort binnen 1 werkdag van ons.") : 0) || (EN ? "Thank you! You'll hear from us within 48 hours, with your demo." : "Dank je! Je hoort binnen 48 uur van ons, met je demo.");
   } catch (err) {
     msg.style.color = "#ff8a8a";
-    msg.textContent = EN ? "Sending failed. Please try again later." : "Versturen lukte niet. Probeer het later nog eens.";
+    msg.textContent = EN ? "Sending failed. Please email us at info@toolmatch.nl, or try again later." : "Versturen lukte niet. Mail ons op info@toolmatch.nl of probeer het later nog eens.";
   }
 });
 

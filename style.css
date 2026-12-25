@@ -388,7 +388,8 @@ details.lees>summary::-webkit-details-marker{display:none}
 details.lees>summary:after{content:"+";color:var(--c-acc);font-size:22px;line-height:1}
 details.lees[open]>summary:after{content:"–"}
 details.lees .lees-in{padding:0 0 12px;border-top:1px solid var(--line)}
-@media(max-width:860px){.lp{grid-template-columns:1fr}.lpform{position:static}}
+.lp-naar{display:none}
+@media(max-width:860px){.lp{grid-template-columns:1fr}.lpform{position:static}.lp-naar{display:flex}}
 /* CRO 9-12: zekerheidsregel, afspraken, wat-gebeurt-er-hierna, contact */
 .zeker{font-size:14px;color:var(--mut);margin:12px 0 0;letter-spacing:.01em}
 .hero .zeker{margin-top:14px}

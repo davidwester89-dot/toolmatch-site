@@ -1,4 +1,4 @@
-// Gratis AI-tool. Tekst gaat alleen naar de AI en wordt niet bewaard.
+// Gratis tool. Tekst gaat alleen naar de AI en wordt niet bewaard.
 (function () {
   const API = "https://tool.aitoolmatch.nl/";
   const EN = document.documentElement.lang === "en";

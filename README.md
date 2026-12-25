@@ -1,4 +1,5 @@
 # toolmatch-site
-Statische site voor toolmatch.nl: ToolMatch, websites en AI-tools voor ondernemers (tot 25-12-2026 AI Tool Match op aitoolmatch.nl).
+Statische site voor toolmatch.nl: ToolMatch, websites en tools voor ondernemers (tot 25-12-2026 AI Tool Match op aitoolmatch.nl).
 **Naamruil 25-12-2026:** de inhoud van deze repo is omgewisseld met `aitoolmatch-site`. De geschiedenis van vóór die datum (websitekant) staat in de repo `aitoolmatch-site`. De subdomeinen meten., tool., betalen., post. en assistent.aitoolmatch.nl blijven in gebruik. Oude paden op aitoolmatch.nl sturen via Cloudflare door naar toolmatch.nl, en de oude paden van de vergelijker andersom (lijst `naamruil_2512`); gebruik die paden hier dus niet opnieuw. Deploy: GitHub Pages via .github/workflows/pages.yml bij push naar main.
 Formulier post naar /api/aanvraag (Cloudflare Worker, volgt).
+**Woordkeus (Dave 25-12-2026):** schrijf op toolmatch.nl "tool", "tool op maat" of "assistent", niet "AI-tool". Uitzondering: pagina's waar het een gezocht zoekwoord is (/gratis-ai-tool-proberen/, /ai-automatisering-mkb/, /en/try-ai-free/, /en/ai-tool-pricing/, /en/ai-automation-for-small-business/). Websites staan voorop. Oudere scripts in scripts/ bevatten nog de oude woorden en kop: eerst aanpassen, dan pas opnieuw draaien.

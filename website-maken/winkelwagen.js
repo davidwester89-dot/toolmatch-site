@@ -64,7 +64,7 @@ doos.innerHTML = `<h3>Je bestelling</h3>
 const WN = doos.querySelector(".wn").textContent;
 const regels = () => {
   const r = [], p = st.per;
-  // Website Compleet (Dave 17-12): één maandprijs voor afmaken, hosting en onderhoud; maandelijks opzegbaar (Dave 22-12). AI-tools blijven losse extra's.
+  // Website Compleet (Dave 17-12): één maandprijs voor afmaken, hosting en onderhoud; maandelijks opzegbaar (Dave 22-12). Tools blijven losse extra's.
   r.push({code: st.pakket + "-" + p, naam: PRIJS[st.pakket].naam, bedrag: PRIJS[st.pakket][p], periode: p});
   ADDONS.forEach(k => { if (!st.add.has(k) || inb(k)) return; r.push(PRIJS[k].opMaat ? {code: k, naam: PRIJS[k].naam, bedrag: 0, periode: "op maat"} : {code: k + "-" + p, naam: PRIJS[k].naam, bedrag: PRIJS[k][p], periode: p}); });
   return r;
@@ -85,7 +85,7 @@ const tip = () => {
   if (st.pakket !== "afmaken") return "";
   const c = st.add.has("chatbot"), o = st.add.has("offerte"), t = st.add.has("telefoon");
   if (t) return `<div class="s"><span>Voor ${eur(PRIJS.aitel[st.per] - PRIJS.afmaken[st.per] - PRIJS.telefoon[st.per])} meer zitten de AI-assistent en offertetool er ook in.</span><button type="button" class="wnaar" data-wg-naar="aitel">Kies Website + AI + telefoon</button></div>`;
-  if (c || o) return `<div class="s"><span>Voor ${eur(PRIJS.ai[st.per] - PRIJS.afmaken[st.per] - PRIJS[c ? "chatbot" : "offerte"][st.per])} meer krijg je beide AI-tools.</span><button type="button" class="wnaar" data-wg-naar="ai">Kies Website + AI</button></div>`;
+  if (c || o) return `<div class="s"><span>Voor ${eur(PRIJS.ai[st.per] - PRIJS.afmaken[st.per] - PRIJS[c ? "chatbot" : "offerte"][st.per])} meer krijg je beide tools.</span><button type="button" class="wnaar" data-wg-naar="ai">Kies Website + AI</button></div>`;
   return "";
 };
 const tekst = () => { const d = data(); return d.regels.map(x => `${x.naam} ${x.periode === "op maat" ? "(op maat)" : x.periode === "inbegrepen" ? "(inbegrepen)" : eur(x.bedrag) + (x.periode === "eenmalig" ? " eenmalig" : " per " + x.periode)}`).join(" + ") + `. Totaal: ${d.eenmalig ? eur(d.eenmalig) + " eenmalig + " : ""}${eur(d.terugkerend)} per ${d.per} excl. btw.`; };

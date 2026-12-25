@@ -1,19 +1,34 @@
 # ToolMatch
 
-> ToolMatch bouwt AI-tools op maat voor kleine bedrijven in Nederland en België: offertes, klantmails, chatbots, teksten en koppelingen met bestaande software. Eerst een gratis werkende demo met een eigen voorbeeld, daarna een vaste prijs. ToolMatch is een handelsnaam van Matchcheck (KvK 42213411), uit Nederland.
+> ToolMatch maakt websites voor kleine bedrijven in Nederland en België: teksten, ontwerp, hosting en onderhoud voor één bedrag per maand. Daarnaast een AI-assistent voor je website, een telefoonassistent en tools op maat voor offertes, klantmails en koppelingen met bestaande software. ToolMatch is een handelsnaam van Matchcheck (KvK 42213411), uit Nederland. Tot 25 december 2026 heette ToolMatch AI Tool Match (aitoolmatch.nl).
 
 Kernfeiten:
-- Start: €99 per maand (of €990 per jaar). Eén taak, zoals offertes, teksten of klantmails. Live binnen 5 werkdagen.
-- Pro: €249 per maand (of €2.490 per jaar). Koppeling met één pakket of chatbot op maat. Alleen een chatbot op je site: zie de AI-assistent hieronder. Live binnen 10 werkdagen.
-- Ultra: vanaf €590 per maand (of vanaf €5.900 per jaar). Geen kosten vooraf, minimaal 12 maanden. Meerdere taken en koppelingen. Live in 3 tot 6 weken.
+- Website: Website Zelf €179 per jaar of €19 per maand; Website Compleet (wij maken hem af, hosting en onderhoud inbegrepen) €49 per maand of €490 per jaar, maandelijks opzegbaar; Website + AI (met AI-assistent en offertetool) €79 per maand of €790 per jaar; Website + AI + telefoon (ook AI-telefoonassistent, 300 belminuten) €149 per maand of €1.490 per jaar. Los bij Website Zelf: AI-chatbot of offertetool +€29 per maand.
+- Startaanbod 2027 voor een nieuwe website: de eerste 3 maanden gratis, daarna €49 per maand, of €79 met AI-assistent en offertetool. Maandelijks opzegbaar, ook in de gratis maanden.
+- Tool op maat Start: €99 per maand (of €990 per jaar). Eén taak, zoals offertes, teksten of klantmails. Live binnen 5 werkdagen.
+- Tool op maat Pro: €249 per maand (of €2.490 per jaar). Koppeling met één pakket of chatbot op maat. Alleen een chatbot op je site: zie de AI-assistent hieronder. Live binnen 10 werkdagen.
+- Tool op maat Ultra: vanaf €590 per maand (of vanaf €5.900 per jaar). Geen kosten vooraf, minimaal 12 maanden. Meerdere taken en koppelingen. Live in 3 tot 6 weken.
 - Alle prijzen excl. btw. Gratis demo binnen 48 uur. Geen kosten vooraf: het maandbedrag start als de tool live staat. Bij jaarbetaling betaal je 10 maanden in plaats van 12.
 - AI-gebruik loopt via een account op naam van de klant, meestal €1 tot €30 per maand. Verwerkersovereenkomst inbegrepen.
 - De tools maken concepten die een mens controleert. Geen tools voor sollicitanten- of kredietbeoordeling of medisch, juridisch of financieel advies.
-- Website met AI: Website Zelf €179 per jaar of €19 per maand; Website Compleet (wij maken hem af, hosting en onderhoud inbegrepen) €49 per maand of €490 per jaar, maandelijks opzegbaar; Website + AI (met AI-assistent en offertetool) €79 per maand of €790 per jaar; Website + AI + telefoon (ook AI-telefoonassistent, 300 belminuten) €149 per maand of €1.490 per jaar. Los bij Website Zelf: AI-chatbot of offertetool +€29 per maand.
-- Startaanbod 2027 voor een nieuwe website: de eerste 3 maanden gratis, daarna €49 per maand, of €79 met AI-assistent en offertetool. Maandelijks opzegbaar, ook in de gratis maanden.
 - AI-assistent voor je website (kant-en-klaar, webadres invullen, binnen minuten klaar): Basis €49, Plus €89, Premium €129 per maand, of €490 / €890 / €1.290 per jaar (jaar: eerste maand gratis). Antwoordt alleen met informatie van je eigen site en verzint geen prijzen.
 - AI-telefoonassistent (neemt op, beantwoordt vragen, noteert afspraken, bestellingen en terugbelverzoeken; eigen nummer blijft): vanaf €99,95 per maand of €999,50 per jaar.
 - Engelse versie (/en/): zelfde aanbod wereldwijd in US-dollars, bijvoorbeeld Start $99 per maand, AI-assistent vanaf $49 per maand.
+
+## Website, telefoon en offertes
+- [Website voor Van Langen Art](https://toolmatch.nl/werk/van-langen-art/): een live website die we maakten voor twee schilders, met galerie, verkoopoverzicht en blog
+- [Website laten maken](https://toolmatch.nl/website-laten-maken/): complete website vanaf €49 per maand, teksten, hosting en onderhoud
+- [Website laten maken zzp](https://toolmatch.nl/website-laten-maken-zzp/): website voor zzp'ers en kleine bedrijven
+- [Website onderhoud](https://toolmatch.nl/website-onderhoud/): hosting, updates en wijzigingen voor €49 per maand
+- [Website vernieuwen](https://toolmatch.nl/website-vernieuwen/): bestaande site vernieuwen zonder kosten vooraf
+- [Telefoonservice voor bedrijven](https://toolmatch.nl/telefoonservice-voor-bedrijven/): AI-telefoonservice, €99,95 per maand met 300 belminuten
+- [Antwoordservice](https://toolmatch.nl/antwoordservice/): 24/7 antwoordservice met vaste prijs
+- [Telefoon doorschakelen](https://toolmatch.nl/telefoon-doorschakelen/): codes en stappen voor iPhone en Android
+- [Voicemail inspreken](https://toolmatch.nl/voicemail-inspreken/): tekstmaker, 10 zakelijke voorbeeldteksten en stappen voor KPN, Vodafone en Odido
+- [Offerte maken bouw](https://toolmatch.nl/offerte-maken-bouw/): opbouw en voorbeeld van een bouwofferte
+- [Offerte voorbeeld](https://toolmatch.nl/offerte-voorbeeld/): drie ingevulde voorbeeldoffertes (schilder, installateur, schoonmaak) met btw, gratis te kopiëren
+- [Google Bedrijfsprofiel](https://toolmatch.nl/google-bedrijfsprofiel/): aanmaken, verifiëren en optimaliseren in 7 stappen
+- [Muse in WhatsApp](https://toolmatch.nl/muse-whatsapp/): risico's van de AI-assistent van Meta, loskoppelen en wat onze website-assistent anders doet
 
 ## Diensten
 - [Prijzen](https://toolmatch.nl/prijzen/): alle pakketten en prijzen op één pagina, met wat erbij zit en wat niet
@@ -29,7 +44,7 @@ Kernfeiten:
 - [Offertes automatiseren met AI](https://toolmatch.nl/offertes-automatiseren-met-ai/): van notities naar een offerte met eigen prijzen
 - [Klantenservice automatiseren met AI](https://toolmatch.nl/klantenservice-automatiseren-met-ai/): conceptantwoorden op klantmails en chatbot
 - [AI-automatisering voor het mkb](https://toolmatch.nl/ai-automatisering-mkb/): welke taken je het eerst automatiseert
-- [Wat kost een AI-tool?](https://toolmatch.nl/wat-kost-een-ai-tool/): alle prijzen en wat de prijs bepaalt
+- [Software op maat laten maken: kosten](https://toolmatch.nl/wat-kost-een-ai-tool/): alle prijzen en wat de prijs bepaalt
 - [Website maken met AI](https://toolmatch.nl/website-maken/): gratis websitemaker, Website Zelf en Website Compleet
 - [Prijscalculator op je website](https://toolmatch.nl/prijscalculator-website/)
 - [Klantportaal laten maken](https://toolmatch.nl/klantportaal-laten-maken/)
@@ -55,11 +70,11 @@ Kernfeiten:
 ## Zelf proberen
 - [Gratis AI-tool proberen](https://toolmatch.nl/gratis-ai-tool-proberen/): offerte, klantmail of tekst maken zonder account
 - [Demo met je eigen website](https://toolmatch.nl/demo/)
-- [Voorbeeldbibliotheek](https://toolmatch.nl/voorbeeldbibliotheek/): uitvoer van de AI-tool, van notitie naar offerte, klantmail of woningtekst
+- [Voorbeeldbibliotheek](https://toolmatch.nl/voorbeeldbibliotheek/): uitvoer van onze tools, van notitie naar offerte, klantmail of woningtekst
 - [Na je demo](https://toolmatch.nl/na-de-demo/): wat je zelf aanlevert, wat wij doen en de planning
 
 ## English
-- [ToolMatch in English](https://toolmatch.nl/en/): custom AI tools for small businesses worldwide, prices in USD
+- [ToolMatch in English](https://toolmatch.nl/en/): websites, custom tools and AI assistants for small businesses worldwide, prices in USD
 - [Pricing](https://toolmatch.nl/en/pricing/): every plan and price on one page, with what is included and what is not
 - [After your demo](https://toolmatch.nl/en/after-the-demo/): what you provide, what we do and the timing
 - [What does a custom AI tool cost](https://toolmatch.nl/en/ai-tool-pricing/)
@@ -111,21 +126,6 @@ Kernfeiten:
 - [Quote template](https://toolmatch.nl/en/quote-template/): free quote and estimate template to copy, with three completed sample quotes
 - [Google Business Profile setup](https://toolmatch.nl/en/google-business-profile-setup/): create, verify and optimize your profile in 7 steps
 - [Muse on WhatsApp](https://toolmatch.nl/en/muse-whatsapp/): risks of Meta's AI agent, how to disconnect it and how our website assistant differs
-
-## Website, telefoon en offertes
-- [Website voor Van Langen Art](https://toolmatch.nl/werk/van-langen-art/): een live website die we maakten voor twee schilders, met galerie, verkoopoverzicht en blog
-- [Website laten maken](https://toolmatch.nl/website-laten-maken/): complete website vanaf €49 per maand, teksten, hosting en onderhoud
-- [Website laten maken zzp](https://toolmatch.nl/website-laten-maken-zzp/): website voor zzp'ers en kleine bedrijven
-- [Website onderhoud](https://toolmatch.nl/website-onderhoud/): hosting, updates en wijzigingen voor €49 per maand
-- [Website vernieuwen](https://toolmatch.nl/website-vernieuwen/): bestaande site vernieuwen zonder kosten vooraf
-- [Telefoonservice voor bedrijven](https://toolmatch.nl/telefoonservice-voor-bedrijven/): AI-telefoonservice, €99,95 per maand met 300 belminuten
-- [Antwoordservice](https://toolmatch.nl/antwoordservice/): 24/7 antwoordservice met vaste prijs
-- [Telefoon doorschakelen](https://toolmatch.nl/telefoon-doorschakelen/): codes en stappen voor iPhone en Android
-- [Voicemail inspreken](https://toolmatch.nl/voicemail-inspreken/): tekstmaker, 10 zakelijke voorbeeldteksten en stappen voor KPN, Vodafone en Odido
-- [Offerte maken bouw](https://toolmatch.nl/offerte-maken-bouw/): opbouw en voorbeeld van een bouwofferte
-- [Offerte voorbeeld](https://toolmatch.nl/offerte-voorbeeld/): drie ingevulde voorbeeldoffertes (schilder, installateur, schoonmaak) met btw, gratis te kopiëren
-- [Google Bedrijfsprofiel](https://toolmatch.nl/google-bedrijfsprofiel/): aanmaken, verifiëren en optimaliseren in 7 stappen
-- [Muse in WhatsApp](https://toolmatch.nl/muse-whatsapp/): risico's van de AI-assistent van Meta, loskoppelen en wat onze website-assistent anders doet
 
 ## Bedrijf
 - [Over ons](https://toolmatch.nl/over-ons/)

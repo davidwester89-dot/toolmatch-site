@@ -14,7 +14,7 @@ exec(open("scripts/yt_embed.py", encoding="utf8").read())
 D, DL = "2026-12-17", "17 December 2026"
 
 PHONE_COST = "The phone assistant costs $99.95 per month or $999.50 per year, with 300 call minutes per month."
-PACKS = "You can also combine a website and AI: Website $49, Website + AI $79 and with the phone assistant $149 per month."
+PACKS = "You can also combine a website and AI: a website is $49 per month, an AI assistant adds $30 and a phone assistant another $70."
 
 # slug_nl, slug_en, crumb (also footer/link name), data
 P = []

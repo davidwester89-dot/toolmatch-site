@@ -49,6 +49,8 @@ PROJECT = {
   kruim='SimRacingMatch', h1='SimRacingMatch, ons eerste internationale project',
   answer='SimRacingMatch helpt simracers van over de hele wereld aan de juiste spullen. We bouwden de site voor onszelf, helemaal in het Engels. Bezoekers vinden er een keuzehulp, een configurator, gidsen en een shop. Zo zie je hoe een website voor klanten in het buitenland eruit kan zien.',
   knop='Open simracingmatch.com',
+  # stand uit Google Search Console, 19-10 t/m 23-12-2026
+  google=('Nog jong en al gevonden in Google', 'De site staat pas sinds 19 oktober 2026 online. In de eerste twee maanden stond hij al ruim 3.700 keer in de zoekresultaten en werd er 51 keer op geklikt. Vlak voor kerst werd hij meer dan 200 keer per dag getoond.', 'Grafiek uit Google Search Console met 51 klikken en 3.760 vertoningen in de eerste twee maanden, met een stijgende lijn'),
   blokken=[
    ('home', 'Vijf vragen, één advies', 'Bezoekers beantwoorden vijf korte vragen over hun budget en ruimte. Daarna zien ze welke spullen bij hen passen. Zo’n keuzehulp werkt ook voor een bedrijf met veel producten of diensten.', 'Engelstalige homepage van SimRacingMatch met de keuzehulp'),
    ('rig', 'Zelf samenstellen', 'In de configurator kiest een bezoeker een budget en staat er meteen een complete set klaar. Hij kan elk onderdeel wisselen en ziet het totaalbedrag direct veranderen.', 'Configurator op SimRacingMatch met gekozen onderdelen en een totaalprijs'),
@@ -56,13 +58,14 @@ PROJECT = {
   ],
   mobh='Ook goed op je telefoon', mobt='De keuzehulp, de configurator en de shop werken net zo goed op een klein scherm.', moba='Homepage van SimRacingMatch op een telefoon',
   onderh='Wil jij ook klanten in het buitenland?', ondert='We kunnen je website in het Nederlands en het Engels maken. Zet het in je aanvraag, dan nemen we het mee.',
-  bk='Ons eerste internationale project', bt='SimRacingMatch', bp='Een Engelstalige website met een keuzehulp, configurator en shop.', bl='Bekijk hoe hij werkt', beeld=''),
+  bk='Ons eerste internationale project', bt='SimRacingMatch', bp='Een Engelstalige website met een keuzehulp, configurator en shop. Online sinds oktober 2026 en al ruim 3.700 keer getoond in Google.', bl='Bekijk hoe hij werkt', beeld=''),
  'en': dict(
   titel='SimRacingMatch: website with a product finder and shop | ToolMatch',
   desc='See SimRacingMatch, our first international project: an English website with a product finder, a configurator and a shop.',
   kruim='SimRacingMatch', h1='SimRacingMatch, our first international project',
   answer='SimRacingMatch helps sim racers around the world find the right gear. We built the site for ourselves, entirely in English. It has a product finder, a configurator, guides and a shop. It shows what a website for customers in other countries can look like.',
   knop='Open simracingmatch.com',
+  google=('Still young, already found on Google', 'The site only went live on October 19, 2026. In its first two months it appeared in search results more than 3,700 times and got 51 clicks. Just before Christmas it was shown more than 200 times a day.', 'Google Search Console chart with 51 clicks and 3,760 impressions in the first two months, trending up'),
   blokken=[
    ('home', 'Five questions, one answer', 'Visitors answer five short questions about their budget and space. Then they see which gear fits them. A finder like this also works for a business with lots of products or services.', 'SimRacingMatch homepage with the product finder'),
    ('rig', 'Build your own set', 'In the configurator, a visitor picks a budget and gets a complete set right away. They can swap any part and see the total change instantly.', 'Configurator on SimRacingMatch with selected parts and a total price'),
@@ -70,7 +73,7 @@ PROJECT = {
   ],
   mobh='Just as good on a phone', mobt='The product finder, the configurator and the shop work just as well on a small screen.', moba='SimRacingMatch homepage on a phone',
   onderh='Do you want customers in other countries too?', ondert='We can build your website in English and Dutch. Mention it in your request and we will include it.',
-  bk='Our first international project', bt='SimRacingMatch', bp='An English website with a product finder, configurator and shop.', bl='See how it works', beeld=''),
+  bk='Our first international project', bt='SimRacingMatch', bp='An English website with a product finder, configurator and shop. Live since October 2026 and already shown more than 3,700 times on Google.', bl='See how it works', beeld=''),
 },
 }
 
@@ -121,7 +124,7 @@ def pagina(slug, taal):
          f'  <h1>{t["h1"]}</h1>\n  <p class="answer">{t["answer"]}</p>',
          f'  <div class="pcta"><a class="btn" href="{PROJECT[slug]["live"][taal]}" target="_blank" rel="noopener">{t["knop"]}</a><a class="btn ghost" href="{t["c1"][0]}">{t["c1"][1]}</a></div>']
     if 'google' in t:
-        k, p, alt = t['google']; g = f'/media/werk/{slug}-google{t["beeld"]}'
+        k, p, alt = t['google']; g = f'/media/werk/{slug}-google{"-en" if taal == "en" else ""}'
         b.append(f'  <h2>{k}</h2>\n  <p>{p}</p>\n  <figure class="werk-beeld"><img src="{g}-1568.webp" srcset="{g}-784.webp 784w, {g}-1568.webp 1568w" sizes="(max-width:800px) 200vw, 760px" '
                  f'width="1568" height="412" fetchpriority="high" decoding="async" alt="{alt}"></figure>')
     for i, (n, k, p, alt) in enumerate(t['blokken']):

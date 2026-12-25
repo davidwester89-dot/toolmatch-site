@@ -12,10 +12,12 @@ PROJECT = {
 'goodfellas': {'live': {'nl': 'https://www.goodfellassimracing.nl/', 'en': 'https://www.goodfellassimracing.nl/en/'}, 'naam': 'Goodfellas Simracing',
  'nl': dict(
   titel='Goodfellas Simracing: website met rekentools en shop | ToolMatch',
-  desc='Bekijk Goodfellas Simracing, een eigen project van ons: een website met rekentools, gidsen, nieuws en een shop, in het Nederlands en Engels.',
-  kruim='Goodfellas Simracing', h1='Goodfellas Simracing, ons eigen project',
-  answer='Goodfellas is een community voor simracers in Nederland en België. We bouwden de site voor onszelf en houden hem elke week bij. Er staan rekentools, gidsen, nieuws en een shop op. Zo zie je wat er kan als een website meer moet doen dan informatie geven.',
+  desc='Bekijk Goodfellas Simracing, een communityproject: een website met rekentools, gidsen, nieuws en een shop, in het Nederlands en Engels.',
+  kruim='Goodfellas Simracing', h1='Goodfellas Simracing, een communityproject',
+  answer='Goodfellas is een community voor simracers in Nederland en België. We bouwden de site en houden hem elke week bij. Er staan rekentools, gidsen, nieuws en een shop op. Zo zie je wat er kan als een website meer moet doen dan informatie geven.',
   knop='Open goodfellassimracing.nl',
+  # stand uit Google Search Console, 24-9 t/m 23-12-2026
+  google=('Steeds vaker gevonden in Google', 'Tussen 24 september en 23 december 2026 stond de site 53.900 keer in de zoekresultaten en werd er 819 keer op geklikt. In december werd hij per dag ongeveer vijf keer zo vaak getoond als eind september.', 'Grafiek uit Google Search Console met 819 klikken en 53.900 vertoningen in drie maanden, met een stijgende lijn'),
   blokken=[
    ('home', 'Meteen naar wat je zoekt', 'De tools staan bovenaan de homepage. Daaronder vinden bezoekers de meest gelezen gidsen en uitleg voor beginners.', 'Homepage van Goodfellas Simracing met snelle links naar de rekentools'),
    ('fov', 'Een rekentool op maat', 'Een simracer vult de maat van zijn scherm en de kijkafstand in en ziet direct welke instelling hij nodig heeft. Voor jouw bedrijf kan zo’n tool bijvoorbeeld <a href="/prijscalculator-website/">een prijs uitrekenen</a>.', 'Rekentool op Goodfellas met invoer links en de uitkomst rechts'),
@@ -23,13 +25,14 @@ PROJECT = {
   ],
   mobh='Net zo makkelijk op je telefoon', mobt='De tools, gidsen en shop werken ook op een klein scherm. Het menu klapt in en de knoppen zijn groot genoeg voor je duim.', moba='Homepage van Goodfellas Simracing op een telefoon',
   onderh='Elke week bijgewerkt', ondert='Er komt elke week nieuws bij. De belangrijkste pagina’s staan ook in het Engels, voor racers uit andere landen.',
-  bk='Ons eigen project', bt='Goodfellas Simracing', bp='Een website met rekentools, gidsen, nieuws en een shop, in het Nederlands en Engels.', bl='Bekijk hoe hij werkt', beeld=''),
+  bk='Communityproject', bt='Goodfellas Simracing', bp='Een website met rekentools, gidsen, nieuws en een shop. In drie maanden 53.900 keer getoond in Google.', bl='Bekijk hoe hij werkt', beeld=''),
  'en': dict(
   titel='Goodfellas Sim Racing: website with tools and a shop | ToolMatch',
-  desc='See Goodfellas Sim Racing, a project of our own: a website with calculators, guides, news and a shop, in Dutch and English.',
-  kruim='Goodfellas Sim Racing', h1='Goodfellas Sim Racing, a project of our own',
-  answer='Goodfellas is a community for sim racers in the Netherlands and Belgium. We built the site for ourselves and update it every week. It has calculators, guides, news and a shop. It shows what is possible when a website needs to do more than share information.',
+  desc='See Goodfellas Sim Racing, a community project: a website with calculators, guides, news and a shop, in Dutch and English.',
+  kruim='Goodfellas Sim Racing', h1='Goodfellas Sim Racing, a community project',
+  answer='Goodfellas is a community for sim racers in the Netherlands and Belgium. We built the site and update it every week. It has calculators, guides, news and a shop. It shows what is possible when a website needs to do more than share information.',
   knop='Open goodfellassimracing.nl',
+  google=('Found on Google more and more', 'Between September 24 and December 23, 2026, the site appeared in search results 53,900 times and got 819 clicks. In December it was shown about five times as often per day as in late September.', 'Google Search Console chart with 819 clicks and 53,900 impressions in three months, trending up'),
   blokken=[
    ('home', 'Straight to what you need', 'The tools sit at the top of the homepage. Below them, visitors find the most read guides and help for beginners.', 'Goodfellas Sim Racing homepage with quick links to the tools'),
    ('fov', 'A custom calculator', 'A sim racer enters their screen size and viewing distance and instantly sees the setting they need. For your business, a tool like this could <a href="/en/price-calculator-for-your-website/">work out a price</a>.', 'Calculator on Goodfellas with the inputs on the left and the result on the right'),
@@ -37,7 +40,7 @@ PROJECT = {
   ],
   mobh='Just as easy on a phone', mobt='The tools, guides and shop work on a small screen too. The menu folds away and the buttons are big enough for your thumb.', moba='Goodfellas Sim Racing homepage on a phone',
   onderh='Updated every week', ondert='We add news every week. The main pages are available in Dutch and English, for racers from other countries.',
-  bk='Our own project', bt='Goodfellas Sim Racing', bp='A website with calculators, guides, news and a shop, in Dutch and English.', bl='See how it works', beeld='-en'),
+  bk='Community project', bt='Goodfellas Sim Racing', bp='A website with calculators, guides, news and a shop. Shown 53,900 times on Google in three months.', bl='See how it works', beeld='-en'),
 },
 'simracingmatch': {'live': {'nl': 'https://simracingmatch.com/', 'en': 'https://simracingmatch.com/'}, 'naam': 'SimRacingMatch',
  'nl': dict(
@@ -117,8 +120,12 @@ def pagina(slug, taal):
     b = [f'<article class="doc werk">\n  <nav class="crumbs" aria-label="{"Kruimelpad" if taal == "nl" else "Breadcrumb"}"><a href="{t["home"]}">ToolMatch</a> / <span>{t["kruim"]}</span></nav>',
          f'  <h1>{t["h1"]}</h1>\n  <p class="answer">{t["answer"]}</p>',
          f'  <div class="pcta"><a class="btn" href="{PROJECT[slug]["live"][taal]}" target="_blank" rel="noopener">{t["knop"]}</a><a class="btn ghost" href="{t["c1"][0]}">{t["c1"][1]}</a></div>']
+    if 'google' in t:
+        k, p, alt = t['google']; g = f'/media/werk/{slug}-google{t["beeld"]}'
+        b.append(f'  <h2>{k}</h2>\n  <p>{p}</p>\n  <figure class="werk-beeld"><img src="{g}-1568.webp" srcset="{g}-784.webp 784w, {g}-1568.webp 1568w" sizes="(max-width:800px) 200vw, 760px" '
+                 f'width="1568" height="412" fetchpriority="high" decoding="async" alt="{alt}"></figure>')
     for i, (n, k, p, alt) in enumerate(t['blokken']):
-        b.append(f'  <h2>{k}</h2>\n  <p>{p}</p>\n  <figure class="werk-beeld">{img(slug, taal, n, alt, "(max-width:800px) 100vw, 760px", i == 0)}</figure>')
+        b.append(f'  <h2>{k}</h2>\n  <p>{p}</p>\n  <figure class="werk-beeld">{img(slug, taal, n, alt, "(max-width:800px) 100vw, 760px", i == 0 and 'google' not in t)}</figure>')
     b.append(f'  <div class="werk-mob"><div><h2>{t["mobh"]}</h2><p>{t["mobt"]}</p><h2>{t["onderh"]}</h2><p>{t["ondert"]}</p></div>'
              f'<img src="/media/werk/{slug}-mobiel{t["beeld"]}-780.webp" width="780" height="1600" loading="lazy" decoding="async" alt="{t["moba"]}"></div>')
     b.append(f'  <p style="margin-top:26px">{t["meer"]}: <a href="%VLA%">{t["vla"]}</a>' + ''.join(f' · <a href="{url(x, taal)}">{PROJECT[x][taal]["bt"]}</a>' for x in PROJECT if x != slug) + '</p>')

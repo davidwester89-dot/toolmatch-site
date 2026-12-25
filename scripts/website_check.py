@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import koopwoord_paginas as kp  # noqa: E402
 
 ISO, DNL, DEN = '2026-12-25', '25 december 2026', '25 December 2026'
-JSV = '1'
+JSV = '2'
 CSS = '''<style>
 .doc.wc>*{max-width:760px;margin-left:auto;margin-right:auto}
 .wc-form{background:#fff;border:1px solid var(--line2);border-radius:18px;padding:22px;margin:22px auto 10px;box-shadow:0 30px 60px -34px rgba(0,0,0,.28)}

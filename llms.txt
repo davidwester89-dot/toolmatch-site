@@ -16,7 +16,7 @@ Kernfeiten:
 - Engelse versie (/en/): zelfde aanbod wereldwijd in US-dollars, bijvoorbeeld Start $99 per maand, AI-assistent vanaf $49 per maand.
 
 ## Website, telefoon en offertes
-- [Goodfellas Simracing, ons eigen project](https://toolmatch.nl/werk/goodfellas/): een website van onszelf met rekentools, gidsen, nieuws en een shop
+- [Goodfellas Simracing, een communityproject](https://toolmatch.nl/werk/goodfellas/): een website met rekentools, gidsen, nieuws en een shop, 53.900 keer getoond in Google in drie maanden (24-9 t/m 23-12-2026)
 - [SimRacingMatch, ons internationale project](https://toolmatch.nl/werk/simracingmatch/): een Engelstalige website van onszelf met een keuzehulp, configurator en shop
 - [Website voor Van Langen Art](https://toolmatch.nl/werk/van-langen-art/): een live website die we maakten voor twee schilders, met galerie, verkoopoverzicht en blog
 - [Website laten maken](https://toolmatch.nl/website-laten-maken/): complete website vanaf €49 per maand, teksten, hosting en onderhoud
@@ -117,7 +117,7 @@ Kernfeiten:
 - [About ToolMatch](https://toolmatch.nl/en/about/): who we are and how we work, based in the Netherlands
 - [Contact](https://toolmatch.nl/en/contact/): info@toolmatch.nl, reply within one working day
 
-- [Goodfellas Sim Racing, our own project](https://toolmatch.nl/en/work/goodfellas/): our own website with calculators, guides, news and a shop
+- [Goodfellas Sim Racing, a community project](https://toolmatch.nl/en/work/goodfellas/): a website with calculators, guides, news and a shop, shown 53,900 times on Google in three months (Sep 24 to Dec 23, 2026)
 - [SimRacingMatch, our international project](https://toolmatch.nl/en/work/simracingmatch/): our own English website with a product finder, configurator and shop
 - [Website built for Van Langen Art](https://toolmatch.nl/en/work/van-langen-art/): a live website we built for two painters, with gallery, sales overview and blog
 - [Small business website design](https://toolmatch.nl/en/website-for-small-business/): website from $49 a month, copy, hosting and maintenance

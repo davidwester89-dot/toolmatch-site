@@ -48,6 +48,8 @@ Kernfeiten:
 - [Offertes automatiseren met AI](https://toolmatch.nl/offertes-automatiseren-met-ai/): van notities naar een offerte met eigen prijzen
 - [Klantenservice automatiseren met AI](https://toolmatch.nl/klantenservice-automatiseren-met-ai/): conceptantwoorden op klantmails en chatbot
 - [AI-automatisering voor het mkb](https://toolmatch.nl/ai-automatisering-mkb/): welke taken je het eerst automatiseert
+- [AI-scan](https://toolmatch.nl/ai-scan/): vragenlijst en kort rapport met drie taken die slimmer kunnen, wat dat oplevert en wat het kost; vaste prijs €149 excl. btw, gaat van de eerste maandbedragen af bij een tool van ToolMatch
+- [AI readiness assessment](https://toolmatch.nl/en/ai-readiness-assessment/): the same assessment in English, $149
 - [Software op maat laten maken: kosten](https://toolmatch.nl/wat-kost-een-ai-tool/): alle prijzen en wat de prijs bepaalt
 - [Website maken met AI](https://toolmatch.nl/website-maken/): gratis websitemaker, Website Zelf en Website Compleet
 - [Prijscalculator op je website](https://toolmatch.nl/prijscalculator-website/)

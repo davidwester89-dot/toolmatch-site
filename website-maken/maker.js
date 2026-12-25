@@ -571,6 +571,8 @@ if (gf) gf.addEventListener("submit", async e => {
   } catch (err) { gm.style.color = "#ff8a8a"; gm.textContent = err.message; knop.disabled = false; }
 });
 toon();
+// Vanaf de websitecheck (/website-check/): het gecheckte adres meteen inlezen
+try { const w = sessionStorage.getItem("atm-lees"); if (w) { sessionStorage.removeItem("atm-lees"); const tb = document.querySelector('.keuze .tab[data-tab="bestaand"]'); if (/^[a-z0-9.-]{4,120}$/.test(w) && tb && !BESTEL) { tb.click(); $("wm-site").value = w; leesSite(); } } } catch (e) {}
 // Voor testen zonder netwerk: window.__wmToon(scanResultaat)
 window.__wmToon = async j => { j = norm(j); scan = j; logoInfo = await bekijkLogo(j.logo); zet("wm-naam", j.naam); $("wm-branche").value = B[j.branche] ? j.branche : "anders"; zet("wm-plaats", j.plaats); zet("wm-diensten", (j.dienstenRijk || []).map(d => d.naam).join(", ")); zet("wm-trots", ""); dienstenUitScan = $("wm-diensten").value; kopUitScan = true; toon(); return lees(); };
 })();

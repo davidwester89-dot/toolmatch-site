@@ -152,9 +152,9 @@ function oordeel(x, p, jaarNu) {
   zet("code", "actueel", 3, zwaar.length || x.oudeCode.length > 1 ? "f" : x.oudeCode.length ? "l" : "g", x.oudeCode.join(","));
   if (x.ua) zet("statistiek", "actueel", 1, "f");
   zet("delen", "actueel", 1, x.og ? "g" : "l");
-  const som = r.reduce((a, c) => a + c.w, 0), pt = r.reduce((a, c) => a + c.w * (c.s === "g" ? 1 : c.s === "l" ? 0.5 : 0), 0);
-  let score = Math.round(100 * pt / som);
-  // één ernstig gebrek mag niet wegvallen tegen veel kleine pluspunten
+  // aftrek vanaf 100: een fout kost 5x het gewicht, een aandachtspunt 2x. Geijkt op 14 echte mkb-sites (25-12-2026).
+  let score = Math.max(5, 100 - r.reduce((a, c) => a + c.w * (c.s === "f" ? 5 : c.s === "l" ? 2 : 0), 0));
+  // één ernstig gebrek betekent altijd een onvoldoende
   if (r.some(c => c.s === "f" && c.w === 5)) score = Math.min(score, 55);
   return { score, punten: r };
 }
@@ -175,6 +175,8 @@ async function check(host) {
   const eind = new URL(r.url), x = lees(r.tekst, r.url, jaarNu), eh = eind.hostname, naakt = eh.replace(/^www\./, "");
   const ander = eh.startsWith("www.") ? naakt : naakt.split(".").length === 2 ? "www." + naakt : "";
   const https = eind.protocol === "https:";
+  // traag bij de eerste meting: nog één keer meten en de snelste nemen, zodat een toevallige piek niet meetelt
+  if (r.ms > 800) { const n = await haal(r.url, { ms: 6000 }); if (n.status === 200) r.ms = Math.min(r.ms, n.ms); }
   const [viaHttp, variant, robots, ...beelden] = await Promise.all([
     https ? haal("http://" + eh + "/", { ms: 6000 }) : null,
     ander && magHost(ander) ? haal("https://" + ander + "/", { ms: 6000 }) : null,

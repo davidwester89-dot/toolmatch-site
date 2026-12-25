@@ -1,0 +1,18 @@
+{
+ "alle": [
+  [
+   "meerwerkofferte",
+   "offerte"
+  ],
+  [
+   "Meerwerkofferte",
+   "Offerte"
+  ]
+ ],
+ "een": [
+  [
+   "          voorbeeld = v.demo ? `${GV_SITE}/demo/?d=${v.id}&utm_source=mail-bestelling` : `${GV_SITE}/website-maken/?bekijk=${v.id}&utm_source=mail-bestelling`;",
+   "          // de knop opent de bestelde website op volledig scherm, met alleen de tools die besteld zijn\n          const br = bbRegels(a).regels.map((x) => x[0]), tools = [br.includes(\"AI-chatbot\") && \"chatbot\", br.includes(\"Offerte- of waardebepalingstool\") && \"offerte\"].filter(Boolean).join(\",\");\n          voorbeeld = v.demo ? `${GV_SITE}/demo/?d=${v.id}&vol=1&tools=${tools}&utm_source=mail-bestelling` : `${GV_SITE}/website-maken/?bekijk=${v.id}&vol=1&tools=${tools}&utm_source=mail-bestelling`;"
+  ]
+ ]
+}

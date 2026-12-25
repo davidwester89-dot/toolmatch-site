@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 120" width="380" height="120">
+<style>.a{font:300 40px Inter,Arial,sans-serif;letter-spacing:12.8px}.b{font:600 26px Inter,Arial,sans-serif;letter-spacing:10.9px}</style>
+
+<rect x="24" y="28" width="64" height="64" rx="5" fill="#050505"/><rect x="70" y="70" width="10" height="10" fill="#ffffff"/>
+<text x="116" y="64" class="a" fill="#050505">TOOL</text><text x="118" y="96" class="b" fill="#6f6f6f">MATCH</text>
+</svg>

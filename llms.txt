@@ -1,52 +1,133 @@
 # ToolMatch
 
-> Welke (AI-)tools heb je als ondernemer echt nodig? ToolMatch helpt je kiezen op wat je doet, wat het per maand kost en waar je gegevens staan.
+> ToolMatch bouwt AI-tools op maat voor kleine bedrijven in Nederland en België: offertes, klantmails, chatbots, teksten en koppelingen met bestaande software. Eerst een gratis werkende demo met een eigen voorbeeld, daarna een vaste prijs. ToolMatch is een handelsnaam van Matchcheck (KvK 42213411), uit Nederland.
 
-Website: https://toolmatch.nl/
+Kernfeiten:
+- Start: €99 per maand (of €990 per jaar). Eén taak, zoals offertes, teksten of klantmails. Live binnen 5 werkdagen.
+- Pro: €249 per maand (of €2.490 per jaar). Koppeling met één pakket of chatbot op maat. Alleen een chatbot op je site: zie de AI-assistent hieronder. Live binnen 10 werkdagen.
+- Ultra: vanaf €590 per maand (of vanaf €5.900 per jaar). Geen kosten vooraf, minimaal 12 maanden. Meerdere taken en koppelingen. Live in 3 tot 6 weken.
+- Alle prijzen excl. btw. Gratis demo binnen 48 uur. Geen kosten vooraf: het maandbedrag start als de tool live staat. Bij jaarbetaling betaal je 10 maanden in plaats van 12.
+- AI-gebruik loopt via een account op naam van de klant, meestal €1 tot €30 per maand. Verwerkersovereenkomst inbegrepen.
+- De tools maken concepten die een mens controleert. Geen tools voor sollicitanten- of kredietbeoordeling of medisch, juridisch of financieel advies.
+- Website met AI: Website Zelf €179 per jaar of €19 per maand; Website Compleet (wij maken hem af, hosting en onderhoud inbegrepen) €49 per maand of €490 per jaar, maandelijks opzegbaar; Website + AI (met AI-assistent en offertetool) €79 per maand of €790 per jaar; Website + AI + telefoon (ook AI-telefoonassistent, 300 belminuten) €149 per maand of €1.490 per jaar. Los bij Website Zelf: AI-chatbot of offertetool +€29 per maand.
+- Startaanbod 2027 voor een nieuwe website: de eerste 3 maanden gratis, daarna €49 per maand, of €79 met AI-assistent en offertetool. Maandelijks opzegbaar, ook in de gratis maanden.
+- AI-assistent voor je website (kant-en-klaar, webadres invullen, binnen minuten klaar): Basis €49, Plus €89, Premium €129 per maand, of €490 / €890 / €1.290 per jaar (jaar: eerste maand gratis). Antwoordt alleen met informatie van je eigen site en verzint geen prijzen.
+- AI-telefoonassistent (neemt op, beantwoordt vragen, noteert afspraken, bestellingen en terugbelverzoeken; eigen nummer blijft): vanaf €99,95 per maand of €999,50 per jaar.
+- Engelse versie (/en/): zelfde aanbod wereldwijd in US-dollars, bijvoorbeeld Start $99 per maand, AI-assistent vanaf $49 per maand.
 
-## Belangrijkste pagina's
-- [Keuzehulp: welke (AI-)tool past bij jou?](https://toolmatch.nl/keuzehulp/): Beantwoord 5 vragen en zie welke (AI-)tools passen bij je doel, budget, team en privacy-eisen. Gratis, zonder account, met bronnen.
-- [AI-assistent kiezen: ChatGPT en alternatieven](https://toolmatch.nl/ai-assistenten/): Welke AI-assistent past bij je bedrijf? ChatGPT, Claude, Copilot, Gemini en Le Chat: prijs per gebruiker en of het in Microsoft 365 of Google past.
-- [AI tekst schrijven in het Nederlands: tools](https://toolmatch.nl/ai-tekst-schrijven/): Welke AI-tool schrijft goed Nederlands voor je website, blog of LinkedIn? Vergelijk schrijfassistenten op prijs, kwaliteit van het Nederlands en privacy.
-- [AI voor offertes en zakelijke mail: welke tool?](https://toolmatch.nl/ai-mail-en-offertes/): Sneller een offerte, voorstel of zakelijke mail opstellen met AI. Zie welke tools in Outlook of Google Mail werken, wat ze kosten en wat je zelf moet checken.
-- [AI-notulist kiezen: notuleren en transcriptie](https://toolmatch.nl/ai-notuleren/): Meetings laten notuleren met AI, in Teams of aan tafel. Vergelijk AI-notulisten op Nederlands, waar je opnames staan, verwerkersovereenkomst en prijs.
-- [CRM voor kleine bedrijven en zzp, ook gratis](https://toolmatch.nl/crm-klein-bedrijf/): Een eenvoudig CRM-systeem voor je kleine bedrijf of als zzp'er: HubSpot, Pipedrive en Zoho naast elkaar. Welke is gratis en wat kost betaald per gebruiker?
-- [Online afsprakenplanner vergelijken](https://toolmatch.nl/online-afspraken-plannen/): Laat klanten zelf een afspraak kiezen in je agenda. Vergelijk tools voor online afspraken plannen op koppelingen, herinneringen, betalen vooraf en prijs.
-- [AI voor afbeeldingen, logo’s en presentaties](https://toolmatch.nl/ai-afbeeldingen-en-ontwerp/): Beelden, een logo of een presentatie maken met AI. Vergelijk ontwerptools op wat de gratis versie kan, de prijs en of je het beeld zakelijk mag gebruiken.
-- [Social media inplannen: 3 planners vergeleken](https://toolmatch.nl/social-media-inplannen/): Je posts voor LinkedIn, Instagram en Facebook vooruit inplannen. Vergelijk social media planners op kanalen, gratis versie, AI-hulp en prijs per maand.
-- [Automatiseren zonder code: Zapier, Make en meer](https://toolmatch.nl/automatiseren-zonder-code/): Terugkerend werk vanzelf laten gaan door je apps te koppelen, zonder code. Zie welke automatiseringstool past en hoe de kosten meegroeien met je taken.
-- [Chatbot op je website: kosten en tools](https://toolmatch.nl/ai-chatbot-website/): Wat kost een chatbot op je website? Trengo, Intercom en Tidio naast elkaar: per maand, per gebruiker of per opgeloste vraag, en overdracht naar een mens.
-- [AI voor data-analyse en dashboards: welke tool?](https://toolmatch.nl/ai-data-analyse/): Je cijfers laten analyseren met AI of in een dashboard zetten. Vergelijk ChatGPT, Looker Studio en Power BI op prijs, koppelingen en benodigde kennis.
-- [ChatGPT vs Copilot: verschil, prijs en keuze](https://toolmatch.nl/vergelijken/chatgpt-vs-copilot/): ChatGPT of Copilot Business voor je bedrijf? We zetten prijs, koppeling met Word, Outlook en Teams, en wat er met je gegevens gebeurt naast elkaar.
-- [ChatGPT vs Gemini: welke past bij je bedrijf?](https://toolmatch.nl/vergelijken/chatgpt-vs-gemini/): ChatGPT of Google Gemini? Vergelijk prijs, wat de gratis versie kan, koppeling met Google Mail, Docs en Drive, en hoe goed beide Nederlands schrijven.
-- [ChatGPT vs Claude: verschil voor ondernemers](https://toolmatch.nl/vergelijken/chatgpt-vs-claude/): ChatGPT of Claude? We vergelijken de prijs per maand, schrijven in het Nederlands, werken met lange documenten en de zakelijke abonnementen.
-- [Zapier vs Make vs n8n: welke past bij jou?](https://toolmatch.nl/vergelijken/zapier-vs-make-vs-n8n/): Zapier, Make of n8n? Vergelijk gemak, prijs per taak of operatie, waar je gegevens staan en wat je zelf moet beheren als je n8n zelf host.
-- [AI-tools vergelijken: alle vergelijkingen](https://toolmatch.nl/vergelijken/): Alle vergelijkingen van ToolMatch op een rij: ChatGPT tegen Copilot, Gemini en Claude, en Zapier tegen Make en n8n. Met prijzen, bronnen en datum.
-- [AI-vertaaltools voor je bedrijf: DeepL en meer](https://toolmatch.nl/ai-vertalen/): Zakelijke teksten en documenten vertalen met AI. Vergelijk DeepL, Google Translate en AI-assistenten op kwaliteit, privacy van je bestanden en prijs.
-- [Gidsen: AI veilig en slim gebruiken](https://toolmatch.nl/gids/): Praktische gidsen voor ondernemers: AI veilig gebruiken, wat de AI Act van je vraagt, een AI-beleid opstellen en wat AI-abonnementen echt kosten.
-- [Website maken met AI: 4 opties vergeleken](https://toolmatch.nl/ai-website-maken/): Een website maken met AI? Hostinger, JouwWeb, Wix en WordPress naast elkaar: prijs per maand, verlengprijs, looptijd, domein, e-mail en webshop.
-- [Websitebezoekers identificeren: wie bezoekt mijn website?](https://toolmatch.nl/websitebezoekers-herkennen/): Welke bedrijven bezoeken je website? Zo werken Albacross, Leadfeeder en Leadinfo, wat ze per maand kosten en wat de AVG van je vraagt.
-- [AI presentatie maken: tools en prijzen voor ondernemers](https://toolmatch.nl/ai-presentatie-maken/): Presentatie maken met AI? Canva, Copilot in PowerPoint en Gemini in Google Slides naast elkaar: wat gratis kan, wat het kost en of het Nederlands kan.
-- [Boekingssysteem salon: zo kies je voor kapper of beauty](https://toolmatch.nl/boekingssysteem-salon/): Een boekingssysteem voor je salon kiezen? Waar je op let: online boeken via je website, herinneringen tegen no-shows, aanbetaling en kosten per maand.
+## Diensten
+- [Prijzen](https://toolmatch.nl/prijzen/): alle pakketten en prijzen op één pagina, met wat erbij zit en wat niet
+- [AI-assistent voor je website](https://toolmatch.nl/assistent/): kant-en-klare AI-chatbot vanaf €49 per maand
+- [Chatbase-alternatief](https://toolmatch.nl/assistent/chatbase-alternatief/): vergelijking prijzen en functies, AI-assistent in het Nederlands en in euro
+- [Tidio-alternatief](https://toolmatch.nl/assistent/tidio-alternatief/): vergelijking prijzen en gesprekken, AI-assistent in het Nederlands en in euro
+- [AI-chatbot voor WordPress](https://toolmatch.nl/assistent/wordpress/): gratis plugin, installatie in 5 minuten
+- [AI-chatbot voor Shopify](https://toolmatch.nl/assistent/shopify/): installatie in je thema
+- [AI-chatbot voor Wix](https://toolmatch.nl/assistent/wix/): via Aangepaste code
+- [AI-chatbot laten maken](https://toolmatch.nl/ai-chatbot-laten-maken/): chatbot die antwoordt met de eigen teksten van het bedrijf, met jaarkosten per aanbieder vergeleken
+- [AI-telefoonassistent](https://toolmatch.nl/telefoonassistent/): neemt de telefoon op, beantwoordt vragen en noteert afspraken, bestellingen en terugbelverzoeken; vanaf €99,95 per maand of €999,50 per jaar, je houdt je eigen nummer
+- [AI-agent laten maken](https://toolmatch.nl/ai-agent-laten-maken/): agent die terugkerende taken in stappen voorbereidt
+- [Offertes automatiseren met AI](https://toolmatch.nl/offertes-automatiseren-met-ai/): van notities naar een offerte met eigen prijzen
+- [Klantenservice automatiseren met AI](https://toolmatch.nl/klantenservice-automatiseren-met-ai/): conceptantwoorden op klantmails en chatbot
+- [AI-automatisering voor het mkb](https://toolmatch.nl/ai-automatisering-mkb/): welke taken je het eerst automatiseert
+- [Wat kost een AI-tool?](https://toolmatch.nl/wat-kost-een-ai-tool/): alle prijzen en wat de prijs bepaalt
+- [Website maken met AI](https://toolmatch.nl/website-maken/): gratis websitemaker, Website Zelf en Website Compleet
+- [Prijscalculator op je website](https://toolmatch.nl/prijscalculator-website/)
+- [Klantportaal laten maken](https://toolmatch.nl/klantportaal-laten-maken/)
+- [Social media posts maken met AI](https://toolmatch.nl/social-media-posts-maken/)
 
-## Gidsen
-- [AI gebruiken in je bedrijf: een stappenplan](https://toolmatch.nl/gids/ai-gebruiken-in-je-bedrijf/): Zo begin je met AI in je bedrijf: kies de taken die tijd kosten, test met echt werk, regel privacy en houd de abonnementen klein. Met praktijkvoorbeelden.
-- [ChatGPT en AI veilig gebruiken in je bedrijf](https://toolmatch.nl/gids/ai-veilig-gebruiken/): Wat mag je wel en niet in ChatGPT of Copilot typen? Zo zet je training uit, kies je een zakelijk abonnement en regel je een verwerkersovereenkomst.
-- [AI Act voor ondernemers: wat moet je regelen?](https://toolmatch.nl/gids/ai-act-ondernemers/): Wat vraagt de AI-verordening van jou als je AI-tools gebruikt? Over AI-geletterdheid, de data uit de wet en wat een klein bedrijf echt moet doen.
-- [AI-beleid opstellen, met voorbeeld](https://toolmatch.nl/gids/ai-beleid-opstellen/): Een kort AI-beleid voor je team: welke tools mogen, welke gegevens nooit in een AI-tool gaan en wie controleert. Met een voorbeeld dat je kunt aanpassen.
-- [Wat kost ChatGPT Plus? AI-abonnementen 2026](https://toolmatch.nl/gids/wat-kosten-ai-abonnementen/): ChatGPT Plus kost € 23 per maand (btw niet vermeld), Claude Pro € 18 excl. btw. Ook Copilot en Gemini, privé en zakelijk, met bron en datum per prijs.
-- [AI-prompts voor ondernemers: voorbeelden](https://toolmatch.nl/gids/prompts-voor-ondernemers/): Kant-en-klare prompts voor je werk: een offertemail, een LinkedIn-post, een samenvatting van een meeting. Kopieer, pas aan en controleer het resultaat.
-- [Canva voor ondernemers: Free vs Pro en prijzen](https://toolmatch.nl/gids/canva-voor-ondernemers/): Canva Free vs Pro voor zzp’ers: templates, merkkit, prijzen in euro van Canva, en wanneer Copilot of Gemini genoeg is voor social en presentaties.
-- [NordVPN voor ondernemers: abonnementen en prijzen](https://toolmatch.nl/gids/nordvpn-voor-ondernemers/): NordVPN voor zzp’ers en kleine bedrijven: wat Basic, Complete en Ultimate Max bieden, wat ze per maand en per jaar kosten en wanneer NordLayer beter past.
-- [Leadinfo prijs en kosten: vanaf € 69 per maand](https://toolmatch.nl/gids/leadinfo-prijs/): Leadinfo kost vanaf € 69 per maand (Starter, tot 50 bedrijven), Scale vanaf € 159 en Pro vanaf € 359, bij jaarbetaling. 14 dagen gratis proberen.
-- [SimplyBook.me prijzen: welk pakket past bij je bedrijf?](https://toolmatch.nl/gids/simplybook-prijzen/): Wat kost SimplyBook.me? Gratis, Basic, Standaard en Premium naast elkaar, met het aantal boekingen per maand en voor wie elk pakket past.
-- [Make voor ondernemers: zo automatiseer je zonder code](https://toolmatch.nl/gids/make-voor-ondernemers/): Wat is Make en wat kost automatiseren? De pakketten Free, Core, Pro en Teams, hoe credits werken en drie voorbeelden voor een klein bedrijf.
-- [Gemini in Google Workspace: wat kost het per gebruiker?](https://toolmatch.nl/gids/gemini-google-workspace-prijs/): Wat kost Google Workspace met Gemini? Business Starter, Standard en Plus per gebruiker, welke AI je krijgt en welk pakket past bij een klein bedrijf.
-- [Cal.com: gratis of betaald, wat heb je nodig?](https://toolmatch.nl/gids/cal-com-gratis-of-betaald/): Is Cal.com gratis? Wat de gratis versie kan, wanneer je Teams nodig hebt en hoe Cal.com zich verhoudt tot Calendly.
-- [Metricool prijzen: gratis, Starter of Advanced?](https://toolmatch.nl/gids/metricool-prijzen/): Wat kost Metricool? De gratis versie, Starter en Advanced in euro, wat je per pakket krijgt en welk pakket past bij een klein bedrijf.
-- [Trengo prijzen: wat kost een gedeelde inbox?](https://toolmatch.nl/gids/trengo-prijzen/): Wat kost Trengo? Base, Boost en Pro per maand, hoeveel gesprekken en gebruikers erin zitten en wanneer AI en automatisering lonen.
-- [Hostinger vs Wix: welke AI-websitebouwer past bij jou?](https://toolmatch.nl/gids/hostinger-vs-wix/): Hostinger of Wix voor je bedrijfswebsite? Prijzen na de actieperiode, wat de AI doet, webshopmogelijkheden en voor wie elk past.
-- [Wat is een CRM-systeem? Betekenis en voorbeelden](https://toolmatch.nl/gids/wat-is-een-crm-systeem/): Wat is een CRM-systeem en wat betekent CRM? Wat het doet, wanneer je het nodig hebt, welke soorten er zijn en wat een CRM voor een klein bedrijf kost.
+## Per branche
+- [AI voor installateurs](https://toolmatch.nl/ai-voor-installateurs/)
+- [AI voor aannemers](https://toolmatch.nl/ai-voor-aannemers/)
+- [AI voor webshops](https://toolmatch.nl/ai-voor-webshops/): productteksten schrijven met drie voorbeelden, SEO-tips en klantvragen beantwoorden
+- [AI voor makelaars](https://toolmatch.nl/ai-voor-makelaars/)
+- [AI voor administratiekantoren](https://toolmatch.nl/ai-voor-administratiekantoren/)
+- [AI voor kappers en salons](https://toolmatch.nl/ai-voor-kappers-en-salons/)
+- [AI voor bakkers](https://toolmatch.nl/ai-voor-bakkers/)
+- [AI voor advocaten](https://toolmatch.nl/ai-voor-advocaten/): wat de NOvA adviseert over AI, welke AI bij welk werk past, vragen aan een leverancier
+- [AI voor fysiotherapeuten](https://toolmatch.nl/ai-voor-fysiotherapeuten/)
+- [AI voor hoveniers](https://toolmatch.nl/ai-voor-hoveniers/)
+- [AI voor notarissen](https://toolmatch.nl/ai-voor-notarissen/): wat de KNB adviseert over AI in het notariaat, veilige taken, vragen aan een leverancier
+- [AI voor horeca](https://toolmatch.nl/ai-voor-horeca/)
+- [AI voor autobedrijven](https://toolmatch.nl/ai-voor-autobedrijven/)
+- [AI voor schoonmaakbedrijven](https://toolmatch.nl/ai-voor-schoonmaakbedrijven/)
+- [AI voor transportbedrijven](https://toolmatch.nl/ai-voor-transportbedrijven/)
 
-## Over deze site
-- [Over ToolMatch: wie we zijn en hoe we werken](https://toolmatch.nl/over/): ToolMatch helpt ondernemers de juiste (AI-)tools kiezen. Lees hoe ToolMatch werkt: onafhankelijk, met echte prijzen en privacy als criterium.
+## Zelf proberen
+- [Gratis AI-tool proberen](https://toolmatch.nl/gratis-ai-tool-proberen/): offerte, klantmail of tekst maken zonder account
+- [Demo met je eigen website](https://toolmatch.nl/demo/)
+- [Voorbeeldbibliotheek](https://toolmatch.nl/voorbeeldbibliotheek/): uitvoer van de AI-tool, van notitie naar offerte, klantmail of woningtekst
+- [Na je demo](https://toolmatch.nl/na-de-demo/): wat je zelf aanlevert, wat wij doen en de planning
+
+## English
+- [ToolMatch in English](https://toolmatch.nl/en/): custom AI tools for small businesses worldwide, prices in USD
+- [Pricing](https://toolmatch.nl/en/pricing/): every plan and price on one page, with what is included and what is not
+- [After your demo](https://toolmatch.nl/en/after-the-demo/): what you provide, what we do and the timing
+- [What does a custom AI tool cost](https://toolmatch.nl/en/ai-tool-pricing/)
+- [Try a free AI tool](https://toolmatch.nl/en/try-ai-free/)
+- [Business website built with AI](https://toolmatch.nl/en/website-builder/)
+- [AI assistant for your website](https://toolmatch.nl/en/assistant/): ready-made, from $49 per month
+- [AI phone assistant](https://toolmatch.nl/en/phone-assistant/): answers the phone, answers questions and takes appointments, orders and callback requests, from $99.95 per month
+- [Chatbase alternative](https://toolmatch.nl/en/assistant/chatbase-alternative/): price and feature comparison
+- [Tidio alternative](https://toolmatch.nl/en/assistant/tidio-alternative/): price and conversation comparison
+- [AI for bakeries](https://toolmatch.nl/en/ai-for-bakeries/)
+- [AI for restaurants and cafés](https://toolmatch.nl/en/ai-for-restaurants/)
+- [AI for hair and beauty salons](https://toolmatch.nl/en/ai-for-hair-salons/)
+- [AI for auto repair shops and car dealers](https://toolmatch.nl/en/ai-for-auto-repair-shops/)
+- [AI for real estate agents](https://toolmatch.nl/en/ai-for-real-estate-agents/)
+- [AI for lawyers and law firms](https://toolmatch.nl/en/ai-for-law-firms/): AI receptionist for law firms, what ABA Formal Opinion 512 says, which AI fits which work
+- [AI for physiotherapists](https://toolmatch.nl/en/ai-for-physiotherapists/)
+- [AI for landscapers and garden designers](https://toolmatch.nl/en/ai-for-landscapers/)
+- [AI for notaries](https://toolmatch.nl/en/ai-for-notaries/): how a notary office can use AI safely, questions to ask a vendor
+- [AI for HVAC and plumbing contractors](https://toolmatch.nl/en/ai-for-hvac-and-plumbing/)
+- [AI for contractors](https://toolmatch.nl/en/ai-for-contractors/)
+- [AI for accounting and bookkeeping firms](https://toolmatch.nl/en/ai-for-accounting-firms/)
+- [AI for cleaning companies](https://toolmatch.nl/en/ai-for-cleaning-companies/)
+- [AI for transport and logistics companies](https://toolmatch.nl/en/ai-for-transport-companies/)
+- [AI for online stores](https://toolmatch.nl/en/ai-for-online-stores/): how to write product descriptions, three examples from specs to text, SEO tips
+- [AI automation for small businesses](https://toolmatch.nl/en/ai-automation-for-small-business/)
+- [Price calculator for your website with online approval](https://toolmatch.nl/en/price-calculator-for-your-website/)
+- [Client portal in your own branding](https://toolmatch.nl/en/client-portal/)
+- [Social media posts with AI](https://toolmatch.nl/en/social-media-posts-with-ai/)
+- [AI chatbot for WordPress](https://toolmatch.nl/en/assistant/wordpress/): free plugin, live in 5 minutes
+- [AI chatbot for Shopify](https://toolmatch.nl/en/assistant/shopify/): add to your theme
+- [AI chatbot for Wix](https://toolmatch.nl/en/assistant/wix/): via Custom Code
+- [AI chatbot for your business](https://toolmatch.nl/en/ai-chatbot-for-business/)
+- [Automate quotes with AI](https://toolmatch.nl/en/automate-quotes-with-ai/)
+- [Automate customer service with AI](https://toolmatch.nl/en/automate-customer-service-with-ai/)
+- [AI agent for your business](https://toolmatch.nl/en/ai-agent-for-business/): agent that prepares recurring tasks step by step, from $249 per month
+- [About ToolMatch](https://toolmatch.nl/en/about/): who we are and how we work, based in the Netherlands
+- [Contact](https://toolmatch.nl/en/contact/): info@toolmatch.nl, reply within one working day
+
+- [Website built for Van Langen Art](https://toolmatch.nl/en/work/van-langen-art/): a live website we built for two painters, with gallery, sales overview and blog
+- [Small business website design](https://toolmatch.nl/en/website-for-small-business/): website from $49 a month, copy, hosting and maintenance
+- [Contractor website design](https://toolmatch.nl/en/contractor-website-design/): websites for contractors, plumbers, HVAC and roofing
+- [Website maintenance](https://toolmatch.nl/en/website-maintenance/): maintenance plan $49 a month
+- [Website redesign](https://toolmatch.nl/en/website-redesign/): redesign with no upfront cost
+- [AI answering service](https://toolmatch.nl/en/answering-service-for-small-business/): 24/7 incl. after hours, $99.95 a month
+- [AI virtual receptionist](https://toolmatch.nl/en/virtual-receptionist/): virtual receptionist service, $99.95 a month
+- [Call forwarding](https://toolmatch.nl/en/call-forwarding/): iPhone, Android, Verizon and GSM codes
+- [Professional voicemail greeting](https://toolmatch.nl/en/professional-voicemail-greeting/): free script maker, 10 business examples and how to record them
+- [Construction estimate template](https://toolmatch.nl/en/construction-estimate-template/): structure and worked example
+- [Quote template](https://toolmatch.nl/en/quote-template/): free quote and estimate template to copy, with three completed sample quotes
+- [Google Business Profile setup](https://toolmatch.nl/en/google-business-profile-setup/): create, verify and optimize your profile in 7 steps
+- [Muse on WhatsApp](https://toolmatch.nl/en/muse-whatsapp/): risks of Meta's AI agent, how to disconnect it and how our website assistant differs
+
+## Website, telefoon en offertes
+- [Website voor Van Langen Art](https://toolmatch.nl/werk/van-langen-art/): een live website die we maakten voor twee schilders, met galerie, verkoopoverzicht en blog
+- [Website laten maken](https://toolmatch.nl/website-laten-maken/): complete website vanaf €49 per maand, teksten, hosting en onderhoud
+- [Website laten maken zzp](https://toolmatch.nl/website-laten-maken-zzp/): website voor zzp'ers en kleine bedrijven
+- [Website onderhoud](https://toolmatch.nl/website-onderhoud/): hosting, updates en wijzigingen voor €49 per maand
+- [Website vernieuwen](https://toolmatch.nl/website-vernieuwen/): bestaande site vernieuwen zonder kosten vooraf
+- [Telefoonservice voor bedrijven](https://toolmatch.nl/telefoonservice-voor-bedrijven/): AI-telefoonservice, €99,95 per maand met 300 belminuten
+- [Antwoordservice](https://toolmatch.nl/antwoordservice/): 24/7 antwoordservice met vaste prijs
+- [Telefoon doorschakelen](https://toolmatch.nl/telefoon-doorschakelen/): codes en stappen voor iPhone en Android
+- [Voicemail inspreken](https://toolmatch.nl/voicemail-inspreken/): tekstmaker, 10 zakelijke voorbeeldteksten en stappen voor KPN, Vodafone en Odido
+- [Offerte maken bouw](https://toolmatch.nl/offerte-maken-bouw/): opbouw en voorbeeld van een bouwofferte
+- [Offerte voorbeeld](https://toolmatch.nl/offerte-voorbeeld/): drie ingevulde voorbeeldoffertes (schilder, installateur, schoonmaak) met btw, gratis te kopiëren
+- [Google Bedrijfsprofiel](https://toolmatch.nl/google-bedrijfsprofiel/): aanmaken, verifiëren en optimaliseren in 7 stappen
+- [Muse in WhatsApp](https://toolmatch.nl/muse-whatsapp/): risico's van de AI-assistent van Meta, loskoppelen en wat onze website-assistent anders doet
+
+## Bedrijf
+- [Over ons](https://toolmatch.nl/over-ons/)
+- [Contact](https://toolmatch.nl/contact/): info@toolmatch.nl
+- [Algemene voorwaarden](https://toolmatch.nl/algemene-voorwaarden/)

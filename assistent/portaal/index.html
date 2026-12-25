@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portaal AI-assistent | ToolMatch</title>
+<meta name="twitter:card" content="summary_large_image">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('set','ads_data_redaction',true);</script>
+<meta name="theme-color" content="#050505">
+<link rel="preload" href="/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=20261215">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<style>
+.as-tool{background:#fff;border:1px solid var(--line2);border-radius:18px;padding:22px;margin:24px 0;box-shadow:0 10px 30px rgba(10,30,60,.06)}
+.as-tool label{display:block;font:600 14px Inter,sans-serif;margin:0 0 6px}
+.as-rij{display:flex;gap:10px;flex-wrap:wrap}.as-rij input{flex:1 1 260px;min-height:52px;border:1px solid var(--line2);border-radius:12px;padding:0 16px;font:400 17px Inter,sans-serif;color:var(--txt);background:#fff}
+.as-rij .btn{min-height:52px;white-space:nowrap}
+.as-klein{font-size:13px;color:var(--dim);margin:10px 0 0}
+.as-msg{margin:10px 0 0;font-size:14px}.as-msg.fout{color:#b42318}
+.as-voort{margin-top:16px}.as-voort .bar{height:8px;border-radius:8px;background:var(--tile);overflow:hidden}.as-voort .bar i{display:block;height:100%;width:0;background:var(--green,#5be07a);transition:width .6s ease}
+.as-voort p{font-size:14px;color:var(--mut);margin:8px 0 0}
+.as-weer{margin-top:12px;font-size:14px}.as-weer button{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+.as-vb{margin:28px 0}.as-browser{border:1px solid var(--line2);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 18px 50px rgba(10,30,60,.10)}
+.as-browser .bk{display:flex;align-items:center;gap:8px;padding:10px 14px;background:var(--tile);border-bottom:1px solid var(--line)}.as-browser .bk i{width:10px;height:10px;border-radius:50%;background:#d9dde3}
+.as-browser .bk span{margin-left:8px;font-size:13px;color:var(--mut);background:#fff;border-radius:8px;padding:4px 10px;flex:1;max-width:420px}
+.as-browser iframe{display:block;width:100%;height:560px;border:0;background:#fff}
+.as-geen{padding:48px 24px;text-align:center;color:var(--mut)}
+.as-vstand{font-size:13px;color:var(--dim);margin:8px 0 0}
+.as-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:18px 0}
+.as-plan{border:1px solid var(--line2);border-radius:16px;padding:18px;background:#fff;position:relative}.as-plan.hot{border:2px solid var(--green-ink,#1d7a3a)}
+.as-plan .pill{position:absolute;top:-11px;left:16px;background:var(--green-ink,#1d7a3a);color:#fff;font:600 12px Inter,sans-serif;padding:3px 10px;border-radius:20px}
+.as-plan h3{margin:0 0 6px}.as-plan .p{font:700 28px Inter,sans-serif}.as-plan .p small{font:400 14px Inter,sans-serif;color:var(--mut)}.as-plan .j{font-size:13px;color:var(--mut);margin:2px 0 10px}
+.as-plan ul{padding-left:18px;margin:0 0 12px;font-size:14px}.as-plan .btn{width:100%;text-align:center}
+.as-bestel{background:#fff;border:1px solid var(--line2);border-radius:18px;padding:22px;margin:24px 0}
+.as-bestel fieldset{border:0;padding:0;margin:0 0 14px}.as-bestel legend{font:600 14px Inter,sans-serif;margin-bottom:6px}
+.as-keus{display:flex;flex-wrap:wrap;gap:8px}.as-keus label{display:flex;align-items:center;gap:6px;border:1px solid var(--line2);border-radius:12px;padding:10px 14px;cursor:pointer;font-size:14px}
+.as-keus input:checked+span{font-weight:700}
+.as-velden{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.as-velden input,.as-velden select{min-height:46px;background:#fff;color:inherit;border:1px solid var(--line2);border-radius:10px;padding:0 12px;font:400 15px Inter,sans-serif;width:100%}
+.as-som{font-weight:600;margin:12px 0}.as-akk{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:10px 0}
+.as-ok{font-weight:600;color:var(--green-ink,#1d7a3a)}
+@media (max-width:640px){.as-browser iframe{height:420px}}
+</style>
+<style>
+#portaal{margin:18px 0 40px}
+.pt-kaart{background:#fff;border:1px solid var(--line2);border-radius:16px;padding:18px;margin:14px 0}
+.pt-kaart h2{font-size:18px;margin:0 0 10px}
+.pt-in{max-width:520px}.pt-in h1{font-size:26px;margin:0 0 8px}
+.pt-in form{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.pt-in input{flex:1 1 240px;min-height:48px;border:1px solid var(--line2);border-radius:10px;padding:0 12px;font:400 16px Inter,sans-serif}
+.pt-let{color:#b42318}.pt-msg{font-size:14px;color:var(--mut)}.pt-laad{color:var(--mut);padding:30px 0}
+.pt-top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mut);margin-bottom:6px}
+.pt-link{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+.pt-bot{border-top:4px solid var(--k);padding-top:10px;margin-top:10px}
+.pt-kop h1{font-size:26px;margin:6px 0 2px}.pt-kop p{margin:0;color:var(--mut);font-size:14px}
+.pt-live.ja{border-color:#1d7a3a}.pt-live.nee{border-color:#d39b00}
+.pt-code{background:#0d0d0e;color:#e6e6e6;border-radius:10px;padding:12px;font:13px/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-all}
+.pt-knoppen{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.pt-tegels{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.pt-tegels div{background:#fff;border:1px solid var(--line2);border-radius:14px;padding:14px}.pt-tegels b{display:block;font:700 26px Inter,sans-serif}.pt-tegels span{font-size:13px;color:var(--mut)}
+.pt-open,.pt-vrij{border-top:1px solid var(--line);padding:10px 0}.pt-v{font-weight:600;margin:0 0 6px}
+.pt-kaart textarea,.pt-kaart input{width:100%;border:1px solid var(--line2);border-radius:10px;padding:10px;font:400 15px Inter,sans-serif;box-sizing:border-box}
+.pt-nieuw,.pt-groet{display:grid;gap:8px;margin-top:10px}
+.pt-leads{padding-left:18px;margin:0}.pt-leads li{margin:0 0 8px;font-size:14px}.pt-leads span{color:var(--mut)}
+.pt-g{border-top:1px solid var(--line);padding:8px 0}.pt-g summary{cursor:pointer;font-size:14px}
+.pt-m{margin:6px 0;padding:8px 10px;border-radius:10px;font-size:14px;max-width:85%}.pt-m.v{background:var(--tile)}.pt-m.a{background:#eef7f0;margin-left:auto}
+.pt-klein{font-size:13px;color:var(--mut)}
+</style>
+</head><body>
+<a class="skip" href="#main">Naar de inhoud</a>
+<header class="top"><div class="in">
+  <a class="mini" href="/"><i></i>TOOLMATCH</a>
+  <nav><a href="/#branches">Voorbeelden</a><a href="/prijzen/">Prijzen</a><a href="/gratis-ai-tool-proberen/">Probeer AI</a><a class="lang" href="/en/assistant/" hreflang="en" lang="en" title="English">EN</a><a class="btn sm" href="/#aanvragen">Vraag je tool aan</a></nav>
+</div></header>
+<main id="main" class="page">
+<article class="doc">
+<div id="portaal" aria-label="Portaal AI-assistent"><noscript>JavaScript is nodig.</noscript></div>
+</article>
+</main>
+<footer>
+  <nav class="fnav" aria-label="Onderwerpen"><a href="/ai-voor-installateurs/">AI voor installateurs</a><a href="/ai-voor-aannemers/">AI voor aannemers</a><a href="/ai-voor-webshops/">AI voor webshops</a><a href="/ai-voor-makelaars/">AI voor makelaars</a><a href="/ai-voor-administratiekantoren/">AI voor administratiekantoren</a><a href="/ai-voor-kappers-en-salons/">AI voor kappers en salons</a><a href="/ai-voor-bakkers/">AI voor bakkers</a><a href="/ai-voor-advocaten/">AI voor advocaten</a><a href="/ai-voor-fysiotherapeuten/">AI voor fysiotherapeuten</a><a href="/ai-voor-hoveniers/">AI voor hoveniers</a><a href="/ai-voor-notarissen/">AI voor notarissen</a><a href="/ai-voor-horeca/">AI voor horeca</a><a href="/ai-voor-autobedrijven/">AI voor autobedrijven</a><a href="/ai-voor-schoonmaakbedrijven/">AI voor schoonmaakbedrijven</a><a href="/ai-voor-transportbedrijven/">AI voor transportbedrijven</a><a href="/ai-chatbot-laten-maken/">AI-chatbot laten maken</a><a href="/assistent/">AI-assistent voor je website</a><a href="/ai-agent-laten-maken/">AI-agent laten maken</a><a href="/offertes-automatiseren-met-ai/">Offertes automatiseren</a><a href="/klantenservice-automatiseren-met-ai/">Klantenservice automatiseren</a><a href="/ai-automatisering-mkb/">AI-automatisering mkb</a><a href="/wat-kost-een-ai-tool/">Wat kost een AI-tool</a><a href="/gratis-ai-tool-proberen/">Gratis AI-tool proberen</a><a href="/prijscalculator-website/">Prijscalculator op je website</a><a href="/klantportaal-laten-maken/">Klantportaal laten maken</a><a href="/social-media-posts-maken/">Social media posts maken</a><a href="/website-maken/">Website maken met AI</a><a href="/website-laten-maken/">Website laten maken</a><a href="/website-onderhoud/">Website onderhoud</a><a href="/telefoonservice-voor-bedrijven/">Telefoonservice voor bedrijven</a><a href="/offerte-maken-bouw/">Offerte maken bouw</a><a href="/website-laten-maken-zzp/">Website laten maken zzp</a><a href="/website-vernieuwen/">Website vernieuwen</a><a href="/antwoordservice/">Antwoordservice</a><a href="/offerte-voorbeeld/">Offerte voorbeeld</a><a href="/telefoon-doorschakelen/">Telefoon doorschakelen</a></nav>
+  <nav><a href="/privacy.html">Privacy</a><a href="/algemene-voorwaarden/">Voorwaarden</a><a href="#cookies" data-consent-open>Cookie-instellingen</a><a href="/over-ons/">Over ons</a><a href="/contact/">Contact</a><a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a></nav>
+  <p>© 2026 ToolMatch, een handelsnaam van Matchcheck · Uit Nederland · KvK 42213411</p>
+</footer>
+<section id="consent" class="consent" hidden aria-labelledby="consent-title" aria-describedby="consent-text">
+  <p id="consent-text"><strong id="consent-title">Cookies</strong> Mogen we bezoeken meten met Google Analytics? Zonder toestemming plaatsen we geen statistiekcookies. <a href="/privacy.html#cookies">Privacy en cookies</a></p>
+  <div class="consent-btns"><button type="button" class="btn ghost sm" data-c="no">Alleen essentieel</button><button type="button" class="btn sm" data-c="yes">Accepteren</button></div>
+</section>
+<script src="/app.js?v=20261220" defer></script>
+<script src="/assistent/portaal.js?v=1" defer></script>
+</body>
+</html>

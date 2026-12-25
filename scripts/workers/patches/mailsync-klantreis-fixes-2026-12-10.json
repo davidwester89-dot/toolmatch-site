@@ -1,0 +1,10 @@
+[
+ [
+  "__REGEX_LINE__const kpGeheim = ",
+  "const kpGeheim = (s) => { s = String(s || \"\"); const sterk = (w) => w.length >= 4 && (/[0-9]/.test(w) || /[^A-Za-zÀ-ÿ.,!?]/.test(w.replace(/[.,!?]+$/, \"\")) || /[a-z][A-Z]/.test(w) || /[!?]/.test(w.slice(0, -1))); const re = /\\b(wachtwoord(en)?|wacht woord|password|passwd|pwd|pw|ww|pincode|inlog(gegevens|code)?|login|api[\\s_-]?(key|sleutel)|sleutel|token|secret)\\b[^\\n]{0,40}?(\\bis\\b|\\bluidt\\b|\\bwordt\\b|[:=]|->|→)([^\\n]{0,30})/gi; let m; while ((m = re.exec(s))) { if (m[6].split(/[\\s\"'`/|]+/).slice(0, 4).some(sterk)) return true; re.lastIndex = m.index + 1; } return /[^\\s@]+@[^\\s@]+\\.[a-z]{2,}\\s*(\\/|\\||,)\\s*\\S{6,}/i.test(s) && /\\b(wachtwoord|password|pw|ww|inlog|login)/i.test(s) || /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i.test(s) || /\\b(sk|pk|rk|live|test)_[A-Za-z0-9]{12,}/.test(s) || s.split(/[^A-Za-z0-9_]+/).some((w) => w.length >= 28 && /\\d/.test(w) && /[A-Za-z]/.test(w)); };"
+ ],
+ [
+  "let voorbeeld = \"\";\n      try {\n        const v = await env.DB.prepare(",
+  "let voorbeeld = \"\";\n      // besteld vanaf een voorbeeldpagina: de knop opent die pagina\n      const vbp = /Voorbeeldpagina: \\/voorbeeld\\/([a-z0-9-]{2,80})\\//.exec(String(a.taak || \"\"));\n      if (vbp) voorbeeld = `${GV_SITE}/voorbeeld/${vbp[1]}/?utm_source=mail-bestelling`;\n      try {\n        const v = vbp ? null : await env.DB.prepare("
+ ]
+]

@@ -28,7 +28,7 @@ def kaart(taal, punten, ai, tel, keuzes):
     def rij(naam, uitleg, plus):
         return f'<label class="ep-x"><input type="checkbox"><span><b>{naam}</b>{uitleg}</span><strong>+ {t["cur"]}{plus}</strong></label>'
     return (f'<!--een-prijs-->{CSS}<div class="plan ep" data-cur="{t["cur"]}"><h3>Website</h3>'
-            f'<div class="price">{t["cur"]}49 <small>{t["pm"]}</small></div>'
+            f'<div class="price">{t["cur"]}49 <small>{t["pm"]} {"excl. btw" if taal == "nl" else "excl. VAT"}</small></div>'
             f'<ul>{"".join(f"<li>{p}</li>" for p in punten)}</ul>'
             f'<p class="ep-kop">{t["kop"]}</p>{rij(t["ai"], ai, 30)}{rij(t["tel"], tel + " " + t["mee"], 70)}'
             f'<p class="ep-tot" aria-live="polite"><span>{t["tot"]}</span><span><b class="ep-som">{t["cur"]}49</b> {t["pm"]}</span></p>'

@@ -1,6 +1,6 @@
 # Algemene voorwaarden ToolMatch
 
-Versie 17, 25 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
+Versie 18, 26 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 ---
 
@@ -245,7 +245,8 @@ Opzeggen kan per e-mail. Betaalde bedragen worden niet terugbetaald.
 
 15.9 **Startaanbod 2027.** Zolang ToolMatch dit aanbod doet, geldt voor een klant die een pakket uit artikel 15.7 afneemt via het startaanbod, naast artikel 15.7:
 - De overeenkomst gaat in op de dag dat de klant ‘ja’ zegt of het aanmeldformulier verstuurt. De eerste drie maanden van het gekozen pakket zijn gratis, te rekenen vanaf de dag dat de website live staat.
-- Direct daarna betaalt de klant de pakketprijs per maand, zoals in artikel 15.7. Er geldt geen minimale looptijd: de klant kan het abonnement op elk moment per e-mail opzeggen tegen het einde van de lopende kalendermaand, ook tijdens de gratis maanden. Al betaalde maanden worden niet terugbetaald.
+- Uiterlijk twee weken voor het einde van de gratis maanden vraagt ToolMatch de klant per e-mail of hij wil doorgaan. Alleen als de klant daarop ja zegt, betaalt hij daarna de pakketprijs per maand, zoals in artikel 15.7. Zegt de klant geen ja, dan stopt het abonnement zonder kosten aan het einde van de gratis maanden en haalt ToolMatch de website offline. Domeinnaam en e-mail blijven van de klant.
+- De klant kan ook tijdens de gratis maanden per e-mail stoppen. Na zijn ja geldt geen minimale looptijd: de klant kan op elk moment per e-mail opzeggen tegen het einde van de lopende kalendermaand. Al betaalde maanden worden niet terugbetaald.
 - De klant levert binnen 14 dagen na zijn ja zijn teksten en foto’s aan.
 - ToolMatch kan de klant na zes weken om een korte evaluatie vragen. Is de klant tevreden en geeft hij toestemming, dan mag ToolMatch zijn ervaring met naam en logo tonen. De klant is niet verplicht een beoordeling te geven of een review op een ander platform te plaatsen.
 - Bij het pakket met telefoonassistent zitten in de gratis maanden 100 belminuten per kalendermaand in het pakket; voor extra minuten geldt artikel 15.8.

@@ -96,5 +96,5 @@
   window.ATMassistent = maak;
   var el0 = document.getElementById("assistent"); if (el0) maak(el0);
   // bestelbalk onderaan de voorbeeldpagina
-  if (/^\/voorbeeld\/[a-z0-9-]+\/?$/.test(location.pathname) && !document.querySelector("script[src^='/voorbeeld/bestel.js']")) { var sb = document.createElement("script"); sb.src = "/voorbeeld/bestel.js?v=12"; sb.defer = true; document.body.appendChild(sb); }
+  if (/^\/voorbeeld\/[a-z0-9-]+\/?$/.test(location.pathname) && !document.querySelector("script[src^='/voorbeeld/bestel.js']")) { var sb = document.createElement("script"); sb.src = "/voorbeeld/bestel.js?v=13"; sb.defer = true; document.body.appendChild(sb); }
 })();

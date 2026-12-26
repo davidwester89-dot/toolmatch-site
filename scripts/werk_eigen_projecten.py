@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gemaakt werk: eigen projecten Goodfellas Simracing en SimRacingMatch (geen klanten). Maakt per project de pagina's NL + EN
+"""Gemaakt werk: eigen projecten Goodfellas Simracing en SimracingMatch (geen klanten). Maakt per project de pagina's NL + EN
 en zet het blok met beide projecten op home, de websitepagina's en de pagina van Van Langen Art. Idempotent.
 Draaien vanuit de repo-root, na werk_van_langen_art.py en home_websites.py: python3 scripts/werk_eigen_projecten.py"""
 import json, re
@@ -34,7 +34,7 @@ PROJECT = {
   knop='Open goodfellassimracing.nl',
   google=('Found on Google more and more', 'Between September 24 and December 23, 2026, the site appeared in search results 53,900 times and got 819 clicks. In December it was shown about five times as often per day as in late September.', 'Google Search Console chart with 819 clicks and 53,900 impressions in three months, trending up'),
   blokken=[
-   ('home', 'Straight to what you need', 'The tools sit at the top of the homepage. Below them, visitors find the most read guides and help for beginners.', 'Goodfellas Sim Racing homepage with quick links to the tools'),
+   ('home', 'Straight to what you need', 'The tools sit at the top of the homepage. Below them, visitors find the most-read guides and help for beginners.', 'Goodfellas Sim Racing homepage with quick links to the tools'),
    ('fov', 'A custom calculator', 'A sim racer enters their screen size and viewing distance and instantly sees the setting they need. For your business, a tool like this could <a href="/en/price-calculator-for-your-website/">work out a price</a>.', 'Calculator on Goodfellas with the inputs on the left and the result on the right'),
    ('shop', 'A shop in the same style', 'Visitors pick a race track and order a poster, mug or shirt. The shop is part of the site and uses the same colors and fonts.', 'Goodfellas shop with race track posters'),
   ],
@@ -42,38 +42,38 @@ PROJECT = {
   onderh='Updated every week', ondert='We add news every week. The main pages are available in Dutch and English, for racers from other countries.',
   bk='Community project', bt='Goodfellas Sim Racing', bp='A website with calculators, guides, news and a shop. Shown 53,900 times on Google in three months.', bl='See how it works', beeld='-en'),
 },
-'simracingmatch': {'live': {'nl': 'https://simracingmatch.com/', 'en': 'https://simracingmatch.com/'}, 'naam': 'SimRacingMatch',
+'simracingmatch': {'live': {'nl': 'https://simracingmatch.com/', 'en': 'https://simracingmatch.com/'}, 'naam': 'SimracingMatch',
  'nl': dict(
-  titel='SimRacingMatch: website met keuzehulp en shop | ToolMatch',
-  desc='Bekijk SimRacingMatch, ons eerste internationale project: een Engelstalige website met een keuzehulp, een configurator en een shop.',
-  kruim='SimRacingMatch', h1='SimRacingMatch, ons eerste internationale project',
-  answer='SimRacingMatch helpt simracers van over de hele wereld aan de juiste spullen. We bouwden de site voor onszelf, helemaal in het Engels. Bezoekers vinden er een keuzehulp, een configurator, gidsen en een shop. Zo zie je hoe een website voor klanten in het buitenland eruit kan zien.',
+  titel='SimracingMatch: website met keuzehulp en shop | ToolMatch',
+  desc='Bekijk SimracingMatch, ons eerste internationale project: een Engelstalige website met een keuzehulp, een configurator en een shop.',
+  kruim='SimracingMatch', h1='SimracingMatch, ons eerste internationale project',
+  answer='SimracingMatch helpt simracers van over de hele wereld aan de juiste spullen. We bouwden de site voor onszelf, helemaal in het Engels. Bezoekers vinden er een keuzehulp, een configurator, gidsen en een shop. Zo zie je hoe een website voor klanten in het buitenland eruit kan zien.',
   knop='Open simracingmatch.com',
   # stand uit Google Search Console, 19-10 t/m 23-12-2026
   google=('Nog jong en al gevonden in Google', 'De site staat pas sinds 19 oktober 2026 online. In de eerste twee maanden stond hij al ruim 3.700 keer in de zoekresultaten en werd er 51 keer op geklikt. Vlak voor kerst werd hij meer dan 200 keer per dag getoond.', 'Grafiek uit Google Search Console met 51 klikken en 3.760 vertoningen in de eerste twee maanden, met een stijgende lijn'),
   blokken=[
-   ('home', 'Vijf vragen, één advies', 'Bezoekers beantwoorden vijf korte vragen over hun budget en ruimte. Daarna zien ze welke spullen bij hen passen. Zo’n keuzehulp werkt ook voor een bedrijf met veel producten of diensten.', 'Engelstalige homepage van SimRacingMatch met de keuzehulp'),
-   ('rig', 'Zelf samenstellen', 'In de configurator kiest een bezoeker een budget en staat er meteen een complete set klaar. Hij kan elk onderdeel wisselen en ziet het totaalbedrag direct veranderen.', 'Configurator op SimRacingMatch met gekozen onderdelen en een totaalprijs'),
-   ('shop', 'Bestellen vanuit het buitenland', 'In de shop maakt een klant zijn eigen poster van een circuit, met naam en rondetijd erop. De verzending zit in de prijs en betalen kan onder meer met iDEAL, creditcard en PayPal.', 'Productpagina in de shop van SimRacingMatch met een poster van Spa-Francorchamps'),
+   ('home', 'Vijf vragen, één advies', 'Bezoekers beantwoorden vijf korte vragen over hun budget en ruimte. Daarna zien ze welke spullen bij hen passen. Zo’n keuzehulp werkt ook voor een bedrijf met veel producten of diensten.', 'Engelstalige homepage van SimracingMatch met de keuzehulp'),
+   ('rig', 'Zelf samenstellen', 'In de configurator kiest een bezoeker een budget en staat er meteen een complete set klaar. Hij kan elk onderdeel wisselen en ziet het totaalbedrag direct veranderen.', 'Configurator op SimracingMatch met gekozen onderdelen en een totaalprijs'),
+   ('shop', 'Bestellen vanuit het buitenland', 'In de shop maakt een klant zijn eigen poster van een circuit, met naam en rondetijd erop. De verzending zit in de prijs en betalen kan onder meer met iDEAL, creditcard en PayPal.', 'Productpagina in de shop van SimracingMatch met een poster van Spa-Francorchamps'),
   ],
-  mobh='Ook goed op je telefoon', mobt='De keuzehulp, de configurator en de shop werken net zo goed op een klein scherm.', moba='Homepage van SimRacingMatch op een telefoon',
+  mobh='Ook goed op je telefoon', mobt='De keuzehulp, de configurator en de shop werken net zo goed op een klein scherm.', moba='Homepage van SimracingMatch op een telefoon',
   onderh='Wil jij ook klanten in het buitenland?', ondert='We kunnen je website in het Nederlands en het Engels maken. Zet het in je aanvraag, dan nemen we het mee.',
-  bk='Ons eerste internationale project', bt='SimRacingMatch', bp='Een Engelstalige website met een keuzehulp, configurator en shop. Online sinds oktober 2026 en al ruim 3.700 keer getoond in Google.', bl='Bekijk hoe hij werkt', beeld=''),
+  bk='Ons eerste internationale project', bt='SimracingMatch', bp='Een Engelstalige website met een keuzehulp, configurator en shop. Online sinds oktober 2026 en al ruim 3.700 keer getoond in Google.', bl='Bekijk hoe hij werkt', beeld=''),
  'en': dict(
-  titel='SimRacingMatch: site with product finder and shop | ToolMatch',
-  desc='See SimRacingMatch, our first international project: an English website with a product finder, a configurator and a shop.',
-  kruim='SimRacingMatch', h1='SimRacingMatch, our first international project',
-  answer='SimRacingMatch helps sim racers around the world find the right gear. We built the site for ourselves, entirely in English. It has a product finder, a configurator, guides and a shop. It shows what a website for customers in other countries can look like.',
+  titel='SimracingMatch: site with product finder and shop | ToolMatch',
+  desc='See SimracingMatch, our first international project: an English website with a product finder, a configurator and a shop.',
+  kruim='SimracingMatch', h1='SimracingMatch, our first international project',
+  answer='SimracingMatch helps sim racers around the world find the right gear. We built the site for ourselves, entirely in English. It has a product finder, a configurator, guides and a shop. It shows what a website for customers in other countries can look like.',
   knop='Open simracingmatch.com',
   google=('Still young, already found on Google', 'The site only went live on October 19, 2026. In its first two months it appeared in search results more than 3,700 times and got 51 clicks. Just before Christmas it was shown more than 200 times a day.', 'Google Search Console chart with 51 clicks and 3,760 impressions in the first two months, trending up'),
   blokken=[
-   ('home', 'Five questions, one answer', 'Visitors answer five short questions about their budget and space. Then they see which gear fits them. A finder like this also works for a business with lots of products or services.', 'SimRacingMatch homepage with the product finder'),
-   ('rig', 'Build your own set', 'In the configurator, a visitor picks a budget and gets a complete set right away. They can swap any part and see the total change instantly.', 'Configurator on SimRacingMatch with selected parts and a total price'),
-   ('shop', 'Orders from abroad', 'In the shop, customers design their own race track poster, with their name and lap time on it. Shipping is included in the price, and they can pay by card, PayPal, iDEAL and more.', 'Product page in the SimRacingMatch shop with a Spa-Francorchamps poster'),
+   ('home', 'Five questions, one answer', 'Visitors answer five short questions about their budget and space. Then they see which gear fits them. A finder like this also works for a business with lots of products or services.', 'SimracingMatch homepage with the product finder'),
+   ('rig', 'Build your own set', 'In the configurator, a visitor picks a budget and gets a complete set right away. They can swap any part and see the total change instantly.', 'Configurator on SimracingMatch with selected parts and a total price'),
+   ('shop', 'Orders from abroad', 'In the shop, customers design their own race track poster, with their name and lap time on it. Shipping is included in the price, and they can pay by card, PayPal, iDEAL and more.', 'Product page in the SimracingMatch shop with a Spa-Francorchamps poster'),
   ],
-  mobh='Just as good on a phone', mobt='The product finder, the configurator and the shop work just as well on a small screen.', moba='SimRacingMatch homepage on a phone',
+  mobh='Just as good on a phone', mobt='The product finder, the configurator and the shop work just as well on a small screen.', moba='SimracingMatch homepage on a phone',
   onderh='Do you want customers in other countries too?', ondert='We can build your website in English and Dutch. Mention it in your request and we will include it.',
-  bk='Our first international project', bt='SimRacingMatch', bp='An English website with a product finder, configurator and shop. Live since October 2026 and already shown more than 3,700 times on Google.', bl='See how it works', beeld=''),
+  bk='Our first international project', bt='SimracingMatch', bp='An English website with a product finder, configurator and shop. Live since October 2026 and already shown more than 3,700 times on Google.', bl='See how it works', beeld=''),
 },
 }
 

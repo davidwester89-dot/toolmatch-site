@@ -76,10 +76,10 @@ page(nl="/ai-voor-kappers-en-salons/", en="/en/ai-for-hair-salons/", name="Hair 
 
 page(nl="/ai-voor-autobedrijven/", en="/en/ai-for-auto-repair-shops/", stitle="AI for auto repair shops: phone, quotes and listings", name="Auto repair shops and dealers", sing="garage",
      title="AI for auto repair shops and car dealers: phone, quotes and listings",
-     desc="AI for garages and car dealers: a phone assistant for service requests, listing texts for used cars and repair orders in plain language. From $99.95 per month.",
+     desc="AI for garages and car dealers: a phone assistant for service requests, listing copy for used cars and repair orders in plain language. From $99.95 per month.",
      answer="An AI tool for a garage or car dealer writes used-car listings from the specs of a car, explains repair orders to the customer in plain language and answers questions about servicing, inspections and test drives. The tool works with your own data and you approve everything before it goes online or to the customer.",
      helps=[("Answering the phone", "The phone assistant takes service and repair requests with name, car, issue and number, while you are under a car."),
-            ("Listing texts", "From a list of specs to a clear, honest listing for your website and car marketplaces."),
+            ("Listing copy", "From a list of specs to a clear, honest listing for your website and car marketplaces."),
             ("Repair orders in plain language", "A short explanation for the customer of what was done and why."),
             ("Questions on your website", "Servicing, inspections, test drives and opening hours, in the evening too.")],
      video=("garage-en.mp4", "poster-garage-en.jpg"), vtext="You are under a car and the phone rings. The phone assistant answers with the name of your garage and takes the request.",
@@ -219,7 +219,7 @@ page(nl="/ai-voor-aannemers/", en="/en/ai-for-contractors/", name="Contractors",
 page(nl="/ai-voor-administratiekantoren/", en="/en/ai-for-accounting-firms/", stitle="AI for accounting firms: inbox, receipts and reminders", name="Accounting firms", sing="firm",
      title="AI for accounting and bookkeeping firms: inbox, receipts and reminders",
      desc="AI for accounting firms: read receipts and invoices, sort the inbox per client, draft replies and send reminders for missing documents. From $99 per month.",
-     answer="An AI tool for an accounting or bookkeeping firm reads receipts and invoices, sorts the inbox per client and subject, and prepares draft replies to recurring questions. It sends personal reminders for missing documents and summarises annual figures in plain language. A team member checks everything before it is sent or booked.",
+     answer="An AI tool for an accounting or bookkeeping firm reads receipts and invoices, sorts the inbox per client and subject, and prepares draft replies to recurring questions. It sends personal reminders for missing documents and summarizes annual figures in plain language. A team member checks everything before it is sent or booked.",
      helps=[("Receipts and invoices", "Reads date, amount, tax and supplier and prepares the entry for your software."),
             ("Inbox per client", "Sorts incoming email per client and subject, with a draft reply to standard questions."),
             ("Reminders for missing documents", "A personal, friendly reminder per client of what is still missing."),
@@ -324,7 +324,7 @@ def seo_title(p):
     return t + " | ToolMatch" if len(t) + 16 <= 65 else t
 
 def build(p):
-    body = (f"  <h2>Where does AI help a {p['sing']}?</h2>{li_helps(p['helps'])}\n"
+    body = (f"  <h2>Where does AI help {'an' if p['sing'][0] in 'aeiou' else 'a'} {p['sing']}?</h2>{li_helps(p['helps'])}\n"
             + video_html(p)
             + f"  <h2>Do I need to be technical?</h2><p>No. We set everything up with you. For the phone assistant you only turn on call forwarding on your phone; your number, email and website stay as they are.</p>\n"
             + f"  <h2>What does it cost?</h2><p>{PACKS} {PHONE_COST} The AI assistant for your website starts at $49 per month. A custom tool is in the Start plan: $99 per month. Prices exclude tax, nothing upfront.</p>\n"

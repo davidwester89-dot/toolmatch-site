@@ -17,7 +17,7 @@ Kernfeiten:
 
 ## Website, telefoon en offertes
 - [Goodfellas Simracing, een communityproject](https://toolmatch.nl/werk/goodfellas/): een website met rekentools, gidsen, nieuws en een shop, 53.900 keer getoond in Google in drie maanden (24-9 t/m 23-12-2026)
-- [SimRacingMatch, ons eerste internationale project](https://toolmatch.nl/werk/simracingmatch/): een Engelstalige website van onszelf met een keuzehulp, configurator en shop, online sinds 19 oktober 2026 en al ruim 3.700 keer getoond in Google (t/m 23-12-2026)
+- [SimracingMatch, ons eerste internationale project](https://toolmatch.nl/werk/simracingmatch/): een Engelstalige website van onszelf met een keuzehulp, configurator en shop, online sinds 19 oktober 2026 en al ruim 3.700 keer getoond in Google (t/m 23-12-2026)
 - [Website voor Van Langen Art](https://toolmatch.nl/werk/van-langen-art/): een live website die we maakten voor twee schilders, met galerie, verkoopoverzicht en blog
 - [Website laten maken](https://toolmatch.nl/website-laten-maken/): complete website vanaf €49 per maand, teksten, hosting en onderhoud
 - [Website laten maken zzp](https://toolmatch.nl/website-laten-maken-zzp/): website voor zzp'ers en kleine bedrijven
@@ -120,7 +120,7 @@ Kernfeiten:
 - [Contact](https://toolmatch.nl/en/contact/): info@toolmatch.nl, reply within one working day
 
 - [Goodfellas Sim Racing, a community project](https://toolmatch.nl/en/work/goodfellas/): a website with calculators, guides, news and a shop, shown 53,900 times on Google in three months (Sep 24 to Dec 23, 2026)
-- [SimRacingMatch, our first international project](https://toolmatch.nl/en/work/simracingmatch/): our own English website with a product finder, configurator and shop, live since October 19, 2026 and already shown more than 3,700 times on Google (to Dec 23, 2026)
+- [SimracingMatch, our first international project](https://toolmatch.nl/en/work/simracingmatch/): our own English website with a product finder, configurator and shop, live since October 19, 2026 and already shown more than 3,700 times on Google (to Dec 23, 2026)
 - [Website built for Van Langen Art](https://toolmatch.nl/en/work/van-langen-art/): a live website we built for two painters, with gallery, sales overview and blog
 - [Small business website design](https://toolmatch.nl/en/website-for-small-business/): website from $49 a month, copy, hosting and maintenance
 - [Contractor website design](https://toolmatch.nl/en/contractor-website-design/): websites for contractors, plumbers, HVAC and roofing

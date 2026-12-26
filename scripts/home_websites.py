@@ -126,7 +126,7 @@ T = {
     ameer='<p class="more"><a href="/en/after-the-demo/">From demo to live tool →</a></p>',
     fk="Questions", fh="Good to know",
     faq=[("How much does a small business website cost?","$49 per month excl. sales tax/VAT, with nothing upfront. That covers the copy, the design, hosting, maintenance and small changes. With the Start 2027 offer the first three months are free."),
-         ("How fast is my website live?","Within 5 working days after we have your logo, photos and information."),
+         ("How soon will my website be live?","Within 5 working days after we have your logo, photos and information."),
          ("Can I keep my own domain and email?","Yes. We put the site on your own domain and your email keeps working as it does now."),
          ("Am I tied to a contract?","You can cancel a website any month. If you pay yearly, your plan runs for a year. A custom tool runs for at least 12 months."),
          ("What do I need to provide?","For a website: your logo, your photos and a short description of what you do. For a tool: a few examples of your work, such as old quotes or emails."),

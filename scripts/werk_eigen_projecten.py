@@ -44,7 +44,7 @@ PROJECT = {
 },
 'simracingmatch': {'live': {'nl': 'https://simracingmatch.com/', 'en': 'https://simracingmatch.com/'}, 'naam': 'SimRacingMatch',
  'nl': dict(
-  titel='SimRacingMatch: Engelstalige website met keuzehulp en shop | ToolMatch',
+  titel='SimRacingMatch: website met keuzehulp en shop | ToolMatch',
   desc='Bekijk SimRacingMatch, ons eerste internationale project: een Engelstalige website met een keuzehulp, een configurator en een shop.',
   kruim='SimRacingMatch', h1='SimRacingMatch, ons eerste internationale project',
   answer='SimRacingMatch helpt simracers van over de hele wereld aan de juiste spullen. We bouwden de site voor onszelf, helemaal in het Engels. Bezoekers vinden er een keuzehulp, een configurator, gidsen en een shop. Zo zie je hoe een website voor klanten in het buitenland eruit kan zien.',
@@ -60,7 +60,7 @@ PROJECT = {
   onderh='Wil jij ook klanten in het buitenland?', ondert='We kunnen je website in het Nederlands en het Engels maken. Zet het in je aanvraag, dan nemen we het mee.',
   bk='Ons eerste internationale project', bt='SimRacingMatch', bp='Een Engelstalige website met een keuzehulp, configurator en shop. Online sinds oktober 2026 en al ruim 3.700 keer getoond in Google.', bl='Bekijk hoe hij werkt', beeld=''),
  'en': dict(
-  titel='SimRacingMatch: website with a product finder and shop | ToolMatch',
+  titel='SimRacingMatch: site with product finder and shop | ToolMatch',
   desc='See SimRacingMatch, our first international project: an English website with a product finder, a configurator and a shop.',
   kruim='SimRacingMatch', h1='SimRacingMatch, our first international project',
   answer='SimRacingMatch helps sim racers around the world find the right gear. We built the site for ourselves, entirely in English. It has a product finder, a configurator, guides and a shop. It shows what a website for customers in other countries can look like.',

@@ -64,10 +64,19 @@
   bar.querySelector("a.k3").addEventListener("click", function (ev) { kl("voorbeeld-vraag"); if (typeof window.__atmVraagDave === "function") { ev.preventDefault(); window.__atmVraagDave(); } });
   var k2 = bar.querySelector("a.k2"); if (k2) k2.addEventListener("click", function () { kl("voorbeeld-assistent"); });
   bar.querySelector("button").addEventListener("click", function () { bar.classList.remove("op"); document.body.classList.remove("atm-bb-pad"); try { sessionStorage.setItem("atm-bb-dicht", "1"); } catch (x) {} });
+  // verbetervraag 26-12: 9 van 25 bezoekers (12-25 dec) scrolden niet tot 35% en zagen het aanbod nooit; daarom ook een rustige link in de regel bovenaan
+  if (d && !d.querySelector("a.atm-ja-boven")) {
+    var jb = document.createElement("a"); jb.className = "atm-ja-boven"; jb.href = "#ja"; jb.textContent = "Ja, zet hem live";
+    jb.style.cssText = "color:inherit;text-decoration:underline;font-weight:700;white-space:nowrap";
+    d.appendChild(document.createTextNode(" De eerste drie maanden betalen jullie niets. ")); d.appendChild(jb);
+    jb.addEventListener("click", function (ev) { ev.preventDefault(); kl("voorbeeld-ja-boven"); bar.classList.add("op"); document.body.classList.add("atm-bb-pad"); var k = bar.querySelector("a.k"); if (k && k.style.display !== "none") k.click(); else fm.elements.email.focus(); });
+  }
   var dicht = false; try { dicht = sessionStorage.getItem("atm-bb-dicht") === "1"; } catch (x) {}
   if (dicht) { document.body.classList.remove("atm-bb-pad"); return; }
   // pas tonen als iemand een flink stuk heeft gekeken, zodat het voorbeeld eerst rustig in beeld is
   var toon = function () { if (!bar.classList.contains("op")) { bar.classList.add("op"); } window.removeEventListener("scroll", sc); };
   var sc = function () { if (scrollY > Math.max(600, (document.body.scrollHeight - innerHeight) * 0.35)) toon(); };
   window.addEventListener("scroll", sc, { passive: true });
+  // na 25 s ook tonen voor wie rustig bovenaan blijft lezen
+  setTimeout(toon, 25000);
 })();

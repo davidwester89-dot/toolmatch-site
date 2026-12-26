@@ -47,8 +47,9 @@ T = {
 
 def img(naam, alt, sizes, eager=False):
     p = f'/media/werk/van-langen-art-{naam}'
+    v = '' if naam == 'home' else '?v=2'  # beelden vernieuwd 26-12
     lui = 'fetchpriority="high"' if eager else 'loading="lazy"'
-    return (f'<img src="{p}-1280.webp" srcset="{p}-640.webp 640w, {p}-1280.webp 1280w" sizes="{sizes}" '
+    return (f'<img src="{p}-1280.webp{v}" srcset="{p}-640.webp{v} 640w, {p}-1280.webp{v} 1280w" sizes="{sizes}" '
             f'width="1280" height="800" {lui} decoding="async" alt="{alt}">')
 
 def pagina(taal):
@@ -86,7 +87,7 @@ def pagina(taal):
     for i, (n, k, p, alt) in enumerate(t['blokken']):
         b.append(f'  <h2>{k}</h2>\n  <p>{p}</p>\n  {macbook(img(n, alt, "(max-width:800px) 90vw, 680px", i == 0), "vanlangenart.nl")}')
     b.append(f'  <div class="werk-mob"><div><h2>{t["mobh"]}</h2><p>{t["mobt"]}</p><h2>{t["onderh"]}</h2><p>{t["ondert"]}</p></div>'
-             + iphone(f'<img src="/media/werk/van-langen-art-mobiel-780.webp" width="780" height="1600" loading="lazy" decoding="async" alt="{t["moba"]}">', '#0a1a17') + '</div>')
+             + iphone(f'<img src="/media/werk/van-langen-art-mobiel-780.webp?v=2" width="780" height="1600" loading="lazy" decoding="async" alt="{t["moba"]}">', '#0a1a17') + '</div>')
     b.append(f'  <div class="endcta">\n    <h2>{t["eh"]}</h2>\n    <p>{t["et"]}</p>\n    <div class="pcta"><a class="btn" href="{t["c1"][0]}">{t["c1"][1]}</a><a class="btn ghost" href="{t["c2"][0]}">{t["c2"][1]}</a></div>\n  </div>\n</article>')
     r(r'<article class="doc">.*?</article>', '\n'.join(b))
     doel = Path(URL[taal].strip('/')) / 'index.html'

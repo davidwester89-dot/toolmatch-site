@@ -24,6 +24,7 @@ PAGINAS = []
 
 # ---------------------------------------------------------------- 1 website laten maken
 PAGINAS.append(dict(
+ # Sinds 26-12-2026 met de hand bijgehouden in de HTML (kostenvergelijking, één prijs): niet opnieuw genereren.
  lang='nl', pad='/website-laten-maken/', alt='/en/website-for-small-business/', auteur='Eva Dijkstra',
  title='Website laten maken vanaf €49 per maand | ToolMatch',
  desc='Website laten maken zonder kosten vooraf: €49 per maand met hosting, onderhoud en teksten. Live in 5 werkdagen. Nu de eerste 3 maanden gratis.',
@@ -193,6 +194,7 @@ PAGINAS.append(dict(
 
 # ================================================================ EN
 PAGINAS.append(dict(
+ # Sinds 26-12-2026 met de hand bijgehouden in de HTML (kostenvergelijking, één prijs): niet opnieuw genereren.
  lang='en', pad='/en/website-for-small-business/', alt='/website-laten-maken/', auteur='Eva Dijkstra',
  title='Small business website from $49/month | ToolMatch',
  desc='Get a business website built with no upfront cost: $49 a month including copy, hosting and maintenance. Live in 5 working days.',

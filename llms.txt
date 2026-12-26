@@ -55,6 +55,7 @@ Kernfeiten:
 - [Prijscalculator op je website](https://toolmatch.nl/prijscalculator-website/)
 - [Klantportaal laten maken](https://toolmatch.nl/klantportaal-laten-maken/)
 - [Social media posts maken met AI](https://toolmatch.nl/social-media-posts-maken/)
+- [Social media uitbesteden](https://toolmatch.nl/social-media-uitbesteden/): 8 berichten per maand voor Instagram en Facebook met tekst, beeld en contentkalender, €79 per maand excl. btw, maandelijks opzegbaar; de klant plaatst zelf
 
 ## Per branche
 - [AI voor installateurs](https://toolmatch.nl/ai-voor-installateurs/)
@@ -109,6 +110,7 @@ Kernfeiten:
 - [Price calculator for your website with online approval](https://toolmatch.nl/en/price-calculator-for-your-website/)
 - [Client portal in your own branding](https://toolmatch.nl/en/client-portal/)
 - [Social media posts with AI](https://toolmatch.nl/en/social-media-posts-with-ai/)
+- [Social media package for small businesses](https://toolmatch.nl/en/social-media-packages/): 8 posts a month for Instagram and Facebook with copy, images and a content calendar, $79 a month, cancel any month
 - [AI chatbot for WordPress](https://toolmatch.nl/en/assistant/wordpress/): free plugin, live in 5 minutes
 - [AI chatbot for Shopify](https://toolmatch.nl/en/assistant/shopify/): add to your theme
 - [AI chatbot for Wix](https://toolmatch.nl/en/assistant/wix/): via Custom Code

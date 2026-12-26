@@ -2,7 +2,9 @@
 """Social media als dienst, NL /social-media-uitbesteden/ + EN /en/social-media-packages/ (Dave 26-12-2026: "Ja, als test").
 Zoekvolume Ahrefs keyword generator 26-12: NL 'social media uitbesteden' >1000 (Easy), 'social media beheer', '... uitbesteden', '... kosten',
 'social media uitbesteden pakketten' en 'social media laten beheren' >100 (Easy), 'contentkalender' >1000 (Easy);
-VS 'social media packages', 'social media packages for small business', 'social media management for small business' >100.
+'social media beheer pakketten', 'contentkalender maken' en 'social media manager inhuren' >100 (Easy);
+VS 'social media packages (for small business)', 'pricing social media packages', 'social media management for small business',
+'how much does social media management cost' >100. Koppen en FAQ-vragen volgen deze zoekvragen.
 Eén prijs: 79 per maand. Bewust niet op /prijzen/, niet in het menu en niet in koude mails.
 Draai vanuit de repo-root: python3 scripts/social_uitbesteden.py"""
 import json, os, re, sys
@@ -74,11 +76,16 @@ NL = dict(
 <tr><td>Bureau, basispakket</td><td>€500 tot €1.500</td><td>8 tot 12</td></tr>
 </tbody></table></div>
 <p>De bedragen voor freelancers en bureaus komen van <a href="https://searchlab.nl/kosten/wat-kost-social-media-marketing-uitbesteden" target="_blank" rel="noopener">Searchlab</a>. Onze prijs is exclusief btw.</p>
-<h2>Wat doen we niet?</h2>
-<p>We plaatsen de berichten niet voor je en we beantwoorden geen reacties. Ook advertenties en filmen horen er niet bij. Zoek je iemand voor het complete social media beheer, dan ben je bij een freelancer of bureau beter af.</p>
-<h2>Uitbesteden of zelf doen?</h2>
-<p>Zelf doen is gratis en kan prima als je er elke week tijd voor maakt. Lukt dat al maanden niet, dan helpt een vaste kalender. Wil je het eerst zelf proberen? Met onze <a href="/social-media-posts-maken/">gratis postmaker</a> zie je in een halve minuut drie berichten over je eigen onderwerp.</p>''',
- faq=[('Zit ik aan een contract vast?', 'Nee. Je betaalt per maand en kunt elke maand opzeggen per e-mail. Het stopt aan het einde van de maand die je hebt betaald.'),
+<h2>Social media beheer uitbesteden: wat doen we wel en niet?</h2>
+<p>We bedenken de onderwerpen, schrijven de teksten, maken de beelden en zetten alles in een kalender. We plaatsen de berichten niet voor je en we beantwoorden geen reacties. Ook advertenties en filmen horen er niet bij. Zoek je iemand voor het complete social media beheer, dan ben je bij een freelancer of bureau beter af.</p>
+<h2>Social media manager inhuren of zelf doen?</h2>
+<p>Een social media manager inhuren past bij je als je elke dag wilt plaatsen en iemand zoekt die ook met je volgers praat. Zelf doen is gratis en kan prima als je er elke week tijd voor maakt. Lukt dat al maanden niet, dan helpt een vaste kalender.</p>
+<h2>Contentkalender maken: zo doe je het zelf</h2>
+<ol class="stappen"><li><strong>Kies drie of vier thema’s.</strong> Bijvoorbeeld je werk, tips, je team en vragen van klanten.</li><li><strong>Zet vaste dagen vast.</strong> Twee per week is genoeg. Liever dat elke week dan een week lang elke dag.</li><li><strong>Maak een tabel.</strong> In Excel of Google Sheets, met kolommen voor dag, tijd, kanaal, thema, tekst en beeld.</li><li><strong>Vul een maand vooruit.</strong> Schrijf alle teksten in één keer en plan ze daarna in.</li></ol>
+<p>Weet je niet wat je moet schrijven? Met onze <a href="/social-media-posts-maken/">gratis postmaker</a> zie je in een halve minuut drie berichten over je eigen onderwerp.</p>''',
+ faq=[('Welke pakketten zijn er om social media uit te besteden?', 'Bij ons is er één pakket: 8 berichten per maand voor Instagram en Facebook, met tekst, beeld en een contentkalender, voor € 79 per maand excl. btw. Freelancers en bureaus werken vaak met pakketten vanaf 8 tot 12 berichten per maand.'),
+      ('Wat kost social media beheer per maand?', 'Volgens Searchlab betaal je een freelancer € 300 tot € 750 per maand voor een instappakket en een bureau € 500 tot € 1.500. Bij ons kost het € 79 per maand, omdat we alleen de berichten maken en jij ze zelf plaatst.'),
+      ('Zit ik aan een contract vast?', 'Nee. Je betaalt per maand en kunt elke maand opzeggen per e-mail. Het stopt aan het einde van de maand die je hebt betaald.'),
       ('Moet ik een website van ToolMatch hebben?', 'Nee. Je kunt dit los nemen. De prijs is hetzelfde als je ook een website bij ons hebt.'),
       ('Plaatsen jullie de berichten ook?', 'Nee, dat doe je zelf. In Meta Business Suite plan je berichten voor Instagram en Facebook gratis vooruit. Je hoeft ons dus geen toegang tot je accounts te geven.'),
       ('Gebruiken jullie AI?', 'Ja, AI helpt bij het schrijven. We lezen elk bericht na en verzinnen geen acties, prijzen of klantverhalen. Jij keurt alles goed voordat het online gaat.'),
@@ -110,7 +117,7 @@ EN = dict(
 <div class="su-posts">''' + post('Facebook', 'You can paint indoors in January', ['It’s too cold to paint outside. Inside is fine.', 'We use low-odor paint, so you can stay at home while we work. We cover everything and clean up at the end of the day.', 'Which room would you start with? Send us a photo and we’ll think along.'], 'Visser Painting') + post('Instagram', 'Which room first?', ['January is a good month to paint indoors.', 'Bedroom, hallway or stairwell? Tell us in the comments which room is first in line at your place.', '<span class="tag">#painter #interiorpainting #homeimprovement</span>'], 'Visser Painting') + '''</div>
 <h2>How does it work?</h2>
 <ol class="stappen"><li><strong>You request two posts.</strong> We look at your website and create them within 48 hours. That’s free.</li><li><strong>If you like them, you start.</strong> You pay monthly in advance through a payment link.</li><li><strong>You get your calendar.</strong> The first month is ready within 5 working days.</li><li><strong>You approve and publish.</strong> With Meta’s free planner you schedule all posts in one go.</li></ol>''',
- na='''<h2>How much do social media packages cost?</h2>
+ na='''<h2>How much does social media management cost?</h2>
 <p>It mainly depends on who does the work and what’s included. An agency does more: it often publishes for you, answers comments and builds a strategy. We only create the posts, so the price can be lower.</p>
 <div class="tabel"><table><thead><tr><th>Who</th><th>Per month</th></tr></thead><tbody>
 <tr><td>ToolMatch, 8 posts</td><td>$79</td></tr>
@@ -118,11 +125,14 @@ EN = dict(
 <tr><td>Agency</td><td>$2,000 to $10,000 or more</td></tr>
 </tbody></table></div>
 <p>The freelancer and agency prices come from <a href="https://sproutsocial.com/insights/social-media-packages-small-business/" target="_blank" rel="noopener">Sprout Social</a>. Our price excludes tax.</p>
-<h2>What don’t we do?</h2>
-<p>We don’t publish the posts for you and we don’t answer comments. Ads and filming aren’t included either. If you want full social media management for your small business, a freelancer or agency is a better fit.</p>
-<h2>Outsource it or do it yourself?</h2>
-<p>Doing it yourself is free and works well if you make time for it every week. If that hasn’t happened for months, a fixed calendar helps. Want to try it yourself first? Our <a href="/en/social-media-posts-with-ai/">free post maker</a> shows you three posts about your own topic in half a minute.</p>''',
- faq=[('Is there a contract?', 'No. You pay per month and can cancel any month by email. It stops at the end of the month you’ve paid for.'),
+<h2>Social media management for small business: what we do and don’t do</h2>
+<p>We come up with topics, write the copy, create the images and put everything in a calendar. We don’t publish the posts for you and we don’t answer comments. Ads and filming aren’t included either. If you want full social media management for your small business, a freelancer or agency is a better fit.</p>
+<h2>How to make a content calendar yourself</h2>
+<ol class="stappen"><li><strong>Pick three or four themes.</strong> For example your work, tips, your team and customer questions.</li><li><strong>Choose fixed days.</strong> Two a week is enough. Better every week than every day for one week.</li><li><strong>Make a table.</strong> In Excel or Google Sheets, with columns for day, time, channel, theme, copy and image.</li><li><strong>Fill a month ahead.</strong> Write all the copy in one go, then schedule it.</li></ol>
+<p>Not sure what to write? Our <a href="/en/social-media-posts-with-ai/">free post maker</a> shows you three posts about your own topic in half a minute.</p>''',
+ faq=[('Which social media packages do you offer?', 'One package: 8 posts a month for Instagram and Facebook, with copy, images and a content calendar, for $79 a month excluding tax.'),
+      ('What is the usual pricing for social media packages?', 'According to Sprout Social, freelancers charge $500 to $3,000 a month and agencies $2,000 to $10,000 or more. Ours is $79 a month because we only create the posts and you publish them yourself.'),
+      ('Is there a contract?', 'No. You pay per month and can cancel any month by email. It stops at the end of the month you’ve paid for.'),
       ('Do I need a website from ToolMatch?', 'No. You can take this on its own. The price is the same if you also have a website with us.'),
       ('Do you publish the posts too?', 'No, you do that yourself. In Meta Business Suite you can schedule posts for Instagram and Facebook for free. That way you don’t have to give us access to your accounts.'),
       ('Do you use AI?', 'Yes, AI helps with the writing. We read every post and never make up promotions, prices or customer stories. You approve everything before it goes online.'),

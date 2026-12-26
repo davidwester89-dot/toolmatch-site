@@ -80,8 +80,8 @@ NL = dict(
 <p>We bedenken de onderwerpen, schrijven de teksten, maken de beelden en zetten alles in een kalender. We plaatsen de berichten niet voor je en we beantwoorden geen reacties. Ook advertenties en filmen horen er niet bij. Zoek je iemand voor het complete social media beheer, dan ben je bij een freelancer of bureau beter af.</p>
 <h2>Social media manager inhuren of zelf doen?</h2>
 <p>Een social media manager inhuren past bij je als je elke dag wilt plaatsen en iemand zoekt die ook met je volgers praat. Zelf doen is gratis en kan prima als je er elke week tijd voor maakt. Lukt dat al maanden niet, dan helpt een vaste kalender.</p>
-<h2>Contentkalender maken: zo doe je het zelf</h2>
-<ol class="stappen"><li><strong>Kies drie of vier thema’s.</strong> Bijvoorbeeld je werk, tips, je team en vragen van klanten.</li><li><strong>Zet vaste dagen vast.</strong> Twee per week is genoeg. Liever dat elke week dan een week lang elke dag.</li><li><strong>Maak een tabel.</strong> In Excel of Google Sheets, met kolommen voor dag, tijd, kanaal, thema, tekst en beeld.</li><li><strong>Vul een maand vooruit.</strong> Schrijf alle teksten in één keer en plan ze daarna in.</li></ol>
+<h2>Zelf een contentkalender maken</h2>
+<p>Wil je het eerst zelf proberen? Download onze <a href="/contentkalender/">gratis contentkalender voor 2027</a>. Er staat al een regel klaar voor twee berichten per week, met inhaakdagen en ideeën erbij.</p>
 <p>Weet je niet wat je moet schrijven? Met onze <a href="/social-media-posts-maken/">gratis postmaker</a> zie je in een halve minuut drie berichten over je eigen onderwerp.</p>''',
  faq=[('Welke pakketten zijn er om social media uit te besteden?', 'Bij ons is er één pakket: 8 berichten per maand voor Instagram en Facebook, met tekst, beeld en een contentkalender, voor € 79 per maand excl. btw. Freelancers en bureaus werken vaak met pakketten vanaf 8 tot 12 berichten per maand.'),
       ('Wat kost social media beheer per maand?', 'Volgens Searchlab betaal je een freelancer € 300 tot € 750 per maand voor een instappakket en een bureau € 500 tot € 1.500. Bij ons kost het € 79 per maand, omdat we alleen de berichten maken en jij ze zelf plaatst.'),
@@ -91,7 +91,7 @@ NL = dict(
       ('Gebruiken jullie AI?', 'Ja, AI helpt bij het schrijven. We lezen elk bericht na en verzinnen geen acties, prijzen of klantverhalen. Jij keurt alles goed voordat het online gaat.'),
       ('Waar halen jullie de onderwerpen vandaan?', 'Van je website en uit wat je ons doorgeeft, zoals een klus, een nieuwe collega of een vraag die klanten vaak stellen. Eén mail per maand is genoeg.'),
       ('Krijg ik hier meer klanten door?', 'Dat kunnen we niet beloven. Met vaste berichten zien mensen dat je bedrijf actief is en wat je maakt. Hoeveel aanvragen dat oplevert, verschilt per bedrijf.')],
- meer=[('/social-media-posts-maken/', 'Gratis social media posts maken'), ('/google-bedrijfsprofiel/', 'Google Bedrijfsprofiel'), ('/website-check/', 'Gratis website check'), ('/website-laten-maken/', 'Website laten maken'), ('/voicemail-inspreken/', 'Voicemail inspreken'), ('/telefoonservice-voor-bedrijven/', 'Telefoonservice voor bedrijven')])
+ meer=[('/contentkalender/', 'Gratis contentkalender 2027'), ('/social-media-posts-maken/', 'Gratis social media posts maken'), ('/google-bedrijfsprofiel/', 'Google Bedrijfsprofiel'), ('/website-check/', 'Gratis website check'), ('/website-laten-maken/', 'Website laten maken'), ('/voicemail-inspreken/', 'Voicemail inspreken'), ('/telefoonservice-voor-bedrijven/', 'Telefoonservice voor bedrijven')])
 
 EN = dict(
  lang='en', pad='/en/social-media-packages/', alt='/social-media-uitbesteden/', auteur='Eva Dijkstra',
@@ -127,8 +127,8 @@ EN = dict(
 <p>The freelancer and agency prices come from <a href="https://sproutsocial.com/insights/social-media-packages-small-business/" target="_blank" rel="noopener">Sprout Social</a>. Our price excludes tax.</p>
 <h2>Social media management for small business: what we do and don’t do</h2>
 <p>We come up with topics, write the copy, create the images and put everything in a calendar. We don’t publish the posts for you and we don’t answer comments. Ads and filming aren’t included either. If you want full social media management for your small business, a freelancer or agency is a better fit.</p>
-<h2>How to make a content calendar yourself</h2>
-<ol class="stappen"><li><strong>Pick three or four themes.</strong> For example your work, tips, your team and customer questions.</li><li><strong>Choose fixed days.</strong> Two a week is enough. Better every week than every day for one week.</li><li><strong>Make a table.</strong> In Excel or Google Sheets, with columns for day, time, channel, theme, copy and image.</li><li><strong>Fill a month ahead.</strong> Write all the copy in one go, then schedule it.</li></ol>
+<h2>Make a content calendar yourself</h2>
+<p>Want to try it yourself first? Get our <a href="/en/content-calendar-template/">free content calendar template for 2027</a>. It has a row for two posts a week, with key dates and ideas included.</p>
 <p>Not sure what to write? Our <a href="/en/social-media-posts-with-ai/">free post maker</a> shows you three posts about your own topic in half a minute.</p>''',
  faq=[('Which social media packages do you offer?', 'One package: 8 posts a month for Instagram and Facebook, with copy, images and a content calendar, for $79 a month excluding tax.'),
       ('What is the usual pricing for social media packages?', 'According to Sprout Social, freelancers charge $500 to $3,000 a month and agencies $2,000 to $10,000 or more. Ours is $79 a month because we only create the posts and you publish them yourself.'),
@@ -138,7 +138,7 @@ EN = dict(
       ('Do you use AI?', 'Yes, AI helps with the writing. We read every post and never make up promotions, prices or customer stories. You approve everything before it goes online.'),
       ('Where do the topics come from?', 'From your website and from what you tell us, such as a job, a new colleague or a question customers often ask. One email a month is enough.'),
       ('Will this get me more customers?', 'We can’t promise that. Regular posts show people that your business is active and what you make. How many inquiries that brings differs per business.')],
- meer=[('/en/social-media-posts-with-ai/', 'Free social media posts with AI'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/website-grader/', 'Free website grader'), ('/en/website-for-small-business/', 'Small business website design'), ('/en/professional-voicemail-greeting/', 'Professional voicemail greeting')])
+ meer=[('/en/content-calendar-template/', 'Free content calendar template'), ('/en/social-media-posts-with-ai/', 'Free social media posts with AI'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/website-grader/', 'Free website grader'), ('/en/website-for-small-business/', 'Small business website design'), ('/en/professional-voicemail-greeting/', 'Professional voicemail greeting')])
 
 # Eigen adres en wensen samen in het veld taak; app.js verstuurt het formulier.
 JS = '''<script>

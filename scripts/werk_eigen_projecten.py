@@ -4,12 +4,13 @@ en zet het blok met beide projecten op home, de websitepagina's en de pagina van
 Draaien vanuit de repo-root, na werk_van_langen_art.py en home_websites.py: python3 scripts/werk_eigen_projecten.py"""
 import json, re
 from pathlib import Path
+from apparaten import macbook, iphone, zet_css
 
 DATUM = '2026-12-25'
 SITE = 'https://toolmatch.nl'
 VLA = {'nl': '/werk/van-langen-art/', 'en': '/en/work/van-langen-art/'}
 PROJECT = {
-'goodfellas': {'live': {'nl': 'https://www.goodfellassimracing.nl/', 'en': 'https://www.goodfellassimracing.nl/en/'}, 'naam': 'Goodfellas Simracing',
+'goodfellas': {'live': {'nl': 'https://www.goodfellassimracing.nl/', 'en': 'https://www.goodfellassimracing.nl/en/'}, 'naam': 'Goodfellas Simracing', 'adres': 'goodfellassimracing.nl', 'kleur': '#0b0f10',
  'nl': dict(
   titel='Goodfellas Simracing: website met rekentools en shop | ToolMatch',
   desc='Bekijk Goodfellas Simracing, een communityproject: een website met rekentools, gidsen, nieuws en een shop, in het Nederlands en Engels.',
@@ -42,7 +43,7 @@ PROJECT = {
   onderh='Updated every week', ondert='We add news every week. The main pages are available in Dutch and English, for racers from other countries.',
   bk='Community project', bt='Goodfellas Sim Racing', bp='A website with calculators, guides, news and a shop. Shown 53,900 times on Google in three months.', bl='See how it works', beeld='-en'),
 },
-'simracingmatch': {'live': {'nl': 'https://simracingmatch.com/', 'en': 'https://simracingmatch.com/'}, 'naam': 'SimracingMatch',
+'simracingmatch': {'live': {'nl': 'https://simracingmatch.com/', 'en': 'https://simracingmatch.com/'}, 'naam': 'SimracingMatch', 'adres': 'simracingmatch.com', 'kleur': '#12131a',
  'nl': dict(
   titel='SimracingMatch: website met keuzehulp en shop | ToolMatch',
   desc='Bekijk SimracingMatch, ons eerste internationale project: een Engelstalige website met een keuzehulp, een configurator en een shop.',
@@ -128,9 +129,9 @@ def pagina(slug, taal):
         b.append(f'  <h2>{k}</h2>\n  <p>{p}</p>\n  <figure class="werk-beeld"><img src="{g}-1568.webp" srcset="{g}-784.webp 784w, {g}-1568.webp 1568w" sizes="(max-width:800px) 200vw, 760px" '
                  f'width="1568" height="412" fetchpriority="high" decoding="async" alt="{alt}"></figure>')
     for i, (n, k, p, alt) in enumerate(t['blokken']):
-        b.append(f'  <h2>{k}</h2>\n  <p>{p}</p>\n  <figure class="werk-beeld">{img(slug, taal, n, alt, "(max-width:800px) 100vw, 760px", i == 0 and 'google' not in t)}</figure>')
+        b.append(f'  <h2>{k}</h2>\n  <p>{p}</p>\n  {macbook(img(slug, taal, n, alt, "(max-width:800px) 90vw, 680px", i == 0 and "google" not in t), PROJECT[slug]["adres"])}')
     b.append(f'  <div class="werk-mob"><div><h2>{t["mobh"]}</h2><p>{t["mobt"]}</p><h2>{t["onderh"]}</h2><p>{t["ondert"]}</p></div>'
-             f'<img src="/media/werk/{slug}-mobiel{t["beeld"]}-780.webp" width="780" height="1600" loading="lazy" decoding="async" alt="{t["moba"]}"></div>')
+             + iphone(f'<img src="/media/werk/{slug}-mobiel{t["beeld"]}-780.webp" width="780" height="1600" loading="lazy" decoding="async" alt="{t["moba"]}">', PROJECT[slug]['kleur']) + '</div>')
     b.append(f'  <p style="margin-top:26px">{t["meer"]}: <a href="%VLA%">{t["vla"]}</a>' + ''.join(f' · <a href="{url(x, taal)}">{PROJECT[x][taal]["bt"]}</a>' for x in PROJECT if x != slug) + '</p>')
     b.append(f'  <div class="endcta">\n    <h2>{t["eh"]}</h2>\n    <p>{t["et"]}</p>\n    <div class="pcta"><a class="btn" href="{t["c1"][0]}">{t["c1"][1]}</a><a class="btn ghost" href="{t["c2"][0]}">{t["c2"][1]}</a></div>\n  </div>\n</article>')
     r(r'<article class="doc werk">.*?</article>', '\n'.join(b))
@@ -179,6 +180,7 @@ if __name__ == '__main__':
     # home: onder het onderdeel over websites
     for pad, taal, volgende in (('index.html', 'nl', 'voorbeeld'), ('en/index.html', 'en', 'how-it-works')):
         plaats(pad, blok(taal), f'</section>\n\n<section class="plain" id="{volgende}">')
+    zet_css()
     c = Path('style.css')
     zonder = re.sub(r'/\* Eigen projecten:.*?/\* einde eigen projecten \*/\n', '', c.read_text(), flags=re.S)
     c.write_text(zonder.rstrip('\n') + '\n' + CSS)

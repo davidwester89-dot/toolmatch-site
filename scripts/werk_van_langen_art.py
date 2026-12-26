@@ -3,6 +3,7 @@
 Idempotent. Draaien vanuit de repo-root: python3 scripts/werk_van_langen_art.py"""
 import json, re
 from pathlib import Path
+from apparaten import macbook, iphone, zet_css
 
 DATUM = '2026-12-22'
 SITE = 'https://toolmatch.nl'
@@ -83,9 +84,9 @@ def pagina(taal):
          f'  <h1>{t["h1"]}</h1>\n  <p class="answer">{t["answer"]}</p>']
     b.append(f'  <div class="pcta"><a class="btn" href="https://vanlangenart.nl/" target="_blank" rel="noopener">{t["knop"]}</a><a class="btn ghost" href="{t["c1"][0]}">{t["c1"][1]}</a></div>')
     for i, (n, k, p, alt) in enumerate(t['blokken']):
-        b.append(f'  <h2>{k}</h2>\n  <p>{p}</p>\n  <figure class="werk-beeld">{img(n, alt, "(max-width:800px) 100vw, 760px", i == 0)}</figure>')
+        b.append(f'  <h2>{k}</h2>\n  <p>{p}</p>\n  {macbook(img(n, alt, "(max-width:800px) 90vw, 680px", i == 0), "vanlangenart.nl")}')
     b.append(f'  <div class="werk-mob"><div><h2>{t["mobh"]}</h2><p>{t["mobt"]}</p><h2>{t["onderh"]}</h2><p>{t["ondert"]}</p></div>'
-             f'<img src="/media/werk/van-langen-art-mobiel-780.webp" width="780" height="1600" loading="lazy" decoding="async" alt="{t["moba"]}"></div>')
+             + iphone(f'<img src="/media/werk/van-langen-art-mobiel-780.webp" width="780" height="1600" loading="lazy" decoding="async" alt="{t["moba"]}">', '#0a1a17') + '</div>')
     b.append(f'  <div class="endcta">\n    <h2>{t["eh"]}</h2>\n    <p>{t["et"]}</p>\n    <div class="pcta"><a class="btn" href="{t["c1"][0]}">{t["c1"][1]}</a><a class="btn ghost" href="{t["c2"][0]}">{t["c2"][1]}</a></div>\n  </div>\n</article>')
     r(r'<article class="doc">.*?</article>', '\n'.join(b))
     doel = Path(URL[taal].strip('/')) / 'index.html'
@@ -114,14 +115,13 @@ CSS = '''/* Gemaakt werk (Van Langen Art) */
 
 if __name__ == '__main__':
     pagina('nl'); pagina('en')
-    plaats('index.html', blok('nl'), '  <div class="bw-gal">')
-    en = '<!--werk--><section class="plain">\n  <p class="kicker">Our work</p>\n  <h2 class="mid">A website we built</h2>\n' + blok('en').replace('<!--werk-->', '').replace('<!--/werk-->', '') + '</section><!--/werk-->\n'
-    plaats('en/index.html', en, '<section class="plain" id="difference">')
+    # op de homepages staat Van Langen Art in de hero (figure.toon); die wordt hier niet aangeraakt
     plaats(BASIS['nl'], blok('nl'), '<h2>Zo gaat het</h2>')
     plaats(BASIS['en'], blok('en'), '<h2>How it works</h2>')
     c = Path('style.css'); s = c.read_text()
     if CSS not in s:  # nooit latere regels in style.css weghalen
         c.write_text(s.rstrip('\n') + '\n' + CSS)
+    zet_css()
     sm = Path('sitemap.xml'); s = sm.read_text()
     if URL['nl'] not in s:
         alt = ''.join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{SITE}{URL[l]}"/>' for h, l in (('nl', 'nl'), ('en', 'en'), ('x-default', 'nl')))

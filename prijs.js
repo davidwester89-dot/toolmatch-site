@@ -3,9 +3,23 @@
 document.querySelectorAll(".ep").forEach(kaart => {
   const [ai, tel] = kaart.querySelectorAll(".ep-x input"), som = kaart.querySelector(".ep-som"), knop = kaart.querySelector(".btn");
   const keuzes = JSON.parse(knop.dataset.keuzes), cur = kaart.dataset.cur;
+  // het bedrag telt door naar de nieuwe prijs
+  let nu = 49, loopt = 0;
+  const rustig = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const toon = naar => {
+    const van = nu, start = performance.now(), beurt = ++loopt;
+    if (rustig || van === naar) { nu = naar; som.textContent = cur + naar; return; }
+    const stap = t => {
+      if (beurt !== loopt) return;
+      const p = Math.min(1, Math.max(0, (t - start) / 420));
+      nu = Math.round(van + (naar - van) * (1 - Math.pow(1 - p, 3))); som.textContent = cur + nu;
+      if (p < 1) requestAnimationFrame(stap);
+    };
+    requestAnimationFrame(stap);
+  };
   const teken = () => {
     const i = tel.checked ? 2 : ai.checked ? 1 : 0;
-    som.textContent = cur + [49, 79, 149][i];
+    toon([49, 79, 149][i]);
     const k = keuzes[i];
     if (k.href) knop.href = k.href;
     if (k.pakket) knop.dataset.pakket = k.pakket;

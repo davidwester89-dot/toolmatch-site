@@ -1,6 +1,6 @@
 # Algemene voorwaarden ToolMatch
 
-Versie 20, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
+Versie 21, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 ---
 
@@ -236,21 +236,21 @@ Opzeggen kan per e-mail. Betaalde bedragen worden niet terugbetaald.
 - De proef geldt één keer per bedrijf. Tijdens de proef verwerkt ToolMatch één kleine correctieronde; de site helemaal afmaken met eigen teksten en foto’s valt onder Website Compleet (artikel 15.7).
 - De klant zorgt dat hij de teksten, logo’s en foto’s op de site mag gebruiken. ToolMatch gebruikt daarvoor alleen wat al op de eigen website van de klant staat of wat de klant aanlevert.
 
-15.7 **Website Compleet.** ToolMatch maakt de website af met de teksten en foto’s van de klant en verzorgt hosting en onderhoud, voor één maandbedrag (of jaarbedrag) zonder kosten vooraf. Bij betaling per maand geldt geen minimale looptijd: de klant kan op elk moment per e-mail opzeggen en het abonnement eindigt aan het einde van de betaalde maand. Bij betaling per jaar geldt artikel 15.3. Dit geldt ook voor de pakketten Website + AI (Website Compleet met AI-assistent en offerte- of waardebepalingstool) en Website + AI + telefoon (ook met de telefoonassistent, waarvoor daarnaast artikel 15.8 geldt). Wat in een pakket zit, kan de klant niet los opzeggen; overstappen naar een groter pakket kan altijd.
+15.7 **Website Compleet.** ToolMatch maakt de website af met de teksten en foto’s van de klant en verzorgt hosting en onderhoud, voor één maandbedrag (of jaarbedrag) zonder opstartkosten. De klant betaalt vanaf de bestelling. Bij betaling per maand geldt geen minimale looptijd: de klant kan op elk moment per e-mail opzeggen en het abonnement eindigt aan het einde van de betaalde maand. Bij betaling per jaar gelden artikel 15.3 en 15.9. Dit geldt ook voor de pakketten Website + AI (Website Compleet met AI-assistent en offerte- of waardebepalingstool) en Website + AI + telefoon (ook met de telefoonassistent, waarvoor daarnaast artikel 15.8 geldt). Wat in een pakket zit, kan de klant niet los opzeggen; overstappen naar een groter pakket kan altijd.
 
 15.8 **Telefoonassistent.** Voor een abonnement op de telefoonassistent geldt, naast artikel 15.3:
 - Per kalendermaand zitten 300 belminuten in het abonnement. Belminuten zijn de duur van de gesprekken die de telefoonassistent voert, per seconde opgeteld. Ongebruikte minuten vervallen aan het eind van de maand en schuiven niet door.
 - Gebruikt de klant in een kalendermaand meer dan 300 belminuten, dan betaalt de klant voor elke extra minuut €0,25 exclusief btw (bij een abonnement in dollars: $0,25 per extra minuut). De extra minuten worden na afloop van de maand achteraf gefactureerd.
 - Kosten die de telecomaanbieder van de klant rekent voor het doorschakelen van zijn eigen nummer naar de telefoonassistent, vallen niet onder het abonnement en zijn voor de klant.
 
-15.9 **Startaanbod 2027.** Zolang ToolMatch dit aanbod doet, geldt voor een klant die een pakket uit artikel 15.7 afneemt via het startaanbod, naast artikel 15.7:
-- De overeenkomst gaat in op de dag dat de klant ‘ja’ zegt of het aanmeldformulier verstuurt. De eerste drie maanden van het gekozen pakket zijn gratis, te rekenen vanaf de dag dat de website live staat.
-- Uiterlijk twee weken voor het einde van de gratis maanden vraagt ToolMatch de klant per e-mail of hij wil doorgaan. Alleen als de klant daarop ja zegt, betaalt hij daarna de pakketprijs per maand, zoals in artikel 15.7. Zegt de klant geen ja, dan stopt het abonnement zonder kosten aan het einde van de gratis maanden en haalt ToolMatch de website offline. Domeinnaam en e-mail blijven van de klant.
-- De klant kan ook tijdens de gratis maanden per e-mail stoppen. Na zijn ja geldt geen minimale looptijd: de klant kan op elk moment per e-mail opzeggen tegen het einde van de lopende kalendermaand. Al betaalde maanden worden niet terugbetaald.
-- De klant levert binnen 14 dagen na zijn ja zijn teksten en foto’s aan.
+15.9 **Startaanbod 2027: 3 maanden gratis bij een jaar.** Zolang ToolMatch dit aanbod doet, geldt voor een klant die een pakket uit artikel 15.7 per jaar afneemt, naast artikel 15.7:
+- De klant krijgt 3 maanden gratis bij zijn eerste jaar. Het jaarbedrag geldt daardoor de eerste keer voor 15 maanden, te rekenen vanaf de datum van de factuur bij de bestelling. Dat geldt ook voor extra’s die de klant in dezelfde bestelling per jaar afneemt.
+- De klant betaalt het jaarbedrag bij de bestelling. Na de eerste 15 maanden wordt het abonnement steeds met 12 maanden verlengd. Opzeggen kan tot 1 maand voor het einde van de lopende periode, zoals in artikel 15.3.
+- Bij betaling per maand zijn er geen gratis maanden.
+- De klant levert binnen 14 dagen na zijn bestelling zijn teksten en foto’s aan.
 - ToolMatch kan de klant na zes weken om een korte evaluatie vragen. Is de klant tevreden en geeft hij toestemming, dan mag ToolMatch zijn ervaring met naam en logo tonen. De klant is niet verplicht een beoordeling te geven of een review op een ander platform te plaatsen.
-- Bij het pakket met telefoonassistent zitten in de gratis maanden 100 belminuten per kalendermaand in het pakket; voor extra minuten geldt artikel 15.8.
-- Het startaanbod geldt één keer per bedrijf en komt niet bovenop artikel 15.6 of de gratis maand uit artikel 5.7.
+- Het aanbod geldt één keer per bedrijf en komt niet bovenop artikel 15.6 of de gratis maand uit artikel 5.7.
+- Kreeg een bedrijf vóór 28 december 2026 van ToolMatch een e-mail of voorbeeldpagina met het eerdere aanbod (de eerste drie maanden gratis, ook bij betaling per maand)? Dan houdt het dat aanbod, zoals het in die e-mail stond en volgens artikel 15.9 van versie 20 van deze voorwaarden.
 
 15.10 **Belgarantie.** Zolang ToolMatch dit aanbod doet, geldt voor een installateur, aannemer of ander bouwbedrijf die het pakket Website + AI + telefoon afneemt met de belgarantie, naast artikel 15.7 en 15.8:
 - De klant betaalt niets tot de telefoonassistent 10 gesprekken voor hem heeft opgevangen. Een opgevangen gesprek is een gesprek van minimaal 30 seconden dat de telefoonassistent met een beller voert.

@@ -16,7 +16,7 @@ BLOKKEN = [
   ("/website-vernieuwen/", "Website vernieuwen", "Van verouderd naar snel en mobiel", "/en/website-redesign/", "Website redesign", "From outdated to fast and mobile"),
   ("/website-laten-maken-zzp/", "Website laten maken voor zzp", "Voor wie alleen werkt of een klein bedrijf heeft", "/en/contractor-website-design/", "Contractor website design", "For trades and home services"),
   ("/website-onderhoud/", "Website onderhoud", "Updates, back-ups en kleine wijzigingen", "/en/website-maintenance/", "Website maintenance", "Updates, backups and small changes"),
-  ("/start-2027/", "Startaanbod 2027", "De eerste 3 maanden betaal je niets", "/en/start-2027/", "Start 2027 offer", "The first 3 months are free")]),
+  ("/start-2027/", "Startaanbod 2027", "3 maanden gratis bij een jaar", "/en/start-2027/", "Start 2027 offer", "3 months free when you pay for a year")]),
  (("Door ons gemaakt", "werk"), ("Our work", "work"), [
   ("/werk/van-langen-art/", "Van Langen Art", "Galerie met schilderijen te koop", "/en/work/van-langen-art/", "Van Langen Art", "Gallery with paintings for sale"),
   ("/werk/goodfellas/", "Goodfellas Simracing", "Communityproject met rekentools en shop", "/en/work/goodfellas/", "Goodfellas Sim Racing", "Community project with tools and a shop"),
@@ -103,10 +103,10 @@ def voettekst(taal):
 PAG = {
  "nl": dict(pad="oplossingen/index.html", url="/oplossingen/", titel="Oplossingen voor je bedrijf: website tot telefoon | ToolMatch", h1="Alle oplossingen voor je bedrijf",
    desc="Alles van ToolMatch op één pagina: je website, klantvragen, telefoon, offertes, 15 branches en gratis hulpmiddelen. Eerst zien, dan pas betalen.",
-   intro="De meeste ondernemers beginnen met hun website: €49 per maand, en de eerste 3 maanden betaal je niets. Loop je vast in offertes, telefoontjes of klantvragen, dan nemen we dat werk uit handen.",
+   intro="De meeste ondernemers beginnen met hun website: €49 per maand, maandelijks opzegbaar. Loop je vast in offertes, telefoontjes of klantvragen, dan nemen we dat werk uit handen.",
    k1=("/#aanvragen", "Vraag je website aan"), k2=("/#voorbeeld", "Bekijk gratis een voorbeeld"), snel="Ga naar", kruim="Oplossingen",
    vk="Waar begin je?", vragen=[
-     ("Ik heb nog geen website. Waar begin ik?", "Bij je website. Wij schrijven de teksten, gebruiken je eigen foto’s en zetten hem binnen 5 werkdagen live. Je betaalt €49 per maand excl. btw en de eerste 3 maanden niets."),
+     ("Ik heb nog geen website. Waar begin ik?", "Bij je website. Wij schrijven de teksten, gebruiken je eigen foto’s en zetten hem binnen 5 werkdagen live. Je betaalt €49 per maand excl. btw en kunt elke maand opzeggen."),
      ("Mijn website is goed, maar ik verlies tijd aan kantoorwerk.", "Kies de taak die het vaakst terugkomt, zoals offertes, klantmails of de telefoon. Een tool op maat kost vanaf €99 per maand. Je ziet eerst een gratis demo met je eigen voorbeeld."),
      ("Kan ik een website en een assistent combineren?", "Ja. Een AI-assistent bij je website kost €30 per maand extra. Met een telefoonassistent erbij komt daar €70 per maand bij.")],
    eind=("Weet je het nog niet?", "Schrijf in een paar zinnen wat je zoekt. Binnen 1 werkdag heb je antwoord van Dave."),
@@ -114,10 +114,10 @@ PAG = {
    skip="Naar de inhoud", thuis="/", kl="Kruimelpad", loc="nl_NL", lang="nl-NL"),
  "en": dict(pad="en/solutions/index.html", url="/en/solutions/", titel="Small business solutions: website to phone | ToolMatch", h1="All solutions for your small business",
    desc="Everything ToolMatch does on one page: your website, customer questions, phone, quotes, 15 industries and free tools. See it first, then pay.",
-   intro="Most businesses start with their website: $49 a month, and the first 3 months are free. Stuck on quotes, calls or customer questions? We take that work off your plate too.",
+   intro="Most businesses start with their website: $49 a month, cancel any month. Stuck on quotes, calls or customer questions? We take that work off your plate too.",
    k1=("/en/#request", "Get your website"), k2=("/en/#work", "See our work"), snel="Jump to", kruim="Solutions",
    vk="Where do you start?", vragen=[
-     ("I don't have a website yet. Where do I start?", "With your website. We write the copy, use your own photos and put it live within 5 working days. You pay $49 per month excl. tax, and nothing for the first 3 months."),
+     ("I don't have a website yet. Where do I start?", "With your website. We write the copy, use your own photos and put it live within 5 working days. You pay $49 per month excl. tax and can cancel any month."),
      ("My website is fine, but I lose time on admin.", "Pick the task that comes back most often, such as quotes, customer emails or the phone. A custom tool starts at $99 per month. You see a free demo with your own example first."),
      ("Can I combine a website and an assistant?", "Yes. An AI assistant adds $30 per month to your website. A phone assistant adds another $70 per month.")],
    eind=("Not sure yet?", "Tell us in a few sentences what you are looking for. Dave replies within 1 working day."),

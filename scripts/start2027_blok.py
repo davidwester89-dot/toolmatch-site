@@ -1,18 +1,18 @@
 """Startaanbod 2027 (Dave 20-12): blok op home, prijzen en website-maken, NL + EN. Idempotent: opnieuw draaien na generator-runs.
-Tekst volgt voorwaarden art. 15.9: eerste 3 maanden gratis vanaf livegang, daarna alleen door na een ja van de klant (v18, Dave 26-12), dan maandelijks opzegbaar. Nooit een einddatum noemen."""
+Tekst volgt voorwaarden art. 15.9 (v21, Dave 27-12): 3 maanden gratis alleen bij een jaar, dus 15 maanden voor het jaarbedrag. Per maand betaalt de klant vanaf de bestelling. Nooit een einddatum noemen."""
 import re, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 ST = ("margin:26px auto;max-width:880px;padding:22px 24px;border-radius:18px;background:#121315;color:#e9efe9;text-align:left")
 def blok(nl, href, href2):
     if nl:
-        k, h, p, b, b2 = ("Startaanbod 2027", "Bestel nu je website en betaal de eerste 3 maanden niets",
-            "Wij maken je site af met je eigen teksten en foto's, met hosting en onderhoud erin. Na de drie gratis maanden vragen we of je doorgaat voor €49 per maand. Zonder jouw ja stopt het en betaal je niets.",
+        k, h, p, b, b2 = ("Startaanbod 2027", "Kies je website voor een jaar en krijg 3 maanden gratis",
+            "Wij maken je site af met je eigen teksten en foto's, met hosting en onderhoud erin. Voor €490 staat hij de eerste 15 maanden live. Liever per maand? Dan is het €49 en kun je elke maand opzeggen.",
             "Bestel met startaanbod", "Zo werkt het")
     else:
-        k, h, p, b, b2 = ("Start 2027 offer", "Order your website now and pay nothing for the first 3 months",
-            "We finish your site with your own copy and photos, with hosting and maintenance included. After the three free months we ask if you want to continue at $49 a month. Without your yes it stops and you pay nothing.",
+        k, h, p, b, b2 = ("Start 2027 offer", "Pay for your website by the year and get 3 months free",
+            "We finish your site with your own copy and photos, with hosting and maintenance included. For $490 it is live for the first 15 months. Prefer to pay monthly? Then it is $49 and you can cancel any month.",
             "Claim the offer", "How it works")
-    extra = ' data-wm-pakket="Website afmaken per maand"' if href.startswith("#") else ""
+    extra = ' data-wm-pakket="Website afmaken per jaar"' if href.startswith("#") else ""
     return (f'<!--s27--><aside class="s27" style="{ST}"><p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#5be07a">{k}</p>'
             f'<p style="margin:0 0 8px;font-family:\'Archivo Black\',sans-serif;font-size:23px;line-height:1.2;color:#fff">{h}</p>'
             f'<p style="margin:0 0 16px;font-size:15.5px;line-height:1.55;color:#e9efe9">{p}</p>'

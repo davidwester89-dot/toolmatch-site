@@ -115,7 +115,7 @@ NL = dict(
 <tr><td>Wat jij krijgt</td><td>Een bericht dat je moet afluisteren</td><td>Een mail met naam, nummer en vraag</td></tr>
 <tr><td>Kosten</td><td>Meestal bij je abonnement</td><td>€99,95 per maand met 300 belminuten</td></tr>
 </tbody></table></div>
-<p>Je houdt je eigen nummer. Je zet alleen <a href="/telefoon-doorschakelen/">doorschakelen bij geen gehoor</a> aan. Heb je ook een nieuwe website nodig, dan zit de telefoonassistent in het pakket Website + AI + telefoon. Met het <a href="/start-2027/">startaanbod 2027</a> zijn de eerste drie maanden gratis. Daarna kost het €149 per maand en kun je elke maand opzeggen. Prijzen excl. btw.</p>
+<p>Je houdt je eigen nummer. Je zet alleen <a href="/telefoon-doorschakelen/">doorschakelen bij geen gehoor</a> aan. Heb je ook een nieuwe website nodig, dan zit de telefoonassistent in het pakket Website + AI + telefoon. Dat kost €149 per maand en je kunt elke maand opzeggen. Kies je voor een jaar, dan krijg je <a href="/start-2027/">3 maanden gratis</a>. Prijzen excl. btw.</p>
 ''' + script(dict(bedrijf='[bedrijf]', datum='[datum]', begin='Goedendag, je bent verbonden met de voicemail van {b}.',
  zin=dict(bezig='We zijn aan het werk en kunnen nu niet opnemen.', dicht='We zijn op dit moment gesloten.', vakantie='We zijn even dicht en vanaf {d} weer bereikbaar.'),
  vraag=dict(kort='Spreek na de toon je naam, telefoonnummer en vraag in.', klus='Spreek na de toon je naam, telefoonnummer en adres in en vertel kort om welke klus het gaat.', afspraak='Wil je een afspraak maken? Spreek na de toon je naam, telefoonnummer en gewenste dag in.'),
@@ -127,7 +127,7 @@ NL = dict(
       ('Kan ik mijn voicemail in het Engels inspreken?', 'Ja. Heb je Nederlandse en Engelse klanten, houd dan beide talen kort en begin met het Nederlands. Engelse teksten staan op onze <a href="/en/professional-voicemail-greeting/">Engelse pagina met voorbeelden</a>.'),
       ('Kan iemand anders opnemen in plaats van mijn voicemail?', 'Ja. Je schakelt je telefoon bij geen gehoor door, bijvoorbeeld naar een collega of een telefoonassistent. Onze AI-telefoonassistent kost €99,95 per maand excl. btw met 300 belminuten.')],
  endkop='Laat bellers niet meer bij je voicemail uitkomen', endtekst='Hoor eerst gratis hoe een assistent met jouw bedrijfsnaam klinkt. Daarna beslis je.',
- endknoppen='<a class="btn" href="#aanvragen">Vraag een gratis voorbeeld aan</a><a class="btn ghost" href="/start-2027/">Bekijk het startaanbod 2027</a>',
+ endknoppen='<a class="btn" href="#aanvragen">Vraag een gratis voorbeeld aan</a><a class="btn ghost" href="/start-2027/">Zo krijg je 3 maanden gratis</a>',
  meer=[('/telefoonassistent/', 'Telefoonassistent'), ('/telefoon-doorschakelen/', 'Telefoon doorschakelen'), ('/antwoordservice/', 'Antwoordservice'),
        ('/telefoonservice-voor-bedrijven/', 'Telefoonservice voor bedrijven'), ('/ai-voor-installateurs/', 'Installateurs'), ('/ai-voor-aannemers/', 'Aannemers'),
        ('/ai-voor-kappers-en-salons/', 'Kappers en salons'), ('/google-bedrijfsprofiel/', 'Google Bedrijfsprofiel aanmaken'), ('/start-2027/', 'Start 2027: 3 maanden gratis'), ('/prijzen/', 'Prijzen')])
@@ -200,7 +200,7 @@ EN = dict(
 <tr><td>What you get</td><td>A message to listen to</td><td>An email with name, number and question</td></tr>
 <tr><td>Cost</td><td>Usually part of your phone plan</td><td>$99.95 per month with 300 call minutes</td></tr>
 </tbody></table></div>
-<p>You keep your own number and only turn on <a href="/en/call-forwarding/">call forwarding for unanswered calls</a>. Need a new website too? The Website + AI + phone plan includes the phone assistant. With <a href="/en/start-2027/">Start 2027</a> the first three months are free. After that it’s $149 per month, and you can cancel any month. Prices excl. sales tax/VAT; EU customers pay in euros.</p>
+<p>You keep your own number and only turn on <a href="/en/call-forwarding/">call forwarding for unanswered calls</a>. Need a new website too? The Website + AI + phone plan includes the phone assistant. It’s $149 per month and you can cancel any month. Pay for a year and you get <a href="/en/start-2027/">3 months free</a>. Prices excl. sales tax/VAT; EU customers pay in euros.</p>
 ''' + script(dict(bedrijf='[company]', datum='[date]', begin='Hello, you’ve reached {b}.',
  zin=dict(bezig='We’re helping other customers and can’t take your call right now.', dicht='We’re closed right now.', vakantie='We’re away and back on {d}.'),
  vraag=dict(kort='Please leave your name, number and question after the tone.', klus='After the tone, please leave your name, number and address, and tell us briefly about the job.', afspraak='To make an appointment, leave your name, number and preferred day after the tone.'),
@@ -211,7 +211,7 @@ EN = dict(
       ('Is this voicemail greeting generator free?', 'Yes. You can write and copy as many scripts as you like without an account. You record the greeting yourself, which sounds more personal than a computer voice.'),
       ('Can someone answer instead of my voicemail?', 'Yes. Forward unanswered calls to a colleague, an answering service or a phone assistant. Our AI phone assistant costs $99.95 per month excl. tax with 300 call minutes.')],
  endkop='Give callers an answer instead of a beep', endtekst='Hear for free how an assistant sounds with your business name. Then decide.',
- endknoppen='<a class="btn" href="/en/phone-assistant/">Hear your own assistant</a><a class="btn ghost" href="/en/start-2027/">Start 2027: 3 months free</a>',
+ endknoppen='<a class="btn" href="/en/phone-assistant/">Hear your own assistant</a><a class="btn ghost" href="/en/start-2027/">Start 2027: 3 months free with a year</a>',
  meer=[('/en/phone-assistant/', 'Phone assistant'), ('/en/call-forwarding/', 'Call forwarding'), ('/en/virtual-receptionist/', 'Virtual receptionist'),
        ('/en/answering-service-for-small-business/', 'Answering service'), ('/en/ai-for-hvac-and-plumbing/', 'HVAC and plumbing'), ('/en/ai-for-contractors/', 'Contractors'),
        ('/en/ai-for-hair-salons/', 'Hair salons'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/start-2027/', 'Start 2027: 3 months free'), ('/en/pricing/', 'Pricing')])

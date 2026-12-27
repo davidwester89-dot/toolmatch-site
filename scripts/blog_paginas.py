@@ -19,7 +19,7 @@ BLOGS.append(dict(
  crumb='Google Bedrijfsprofiel',
  h1='Google Bedrijfsprofiel aanmaken en optimaliseren in 7 stappen',
  answer='Een Google Bedrijfsprofiel is gratis en zorgt dat je bedrijf in Google Maps en in de zoekresultaten verschijnt als iemand zoekt op jouw vak in de buurt. Je maakt het aan op business.google.com, verifieert dat het bedrijf van jou is en vult daarna categorie, werkgebied, openingstijden, foto\u2019s en je website in. Hoe completer je profiel, hoe vaker klanten je vinden en bellen.',
- voordelen=[('check', 'Gratis', 'Een Google Bedrijfsprofiel kost niets.'), ('phone', 'Klanten bellen direct', 'Met de belknop in Google Maps.'), ('euro', 'Website erbij', 'Vanaf €49 per maand, eerste 3 maanden gratis.')],
+ voordelen=[('check', 'Gratis', 'Een Google Bedrijfsprofiel kost niets.'), ('phone', 'Klanten bellen direct', 'Met de belknop in Google Maps.'), ('euro', 'Website erbij', 'Vanaf €49 per maand, maandelijks opzegbaar.')],
  toplink='<a href="/website-laten-maken/">Nog geen goede website om aan je profiel te koppelen? Bekijk Website laten maken →</a>',
  formkop='Vraag je website aan', formvraag='Wat voor bedrijf heb je en waar zit je?',
  formplaceholder='Bijv. loodgieter in Zaandam, nog geen website', pakket='Website', formknop='Vraag mijn website aan',
@@ -50,14 +50,14 @@ BLOGS.append(dict(
 <h2>Hoe krijg je meer Google-reviews?</h2>
 <p>Vraag het direct na een geslaagde klus, als de klant nog tevreden is. Stuur de reviewlink uit je profiel mee in je factuurmail of WhatsApp. Reageer op elke review, ook op een kritische: nieuwe klanten lezen je reactie mee. Reviews kopen of beloningen geven mag niet volgens de regels van Google.</p>
 <h2>Waarom je profiel een goede website nodig heeft</h2>
-<p>Je profiel brengt mensen naar je website of laat ze direct bellen. Is je site traag, verouderd of niet goed op mobiel, dan haken ze daar alsnog af. Met <a href="/website-laten-maken/">Website laten maken</a> regelen wij een complete site voor €49 per maand, met teksten, hosting en onderhoud, en met het <a href="/start-2027/">startaanbod 2027</a> betaal je de eerste drie maanden niets.</p>
+<p>Je profiel brengt mensen naar je website of laat ze direct bellen. Is je site traag, verouderd of niet goed op mobiel, dan haken ze daar alsnog af. Met <a href="/website-laten-maken/">Website laten maken</a> regelen wij een complete site voor €49 per maand, met teksten, hosting en onderhoud, en bij een jaar krijg je <a href="/start-2027/">3 maanden gratis</a>.</p>
 <p>Mis je vaak telefoontjes omdat je op de bouw staat? Een <a href="/telefoonassistent/">AI-telefoonassistent</a> neemt op met je bedrijfsnaam en zet naam, nummer en vraag voor je klaar.</p>''',
  faq=[('Is een Google Bedrijfsprofiel gratis?', 'Ja. Een Google Bedrijfsprofiel aanmaken en beheren is gratis. Je betaalt alleen als je zelf kiest voor advertenties.'),
       ('Kan ik een Google Bedrijfsprofiel maken zonder adres?', 'Ja. Ontvang je geen klanten op je adres, dan verberg je het adres en geef je een werkgebied op. Dat is gebruikelijk voor installateurs, aannemers en schoonmaakbedrijven.'),
       ('Hoe lang duurt het voordat mijn profiel zichtbaar is?', 'Na de verificatie duurt de controle volgens Google meestal tot 5 werkdagen. Een briefkaart met code komt meestal binnen 14 dagen.'),
       ('Heb ik een website nodig voor een Google Bedrijfsprofiel?', 'Het kan zonder, maar met een goede website ziet een klant meer van je werk en belt hij eerder. Bij ons kost een complete website €49 per maand.'),
       ('Kan ik mijn Google Bedrijfsprofiel verwijderen?', 'Ja. In je profiel kies je bij de instellingen voor verwijderen. Ben je alleen tijdelijk dicht, markeer het bedrijf dan liever als tijdelijk gesloten.')],
- endkop='Gevonden worden en ook gekozen worden', endtekst='Vraag je website aan. Binnen 1 werkdag hoor je hoe we het aanpakken, en de eerste drie maanden betaal je niets.',
+ endkop='Gevonden worden en ook gekozen worden', endtekst='Vraag je website aan. Binnen 1 werkdag hoor je hoe we het aanpakken.',
  endknoppen='<a class="btn" href="#aanvragen">Vraag je website aan</a><a class="btn ghost" href="/prijzen/">Bekijk alle prijzen</a>',
  meer=meer(MEER_NL, '')))
 
@@ -68,8 +68,8 @@ BLOGS.append(dict(
  crumb='Google Business Profile setup',
  h1='Google Business Profile setup: a step-by-step guide',
  answer='A Google Business Profile is free and puts your business on Google Maps and in local search results when people look for your trade nearby. You create it at business.google.com, verify that you own the business, then add your category, service area, hours, photos and website. The more complete your profile, the more often customers find you and call.',
- voordelen=[('check', 'Free', 'A Google Business Profile costs nothing.'), ('phone', 'Customers call directly', 'With the call button in Google Maps.'), ('euro', 'Add a website', 'From $49 a month, first 3 months free.')],
- topknoppen='<a class="btn" href="/en/website-for-small-business/">Get a website for your profile</a><a class="btn ghost" href="/en/start-2027/">Start 2027: 3 months free</a>',
+ voordelen=[('check', 'Free', 'A Google Business Profile costs nothing.'), ('phone', 'Customers call directly', 'With the call button in Google Maps.'), ('euro', 'Add a website', 'From $49 a month, cancel any month.')],
+ topknoppen='<a class="btn" href="/en/website-for-small-business/">Get a website for your profile</a><a class="btn ghost" href="/en/start-2027/">Start 2027: 3 months free with a year</a>',
  inhoud='''<h2>What is a Google Business Profile?</h2>
 <p>A Google Business Profile (formerly Google My Business) is the panel with your business name, address, phone number, hours, photos and reviews that shows up in Google Search and Google Maps. It is free and you manage it yourself.</p>
 <p>When someone searches \u201cplumber near me\u201d, Google first shows a map with three businesses. That is where you want to be.</p>
@@ -97,15 +97,15 @@ BLOGS.append(dict(
 <h2>How do you get more Google reviews?</h2>
 <p>Ask right after a job well done, while the customer is still happy. Send the review link from your profile with your invoice email or text. Reply to every review, critical ones too: new customers read your replies. Buying reviews or offering rewards for them is against Google\u2019s rules.</p>
 <h2>Why your profile needs a good website</h2>
-<p>Your profile sends people to your website or lets them call straight away. If your site is slow, outdated or hard to use on a phone, they still drop off. With our <a href="/en/website-for-small-business/">small business website</a> we handle a complete site for $49 a month, including copy, hosting and maintenance, and with <a href="/en/start-2027/">Start 2027</a> the first three months are free.</p>
+<p>Your profile sends people to your website or lets them call straight away. If your site is slow, outdated or hard to use on a phone, they still drop off. With our <a href="/en/website-for-small-business/">small business website</a> we handle a complete site for $49 a month, including copy, hosting and maintenance, and if you pay for a year you get <a href="/en/start-2027/">3 months free</a>.</p>
 <p>Missing calls because you are on a job? An <a href="/en/phone-assistant/">AI phone assistant</a> answers with your business name and passes on name, number and question.</p>''',
  faq=[('Is a Google Business Profile free?', 'Yes. Creating and managing a Google Business Profile is free. You only pay if you choose to run ads.'),
       ('Can I set up a Google Business Profile without an address?', 'Yes. If you don\u2019t serve customers at your address, hide it and set a service area instead. That is common for contractors, plumbers and cleaning companies.'),
       ('How long until my profile shows up?', 'According to Google, the review after verification usually takes up to 5 business days. A postcard with a code usually arrives within 14 days.'),
       ('Do I need a website for a Google Business Profile?', 'You can do without, but with a good website customers see more of your work and call sooner. Our complete website costs $49 a month.'),
       ('Is there a Google Business Profile setup service?', 'Many agencies offer it, but the setup itself is free and takes about an hour with the steps above. We build the website your profile links to.')],
- endkop='Get found and get chosen', endtekst='Get a website that turns profile visits into calls. The first three months are free with Start 2027.',
- endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
+ endkop='Get found and get chosen', endtekst='Get a website that turns profile visits into calls: $49 a month, cancel any month.',
+ endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
  meer=meer(MEER_EN, '')))
 
 

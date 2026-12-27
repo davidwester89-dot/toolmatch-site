@@ -27,13 +27,13 @@ PAGINAS.append(dict(
  # Sinds 26-12-2026 met de hand bijgehouden in de HTML (kostenvergelijking, één prijs): niet opnieuw genereren.
  lang='nl', pad='/website-laten-maken/', alt='/en/website-for-small-business/', auteur='Eva Dijkstra',
  title='Website laten maken vanaf €49 per maand | ToolMatch',
- desc='Website laten maken zonder kosten vooraf: €49 per maand met hosting, onderhoud en teksten. Live in 5 werkdagen. Nu de eerste 3 maanden gratis.',
+ desc='Website laten maken voor €49 per maand, met teksten, hosting en onderhoud. Vergelijk de kosten met een webdesigner. Maandelijks opzegbaar.',
  crumb='Website laten maken',
  h1='Website laten maken: vaste prijs per maand, alles geregeld',
- answer='Een website laten maken kost bij ToolMatch €49 per maand, zonder kosten vooraf. Wij schrijven de teksten, zetten je eigen foto’s en projecten erin en regelen hosting en onderhoud. Binnen 5 werkdagen nadat we alles hebben, staat je site live, op je eigen domein. Start je nu, dan betaal je de eerste drie maanden niets.',
- voordelen=[('euro', 'Geen kosten vooraf', '€49 per maand, hosting en onderhoud inbegrepen.'),
+ answer='Een website laten maken kost bij ToolMatch €49 per maand, zonder opstartkosten. Wij schrijven de teksten, zetten je eigen foto’s en projecten erin en regelen hosting en onderhoud. Binnen 5 werkdagen nadat we alles hebben, staat je site live, op je eigen domein. Kies je voor een jaar, dan krijg je 3 maanden gratis.',
+ voordelen=[('euro', 'Geen opstartkosten', '€49 per maand, hosting en onderhoud inbegrepen.'),
             ('clock', 'Live in 5 werkdagen', 'Wij schrijven mee, jij levert foto’s aan.'),
-            ('check', 'Eerste 3 maanden gratis', 'Met het startaanbod voor 2027.')],
+            ('check', 'Maandelijks opzegbaar', 'Bij een jaar krijg je 3 maanden gratis.')],
  toplink='<a href="/website-maken/">Eerst zien hoe hij eruitziet? Maak gratis een voorbeeldwebsite →</a>',
  formkop='Vraag je website aan', formvraag='Wat voor bedrijf heb je en waar zit je?',
  formplaceholder='Bijv. installatiebedrijf in Hoorn, nu een oude WordPress-site', pakket='Website', formknop='Vraag mijn website aan',
@@ -45,7 +45,7 @@ PAGINAS.append(dict(
 <tr><td>Website + AI + telefoon</td><td>€149</td><td>Plus een telefoonassistent die opneemt als jij het niet kunt</td></tr>
 </tbody></table></div>
 <p>Alle prijzen zijn excl. btw. Per jaar betaal je 10 maanden in plaats van 12. Je huidige hosting kun je opzeggen, dat scheelt vaak €10 tot €30 per maand.</p>
-<div class="pcta"><a class="btn" href="#aanvragen">Vraag je website aan</a><a class="btn ghost" href="/start-2027/">Start 2027: 3 maanden gratis</a></div>
+<div class="pcta"><a class="btn" href="#aanvragen">Vraag je website aan</a><a class="btn ghost" href="/start-2027/">Start 2027: 3 maanden gratis bij een jaar</a></div>
 <h2>Wat zit erin?</h2>
 <ul><li><strong>Teksten.</strong> Wij schrijven de teksten op basis van een kort gesprek of je huidige site. Jij leest mee en keurt goed.</li><li><strong>Je eigen foto’s en projecten.</strong> Geen stockfoto’s van vreemden, maar jouw werk, je bus, je team.</li><li><strong>Gevonden worden.</strong> Elke pagina krijgt een titel en omschrijving voor Google, met je vak en je werkgebied. We melden de site aan bij Google.</li><li><strong>Mobiel eerst.</strong> De meeste klanten zoeken op hun telefoon. Je site laadt snel en je telefoonnummer staat altijd binnen één tik.</li><li><strong>Contactformulier en offerteaanvraag.</strong> Aanvragen komen direct in je mail.</li><li><strong>Hosting, beveiliging en onderhoud.</strong> Updates, back-ups en een beveiligde verbinding regelen wij.</li></ul>
 <h2>Zo gaat het</h2><ol class="stappen"><li><strong>Aanvraag.</strong> Je vult het formulier in. Binnen 1 werkdag hoor je van ons.</li><li><strong>Inhoud.</strong> Je stuurt je logo, foto’s en wat je doet. Heb je al een site, dan nemen we de bruikbare teksten mee.</li><li><strong>Live.</strong> Binnen 5 werkdagen nadat we alles hebben, staat je site op je eigen domein.</li><li><strong>Bijhouden.</strong> Wil je iets veranderen, een nieuwe foto of een openingstijd, dan stuur je een mail en wij passen het aan.</li></ol>
@@ -53,14 +53,14 @@ PAGINAS.append(dict(
 <p>Je klanten zoeken op je vak en hun woonplaats, zoals <em>cv installateur Zeist</em> of <em>aannemer Haarlem</em>. Een site die daarop gevonden wordt, laat duidelijk zien wat je doet, waar je werkt en hoe snel iemand je kan bereiken. Daarom maken we voor elk vak en werkgebied een eigen stuk tekst, met je projecten erbij. Kijk ook bij <a href="/ai-voor-installateurs/">installateurs</a>, <a href="/ai-voor-aannemers/">aannemers</a>, <a href="/ai-voor-hoveniers/">hoveniers</a> en <a href="/ai-voor-kappers-en-salons/">kappers</a>.</p>
 <h2>Laten maken of zelf maken?</h2>
 <p>Zelf een site bouwen met een websitebouwer kan, maar het kost vaak meer avonden dan je denkt, en teksten schrijven die klanten overtuigen is een vak apart. Wil je toch zelf aan de slag, dan kan dat met <a href="/website-maken/">Website Zelf</a> voor €179 per jaar. Wil je dat het gewoon goed staat, dan doen wij het.</p>''',
- faq=[('Wat kost een website laten maken?', 'Bij ToolMatch €49 per maand excl. btw, zonder kosten vooraf. Daarin zitten de teksten, het ontwerp, hosting, onderhoud en kleine wijzigingen. Met het startaanbod voor 2027 betaal je de eerste drie maanden niets.'),
+ faq=[('Wat kost een website laten maken?', 'Bij ToolMatch €49 per maand excl. btw, zonder opstartkosten. Daarin zitten de teksten, het ontwerp, hosting, onderhoud en kleine wijzigingen. Kies je voor een jaar, dan krijg je 3 maanden gratis: €490 voor de eerste 15 maanden.'),
       ('Hoe snel staat mijn website live?', 'Binnen 5 werkdagen nadat we je logo, foto’s en informatie hebben.'),
       ('Kan ik mijn eigen domeinnaam en mail houden?', 'Ja. We zetten de site op je eigen domein en je mail blijft werken zoals nu.'),
       ('Wie schrijft de teksten?', 'Wij. Je vertelt kort wat je doet en voor wie, of we gebruiken je huidige site. Jij leest mee en keurt alles goed voordat het live gaat.'),
       ('Is de website ook goed op mobiel?', 'Ja. Elke site is gemaakt voor mobiel, laadt snel en heeft je telefoonnummer en offerteknop altijd in beeld.'),
       ('Wordt mijn website gevonden in Google?', 'We zetten je vak en werkgebied in de titels en teksten en melden de site aan bij Google. Hoe hoog je komt, hangt ook af van je concurrenten, maar je begint met een goede basis.'),
-      ('Zit ik ergens aan vast?', 'Nee, je kunt elke maand opzeggen. Met het startaanbod 2027 kan dat ook in de gratis maanden. Betaal je per jaar, dan loopt je abonnement een jaar.')],
- endkop='Klaar met je oude website?', endtekst='Vraag je website aan. Binnen 1 werkdag hoor je hoe we het aanpakken, en de eerste drie maanden betaal je niets.',
+      ('Zit ik ergens aan vast?', 'Nee, je kunt elke maand opzeggen. Kies je voor een jaarabonnement, dan krijg je 3 maanden gratis. Dat loopt de eerste keer 15 maanden, daarna steeds een jaar.')],
+ endkop='Klaar met je oude website?', endtekst='Vraag je website aan. Binnen 1 werkdag hoor je hoe we het aanpakken.',
  endknoppen='<a class="btn" href="#aanvragen">Vraag je website aan</a><a class="btn ghost" href="/prijzen/">Bekijk alle prijzen</a>',
  meer=meer(MEER_NL, '/website-laten-maken/')))
 
@@ -75,7 +75,7 @@ PAGINAS.append(dict(
  voordelen=[('euro', 'Vast bedrag', '€49 per maand, hosting inbegrepen.'),
             ('shield', 'Veilig en bijgewerkt', 'Updates, back-ups en een beveiligde verbinding.'),
             ('check', 'Wijzigingen per mail', 'Je mailt wat er anders moet, wij passen het aan.')],
- toplink='<a href="/start-2027/">Overstappen in 2027? De eerste 3 maanden zijn gratis →</a>',
+ toplink='<a href="/start-2027/">Overstappen in 2027? Bij een jaar krijg je 3 maanden gratis →</a>',
  formkop='Vraag een voorstel aan', formvraag='Wat is het adres van je huidige website?',
  formplaceholder='Bijv. jouwbedrijf.nl, nu bij een webbureau of zelf in WordPress', pakket='Website (onderhoud)', formknop='Vraag een voorstel aan',
  inhoud='''<h2>Wat valt onder website onderhoud?</h2>
@@ -197,14 +197,14 @@ PAGINAS.append(dict(
  # Sinds 26-12-2026 met de hand bijgehouden in de HTML (kostenvergelijking, één prijs): niet opnieuw genereren.
  lang='en', pad='/en/website-for-small-business/', alt='/website-laten-maken/', auteur='Eva Dijkstra',
  title='Small business website from $49/month | ToolMatch',
- desc='Get a business website built with no upfront cost: $49 a month including copy, hosting and maintenance. Live in 5 working days.',
+ desc='Get a business website built with no setup fee: $49 a month including copy, hosting and maintenance. Live in 5 working days.',
  crumb='Website for your business',
  h1='A website for your small business, one fixed monthly price',
- answer='Having a website built with ToolMatch costs $49 per month, with no upfront fee. We write the copy, add your own photos and projects, and take care of hosting and maintenance. Your site goes live on your own domain within 5 working days once we have everything. Start now and the first three months are free.',
- voordelen=[('euro', 'No upfront cost', '$49 a month, hosting and maintenance included.'),
+ answer='Having a website built with ToolMatch costs $49 per month, with no setup fee. We write the copy, add your own photos and projects, and take care of hosting and maintenance. Your site goes live on your own domain within 5 working days once we have everything. Pay for a year and you get 3 months free.',
+ voordelen=[('euro', 'No setup fee', '$49 a month, hosting and maintenance included.'),
             ('clock', 'Live in 5 working days', 'We write with you, you send the photos.'),
-            ('check', 'First 3 months free', 'With our Start 2027 offer.')],
- topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free</a><a class="btn ghost" href="/en/website-builder/">Make a free example site</a>',
+            ('check', 'Cancel any month', 'Pay for a year and get 3 months free.')],
+ topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/website-builder/">Make a free example site</a>',
  inhoud='''<h2>What does a business website cost?</h2>
 <p>A web agency often charges $1,000 to $5,000 up front for a business website, plus hosting, updates and small changes every month. With us it is one amount:</p>
 <div class="tabel"><table><thead><tr><th>Plan</th><th>Per month</th><th>What you get</th></tr></thead><tbody>
@@ -218,13 +218,13 @@ PAGINAS.append(dict(
 <h2>How it works</h2><ol class="stappen"><li><strong>Request.</strong> You sign up. You hear from us within 1 working day.</li><li><strong>Content.</strong> You send your logo, photos and what you do.</li><li><strong>Live.</strong> Within 5 working days your site is on your own domain.</li><li><strong>Updates.</strong> Want a change? Send an email and we make it.</li></ol>
 <h2>For trades, contractors and freelancers</h2>
 <p>Your customers search for your trade and their town, like <em>plumber in Denver</em> or <em>contractor near me</em>. A site that shows up makes it clear what you do, where you work and how fast someone can reach you. See also <a href="/en/ai-for-hvac-and-plumbing/">HVAC and plumbing</a> and <a href="/en/ai-for-contractors/">contractors</a>.</p>''',
- faq=[('What does a website cost?', '$49 per month excl. tax with no upfront fee. Copy, design, hosting, maintenance and small changes are included. With the Start 2027 offer the first three months are free.'),
+ faq=[('What does a website cost?', '$49 per month excl. tax with no setup fee. Copy, design, hosting, maintenance and small changes are included. Pay for a year and you get 3 months free: $490 for the first 15 months.'),
       ('How soon will my website be live?', 'Within 5 working days once we have your logo, photos and information.'),
       ('Can I keep my domain and email?', 'Yes. We put the site on your own domain and your email keeps working as it does now.'),
       ('Who writes the copy?', 'We do. You tell us briefly what you do, or we use your current site. You approve everything before it goes live.'),
-      ('Am I locked in?', 'No, you can cancel any month. With the Start 2027 offer that includes the free months. If you pay yearly, your plan runs for a year.')],
- endkop='Done with your old website?', endtekst='Sign up and the first three months are on us.',
- endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
+      ('Am I locked in?', 'No, you can cancel any month. Pay for a year and you get 3 months free. The first period then runs for 15 months, and after that for a year at a time.')],
+ endkop='Done with your old website?', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.',
+ endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
  meer=meer(MEER_EN, '/en/website-for-small-business/')))
 
 PAGINAS.append(dict(
@@ -237,7 +237,7 @@ PAGINAS.append(dict(
  voordelen=[('euro', 'Fixed price', '$49 a month, hosting included.'),
             ('shield', 'Safe and up to date', 'Updates, backups and a secure connection.'),
             ('check', 'Changes by email', 'Tell us what to change, we do it.')],
- topknoppen='<a class="btn" href="/en/start-2027/">Switch in 2027: 3 months free</a><a class="btn ghost" href="/en/pricing/">See pricing</a>',
+ topknoppen='<a class="btn" href="/en/start-2027/">Switch in 2027</a><a class="btn ghost" href="/en/pricing/">See pricing</a>',
  inhoud='''<h2>What does website maintenance include?</h2>
 <ul><li><strong>Hosting</strong> on fast servers in Europe with a secure connection.</li><li><strong>Updates and security</strong>, so nothing on your site goes out of date.</li><li><strong>Backups</strong>, so we can roll back if something goes wrong.</li><li><strong>Small changes</strong> to text, photos, opening hours or services.</li><li><strong>Monitoring</strong> that your site is up and your forms arrive.</li></ul>
 <h2>What does website maintenance cost?</h2>
@@ -250,8 +250,8 @@ PAGINAS.append(dict(
       ('Can I keep my current website?', 'We build a new version with your existing copy and photos, because we only maintain sites we host ourselves.'),
       ('Do I keep my domain and email?', 'Yes. Your domain name and email addresses stay yours and keep working.'),
       ('How fast are changes made?', 'Small changes are usually done within 1 working day of your email.')],
- endkop='Never worry about your website again', endtekst='Switch now and the first three months are free.',
- endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
+ endkop='Never worry about your website again', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.',
+ endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
  meer=meer(MEER_EN, '/en/website-maintenance/')))
 
 PAGINAS.append(dict(
@@ -332,50 +332,50 @@ for _p in PAGINAS:
 PAGINAS.append(dict(
  lang='nl', pad='/website-laten-maken-zzp/', alt='/en/website-for-freelancers/', auteur='Eva Dijkstra',
  title='Website laten maken zzp: €49 per maand | ToolMatch',
- desc='Website laten maken als zzp’er of klein bedrijf: wij schrijven de teksten en regelen hosting en onderhoud voor €49 per maand. Geen kosten vooraf.',
+ desc='Website laten maken als zzp’er of klein bedrijf: wij schrijven de teksten en regelen hosting en onderhoud voor €49 per maand. Geen opstartkosten.',
  crumb='Website voor zzp',
  h1='Website laten maken als zzp’er of klein bedrijf',
- answer='Als zzp’er wil je een website die klopt, zonder er zelf avonden in te steken en zonder een rekening van duizenden euro’s vooraf. Bij ToolMatch kost een complete website €49 per maand: wij schrijven de teksten, zetten je eigen foto’s en werk erin en regelen hosting en onderhoud. Start je nu, dan betaal je de eerste drie maanden niets.',
- voordelen=[('euro', '€49 per maand', 'Geen kosten vooraf, hosting inbegrepen.'),
+ answer='Als zzp’er wil je een website die klopt, zonder er zelf avonden in te steken en zonder een rekening van duizenden euro’s vooraf. Bij ToolMatch kost een complete website €49 per maand: wij schrijven de teksten, zetten je eigen foto’s en werk erin en regelen hosting en onderhoud. Je kunt elke maand opzeggen.',
+ voordelen=[('euro', '€49 per maand', 'Geen opstartkosten, hosting inbegrepen.'),
             ('clock', 'Live in 5 werkdagen', 'Wij schrijven, jij keurt goed.'),
-            ('check', 'Eerste 3 maanden gratis', 'Met het startaanbod voor 2027.')],
+            ('check', 'Maandelijks opzegbaar', 'Bij een jaar krijg je 3 maanden gratis.')],
  toplink='<a href="/website-maken/">Liever eerst zelf kijken? Maak gratis een voorbeeldwebsite →</a>',
  formkop='Vraag je website aan', formvraag='Wat doe je en waar werk je?',
  formplaceholder='Bijv. zelfstandig schilder in Purmerend, nog geen website', pakket='Website (zzp)', formknop='Vraag mijn website aan',
  inhoud='''<h2>Wat kost een website voor een zzp’er?</h2>
 <p>Een webbureau rekent voor een kleine zakelijke site vaak €750 tot €2.500 eenmalig, plus hosting en onderhoud per maand. Een websitebouwer is goedkoper, maar dan doe je alles zelf, ook de teksten. Wij zitten daartussen: €49 per maand voor een complete site die wij voor je maken en bijhouden, of €490 per jaar. Prijzen excl. btw.</p>
 <div class="tabel"><table><thead><tr><th></th><th>Zelf bouwen</th><th>Webbureau</th><th>ToolMatch</th></tr></thead><tbody>
-<tr><td>Kosten vooraf</td><td>Geen</td><td>€750 tot €2.500</td><td>Geen</td></tr>
+<tr><td>Opstartkosten</td><td>Geen</td><td>€750 tot €2.500</td><td>Geen</td></tr>
 <tr><td>Per maand</td><td>€10 tot €30</td><td>Hosting en onderhoud los</td><td>€49, alles inbegrepen</td></tr>
 <tr><td>Teksten</td><td>Zelf schrijven</td><td>Vaak meerprijs</td><td>Wij schrijven ze</td></tr>
 <tr><td>Wijzigingen</td><td>Zelf doen</td><td>Per uur</td><td>Per mail, inbegrepen</td></tr>
 </tbody></table></div>
-<div class="pcta"><a class="btn" href="#aanvragen">Vraag je website aan</a><a class="btn ghost" href="/start-2027/">Start 2027: 3 maanden gratis</a></div>
+<div class="pcta"><a class="btn" href="#aanvragen">Vraag je website aan</a><a class="btn ghost" href="/start-2027/">Start 2027: 3 maanden gratis bij een jaar</a></div>
 <h2>Wat heeft een zzp-website nodig?</h2>
 <ul><li><strong>Wat je doet en voor wie.</strong> In de eerste zin, zodat een bezoeker meteen weet of hij goed zit.</li><li><strong>Je werkgebied.</strong> Klanten zoeken op je vak en hun plaats. Noem de plaatsen waar je werkt.</li><li><strong>Voorbeelden van je werk.</strong> Foto’s van klussen of projecten overtuigen meer dan elke tekst.</li><li><strong>Ervaringen van klanten.</strong> Een paar echte reacties met naam.</li><li><strong>Een duidelijke knop.</strong> Bellen, appen of een offerte aanvragen, bovenaan en op elke pagina.</li></ul>
 <h2>Voor welke zzp’ers?</h2>
 <p>Voor vakmensen zoals schilders, stukadoors, timmerlieden, <a href="/ai-voor-installateurs/">installateurs</a> en <a href="/ai-voor-hoveniers/">hoveniers</a>, maar ook voor coaches, therapeuten, <a href="/ai-voor-kappers-en-salons/">kappers en schoonheidsspecialisten</a> en zakelijke dienstverleners.</p>
 <h2>En als je groeit?</h2>
 <p>Voor €79 per maand beantwoordt een <a href="/assistent/">AI-assistent</a> vragen van bezoekers en geeft een offertetool direct een prijsindicatie. Voor €149 per maand neemt een <a href="/telefoonservice-voor-bedrijven/">telefoonservice</a> op als jij aan het werk bent.</p>''',
- faq=[('Wat kost een website laten maken als zzp’er?', 'Bij ToolMatch €49 per maand excl. btw, met teksten, hosting en onderhoud. Geen kosten vooraf. Met het startaanbod 2027 zijn de eerste drie maanden gratis.'),
+ faq=[('Wat kost een website laten maken als zzp’er?', 'Bij ToolMatch €49 per maand excl. btw, met teksten, hosting en onderhoud. Geen opstartkosten. Kies je voor een jaar, dan krijg je 3 maanden gratis: €490 voor de eerste 15 maanden.'),
       ('Heb ik als zzp’er wel een website nodig?', 'Klanten zoeken je eerst op Google voordat ze bellen. Zonder site, of met een verouderde site, kiezen ze sneller voor iemand anders.'),
       ('Kan ik mijn eigen domeinnaam gebruiken?', 'Ja. Heb je er nog geen, dan helpen we je er een te kiezen en vast te leggen.'),
       ('Moet ik zelf teksten schrijven?', 'Nee. Wij schrijven ze op basis van een kort gesprek. Jij leest mee en keurt goed.'),
       ('Zit ik ergens aan vast?', 'Nee, je kunt elke maand opzeggen. Betaal je per jaar, dan loopt je abonnement een jaar.')],
- endkop='Een website die klopt, zonder gedoe', endtekst='Vraag je website aan. Binnen 1 werkdag hoor je van ons, en de eerste drie maanden betaal je niets.',
+ endkop='Een website die klopt, zonder gedoe', endtekst='Vraag je website aan. Binnen 1 werkdag hoor je van ons.',
  endknoppen='<a class="btn" href="#aanvragen">Vraag je website aan</a><a class="btn ghost" href="/website-laten-maken/">Meer over websites</a>',
  meer=meer(MEER_NL, '/website-laten-maken-zzp/')))
 
 PAGINAS.append(dict(
  lang='nl', pad='/website-vernieuwen/', alt='/en/website-redesign/', auteur='Joris Veenstra',
- title='Website vernieuwen zonder kosten vooraf | ToolMatch',
+ title='Website vernieuwen voor €49 per maand | ToolMatch',
  desc='Je website vernieuwen voor €49 per maand: nieuwe teksten, snel op mobiel, je domein en mail blijven. Wij nemen je bestaande inhoud mee.',
  crumb='Website vernieuwen',
  h1='Website vernieuwen: snel, mobiel en zonder grote rekening',
- answer='Is je website traag, oud op mobiel of al jaren niet bijgewerkt, dan is vernieuwen vaak goedkoper dan blijven repareren. Bij ToolMatch vernieuwen we je site voor €49 per maand, zonder kosten vooraf. We nemen je bestaande teksten en foto’s mee, schrijven bij waar nodig, en je houdt je domein en mail. Start je nu, dan betaal je de eerste drie maanden niets.',
+ answer='Is je website traag, oud op mobiel of al jaren niet bijgewerkt, dan is vernieuwen vaak goedkoper dan blijven repareren. Bij ToolMatch vernieuwen we je site voor €49 per maand, zonder opstartkosten. We nemen je bestaande teksten en foto’s mee, schrijven bij waar nodig, en je houdt je domein en mail. Je kunt elke maand opzeggen.',
  voordelen=[('check', 'Inhoud gaat mee', 'Je teksten en foto’s, opgefrist.'),
             ('clock', 'Live in 5 werkdagen', 'Op je eigen domein, mail blijft werken.'),
-            ('euro', 'Geen kosten vooraf', '€49 per maand, hosting en onderhoud erin.')],
+            ('euro', 'Geen opstartkosten', '€49 per maand, hosting en onderhoud erin.')],
  toplink='<a href="/website-maken/">Plak je adres en zie gratis hoe je nieuwe site eruit kan zien →</a>',
  formkop='Vernieuw mijn website', formvraag='Wat is het adres van je huidige website?',
  formplaceholder='Bijv. jouwbedrijf.nl', pakket='Website (vernieuwen)', formknop='Vraag een voorstel aan',
@@ -383,12 +383,12 @@ PAGINAS.append(dict(
 <ul><li>Hij is lastig te lezen op een telefoon, terwijl de meeste bezoekers daar zitten.</li><li>Hij laadt traag, zodat mensen al weg zijn voordat ze iets zien.</li><li>Je diensten, prijzen of foto’s kloppen niet meer.</li><li>Je weet niet meer wie hem beheert, of elke wijziging kost een rekening.</li><li>Je wordt niet gevonden op je vak en je plaats.</li></ul>
 <h2>Wat kost website vernieuwen?</h2>
 <p>Bij een bureau is vernieuwen vaak bijna net zo duur als een nieuwe site: €1.000 tot €5.000 eenmalig. Bij ons betaal je €49 per maand, met hosting, onderhoud en kleine wijzigingen inbegrepen. Zeg je je oude hosting op, dan bespaar je vaak €10 tot €30 per maand. Prijzen excl. btw.</p>
-<div class="pcta"><a class="btn" href="#aanvragen">Vraag een voorstel aan</a><a class="btn ghost" href="/start-2027/">Start 2027: 3 maanden gratis</a></div>
+<div class="pcta"><a class="btn" href="#aanvragen">Vraag een voorstel aan</a><a class="btn ghost" href="/start-2027/">Start 2027: 3 maanden gratis bij een jaar</a></div>
 <h2>Zo vernieuwen we je site</h2>
 <ol class="stappen"><li><strong>We lezen je huidige site.</strong> Teksten, diensten, foto’s en projecten die bruikbaar zijn, gaan mee.</li><li><strong>We schrijven bij.</strong> Duidelijk wat je doet, voor wie en waar, met je vak en werkgebied voor Google.</li><li><strong>Jij keurt goed.</strong> Pas als jij tevreden bent, gaat de nieuwe site live.</li><li><strong>Overzetten.</strong> We zetten de site op je eigen domein. Oude adressen sturen we door, zodat je vindbaarheid niet verloren gaat.</li></ol>
 <h2>Je vindbaarheid behouden</h2>
 <p>Bij een nieuwe site veranderen soms de adressen van pagina’s. Zonder doorverwijzing verlies je dan bezoekers uit Google. Daarom zetten we elke oude pagina door naar de nieuwe, en melden we de nieuwe site aan bij Google.</p>''',
- faq=[('Wat kost het om mijn website te vernieuwen?', '€49 per maand excl. btw, zonder kosten vooraf. Met het startaanbod 2027 zijn de eerste drie maanden gratis.'),
+ faq=[('Wat kost het om mijn website te vernieuwen?', '€49 per maand excl. btw, zonder opstartkosten. Kies je voor een jaar, dan krijg je 3 maanden gratis: €490 voor de eerste 15 maanden.'),
       ('Raak ik mijn plek in Google kwijt?', 'Niet als oude pagina’s worden doorgestuurd naar de nieuwe. Dat regelen wij.'),
       ('Blijft mijn mail werken?', 'Ja. We veranderen alleen waar je website staat. Je mail en domein blijven zoals ze zijn.'),
       ('Kan ik mijn oude teksten houden?', 'Ja. Wat goed is gaat mee, wat beter kan schrijven we bij. Jij keurt alles goed.'),
@@ -571,49 +571,49 @@ PAGINAS.append(dict(
 PAGINAS.append(dict(
  lang='en', pad='/en/website-for-freelancers/', alt='/website-laten-maken-zzp/', auteur='Eva Dijkstra',
  title='Website for freelancers: $49 a month | ToolMatch',
- desc='A website for freelancers and sole traders: we write the copy and handle hosting and maintenance for $49 a month. No upfront cost.',
+ desc='A website for freelancers and sole traders: we write the copy and handle hosting and maintenance for $49 a month. No setup fee.',
  crumb='Website for freelancers',
  h1='A website for freelancers and sole traders',
- answer='As a freelancer you want a website that works without spending your evenings on it and without a big invoice up front. With ToolMatch a complete website costs $49 a month: we write the copy, add your own photos and work, and handle hosting and maintenance. Start now and the first three months are free.',
- voordelen=[('euro', '$49 a month', 'No upfront cost, hosting included.'),
+ answer='As a freelancer you want a website that works without spending your evenings on it and without a big invoice up front. With ToolMatch a complete website costs $49 a month: we write the copy, add your own photos and work, and handle hosting and maintenance. Pay for a year and you get 3 months free.',
+ voordelen=[('euro', '$49 a month', 'No setup fee, hosting included.'),
             ('clock', 'Live in 5 working days', 'We write, you approve.'),
-            ('check', 'First 3 months free', 'With our Start 2027 offer.')],
- topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free</a><a class="btn ghost" href="/en/website-builder/">Make a free example site</a>',
+            ('check', 'Cancel any month', 'Pay for a year and get 3 months free.')],
+ topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/website-builder/">Make a free example site</a>',
  inhoud='''<h2>What does a freelancer website cost?</h2>
 <p>An agency often charges $750 to $2,500 for a small business site, plus hosting and maintenance. A site builder is cheaper, but you do everything yourself, including the copy. We sit in between: $49 a month for a complete site we build and maintain, or $490 a year. Prices excl. sales tax/VAT; EU customers pay in euros.</p>
 <h2>What a freelancer website needs</h2>
 <ul><li><strong>What you do and for whom</strong>, in the first sentence.</li><li><strong>Your service area</strong>, because customers search for your trade and their town.</li><li><strong>Examples of your work</strong>, photos of real jobs.</li><li><strong>Customer reviews</strong>, a few real ones with names.</li><li><strong>A clear button</strong> to call, message or request a quote on every page.</li></ul>
 <h2>When you grow</h2>
 <p>For $79 a month an <a href="/en/assistant/">AI assistant</a> answers visitors’ questions and a quote tool gives instant estimates. For $149 a month an <a href="/en/answering-service-for-small-business/">answering service</a> picks up while you work.</p>''',
- faq=[('What does a freelancer website cost?', '$49 per month excl. tax including copy, hosting and maintenance. No upfront cost. With Start 2027 the first three months are free.'),
+ faq=[('What does a freelancer website cost?', '$49 per month excl. tax including copy, hosting and maintenance. No setup fee. Pay for a year and you get 3 months free: $490 for the first 15 months.'),
       ('Do I have to write the copy?', 'No. We write it from a short call. You review and approve.'),
       ('Can I use my own domain?', 'Yes. If you do not have one yet, we help you choose and register it.')],
- endkop='A website that works, without the hassle', endtekst='Sign up and the first three months are on us.',
- endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free</a><a class="btn ghost" href="/en/website-for-small-business/">More about websites</a>',
+ endkop='A website that works, without the hassle', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.',
+ endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/website-for-small-business/">More about websites</a>',
  meer=meer(MEER_EN, '/en/website-for-freelancers/')))
 
 PAGINAS.append(dict(
  lang='en', pad='/en/website-redesign/', alt='/website-vernieuwen/', auteur='Joris Veenstra',
- title='Website redesign with no upfront cost | ToolMatch',
+ title='Website redesign for a fixed monthly price | ToolMatch',
  desc='Redesign your website for $49 a month: new copy, fast on mobile, keep your domain and email. We bring your existing content across.',
  crumb='Website redesign',
  h1='Website redesign: fast, mobile and no big invoice',
- answer='If your website is slow, looks dated on mobile or has not been updated in years, a redesign is often cheaper than patching it up. With ToolMatch we redesign your site for $49 a month with no upfront cost. We bring your existing copy and photos across, rewrite where needed, and you keep your domain and email.',
+ answer='If your website is slow, looks dated on mobile or has not been updated in years, a redesign is often cheaper than patching it up. With ToolMatch we redesign your site for $49 a month with no setup fee. We bring your existing copy and photos across, rewrite where needed, and you keep your domain and email.',
  voordelen=[('check', 'Your content comes along', 'Your copy and photos, refreshed.'),
             ('clock', 'Live in 5 working days', 'On your own domain, email keeps working.'),
-            ('euro', 'No upfront cost', '$49 a month, hosting and maintenance included.')],
- topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free</a><a class="btn ghost" href="/en/website-builder/">See a free preview</a>',
+            ('euro', 'No setup fee', '$49 a month, hosting and maintenance included.')],
+ topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/website-builder/">See a free preview</a>',
  inhoud='''<h2>Signs it is time for a redesign</h2>
 <ul><li>It is hard to read on a phone.</li><li>It loads slowly.</li><li>Your services, prices or photos are out of date.</li><li>Every change costs an invoice.</li><li>You are not found for your trade and town.</li></ul>
 <h2>What does a redesign cost?</h2>
 <p>With an agency a redesign often costs nearly as much as a new site: $1,000 to $5,000. With us it is $49 a month with hosting, maintenance and small changes included. Prices excl. sales tax/VAT; EU customers pay in euros.</p>
 <h2>Keeping your Google rankings</h2>
 <p>When page addresses change, you lose visitors from Google unless old pages redirect to new ones. We set up those redirects and submit the new site to Google.</p>''',
- faq=[('What does a website redesign cost?', '$49 per month excl. tax with no upfront cost. With Start 2027 the first three months are free.'),
+ faq=[('What does a website redesign cost?', '$49 per month excl. tax with no setup fee. Pay for a year and you get 3 months free: $490 for the first 15 months.'),
       ('Will I lose my Google rankings?', 'Not if old pages redirect to the new ones. We take care of that.'),
       ('Will my email keep working?', 'Yes. We only change where your website lives. Your email and domain stay as they are.')],
- endkop='Time for a site that works again', endtekst='Sign up and the first three months are on us.',
- endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free</a><a class="btn ghost" href="/en/website-maintenance/">About maintenance</a>',
+ endkop='Time for a site that works again', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.',
+ endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/website-maintenance/">About maintenance</a>',
  meer=meer(MEER_EN, '/en/website-redesign/')))
 
 PAGINAS.append(dict(
@@ -719,10 +719,10 @@ _W = 'We work with small businesses in the US, the UK, Europe and beyond, fully 
 
 _EN['/en/website-for-small-business/'].update(
  title='Small business website design from $49/month | ToolMatch',
- desc='Small business website design packages with no upfront cost: $49 a month including copy, hosting and maintenance. Live in 5 working days.',
+ desc='Small business website design packages with no setup fee: $49 a month including copy, hosting and maintenance. Live in 5 working days.',
  crumb='Small business website design',
  h1='Small business website design: one fixed monthly price',
- answer='Small business website design with ToolMatch costs $49 per month, with no upfront fee. We write the copy, add your own photos and projects, and take care of hosting and maintenance. Your site goes live on your own domain within 5 working days once we have everything. ' + _W)
+ answer='Small business website design with ToolMatch costs $49 per month, with no setup fee. We write the copy, add your own photos and projects, and take care of hosting and maintenance. Your site goes live on your own domain within 5 working days once we have everything. ' + _W)
 _EN['/en/website-for-small-business/']['inhoud'] = _EN['/en/website-for-small-business/']['inhoud'].replace(
  '<h2>What does a business website cost?</h2>\n<p>A web agency often charges $1,000 to $5,000 up front for a business website, plus hosting, updates and small changes every month. With us it is one amount:</p>',
  '<h2>Average cost of website design for a small business</h2>\n<p>A web agency or freelance designer often charges $1,000 to $5,000 up front for a small business website, and more for custom work. Hosting, updates and changes come on top every month. Our small business website packages put it all in one amount:</p>')
@@ -740,21 +740,21 @@ _EN['/en/website-maintenance/']['faq'].append(('Do you offer WordPress maintenan
 
 _EN['/en/website-redesign/'].update(
  title='Website redesign services from $49/month | ToolMatch',
- desc='Website redesign services for small businesses: new copy, fast on mobile, keep your domain and SEO. $49 a month, no upfront cost.',
+ desc='Website redesign services for small businesses: new copy, fast on mobile, keep your domain and SEO. $49 a month, no setup fee.',
  h1='Website redesign services: fast, mobile and no big invoice',
- answer='If your website is slow, looks dated on mobile or has not been updated in years, a redesign is often cheaper than patching it up. Our website redesign service costs $49 per month with no upfront fee. We bring your existing copy and photos across, rewrite where needed, set up redirects to protect your SEO, and you keep your domain and email.')
+ answer='If your website is slow, looks dated on mobile or has not been updated in years, a redesign is often cheaper than patching it up. Our website redesign service costs $49 per month with no setup fee. We bring your existing copy and photos across, rewrite where needed, set up redirects to protect your SEO, and you keep your domain and email.')
 _EN['/en/website-redesign/']['inhoud'] = _EN['/en/website-redesign/']['inhoud'].replace('<h2>What does a redesign cost?</h2>', '<h2>Website redesign cost</h2>').replace('<h2>Keeping your Google rankings</h2>', '<h2>Website redesign and SEO</h2>')
 
 _c = _EN['/en/contractor-website-design/']
 _c.update(
  title='Contractor website design from $49/month | ToolMatch',
- desc='Website design for contractors, plumbers, HVAC and roofing companies: copy, photos, hosting and maintenance for $49 a month. No upfront cost.',
+ desc='Website design for contractors, plumbers, HVAC and roofing companies: copy, photos, hosting and maintenance for $49 a month. No setup fee.',
  crumb='Contractor website design',
  h1='Contractor website design for trades and home services',
- answer='Contractor website design with ToolMatch costs $49 per month with no upfront fee. We build sites for general contractors, plumbers, HVAC, roofing and landscaping companies: we write the copy, add photos of your jobs, list your service area and handle hosting and maintenance. Start now and the first three months are free.',
- voordelen=[('euro', '$49 a month', 'No upfront cost, hosting included.'),
+ answer='Contractor website design with ToolMatch costs $49 per month with no setup fee. We build sites for general contractors, plumbers, HVAC, roofing and landscaping companies: we write the copy, add photos of your jobs, list your service area and handle hosting and maintenance. Pay for a year and you get 3 months free.',
+ voordelen=[('euro', '$49 a month', 'No setup fee, hosting included.'),
             ('phone', 'Built to get calls', 'Click-to-call and quote button on every page.'),
-            ('check', 'First 3 months free', 'With our Start 2027 offer.')],
+            ('check', 'Cancel any month', 'Pay for a year and get 3 months free.')],
  inhoud='''<h2>What a contractor website needs</h2>
 <ul><li><strong>Your services and service area</strong> in the first screen, so a homeowner knows straight away they are in the right place.</li><li><strong>Photos of real jobs.</strong> Before and after shots sell better than any stock photo.</li><li><strong>Reviews</strong> from real customers, with names and towns.</li><li><strong>Click-to-call and a quote form</strong> on every page, so a visitor can reach you in one tap.</li><li><strong>Licences and insurance</strong> where they matter in your trade.</li><li><strong>A page per service and area</strong>, so you show up for searches like <em>roof repair in Austin</em> or <em>emergency plumber near me</em>.</li></ul>
 <h2>Plumber, HVAC and roofing websites</h2>
@@ -763,11 +763,11 @@ _c.update(
 <p>Agencies that specialise in contractor websites often charge $2,000 to $10,000 up front, or a monthly fee with a long contract. Ours is $49 a month for the website, $79 with an AI assistant and quote tool, and $149 with a phone assistant. Prices excl. sales tax/VAT; EU customers pay in euros. ''' + _W + '''</p>
 <h2>Website builder or done for you?</h2>
 <p>A website builder for contractors is cheaper on paper, but you write every page yourself. We do it for you, and keep it up to date when you send an email.</p>''',
- faq=[('What does contractor website design cost?', '$49 per month excl. tax including copy, hosting and maintenance, with no upfront fee. With Start 2027 the first three months are free.'),
+ faq=[('What does contractor website design cost?', '$49 per month excl. tax including copy, hosting and maintenance, with no setup fee. Pay for a year and you get 3 months free: $490 for the first 15 months.'),
       ('Do you build websites for plumbers and HVAC companies?', 'Yes, and for general contractors, roofers, electricians, landscapers and other home service businesses.'),
       ('Will my site show up on Google?', 'Every page gets your trade and service area in its title and text, and we submit the site to Google. Rankings also depend on your competition, but you start with a solid base.'),
       ('Do I have to write the copy?', 'No. We write it from a short call or your current site. You review and approve.')],
- endkop='A website that brings in jobs', endtekst='Sign up and the first three months are on us.')
+ endkop='A website that brings in jobs', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.')
 
 _q = _EN['/en/construction-estimate-template/']
 _q.update(

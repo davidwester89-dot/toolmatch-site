@@ -98,7 +98,7 @@
 
     const c = el("div", "wc-cta"), nieuw = kl !== "g";
     c.append(el("h3", "", nieuw ? (EN ? "Rather have it all fixed at once?" : "Zie hoe je nieuwe homepage eruit kan zien") : (EN ? "No new website needed" : "Een nieuwe website heb je niet nodig")));
-    c.append(el("p", "", nieuw ? (EN ? "We'll build you a new website that gets these points right. $49 a month, first 3 months free, cancel any month." : "We halen je logo, teksten en foto’s van je huidige site en zetten ze meteen in een nieuw ontwerp. Gratis, zonder account.")
+    c.append(el("p", "", nieuw ? (EN ? "We'll build you a new website that gets these points right. $49 a month, cancel any month." : "We halen je logo, teksten en foto’s van je huidige site en zetten ze meteen in een nieuw ontwerp. Gratis, zonder account.")
       : (EN ? "Fix the points above and you're set. Want us to look after your site? Tell us what you need." : "Werk de punten hierboven bij en je bent klaar. Wil je dat wij het bijhouden? Vertel wat je nodig hebt.")));
     const kn = el("div", "pcta"), a = el("a", "btn", nieuw ? (EN ? "Request my new website" : "Laat mijn nieuwe homepage zien") : (EN ? "Ask a question" : "Stel een vraag"));
     a.href = nieuw && !EN ? "/website-maken/" : EN ? "#request" : "#aanvragen";

@@ -350,7 +350,7 @@ try {
   if (ids.indexOf(h) >= 0) setTimeout(function () { bar.scrollIntoView({block: "start"}); }, 60);
 })();
 
-// Startaanbod 2027 (Dave 20-12): rustige balk bovenaan elke gewone pagina. Geen einddatum, geen urgentie (art. 15.9).
+// Startaanbod 2027 (Dave 27-12: 3 maanden gratis alleen bij een jaar): rustige balk bovenaan elke gewone pagina. Geen einddatum, geen urgentie (art. 15.9).
 (function () {
   try {
     var p = location.pathname;
@@ -364,11 +364,11 @@ try {
     var t = document.createElement("span");
     var kort = window.innerWidth < 700;
     t.innerHTML = en
-      ? (kort ? '<b>Start 2027 right:</b> first 3 months free. ' : '<b>Start 2027 right:</b> order your website now and pay nothing for the first 3 months. ')
-      : (kort ? '<b>Start 2027 goed:</b> eerste 3 maanden gratis. ' : '<b>Start 2027 goed:</b> bestel nu je website en betaal de eerste 3 maanden niets. ');
+      ? (kort ? '<b>Start 2027 right:</b> 3 months free with a year. ' : '<b>Start 2027 right:</b> pay for your website by the year and get 3 months free. ')
+      : (kort ? '<b>Start 2027 goed:</b> 3 maanden gratis bij een jaar. ' : '<b>Start 2027 goed:</b> kies je website voor een jaar en krijg 3 maanden gratis. ');
     var a = document.createElement("a");
     a.href = en ? "/en/start-2027/" : (p.indexOf("/website-maken/") === 0 ? "#live" : "/website-maken/?start=1");
-    if (!en && p.indexOf("/website-maken/") === 0) a.setAttribute("data-wm-pakket", "Website afmaken per maand");
+    if (!en && p.indexOf("/website-maken/") === 0) a.setAttribute("data-wm-pakket", "Website afmaken per jaar");
     a.textContent = en ? (kort ? "See offer" : "See the offer") : (kort ? "Bekijk" : "Bestel met startaanbod");
     a.addEventListener("click", function () { if (window.ktKlik) ktKlik("s27-balk", location.hostname + p, ""); });
     var x = document.createElement("button");

@@ -391,7 +391,7 @@ f.addEventListener("submit", async e => {
     ccBewaar(true); f.reset(); m.textContent = "";
     // Duidelijke bedankt-melding in plaats van het formulier, zodat de klant weet dat het gelukt is en wat er nu komt
     const dank = document.createElement("div"); dank.className = "wm-dank"; dank.setAttribute("role", "status");
-    if (/^Start2027/.test(x.pakket)) dank.innerHTML = `<b>Bedankt, je bestelling is binnen.</b><p>Je hebt het startaanbod 2027: de eerste drie maanden na livegang betaal je niets. We mailen je binnen 1 werkdag op <b>${esc(x.email)}</b> over je teksten en foto's.</p><p>Geen mail gezien? Kijk ook in je spammap of mail ons op <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>.</p>`; else
+    if (/^Start2027/.test(x.pakket)) dank.innerHTML = `<b>Bedankt, je bestelling is binnen.</b><p>Voor jou geldt het aanbod uit onze mail: de eerste drie maanden na livegang betaal je niets. We mailen je binnen 1 werkdag op <b>${esc(x.email)}</b> over je teksten en foto's.</p><p>Geen mail gezien? Kijk ook in je spammap of mail ons op <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>.</p>`; else
     dank.innerHTML = `<b>Bedankt, je bestelling is binnen.</b><p>Je krijgt binnen een paar minuten een mail op <b>${esc(x.email)}</b> met je bestelling, de factuur en de knop om te betalen.</p><p>Geen mail gezien? Kijk ook in je spammap of mail ons op <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>.</p>`;
     f.hidden = true; f.insertAdjacentElement("afterend", dank);
     betaalKnop(dank, ref, bevestigd);
@@ -548,7 +548,7 @@ if (BESTEL) {
   const live = $("live");
   if (live) {
     const k = document.createElement("p"); k.className = "bm-naar";
-    k.innerHTML = '<a class="btn" href="/website-maken/?bestel=1" data-wm-pakket="' + (new URLSearchParams(location.search).has("start") ? "Website afmaken per maand" : "Websitemaker Pro per jaar") + '">Zet je website live</a>'; // ?start=1: startaanbod 2027
+    k.innerHTML = '<a class="btn" href="/website-maken/?bestel=1" data-wm-pakket="' + (new URLSearchParams(location.search).has("start") ? "Website afmaken per jaar" : "Websitemaker Pro per jaar") + '">Zet je website live</a>'; // ?start=1: startaanbod 2027
     live.nextElementSibling.insertAdjacentElement("afterend", k);
     k.querySelector("a").addEventListener("click", e => { e.preventDefault(); if (!window.WMGemaakt) { eerstMaken(); return; } naarBestel(k.querySelector("a").dataset.wmPakket); });
   }

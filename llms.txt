@@ -56,6 +56,7 @@ Kernfeiten:
 - [Klantportaal laten maken](https://toolmatch.nl/klantportaal-laten-maken/)
 - [Social media posts maken met AI](https://toolmatch.nl/social-media-posts-maken/)
 - [Social media uitbesteden](https://toolmatch.nl/social-media-uitbesteden/): 8 berichten per maand voor Instagram en Facebook met tekst, beeld en contentkalender, €79 per maand excl. btw, maandelijks opzegbaar; de klant plaatst zelf
+- [Leadgeneratie](https://toolmatch.nl/leadgeneratie/): elke maand 50 koude B2B-leads die aan de eisen van de klant voldoen, per bedrijf gecontroleerd en met een bericht, €149 per maand excl. btw, maandelijks opzegbaar; de klant neemt zelf contact op
 - [Contentkalender 2027](https://toolmatch.nl/contentkalender/): gratis template in Excel en Google Sheets met 41 inhaakdagen en 20 ideeën, per mail
 
 ## Per branche
@@ -112,6 +113,7 @@ Kernfeiten:
 - [Client portal in your own branding](https://toolmatch.nl/en/client-portal/)
 - [Social media posts with AI](https://toolmatch.nl/en/social-media-posts-with-ai/)
 - [Social media package for small businesses](https://toolmatch.nl/en/social-media-packages/): 8 posts a month for Instagram and Facebook with copy, images and a content calendar, $79 a month, cancel any month
+- [Lead generation for small business](https://toolmatch.nl/en/lead-generation-for-small-business/): 50 cold B2B leads a month that match your criteria, checked one by one, each with a message, $149 a month, cancel any month; you contact the companies yourself
 - [Content calendar template 2027](https://toolmatch.nl/en/content-calendar-template/): free template for Excel and Google Sheets with 32 US key dates and 20 post ideas, sent by email
 - [AI chatbot for WordPress](https://toolmatch.nl/en/assistant/wordpress/): free plugin, live in 5 minutes
 - [AI chatbot for Shopify](https://toolmatch.nl/en/assistant/shopify/): add to your theme

@@ -38,7 +38,7 @@
     var imgs = document.querySelectorAll("img[src^='https://']");
     for (var i = 0; i < imgs.length; i++) { try { var h = new URL(imgs[i].src).hostname.replace(/^www\./, ""); if (!/toolmatch\.nl$|googleusercontent|gstatic|cloudfront|wp\.com$|unsplash|imgix|cdn\./.test(h)) { ws = h; break; } } catch (er) {} }
     return "/website-maken/?voorbeeld=" + encodeURIComponent(slug) + (naam ? "&naam=" + encodeURIComponent(naam) : "") + (br ? "&b=" + encodeURIComponent(br) : "") + (ws ? "&site=" + encodeURIComponent(ws) : "") +
-      "&bestel=1&utm_source=" + encodeURIComponent(utm ? "chat-" + utm.slice(0, 30) : "chat");
+      "&bestel=1" + (window.__atmOud ? "&oud=1" : "") + "&utm_source=" + encodeURIComponent(utm ? "chat-" + utm.slice(0, 30) : "chat");
   })();
 
   // kennis voor de AI (bedrijfsinformatie in de invoer van modus chat; kort houden, max. ~1.700 tekens)

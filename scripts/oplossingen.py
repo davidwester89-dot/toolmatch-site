@@ -14,7 +14,7 @@ BLOKKEN = [
   ("/website-laten-maken/", "Website laten maken", "Wij maken hem af voor €49 per maand", "/en/website-for-small-business/", "Small business website design", "Done for you at $49 a month"),
   ("/website-maken/", "Website maken met gratis voorbeeld", "Zie in 2 minuten een voorbeeld van jouw site", "/en/website-builder/", "Website builder with a free example", "Done for you or do it yourself"),
   ("/website-vernieuwen/", "Website vernieuwen", "Van verouderd naar snel en mobiel", "/en/website-redesign/", "Website redesign", "From outdated to fast and mobile"),
-  ("/website-laten-maken-zzp/", "Website laten maken voor zzp", "Voor wie alleen werkt of een klein bedrijf heeft", "/en/contractor-website-design/", "Contractor website design", "For trades and home services"),
+  ("/website-laten-maken-zzp/", "Website laten maken voor zzp", "Voor wie voor zichzelf werkt", "/en/contractor-website-design/", "Contractor website design", "For trades and home services"),
   ("/website-onderhoud/", "Website onderhoud", "Updates, back-ups en kleine wijzigingen", "/en/website-maintenance/", "Website maintenance", "Updates, backups and small changes"),
   ("/start-2027/", "Startaanbod 2027", "3 maanden gratis bij een jaar", "/en/start-2027/", "Start 2027 offer", "3 months free when you pay for a year")]),
  (("Door ons gemaakt", "werk"), ("Our work", "work"), [
@@ -112,7 +112,7 @@ PAG = {
    eind=("Weet je het nog niet?", "Schrijf in een paar zinnen wat je zoekt. Binnen 1 werkdag heb je antwoord van Dave."),
    menu='<a href="/website-laten-maken/">Websites</a><a href="/#werk">Voorbeelden</a><a href="/prijzen/">Prijzen</a><a href="/over-ons/">Over ons</a><a class="lang" href="/en/solutions/" hreflang="en" lang="en" title="English">EN</a><a class="btn sm" href="/#aanvragen">Vraag je website aan</a>',
    skip="Naar de inhoud", thuis="/", kl="Kruimelpad", loc="nl_NL", lang="nl-NL"),
- "en": dict(pad="en/solutions/index.html", url="/en/solutions/", titel="Small business solutions: website to phone | ToolMatch", h1="All solutions for your small business",
+ "en": dict(pad="en/solutions/index.html", url="/en/solutions/", titel="Business solutions: website to phone | ToolMatch", h1="All solutions for your business",
    desc="Everything ToolMatch does on one page: your website, customer questions, phone, quotes, 15 industries and free tools. See it first, then pay.",
    intro="Most businesses start with their website: $49 a month, cancel any month. Stuck on quotes, calls or customer questions? We take that work off your plate too.",
    k1=("/en/#request", "Get your website"), k2=("/en/#work", "See our work"), snel="Jump to", kruim="Solutions",

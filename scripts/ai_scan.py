@@ -41,10 +41,10 @@ NL = dict(
 <ol class="stappen"><li><strong>Je vult de vragenlijst in.</strong> Dat kost ongeveer vijf minuten.</li><li><strong>Je hoort binnen 1 werkdag of de scan zin heeft.</strong> Zien we te weinig winst, dan zeggen we dat en betaal je niets.</li><li><strong>Je betaalt €149 excl. btw.</strong> Je krijgt daarvoor een betaallink per mail.</li><li><strong>Je krijgt het rapport.</strong> Binnen 3 werkdagen na je betaling, als pdf in je mail.</li></ol>
 <p>Neem je daarna een tool bij ons, dan gaat de €149 van je eerste maandbedragen af.</p>''',
  na='''<h2>AI-scan of een AI-consultant?</h2>
-<p>Een AI-consultant komt langs, praat met je team en rekent meestal per uur of per dag. Dat past bij een groter bedrijf met veel systemen. Heb je een klein bedrijf en wil je vooral weten waar je begint, dan is een scan sneller en weet je vooraf wat je kwijt bent.</p>
+<p>Een AI-consultant komt langs, praat met je team en rekent meestal per uur of per dag. Dat past bij een groter bedrijf met veel systemen. Wil je vooral weten waar je begint, dan is een scan sneller en weet je vooraf wat je kwijt bent.</p>
 <h2>AI-implementatie in het mkb: begin klein</h2>
 <p>Kies één taak die elke week terugkomt en meet hoeveel tijd die nu kost. Pas als de besparing klopt, pak je de volgende. Meer daarover lees je bij <a href="/ai-automatisering-mkb/">AI-automatisering voor het mkb</a>. Wil je eerst zelf iets proberen, dan kan dat met de <a href="/gratis-ai-tool-proberen/">gratis AI-demo</a>.</p>''',
- faq=[('Voor wie is de AI-scan?', 'Voor kleine bedrijven en zzp’ers die elke week tijd kwijt zijn aan hetzelfde werk, zoals offertes, mails, planning of teksten. Je hoeft niets van AI te weten.'),
+ faq=[('Voor wie is de AI-scan?', 'Voor bedrijven en zzp’ers die elke week tijd kwijt zijn aan hetzelfde werk, zoals offertes, mails, planning of teksten. Je hoeft niets van AI te weten.'),
       ('Zit ik ergens aan vast na de scan?', 'Nee. Het rapport is van jou. Je kunt er zelf mee aan de slag of het aan een ander geven.'),
       ('Wanneer gaat de €149 eraf?', 'Als je na de scan een tool op maat, een AI-assistent of een telefoonassistent bij ons neemt. We trekken het bedrag dan af van je eerste maandbedragen.'),
       ('Gebruiken jullie zelf AI voor het rapport?', 'Ja, AI helpt bij het uitwerken. De aantallen komen uit jouw vragenlijst. Waar we iets moeten schatten, staat dat erbij.'),
@@ -54,9 +54,9 @@ NL = dict(
 
 EN = dict(
  lang='en', pad='/en/ai-readiness-assessment/', alt='/ai-scan/', auteur='Eva Dijkstra',
- title='AI readiness assessment for small business: $149',
+ title='AI readiness assessment for your business: $149',
  desc='Fill in a questionnaire and get a short report: which three tasks AI can help with, what that saves and what it costs. Fixed price, no call needed.',
- crumb='AI readiness assessment', h1='AI readiness assessment for small businesses',
+ crumb='AI readiness assessment', h1='AI readiness assessment for your business',
  answer='Answer a short questionnaire about your work. We work out which three tasks gain the most from AI, and what that costs. You get a short report by email. No call needed.',
  inhoud='''<h2>What’s in the report?</h2>
 <ul><li><strong>Three tasks you can do smarter.</strong> For each one you read how it works now and what changes.</li><li><strong>What it saves.</strong> Hours a month, based on your own numbers.</li><li><strong>What it costs.</strong> Including when it can be done for free. If you don’t need a tool from us, the report says so.</li><li><strong>The order.</strong> Where to start, what to fix first and what to keep doing yourself.</li></ul>
@@ -69,9 +69,9 @@ EN = dict(
 <p>If you then get a tool from us, the $149 comes off your first monthly payments.</p>''',
  na='''<h2>What does AI readiness mean?</h2>
 <p>A business is ready for AI when three things are in place: a task that repeats often, information that is correct (such as a price list) and someone who checks the result. You don’t need special software or technical staff. The assessment looks at all three.</p>
-<h2>AI assessment or an AI consultant for your small business?</h2>
-<p>An AI consultant talks to your team and usually charges by the hour or day. That suits a larger company with many systems. If you run a small business and mainly want to know where to start, an assessment is faster and you know the price upfront. Prefer to read first? See <a href="/en/ai-automation-for-small-business/">AI automation for small business</a>, or <a href="/en/try-ai-free/">try AI for free</a>.</p>''',
- faq=[('Who is the AI readiness assessment for?', 'Small businesses and freelancers who spend time every week on the same work, such as quotes, emails, scheduling or writing. You don’t need to know anything about AI.'),
+<h2>AI assessment or an AI consultant for your business?</h2>
+<p>An AI consultant talks to your team and usually charges by the hour or day. That suits a larger company with many systems. If you mainly want to know where to start, an assessment is faster and you know the price upfront. Prefer to read first? See <a href="/en/ai-automation-for-small-business/">AI automation for small business</a>, or <a href="/en/try-ai-free/">try AI for free</a>.</p>''',
+ faq=[('Who is the AI readiness assessment for?', 'Businesses and freelancers who spend time every week on the same work, such as quotes, emails, scheduling or writing. You don’t need to know anything about AI.'),
       ('Am I tied to anything afterwards?', 'No. The report is yours. Use it yourself or hand it to someone else.'),
       ('When does the $149 come off?', 'When you get a custom tool, an AI assistant or a phone assistant from us after the assessment. We deduct it from your first monthly payments.'),
       ('Do you use AI to write the report?', 'Yes, AI helps us work it out. The numbers come from your questionnaire. Where we have to estimate, the report says so.'),

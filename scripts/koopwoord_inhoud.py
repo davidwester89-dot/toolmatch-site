@@ -332,9 +332,9 @@ for _p in PAGINAS:
 PAGINAS.append(dict(
  lang='nl', pad='/website-laten-maken-zzp/', alt='/en/website-for-freelancers/', auteur='Eva Dijkstra',
  title='Website laten maken zzp: €49 per maand | ToolMatch',
- desc='Website laten maken als zzp’er of klein bedrijf: wij schrijven de teksten en regelen hosting en onderhoud voor €49 per maand. Geen opstartkosten.',
+ desc='Website laten maken als zzp’er: wij schrijven de teksten en regelen hosting en onderhoud voor €49 per maand. Geen opstartkosten.',
  crumb='Website voor zzp',
- h1='Website laten maken als zzp’er of klein bedrijf',
+ h1='Website laten maken als zzp’er',
  answer='Als zzp’er wil je een website die klopt, zonder er zelf avonden in te steken en zonder een rekening van duizenden euro’s vooraf. Bij ToolMatch kost een complete website €49 per maand: wij schrijven de teksten, zetten je eigen foto’s en werk erin en regelen hosting en onderhoud. Je kunt elke maand opzeggen.',
  voordelen=[('euro', '€49 per maand', 'Geen opstartkosten, hosting inbegrepen.'),
             ('clock', 'Live in 5 werkdagen', 'Wij schrijven, jij keurt goed.'),
@@ -619,7 +619,7 @@ PAGINAS.append(dict(
 PAGINAS.append(dict(
  lang='en', pad='/en/virtual-receptionist/', alt='/antwoordservice/', auteur='Maarten Schouten',
  title='Online virtual receptionist, 24/7 for $99.95 | ToolMatch',
- desc='An online virtual receptionist for small businesses: answers 24/7 with your business name, takes messages and emails you. $99.95 a month.',
+ desc='An online virtual receptionist that answers 24/7 with your business name, takes messages and emails you. $99.95 a month.',
  crumb='Virtual receptionist',
  h1='Online virtual receptionist that answers day and night',
  answer='An online virtual receptionist answers your phone and passes on the message, without anyone at a desk. The AI virtual receptionist from ToolMatch does it around the clock, weekends included: it answers with your business name, handles common questions, notes who called and why, and emails you straight away. Fixed price: $99.95 a month with 300 call minutes. You keep your own number.',
@@ -715,7 +715,7 @@ for _p in PAGINAS:
     if _p['lang'] == 'en':
         _p['meer'] = meer(MEER_EN, _p['pad'])
 
-_W = 'We work with small businesses in the US, the UK, Europe and beyond, fully online and in English.'
+_W = 'We work with businesses in the US, the UK, Europe and beyond, fully online and in English.'
 
 _EN['/en/website-for-small-business/'].update(
  title='Small business website design from $49/month | ToolMatch',
@@ -730,7 +730,7 @@ _EN['/en/website-for-small-business/']['faq'].insert(0, ('What is the average co
 
 _EN['/en/website-maintenance/'].update(
  title='Website maintenance plans: $49/month | ToolMatch',
- desc='Website maintenance services for small businesses: hosting, updates, backups, security and small changes in one plan for $49 a month.',
+ desc='Website maintenance services for your business: hosting, updates, backups, security and small changes in one plan for $49 a month.',
  h1='Website maintenance services: one simple monthly plan',
  answer='Our website maintenance plan costs $49 per month, hosting included. We handle updates, backups and security, and make small changes when you send an email: a new photo, new opening hours, an extra service. No hourly rate, no surprise invoices. ' + _W)
 _EN['/en/website-maintenance/']['inhoud'] = _EN['/en/website-maintenance/']['inhoud'].replace(
@@ -740,7 +740,7 @@ _EN['/en/website-maintenance/']['faq'].append(('Do you offer WordPress maintenan
 
 _EN['/en/website-redesign/'].update(
  title='Website redesign services from $49/month | ToolMatch',
- desc='Website redesign services for small businesses: new copy, fast on mobile, keep your domain and SEO. $49 a month, no setup fee.',
+ desc='Website redesign services for your business: new copy, fast on mobile, keep your domain and SEO. $49 a month, no setup fee.',
  h1='Website redesign services: fast, mobile and no big invoice',
  answer='If your website is slow, looks dated on mobile or has not been updated in years, a redesign is often cheaper than patching it up. Our website redesign service costs $49 per month with no setup fee. We bring your existing copy and photos across, rewrite where needed, set up redirects to protect your SEO, and you keep your domain and email.')
 _EN['/en/website-redesign/']['inhoud'] = _EN['/en/website-redesign/']['inhoud'].replace('<h2>What does a redesign cost?</h2>', '<h2>Website redesign cost</h2>').replace('<h2>Keeping your Google rankings</h2>', '<h2>Website redesign and SEO</h2>')
@@ -895,7 +895,7 @@ _v.update(
  h1='AI virtual receptionist service that answers day and night',
  answer='A virtual receptionist service answers your phone and passes on the message. The AI virtual receptionist from ToolMatch does it around the clock, weekends included: it answers with your business name, handles common questions, notes who called and why, and emails you straight away. Fixed price: $99.95 a month with 300 call minutes. You keep your own number.')
 _v['inhoud'] = _v['inhoud'].replace('<h2>What does it cost?</h2>', '''<h2>Who uses a virtual receptionist?</h2>
-<p>Real estate agents on viewings, contractors on site, salons with their hands full, law and notary offices, and small offices without a front desk. Anyone who loses business when the phone rings out.</p>
+<p>Real estate agents on viewings, contractors on site, salons with their hands full, law and notary offices, and offices without a front desk. Anyone who loses business when the phone rings out.</p>
 <h2>What does it cost?</h2>''')
 
 _f = _EN['/en/call-forwarding/']

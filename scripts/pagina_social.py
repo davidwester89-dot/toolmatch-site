@@ -30,7 +30,7 @@ demo = '''  <form id="soc" class="demo soc" aria-label="Social-posts demo" noval
       <div class="demo-cta" style="margin-top:14px"><p><strong>Elke week posts in jouw huisstijl, klaar om in te plannen?</strong> Binnen 48 uur een gratis demo met jouw logo en onderwerpen.</p><a class="btn" href="/?pakket=Start#aanvragen" data-pakket="Start">Vraag gratis een demo aan</a></div></div>
   </form>'''
 body = '''<h2>Waarom social media zo veel tijd kost</h2>
-<p>Iets posten lijkt snel, maar elke keer moet je bedenken wat je zegt, het in de juiste toon zetten, een beeld kiezen en het voor elk kanaal anders opschrijven. Voor een klein bedrijf schiet het er daardoor vaak bij in. Juist de bedrijven die regelmatig iets laten zien, blijven bij klanten in beeld en worden vaker gevonden in Google.</p>
+<p>Iets posten lijkt snel, maar elke keer moet je bedenken wat je zegt, het in de juiste toon zetten, een beeld kiezen en het voor elk kanaal anders opschrijven. Daardoor schiet het er vaak bij in. Juist de bedrijven die regelmatig iets laten zien, blijven bij klanten in beeld en worden vaker gevonden in Google.</p>
 <p>Met deze tool typ je in een paar woorden waar het over gaat. De AI schrijft er drie posts van, elk passend bij het kanaal, en zet ze in je eigen huisstijl.</p>
 <div class="pcta"><a class="btn" href="#soc">Probeer het gratis</a><a class="btn ghost" href="/#aanvragen">Vraag een demo op maat aan</a></div>
 

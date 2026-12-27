@@ -1,0 +1,62 @@
+[
+ [
+  "for (const r of b.cent) r.periode = /, eerste (jaar|maand)$/.test(r.naam) ? fcPeriode(nu, b.per) : \"Levering na betaling\";",
+  "for (const r of b.cent) r.periode = mnVast(r) ? fcPeriode(nu, b.per, b.mnd) : \"Levering na betaling\";"
+ ],
+ [
+  ".bind(sleutel, van, mnTot(van, b.per)).run(); } catch (e) {} }\n  const betaal =",
+  ".bind(sleutel, van, mnTot(van, b.per, b.mnd)).run(); } catch (e) {} }\n  const betaal ="
+ ],
+ [
+  "// Periode van een abonnementsregel: vanaf de factuurdatum, een jaar of een maand, t/m de dag ervoor.\nconst fcPeriode = (nu, per) => {\n  const [Y, M, D] = nu.toLocaleDateString(\"sv-SE\", { timeZone: \"Europe/Amsterdam\" }).split(\"-\").map(Number);\n  const y2 = per === \"maand\" ? Y + (M === 12 ? 1 : 0) : Y + 1, m2 = per === \"maand\" ? M % 12 : M - 1;\n  const laatst = new Date(Date.UTC(y2, m2 + 1, 0)).getUTCDate();\n  return \"Periode: \" + fcDatum(new Date(Date.UTC(Y, M - 1, D, 12))) + \" t/m \" + fcDatum(new Date(Date.UTC(y2, m2, D > laatst ? laatst : D - 1, 12)));\n};",
+  "// Periode van een abonnementsregel: vanaf de factuurdatum, een jaar of een maand (of n maanden), t/m de dag ervoor.\nconst fcPeriode = (nu, per, n) => { const van = mnDag(nu); return \"Periode: \" + mnNl(van) + \" t/m \" + mnNl(mnTot(van, per, n)); };"
+ ],
+ [
+  "const mnTot = (vanIso, per) => { const [Y, M, D] = vanIso.split(\"-\").map(Number), y2 = per === \"maand\" ? Y + (M === 12 ? 1 : 0) : Y + 1, m2 = per === \"maand\" ? M % 12 : M - 1, laatst =",
+  "const mnTot = (vanIso, per, n = per === \"maand\" ? 1 : 12) => { const [Y, M, D] = vanIso.split(\"-\").map(Number), m = M - 1 + n, y2 = Y + Math.floor(m / 12), m2 = m % 12, laatst ="
+ ],
+ [
+  "const mnVast = (r) => !!(r && (r.vast || /, eerste (jaar|maand)$/.test(String(r.naam || \"\"))));",
+  "const MN_EERSTE = /, eerste (jaar|maand|15 maanden)$/;\nconst mnVast = (r) => !!(r && (r.vast || MN_EERSTE.test(String(r.naam || \"\"))));"
+ ],
+ [
+  "String(regels[0].naam).replace(/, eerste (jaar|maand)$/, \"\")",
+  "String(regels[0].naam).replace(MN_EERSTE, \"\")"
+ ],
+ [
+  "naam: String(r.naam).replace(/, eerste (jaar|maand)$/, \"\")",
+  "naam: String(r.naam).replace(MN_EERSTE, \"\")"
+ ],
+ [
+  "const per = /per maand/i.test(p) ||",
+  "const per = /per maan/i.test(p) ||"
+ ],
+ [
+  "const periode = per === \"maand\" ? \"eerste maand\" : \"eerste jaar\";",
+  "// Dave 27-12: websitepakket per jaar = 3 maanden gratis, dus het jaarbedrag geldt de eerste keer voor 15 maanden. Per maand en Website Zelf: geen gratis maanden.\n  const mnd = per === \"maand\" ? 1 : afmaken ? 15 : 12, periode = per === \"maand\" ? \"eerste maand\" : mnd === 15 ? \"eerste 15 maanden\" : \"eerste jaar\";"
+ ],
+ [
+  "return { regels, afmaken, koppeling, per, cent, totaal:",
+  "return { regels, afmaken, koppeling, per, mnd, cent, totaal:"
+ ],
+ [
+  "Math.round(Number(r[1].replace(/[^\\d,]/g, \"\").replace(\",\", \".\")) * 100) }));\n",
+  "Math.round(Number(r[1].replace(/[^\\d,]/g, \"\").replace(\",\", \".\")) * 100) }));\n  if (mnd === 15) for (const r of regels) r[1] = r[1].replace(/ per jaar$/, \" voor 15 maanden\");\n"
+ ],
+ [
+  "eur(terug) + \" per \" + per };\n}\nfunction bbMail",
+  "eur(terug) + (mnd === 15 ? \" voor 15 maanden\" : \" per \" + per) };\n}\nfunction bbMail"
+ ],
+ [
+  ": \"Je abonnement loopt 12 maanden en wordt daarna steeds met 12 maanden verlengd. Opzeggen kan tot 1 maand voor het einde, met een antwoord op deze mail.\")",
+  ": b.mnd === 15 ? \"Je krijgt 3 maanden gratis, dus je abonnement loopt de eerste keer 15 maanden. Daarna wordt het steeds met 12 maanden verlengd. Opzeggen kan tot 1 maand voor het einde, met een antwoord op deze mail.\" : \"Je abonnement loopt 12 maanden en wordt daarna steeds met 12 maanden verlengd. Opzeggen kan tot 1 maand voor het einde, met een antwoord op deze mail.\")"
+ ],
+ [
+  "[`Je website draait bijna een jaar bij ons. Op ${mnNl(van)}",
+  "[`Je website draait ${oud.some((r) => /eerste 15 maanden$/.test(String(r.naam || \"\"))) ? \"al ruim\" : \"bijna\"} een jaar bij ons. Op ${mnNl(van)}"
+ ],
+ [
+  "\"AI TOOL MATCH\", 11, 1",
+  "\"TOOLMATCH\", 11, 1"
+ ]
+]

@@ -4,7 +4,7 @@
 
 Kernfeiten:
 - Website: Website Zelf €179 per jaar of €19 per maand; Website Compleet (wij maken hem af, hosting en onderhoud inbegrepen) €49 per maand of €490 per jaar, maandelijks opzegbaar; Website + AI (met AI-assistent en offertetool) €79 per maand of €790 per jaar; Website + AI + telefoon (ook AI-telefoonassistent, 300 belminuten) €149 per maand of €1.490 per jaar. Los bij Website Zelf: AI-chatbot of offertetool +€29 per maand.
-- Startaanbod 2027 voor een nieuwe website: de eerste 3 maanden gratis. Daarna alleen door als de klant ja zegt: €49 per maand, of €79 met AI-assistent en offertetool, maandelijks opzegbaar. Zonder ja stopt het zonder kosten.
+- Nieuwe website: €49 per maand vanaf de bestelling, of €79 met AI-assistent en offertetool, maandelijks opzegbaar. Bij een jaarabonnement krijgt de klant 3 maanden gratis: €490 (of €790) voor de eerste 15 maanden, daarna per jaar.
 - Opzeggen: een website is een abonnement. Na opzegging blijft hij online tot het einde van de betaalde periode en gaat hij daarna offline. Domeinnaam, mail en de teksten en foto's die de klant zelf aanleverde, blijven van de klant. De klant kan de website bij opzegging overnemen voor eenmalig €490 excl. btw: een kopie voor eigen hosting, zonder werkende assistent en contactformulier.
 - Contact: Dave maakt de websites en beantwoordt de mail, binnen 1 werkdag.
 - Tool op maat Start: €99 per maand (of €990 per jaar). Eén taak, zoals offertes, teksten of klantmails. Live binnen 5 werkdagen.
@@ -24,7 +24,7 @@ Kernfeiten:
 - [Website laten maken](https://toolmatch.nl/website-laten-maken/): complete website voor €49 per maand met teksten, hosting en onderhoud, plus kosten vergeleken met een webdesigner
 - [Website laten maken zzp](https://toolmatch.nl/website-laten-maken-zzp/): website voor zzp'ers en kleine bedrijven
 - [Website onderhoud](https://toolmatch.nl/website-onderhoud/): hosting, updates en wijzigingen voor €49 per maand
-- [Website vernieuwen](https://toolmatch.nl/website-vernieuwen/): bestaande site vernieuwen zonder kosten vooraf
+- [Website vernieuwen](https://toolmatch.nl/website-vernieuwen/): bestaande site vernieuwen voor een vast bedrag per maand
 - [Gratis website check](https://toolmatch.nl/website-check/): controleert gratis een homepage op telefoon, snelheid, veiligheid en Google, zonder e-mailadres
 - [Free website grader](https://toolmatch.nl/en/website-grader/): the same free homepage check in English
 - [Telefoonservice voor bedrijven](https://toolmatch.nl/telefoonservice-voor-bedrijven/): AI-telefoonservice, €99,95 per maand met 300 belminuten
@@ -135,7 +135,7 @@ Kernfeiten:
 - [Small business website design](https://toolmatch.nl/en/website-for-small-business/): website for $49 a month with copy, hosting and maintenance, plus cost comparison with freelancers and agencies
 - [Contractor website design](https://toolmatch.nl/en/contractor-website-design/): websites for contractors, plumbers, HVAC and roofing
 - [Website maintenance](https://toolmatch.nl/en/website-maintenance/): maintenance plan $49 a month
-- [Website redesign](https://toolmatch.nl/en/website-redesign/): redesign with no upfront cost
+- [Website redesign](https://toolmatch.nl/en/website-redesign/): redesign for a fixed monthly price
 - [AI answering service](https://toolmatch.nl/en/answering-service-for-small-business/): 24/7 incl. after hours, $99.95 a month
 - [Online virtual receptionist](https://toolmatch.nl/en/virtual-receptionist/): answers your phone 24/7, $99.95 a month
 - [Call forwarding](https://toolmatch.nl/en/call-forwarding/): iPhone, Android, Verizon and GSM codes

@@ -103,7 +103,7 @@
 <tr><td>What you get</td><td>A message to listen to</td><td>An email with name, number and question</td></tr>
 <tr><td>Cost</td><td>Usually part of your phone plan</td><td>$99.95 per month with 300 call minutes</td></tr>
 </tbody></table></div>
-<p>You keep your own number and only turn on <a href="/en/call-forwarding/">call forwarding for unanswered calls</a>. Need a new website too? The Website + AI + phone plan includes the phone assistant. With <a href="/en/start-2027/">Start 2027</a> the first three months are free. After that it’s $149 per month, and you can cancel any month. Prices excl. sales tax/VAT; EU customers pay in euros.</p>
+<p>You keep your own number and only turn on <a href="/en/call-forwarding/">call forwarding for unanswered calls</a>. Need a new website too? The Website + AI + phone plan includes the phone assistant. It’s $149 per month and you can cancel any month. Pay for a year and you get <a href="/en/start-2027/">3 months free</a>. Prices excl. sales tax/VAT; EU customers pay in euros.</p>
 <script>(function(){var T={"bedrijf": "[company]", "datum": "[date]", "begin": "Hello, you’ve reached {b}.", "zin": {"bezig": "We’re helping other customers and can’t take your call right now.", "dicht": "We’re closed right now.", "vakantie": "We’re away and back on {d}."}, "vraag": {"kort": "Please leave your name, number and question after the tone.", "klus": "After the tone, please leave your name, number and address, and tell us briefly about the job.", "afspraak": "To make an appointment, leave your name, number and preferred day after the tone."}, "eind": {"bezig": "We’ll call you back today.", "dicht": "We’ll call you back the next business day.", "vakantie": "We’ll call you back when we return."}},m=document.getElementById("vmaker"),g=function(n){return m.querySelector("[name="+n+"]")},u=m.querySelector("[data-vm-tekst]");
 function maak(){var s=g("situatie").value,d=g("terug").value.trim(),t=T.zin[s];g("terug").closest("div").hidden=s!=="vakantie";
 var r=T.begin.replace("{b}",function(){return g("bedrijf").value.trim()||T.bedrijf})+" "+t.replace("{d}",function(){return d||T.datum})+" "+T.vraag[g("vraag").value]+" "+T.eind[s];u.textContent=r}
@@ -114,9 +114,9 @@ document.addEventListener("click",function(e){var b=e.target.closest("[data-vm-k
   <div class="endcta">
     <h2>Give callers an answer instead of a beep</h2>
     <p>Hear for free how an assistant sounds with your business name. Then decide.</p>
-    <div class="pcta"><a class="btn" href="/en/phone-assistant/">Hear your own assistant</a><a class="btn ghost" href="/en/start-2027/">Start 2027: 3 months free</a></div>
+    <div class="pcta"><a class="btn" href="/en/phone-assistant/">Hear your own assistant</a><a class="btn ghost" href="/en/start-2027/">Start 2027: 3 months free with a year</a></div>
   </div>
-  <nav class="meer" aria-label="More topics"><h2>Read more</h2><ul><li><a href="/en/phone-assistant/">Phone assistant</a></li><li><a href="/en/call-forwarding/">Call forwarding</a></li><li><a href="/en/virtual-receptionist/">Virtual receptionist</a></li><li><a href="/en/answering-service-for-small-business/">Answering service</a></li><li><a href="/en/ai-for-hvac-and-plumbing/">HVAC and plumbing</a></li><li><a href="/en/ai-for-contractors/">Contractors</a></li><li><a href="/en/ai-for-hair-salons/">Hair salons</a></li><li><a href="/en/google-business-profile-setup/">Google Business Profile setup</a></li><li><a href="/en/start-2027/">Start 2027: 3 months free</a></li><li><a href="/en/pricing/">Pricing</a></li></ul></nav>
+  <nav class="meer" aria-label="More topics"><h2>Read more</h2><ul><li><a href="/en/phone-assistant/">Phone assistant</a></li><li><a href="/en/call-forwarding/">Call forwarding</a></li><li><a href="/en/virtual-receptionist/">Virtual receptionist</a></li><li><a href="/en/answering-service-for-small-business/">Answering service</a></li><li><a href="/en/ai-for-hvac-and-plumbing/">HVAC and plumbing</a></li><li><a href="/en/ai-for-contractors/">Contractors</a></li><li><a href="/en/ai-for-hair-salons/">Hair salons</a></li><li><a href="/en/google-business-profile-setup/">Google Business Profile setup</a></li><li><a href="/en/start-2027/">Start 2027: 3 months free with a year</a></li><li><a href="/en/pricing/">Pricing</a></li></ul></nav>
 </article>
 </main>
 <footer>
@@ -132,6 +132,6 @@ document.addEventListener("click",function(e){var b=e.target.closest("[data-vm-k
   <p id="consent-text"><strong id="consent-title">Cookies</strong> May we measure visits with Google Analytics? Without your consent we place no analytics cookies. <a href="/privacy.html#cookies">Privacy and cookies</a></p>
   <div class="consent-btns"><button type="button" class="btn ghost sm" data-c="no">Essential only</button><button type="button" class="btn sm" data-c="yes">Accept</button></div>
 </section>
-<script src="/app.js?v=20261230" defer></script>
+<script src="/app.js?v=20261231" defer></script>
 </body>
 </html>

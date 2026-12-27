@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Overzichtspagina's /oplossingen/ en /en/solutions/ plus de voettekst in drie kolommen (27-12-2026).
 Nieuwe pagina gemaakt? Zet hem hieronder in BLOKKEN en draai dit script vanuit de repo-root:
-het schrijft beide overzichten, zet de voettekst op elke pagina gelijk en stopt als een pagina uit de sitemap ontbreekt."""
+het schrijft beide overzichten, zet de voettekst op elke pagina gelijk, legt de vormgeving eromheen (schil.py) en stopt als een pagina uit de sitemap ontbreekt."""
 import glob, json, re, sys
+from pathlib import Path
 
-CSS_V = "20261228"
+sys.path.insert(0, str(Path(__file__).parent))
+import schil
+
 # (kop, anker, [(NL-url, NL-titel, NL-regel, EN-url, EN-titel, EN-regel)])  None = bestaat niet in die taal
 BLOKKEN = [
  (("Websites", "websites"), ("Websites", "websites"), [
@@ -160,9 +163,10 @@ def overzicht(taal):
 <meta property="og:locale" content="{t["loc"]}">
 <meta name="twitter:card" content="summary_large_image">
 {gtag}
-<meta name="theme-color" content="#f7f7f4">
-<link rel="preload" href="/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v={CSS_V}">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/apple.css?v={schil.APPLE_V}">
+<link rel="stylesheet" href="/pagina.css?v={schil.PAGINA_V}">
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
@@ -205,13 +209,13 @@ def voet_overal():
         # oude vorm: nav.fnav + kleine nav; nieuwe vorm: div.fk
         s = re.sub(r'<nav class="fnav".*?</nav>\s*<nav>.*?</nav>', lambda m: voettekst(taal), s, count=1, flags=re.S)
         s = re.sub(r'<div class="fk">.*?\n  </div>', lambda m: voettekst(taal), s, count=1, flags=re.S)
-        if '<div class="fk">' in s: s = re.sub(r'(/?style\.css)\?v=\d+', rf'\1?v={CSS_V}', s)
         if s != o: schrijf(p, s); n += 1
     return n
 
 if __name__ == "__main__":
     gezien = overzicht("nl") | overzicht("en")
     print("voettekst bijgewerkt:", voet_overal())
+    print("vormgeving bijgewerkt:", schil.alles())
     sm = set(re.findall(r"<loc>https://toolmatch\.nl(/[^<]*)</loc>", lees("sitemap.xml")))
     mist = sm - gezien - {"/", "/en/", "/oplossingen/", "/en/solutions/"}
     if mist: sys.exit("Niet op een overzichtspagina: " + ", ".join(sorted(mist)))

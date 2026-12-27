@@ -1,5 +1,5 @@
 /* ToolMatch, vormgeving van alle pagina's (27-12-2026, Apple-stijl, gelijk aan de andere sites van Matchcheck).
-   Homepage: apple.css + home.css. Andere pagina's: style.css (basis) + apple.css. Bij wijziging ?v= ophogen. */
+   Homepage: apple.css + home.css. Alle andere pagina's: apple.css + pagina.css. Bij wijziging ?v= ophogen (scripts/schil.py). */
 @font-face{font-family:Inter;src:url(/fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Inter;src:url(/fonts/inter-600.woff2) format("woff2");font-weight:500 900;font-display:swap}
 :root{color-scheme:light;--ink:#1d1d1f;--grijs:#66666b;--vlak:#f5f5f7;--lijn:#d9d9de;--fel:#5be07a;--fel-d:#47d069;--op-fel:#06210f;--groen:#17773a;--groen-d:#105a2b;
@@ -21,7 +21,7 @@ button{font:inherit;letter-spacing:inherit;color:inherit;border:0;background:non
 .btn,button.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:10px 26px;border:0;border-radius:99px;background:var(--fel);color:var(--op-fel);font:600 17px/1.25 var(--sans);letter-spacing:-.015em;text-align:center;text-decoration:none;box-shadow:none;cursor:pointer;transition:background .2s}
 .btn:hover{background:var(--fel-d);color:var(--op-fel);text-decoration:none;transform:none}
 .btn.ghost{background:#e8e8ed;color:var(--ink)}.btn.ghost:hover{background:#dedee4;color:var(--ink)}
-.btn.sm{min-height:36px;padding:6px 16px;font-size:14px}
+.btn.sm{min-height:36px;padding:6px 16px;font-size:14px}.top .btn.sm{white-space:nowrap}@media(max-width:430px){.top .btn.sm{padding-inline:13px}}@media(max-width:374px){.top .btn.sm{padding-inline:9px;font-size:13px}}
 .meer{display:inline-flex;align-items:center;min-height:44px;font-size:18px}
 .meer::after{content:"";flex:none;width:7px;height:7px;margin-left:7px;border:solid currentColor;border-width:1.8px 1.8px 0 0;transform:rotate(45deg)}
 
@@ -79,8 +79,8 @@ body .plan .ep-tot p{display:flex;justify-content:space-between;align-items:base
 .ep-tot b{font-size:clamp(26px,3vw,32px);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .plan .btn{margin-top:auto}
 .ep-los{margin:18px 0 0;text-align:center;text-wrap:balance;color:var(--grijs)}
-.prijs-duo{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:start}
-@media(max-width:860px){.prijs-duo{grid-template-columns:1fr}}
+.prijs-duo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:860px){.prijs-duo{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.ep-x{grid-template-columns:1fr 52px}.ep-x>strong{grid-area:2/1;margin-top:4px}.ep-x input{grid-area:1/2/3/3}}
 
 /* Formulier */
@@ -136,4 +136,28 @@ footer>p:last-child{margin-top:24px;padding-top:18px;border-top:1px solid var(--
 .iph-scherm img{width:100%;max-width:none;height:auto}
 .iph-scherm:after{content:"";position:absolute;left:50%;bottom:1.9cqw;width:33cqw;height:1.2cqw;transform:translateX(-50%);border-radius:1cqw;background:#fff;box-shadow:0 0 2cqw rgba(0,0,0,.5)}
 .iph.licht .iph-balk{color:#1d1d1f}.iph.licht .iph-scherm:after{background:#1d1d1f;box-shadow:none}
+/* Telefoonscherm met een meelopende demo (data-demo, app.js) */
+.screen{display:flex;flex-direction:column;gap:3cqw;height:176cqw;padding:2cqw 4.5cqw 9cqw;background:#fff;color:var(--ink);font-size:4.5cqw;line-height:1.42;letter-spacing:-.01em}
+.screen .app{display:flex;align-items:center;justify-content:center;gap:2cqw;padding:1cqw 0 3.4cqw;border-bottom:1px solid #e6e6eb;font-weight:600}.screen .app i{width:5.4cqw;height:5.4cqw;border-radius:1.4cqw}
+.bub{max-width:88%;padding:3cqw 4cqw;border-radius:5cqw;white-space:pre-line}
+.bub.in{align-self:flex-end;border-bottom-right-radius:1.4cqw;background:var(--fel);color:var(--op-fel)}.bub.in:empty{visibility:hidden}
+.bub.out{align-self:flex-start;border-bottom-left-radius:1.4cqw;background:#ececf0;font-variant-numeric:tabular-nums}.bub.out[hidden]{display:none}
+.bub .cur{display:inline-block;width:.5cqw;height:4.4cqw;margin-left:.4cqw;background:var(--ink);vertical-align:-.6cqw}
+.screen .meta{margin-top:auto;font-size:3.4cqw;color:var(--grijs);text-align:center}
+
+/* Door ons gemaakt */
+.wk-rij{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(36px,5vw,64px)}
+.wk{display:flex;flex-direction:column;overflow:hidden;border-radius:32px;background:var(--vlak);color:var(--ink)}.wk:hover{text-decoration:none}
+.wk-tekst{display:flex;flex-direction:column;align-items:center;padding:clamp(32px,4vw,52px) clamp(24px,3.4vw,44px) 0;text-align:center}
+.wk-tekst small{font-size:15px;font-weight:600;color:var(--grijs)}
+.wk-tekst strong{margin:6px 0 10px;font-size:clamp(28px,3.4vw,38px);line-height:1.08;letter-spacing:-.038em}
+.wk-tekst>span{color:var(--grijs);text-wrap:balance}
+.wk-tekst b{min-height:44px;margin-top:6px;font-size:18px;font-weight:400;color:var(--groen)}.wk:hover b{text-decoration:underline;text-underline-offset:3px}
+.wk.donker{background:#0b0b0d;color:#f5f5f7}.wk.donker .wk-tekst small,.wk.donker .wk-tekst>span{color:#a1a1a6}.wk.donker .wk-tekst b{color:var(--fel)}
+.wk-vlak{flex:1;display:flex;justify-content:center;align-items:center;gap:clamp(12px,2vw,26px);padding:clamp(22px,3vw,36px) 20px clamp(32px,4vw,52px)}
+.wk-vlak .iph{flex:0 1 214px;width:auto;min-width:0}
+@media(max-width:820px){.wk-rij{grid-template-columns:1fr}.wk{border-radius:28px}}
+.wk-tekst b{display:inline-flex;align-items:center;white-space:nowrap}
+.wk-tekst b::after,a.verder::after{content:"";flex:none;display:inline-block;width:7px;height:7px;margin-left:7px;border:solid currentColor;border-width:1.8px 1.8px 0 0;transform:rotate(45deg)}
+a.verder::after{margin:0 3px 1px 6px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

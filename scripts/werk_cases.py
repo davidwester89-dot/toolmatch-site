@@ -6,14 +6,16 @@ Nieuw project: kopieer een bestaande pagina, pas de <head> aan en voeg hieronder
 Regels: Van Langen Art = 'door ons gemaakt', Goodfellas = communityproject, SimracingMatch = eigen internationaal project; geen van drie 'klant' noemen."""
 import re
 from pathlib import Path
-from apparaten import macbook, iphone, zet_css as zet_apparaten
+from apparaten import macbook, iphone
+from schil import alles as schil
 
 M = '/media/werk/'
-# kleur = achtergrond, vlak = lichtere tint, accent = knop en cijfers, inkt = tekst op de knop
+# kleur = bovenkant van de site op de telefoon; licht = lichte site (donkere statusbalk); v = versie van vernieuwde beelden; tegel = twee telefoons op de kaart. Stijl: apple.css en pagina.css
 P = {
 'van-langen-art': dict(adres='vanlangenart.nl', live={'nl': 'https://vanlangenart.nl/', 'en': 'https://vanlangenart.nl/'},
- kleur='#0a1a17', vlak='#17382f', accent='#d9b566', inkt='#14201c', pc=('van-langen-art-galerie', '?v=2', False),
- tel=('van-langen-art-tel2-780.webp', 'van-langen-art-mobiel-780.webp?v=2', 'van-langen-art-tel3-780.webp'), teltaal=(),
+ kleur='#0a1a17', pc=('van-langen-art-galerie', '?v=2', False),
+ tegel=(('van-langen-art-mobiel-780.webp?v=2', {'nl': 'Een schilderij op de website van Van Langen Art', 'en': 'A painting on the Van Langen Art website'}), ('van-langen-art-tel3-780.webp', {'nl': 'Galerie van Van Langen Art op een telefoon', 'en': 'Van Langen Art gallery on a phone'})),
+  tel=('van-langen-art-tel2-780.webp', 'van-langen-art-mobiel-780.webp?v=2', 'van-langen-art-tel3-780.webp'), teltaal=(),
  nl=dict(naam='Van Langen Art', label='Door ons gemaakt', h1='Website voor Van Langen Art',
   lead='Peter en Lia van Langen schilderen. Wij maakten hun website, met een galerie, een verkoopoverzicht, hun exposities en een blog.',
   pcalt='Galerie op de website van Van Langen Art in de browser van een laptop',
@@ -35,8 +37,9 @@ P = {
   telalt=('Homepage on a phone', 'Page for a single painting on a phone', 'Paintings for sale on a phone'),
   kaart='The website of painters Peter and Lia van Langen, with a gallery, paintings for sale and a blog.')),
 'goodfellas': dict(adres='goodfellassimracing.nl', live={'nl': 'https://www.goodfellassimracing.nl/', 'en': 'https://www.goodfellassimracing.nl/en/'},
- kleur='#0b0f10', vlak='#2a1a12', accent='#ff6a2b', inkt='#160a04', pc=('goodfellas-home', '', True),
- tel=('goodfellas-tel2{t}-780.webp', 'goodfellas-mobiel{t}-780.webp', 'goodfellas-tel3{t}-780.webp'), google='goodfellas-google',
+ kleur='#0b0f10', pc=('goodfellas-home', '', True),
+ tegel=(('goodfellas-mobiel{t}-780.webp', {'nl': 'De website van Goodfellas op een telefoon', 'en': 'The Goodfellas website on a phone'}), ('goodfellas-tel3{t}-780.webp', {'nl': 'De shop van Goodfellas op een telefoon', 'en': 'The Goodfellas shop on a phone'})),
+  tel=('goodfellas-tel2{t}-780.webp', 'goodfellas-mobiel{t}-780.webp', 'goodfellas-tel3{t}-780.webp'), google='goodfellas-google',
  nl=dict(naam='Goodfellas Simracing', label='Communityproject', h1='Goodfellas Simracing, een communityproject',
   lead='Goodfellas is een community voor simracers in Nederland en België. We bouwden de site en houden hem elke week bij.',
   pcalt='Homepage van Goodfellas Simracing in de browser van een laptop',
@@ -65,8 +68,9 @@ P = {
   telalt=('Calculator on a phone', 'Goodfellas homepage on a phone', 'Goodfellas shop on a phone'),
   kaart='A website with calculators, guides, news and a shop. Shown 53,900 times on Google in three months.')),
 'simracingmatch': dict(adres='simracingmatch.com', live={'nl': 'https://simracingmatch.com/', 'en': 'https://simracingmatch.com/'},
- kleur='#101118', vlak='#33190a', accent='#ff6a00', inkt='#160a04', pc=('simracingmatch-home', '', False),
- tel=('simracingmatch-tel2-780.webp', 'simracingmatch-mobiel-780.webp', 'simracingmatch-tel3-780.webp'), google='simracingmatch-google',
+ kleur='#101118', pc=('simracingmatch-home', '?v=2', False),
+ tegel=(('simracingmatch-mobiel-780.webp?v=2', {'nl': 'De website van SimracingMatch op een telefoon', 'en': 'The SimracingMatch website on a phone'}), ('simracingmatch-stuur-780.webp', {'nl': 'Keuzehulp voor een stuur op SimracingMatch', 'en': 'Wheel finder on SimracingMatch'})),
+  tel=('simracingmatch-tel2-780.webp?v=2', 'simracingmatch-mobiel-780.webp?v=2', 'simracingmatch-tel3-780.webp?v=2'), licht=True, v='?v=2', google='simracingmatch-google',
  nl=dict(naam='SimracingMatch', label='Ons eerste internationale project', h1='SimracingMatch, ons eerste internationale project',
   lead='SimracingMatch helpt simracers van over de hele wereld aan de juiste spullen. We bouwden de site voor onszelf, helemaal in het Engels.',
   pcalt='Homepage van SimracingMatch in de browser van een laptop',
@@ -103,7 +107,6 @@ ALG = {
 }
 
 def url(slug, taal): return ('/werk/' if taal == 'nl' else '/en/work/') + slug + '/'
-def stijl(p): return f'--kb:{p["kleur"]};--kv:{p["vlak"]};--ka:{p["accent"]};--ki:{p["inkt"]}'
 
 def pc(slug, taal, sizes, lui='loading="lazy"', alt=None):
     p = P[slug]; naam, v, tweetalig = p['pc']; b = M + naam + ('-en' if tweetalig and taal == 'en' else '')
@@ -111,17 +114,28 @@ def pc(slug, taal, sizes, lui='loading="lazy"', alt=None):
 
 def tel(slug, taal, i, lui='loading="lazy"', alt=None):
     p = P[slug]; f = p['tel'][i].format(t='-en' if taal == 'en' else '')
-    return iphone(f'<img src="{M}{f}" width="780" height="1600" {lui} decoding="async" alt="{p[taal]["telalt"][i] if alt is None else alt}">', p['kleur'])
+    return iphone(f'<img src="{M}{f}" width="780" height="1600" {lui} decoding="async" alt="{p[taal]["telalt"][i] if alt is None else alt}">', "#fff" if p.get("licht") else p["kleur"], p.get("licht", False))
 
-def kaart(slug, taal):
-    p, t = P[slug], P[slug][taal]
-    return (f'<a class="wk" href="{url(slug, taal)}" style="{stijl(p)}"><figure class="wk-vlak">{pc(slug, taal, "(max-width:760px) 88vw, 500px")}</figure>'
-            f'<span class="wk-tekst"><small>{t["label"]}</small><strong>{t["naam"]}</strong><span>{t["kaart"]}</span><b>{ALG[taal]["lees"]} →</b></span></a>')
+def tekst(slug, taal):
+    t = P[slug][taal]
+    return f'<span class="wk-tekst"><small>{t["label"]}</small><strong>{t["naam"]}</strong><span>{t["kaart"]}</span><b>{ALG[taal]["lees"]}</b></span>'
+
+def kaart(slug, taal, donker=False):
+    """Tegel met twee telefoons. Van een rij is de eerste donker en de tweede licht."""
+    p = P[slug]
+    tels = ''.join(iphone(f'<img src="{M}{f.format(t="-en" if taal == "en" else "")}" width="780" height="1600" loading="lazy" decoding="async" alt="{alt[taal]}">',
+                          "#fff" if p.get("licht") else p["kleur"], p.get("licht", False)) for f, alt in p["tegel"])
+    return f'<a class="wk{" donker" if donker else ""}" href="{url(slug, taal)}">{tekst(slug, taal)}<figure class="wk-vlak">{tels}</figure></a>'
+
+def rij(slugs, taal): return '<div class="wk-rij">' + ''.join(kaart(x, taal, i == 0) for i, x in enumerate(slugs)) + '</div>'
+
+def breed(slug, taal):
+    return f'<a class="wk breed" href="{url(slug, taal)}"><figure class="wk-vlak">{pc(slug, taal, "(max-width:820px) 88vw, 600px")}</figure>{tekst(slug, taal)}</a>'
 
 def artikel(slug, taal):
     p, t, a = P[slug], P[slug][taal], ALG[taal]
     groot = pc(slug, taal, '(max-width:1100px) 92vw, 900px', 'fetchpriority="high"')
-    o = [f'<article class="doc werk case" style="{stijl(p)}">',
+    o = ['<article class="doc werk case">',
          f'<section class="c-kop"><div class="c-in">\n  <nav class="crumbs" aria-label="{a["pad"]}"><a href="{a["home"]}">ToolMatch</a> / <span>{t["naam"]}</span></nav>',
          f'  <h1>{t["h1"]}</h1>\n  <p class="c-lead">{t["lead"]}</p>',
          f'  <div class="pcta"><a class="btn" href="{p["live"][taal]}" target="_blank" rel="noopener">{a["open"]} {p["adres"]}</a><a class="btn ghost" href="{a["c1"][0]}">{a["c1"][1]}</a></div>',
@@ -131,53 +145,16 @@ def artikel(slug, taal):
         o.append(f'<section class="c-google"><div class="c-in">\n  <h2>{t["gh"]}</h2>\n  <p>{t["gt"]}</p>\n  <dl>' + ''.join(f'<div><dt>{w}</dt><dd>{x}</dd></div>' for w, x in t['cijfers']) + '</dl>\n'
                  f'  <div class="c-graf" tabindex="0" role="group" aria-label="{a["veeg"]}"><img src="{g}-1568.webp" srcset="{g}-784.webp 784w, {g}-1568.webp 1568w" sizes="(max-width:760px) 700px, 1060px" width="1568" height="412" loading="lazy" decoding="async" alt="{t["galt"]}"></div>\n</div></section>')
     o.append('<section class="c-rijen"><div class="c-in">')
+    v = p.get('v', '')
     for b, tweetalig, k, x, alt in t['rijen']:
         b = M + b + ('-en' if tweetalig and taal == 'en' else '')
-        o.append(f'  <div class="c-rij"><div><h2>{k}</h2><p>{x}</p></div><figure><img src="{b}-1200.webp" srcset="{b}-720.webp 720w, {b}-1200.webp 1200w" sizes="(max-width:800px) 92vw, 620px" width="1200" height="720" loading="lazy" decoding="async" alt="{alt}"></figure></div>')
+        o.append(f'  <div class="c-rij"><div><h2>{k}</h2><p>{x}</p></div><figure><img src="{b}-1200.webp{v}" srcset="{b}-720.webp{v} 720w, {b}-1200.webp{v} 1200w" sizes="(max-width:800px) 92vw, 620px" width="1200" height="720" loading="lazy" decoding="async" alt="{alt}"></figure></div>')
     o.append('</div></section>')
     o.append(f'<section class="c-tel"><div class="c-in"><div class="c-trio">{tel(slug, taal, 0)}{tel(slug, taal, 1)}{tel(slug, taal, 2)}</div>'
              f'<div class="c-teltekst"><div><h2>{t["telh"]}</h2><p>{t["telt"]}</p></div><div><h2>{t["nah"]}</h2><p>{t["nat"]}</p></div></div></div></section>')
     o.append(f'<section class="c-slot"><div class="c-in"><h2>{a["eh"]}</h2><p>{a["et"]}</p><div class="pcta"><a class="btn" href="{a["c1"][0]}">{a["c1"][1]}</a><a class="btn ghost" href="{a["c2"][0]}">{a["c2"][1]}</a></div>'
-             f'<h2 class="c-meer">{a["meer"]}</h2><div class="wk-rij">' + ''.join(kaart(x, taal) for x in P if x != slug) + '</div></div></section>\n</article>')
+             f'<h2 class="c-meer">{a["meer"]}</h2>' + rij([x for x in P if x != slug], taal) + '</div></section>\n</article>')
     return '\n'.join(o)
-
-CSS = '''/* Voorbeeldpagina's: cases in de kleuren van het project */
-.doc.case{max-width:none;padding:0}.case .c-in{max-width:1120px;margin:0 auto;padding:0 20px}body:has(.case){background-image:none}
-.case .c-kop{background:radial-gradient(900px 620px at 72% 62%,var(--kv),transparent 72%),var(--kb);padding:30px 0 0;margin-bottom:clamp(60px,9vw,120px)}
-.case .crumbs,.case .crumbs a{color:rgba(255,255,255,.66)}
-.case .c-kop h1{color:#fff;font-size:clamp(34px,6.4vw,68px);line-height:1.02;max-width:15em;margin:26px 0 18px;hyphens:manual;text-wrap:balance}
-body .case .c-lead{color:rgba(255,255,255,.84);font-size:clamp(17px,1.9vw,21px);line-height:1.5;max-width:36em;margin:0}
-.case .pcta{margin:28px 0 0}.case .c-kop .btn,.case .c-slot .btn{min-height:50px;padding:13px 22px;font-size:16px}
-.case .c-kop .btn:not(.ghost){background:var(--ka);color:var(--ki);box-shadow:none}.case .c-kop .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.36)}
-.c-toneel{position:relative;max-width:940px;margin:clamp(40px,6vw,72px) auto 0;transform:translateY(clamp(36px,5vw,64px));margin-top:clamp(4px,2vw,20px)}
-.c-toneel .mac{margin:0}.c-voor{position:absolute;right:-1%;bottom:-4%;width:22%}.c-voor .iph{max-width:none}
-.case h2{font:400 clamp(25px,3.4vw,38px)/1.1 "Archivo Black",Impact,"Arial Black",sans-serif;letter-spacing:-.02em;margin:0 0 12px;hyphens:manual;text-wrap:balance}
-body .case p{font-size:17px;line-height:1.6;margin:0}
-.c-google{padding-bottom:clamp(20px,4vw,50px)}.c-google dl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:30px 0 26px}
-.c-google dt{font:400 clamp(38px,6.6vw,76px)/1 "Archivo Black",Impact,"Arial Black",sans-serif;letter-spacing:-.035em;color:var(--txt)}
-.c-google dd{margin:8px 0 0;font-size:16px;line-height:1.4;color:var(--mut);max-width:17em}
-.c-graf{background:#fff;border-radius:18px;padding:18px;overflow-x:auto;box-shadow:0 24px 60px -34px rgba(10,20,30,.45)}.c-graf img{display:block;width:100%;min-width:700px;height:auto}
-.c-rijen{padding:clamp(44px,7vw,90px) 0}.c-rij{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(28px,5vw,72px);align-items:center}.c-rij+.c-rij{margin-top:clamp(48px,7vw,100px)}
-.c-rij:nth-child(even){grid-template-columns:1.35fr 1fr}.c-rij:nth-child(even)>div{order:2}
-.c-rij figure{margin:0;border-radius:20px;overflow:hidden;background:var(--kb);box-shadow:0 34px 70px -40px rgba(10,20,30,.7)}.c-rij img{display:block;width:100%;height:auto}
-.c-tel{background:radial-gradient(760px 520px at 50% 34%,var(--kv),transparent 74%),var(--kb);padding:clamp(56px,8vw,100px) 0;overflow:hidden}
-.c-trio{display:flex;justify-content:center;align-items:center}.c-trio .iph{flex:0 0 250px;margin:0}.c-trio .iph:nth-child(2){flex-basis:290px;max-width:290px;z-index:2;margin:0 -10px}
-.c-trio .iph:nth-child(1){transform:rotate(-5deg)}.c-trio .iph:nth-child(3){transform:rotate(5deg)}
-.c-teltekst{display:grid;grid-template-columns:1fr 1fr;gap:28px 64px;margin-top:clamp(48px,6vw,76px)}.case .c-tel h2{color:#fff;font-size:clamp(22px,2.6vw,29px)}body .case .c-tel p{color:rgba(255,255,255,.8)}
-.c-slot{padding:clamp(56px,8vw,100px) 0}.case .c-meer{margin-top:clamp(56px,8vw,96px);font-size:clamp(22px,2.6vw,29px)}
-@media(max-width:760px){.c-voor{width:27%;right:-1%;bottom:-9%}.c-google dl{grid-template-columns:1fr 1fr;gap:24px 18px}.c-google dl div:first-child{grid-column:1/-1}.c-google dl div:first-child dt{font-size:60px}
-.c-graf{margin-right:-20px;border-radius:18px 0 0 18px;padding:14px}.c-rij,.c-rij:nth-child(even){grid-template-columns:1fr;gap:20px}.c-rij:nth-child(even)>div{order:0}.c-rij figure{border-radius:16px}
-.c-trio .iph{flex-basis:200px}.c-trio .iph:nth-child(2){flex-basis:236px;margin:0 -34px}.c-teltekst{grid-template-columns:1fr}}
-/* kaarten naar de voorbeelden */
-.wk-rij{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:1120px;margin:22px auto 0}
-.wk{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;text-align:left;text-decoration:none!important;background:radial-gradient(460px 330px at 50% 200px,var(--kv),transparent 78%),var(--kb);color:#fff!important}
-.wk-vlak{margin:0;padding:34px 26px 26px}.wk-vlak .mac{margin:0}
-.wk-tekst{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:4px 28px 30px;color:rgba(255,255,255,.8);font-size:16px;line-height:1.5}
-.wk-tekst small{font-size:14px;color:var(--ka)}.wk .wk-tekst strong{font:400 25px/1.1 "Archivo Black",Impact,"Arial Black",sans-serif;letter-spacing:-.02em;color:#fff}.wk .wk-tekst b{margin-top:6px;font-weight:600;color:#fff}.wk:hover b{text-decoration:underline}
-.wk.breed{display:grid;background:radial-gradient(560px 380px at 30% 60%,var(--kv),transparent 78%),var(--kb);grid-template-columns:1.35fr 1fr;align-items:center;max-width:1120px;margin:22px auto 0}.wk.breed .wk-tekst{padding:28px 34px 28px 10px}
-@media(max-width:760px){.wk-rij,.wk.breed{grid-template-columns:1fr}.wk-vlak{padding:26px 18px 22px}.wk-tekst,.wk.breed .wk-tekst{padding:2px 22px 26px}}
-/* einde voorbeeldpagina's */
-'''
 
 def vervang(pad, patroon, nieuw):
     f = Path(pad); s, n = re.subn(patroon, lambda m: nieuw, f.read_text(), flags=re.S); assert n == 1, (pad, patroon, n); f.write_text(s)
@@ -187,12 +164,8 @@ if __name__ == '__main__':
         for taal in ALG:
             vervang(url(slug, taal).strip('/') + '/index.html', r'<article class="doc werk.*?</article>', artikel(slug, taal))
     for taal, paden in (('nl', ('index.html', 'website-laten-maken/index.html')), ('en', ('en/index.html', 'en/website-for-small-business/index.html'))):
-        eigen = '<!--werk-eigen--><div class="wk-rij">' + kaart('goodfellas', taal) + kaart('simracingmatch', taal) + '</div><!--/werk-eigen-->'
+        eigen = '<!--werk-eigen-->' + rij(['goodfellas', 'simracingmatch'], taal) + '<!--/werk-eigen-->'
         for pad in paden:
             vervang(pad, r'<!--werk-eigen-->.*?<!--/werk-eigen-->', eigen)
-        vervang(paden[1], r'<!--werk-->.*?<!--/werk-->', '<!--werk-->' + kaart('van-langen-art', taal).replace('class="wk"', 'class="wk breed"') + '<!--/werk-->')
-    zet_apparaten()
-    c = Path('style.css'); s = c.read_text()
-    for blok in (r'/\* Gemaakt werk \(Van Langen Art\) \*/\n.*?@media\(max-width:760px\)\{\.werk-blok[^\n]*\n', r'/\* Eigen projecten:.*?/\* einde eigen projecten \*/\n', r"/\* Voorbeeldpagina's:.*?/\* einde voorbeeldpagina's \*/\n"):
-        s = re.sub(blok, '', s, flags=re.S)
-    c.write_text(s.rstrip('\n') + '\n' + CSS)
+        vervang(paden[1], r'<!--werk-->.*?<!--/werk-->', '<!--werk-->' + breed('van-langen-art', taal) + '<!--/werk-->')
+    schil()

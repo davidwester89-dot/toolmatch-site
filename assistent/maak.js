@@ -40,6 +40,8 @@
     laadWidget(r.id);
     document.querySelectorAll("[data-as-naam]").forEach(function (el) { el.textContent = r.naam || r.host; });
     var bf = $("#as-bestel"); if (bf) bf.hidden = false;
+    // de website is nu bekend: niet nog een keer laten invullen bij het bestellen
+    var sv = document.querySelector("#as-bestel-form input[name=site]"); if (sv) { sv.value = r.url || ""; sv.required = false; sv.hidden = true; }
     vb.scrollIntoView({ behavior: "smooth", block: "start" });
   }
   // Eerste ronde: daarna staat de preview er al. De rest leest door terwijl de bezoeker vragen stelt.

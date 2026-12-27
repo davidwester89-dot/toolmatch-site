@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Eén prijs in plaats van drie pakketten naast elkaar (Dave 25-12-2026: "Wederom 3 prijzen. Mega verwarrend").
 Zet op home, de websitemaker en de branchepagina's (NL + EN) één kaart: Website €49, met twee extra's om aan te vinken.
-Bedragen zijn gelijk gebleven (49, 79 = 49+30, 149 = 49+30+70). Gedrag: /prijs.js. Eenmalig gedraaid, vanuit repo-root."""
+Bedragen zijn gelijk gebleven (49, 79 = 49+30, 149 = 49+30+70). Gedrag: /prijs.js. Eenmalig gedraaid, vanuit repo-root.
+NIET meer draaien: de kaart komt sinds 27-12-2026 uit scripts/prijskaart.py."""
 import glob, html, json, re
 
 CSS = ("<style>.plan.ep{max-width:560px;margin:26px auto 18px;padding:28px 26px}.plan.ep:hover{transform:none}"

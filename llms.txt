@@ -5,6 +5,8 @@
 Kernfeiten:
 - Website: Website Zelf €179 per jaar of €19 per maand; Website Compleet (wij maken hem af, hosting en onderhoud inbegrepen) €49 per maand of €490 per jaar, maandelijks opzegbaar; Website + AI (met AI-assistent en offertetool) €79 per maand of €790 per jaar; Website + AI + telefoon (ook AI-telefoonassistent, 300 belminuten) €149 per maand of €1.490 per jaar. Los bij Website Zelf: AI-chatbot of offertetool +€29 per maand.
 - Startaanbod 2027 voor een nieuwe website: de eerste 3 maanden gratis. Daarna alleen door als de klant ja zegt: €49 per maand, of €79 met AI-assistent en offertetool, maandelijks opzegbaar. Zonder ja stopt het zonder kosten.
+- Opzeggen: een website is een abonnement. Na opzegging blijft hij online tot het einde van de betaalde maand en gaat hij daarna offline. Domeinnaam, mail en de teksten en foto's die de klant zelf aanleverde, blijven van de klant.
+- Contact: Dave maakt de websites en beantwoordt de mail, binnen 1 werkdag.
 - Tool op maat Start: €99 per maand (of €990 per jaar). Eén taak, zoals offertes, teksten of klantmails. Live binnen 5 werkdagen.
 - Tool op maat Pro: €249 per maand (of €2.490 per jaar). Koppeling met één pakket of chatbot op maat. Alleen een chatbot op je site: zie de AI-assistent hieronder. Live binnen 10 werkdagen.
 - Tool op maat Ultra: vanaf €590 per maand (of vanaf €5.900 per jaar). Geen kosten vooraf, minimaal 12 maanden. Meerdere taken en koppelingen. Live in 3 tot 6 weken.
@@ -35,6 +37,7 @@ Kernfeiten:
 - [Muse in WhatsApp](https://toolmatch.nl/muse-whatsapp/): risico's van de AI-assistent van Meta, loskoppelen en wat onze website-assistent anders doet
 
 ## Diensten
+- [Alle oplossingen](https://toolmatch.nl/oplossingen/): overzicht van alle pagina's per onderwerp en per branche
 - [Prijzen](https://toolmatch.nl/prijzen/): alle pakketten en prijzen op één pagina, met wat erbij zit en wat niet
 - [AI-assistent voor je website](https://toolmatch.nl/assistent/): kant-en-klare AI-chatbot vanaf €49 per maand
 - [Chatbase-alternatief](https://toolmatch.nl/assistent/chatbase-alternatief/): vergelijking prijzen en functies, AI-assistent in het Nederlands en in euro
@@ -83,6 +86,7 @@ Kernfeiten:
 - [Na je demo](https://toolmatch.nl/na-de-demo/): wat je zelf aanlevert, wat wij doen en de planning
 
 ## English
+- [All solutions](https://toolmatch.nl/en/solutions/): every page by topic and industry
 - [ToolMatch in English](https://toolmatch.nl/en/): websites, custom tools and AI assistants for small businesses worldwide, prices in USD
 - [Pricing](https://toolmatch.nl/en/pricing/): every plan and price on one page, with what is included and what is not
 - [After your demo](https://toolmatch.nl/en/after-the-demo/): what you provide, what we do and the timing

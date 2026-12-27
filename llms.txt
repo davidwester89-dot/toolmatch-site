@@ -125,7 +125,7 @@ Kernfeiten:
 
 - [Goodfellas Sim Racing, a community project](https://toolmatch.nl/en/work/goodfellas/): a website with calculators, guides, news and a shop, shown 53,900 times on Google in three months (Sep 24 to Dec 23, 2026)
 - [SimracingMatch, our first international project](https://toolmatch.nl/en/work/simracingmatch/): our own English website with a product finder, configurator and shop, live since October 19, 2026 and already shown more than 3,700 times on Google (to Dec 23, 2026)
-- [Website built for Van Langen Art](https://toolmatch.nl/en/work/van-langen-art/): a live website we built for two painters, with gallery, sales overview and blog
+- [Website built for Van Langen Art](https://toolmatch.nl/en/work/van-langen-art/): a live website we built for two painters, with a gallery, paintings for sale and a blog
 - [Small business website design](https://toolmatch.nl/en/website-for-small-business/): website for $49 a month with copy, hosting and maintenance, plus cost comparison with freelancers and agencies
 - [Contractor website design](https://toolmatch.nl/en/contractor-website-design/): websites for contractors, plumbers, HVAC and roofing
 - [Website maintenance](https://toolmatch.nl/en/website-maintenance/): maintenance plan $49 a month

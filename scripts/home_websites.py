@@ -54,7 +54,7 @@ T = {
     wk="Werkwijze", wh="In vier stappen<br>live.", wid="werkwijze",
     stappen=[("Je aanvraag","Je vult het formulier in. Binnen 1 werkdag hoor je van ons."),
              ("Je inhoud","Je stuurt je logo, foto’s en wat je doet. Heb je al een site, dan nemen we de bruikbare teksten mee."),
-             ("Live","Binnen 5 werkdagen nadat we alles hebben staat je site op je eigen domein."),
+             ("Live","Binnen 5 werkdagen nadat we alles hebben, staat je site op je eigen domein."),
              ("Bijhouden","Iets veranderen? Stuur een mail en wij passen het aan.")],
     pk="Prijzen", ph="Vaste prijs.<br>Geen verrassingen.", pid="prijzen", aanb="Aanbevolen",
     plannen=[("Website","€49","per maand","of €490 per jaar","Complete site, wij houden hem bij",

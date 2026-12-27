@@ -114,7 +114,7 @@ EN = dict(
 <tr><td>Thu, Jan 28, 9 am</td><td>A customer question answered</td><td>Comments</td></tr>
 </tbody></table></div>
 <p>Each post gets its own copy per channel. This is the first one:</p>
-<div class="su-posts">''' + post('Facebook', 'You can paint indoors in January', ['It’s too cold to paint outside. Inside is fine.', 'We use low-odor paint, so you can stay at home while we work. We cover everything and clean up at the end of the day.', 'Which room would you start with? Send us a photo and we’ll think along.'], 'Visser Painting') + post('Instagram', 'Which room first?', ['January is a good month to paint indoors.', 'Bedroom, hallway or stairwell? Tell us in the comments which room is first in line at your place.', '<span class="tag">#painter #interiorpainting #homeimprovement</span>'], 'Visser Painting') + '''</div>
+<div class="su-posts">''' + post('Facebook', 'You can paint indoors in January', ['It’s too cold to paint outside. Inside is fine.', 'We use low-odor paint, so you can stay at home while we work. We cover everything and clean up at the end of the day.', 'Which room would you start with? Send us a photo and we’ll help you decide.'], 'Visser Painting') + post('Instagram', 'Which room first?', ['January is a good month to paint indoors.', 'Bedroom, hallway or stairwell? Tell us in the comments which room is first in line at your place.', '<span class="tag">#painter #interiorpainting #homeimprovement</span>'], 'Visser Painting') + '''</div>
 <h2>How does it work?</h2>
 <ol class="stappen"><li><strong>You request two posts.</strong> We look at your website and create them within 48 hours. That’s free.</li><li><strong>If you like them, you start.</strong> You pay monthly in advance through a payment link.</li><li><strong>You get your calendar.</strong> The first month is ready within 5 working days.</li><li><strong>You approve and publish.</strong> With Meta’s free planner you schedule all posts in one go.</li></ol>''',
  na='''<h2>How much does social media management cost?</h2>
@@ -137,7 +137,7 @@ EN = dict(
       ('Do you publish the posts too?', 'No, you do that yourself. In Meta Business Suite you can schedule posts for Instagram and Facebook for free. That way you don’t have to give us access to your accounts.'),
       ('Do you use AI?', 'Yes, AI helps with the writing. We read every post and never make up promotions, prices or customer stories. You approve everything before it goes online.'),
       ('Where do the topics come from?', 'From your website and from what you tell us, such as a job, a new colleague or a question customers often ask. One email a month is enough.'),
-      ('Will this get me more customers?', 'We can’t promise that. Regular posts show people that your business is active and what you make. How many inquiries that brings differs per business.')],
+      ('Will this get me more customers?', 'We can’t promise that. Regular posts show people that your business is active and what you make. How many inquiries that brings varies by business.')],
  meer=[('/en/content-calendar-template/', 'Free content calendar template'), ('/en/social-media-posts-with-ai/', 'Free social media posts with AI'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/website-grader/', 'Free website grader'), ('/en/website-for-small-business/', 'Small business website design'), ('/en/professional-voicemail-greeting/', 'Professional voicemail greeting')])
 
 # Eigen adres en wensen samen in het veld taak; app.js verstuurt het formulier.

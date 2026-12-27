@@ -53,7 +53,7 @@ body = '''<h2>Waarom social media zo veel tijd kost</h2>
 <p>Een tool die posts schrijft in je huisstijl valt onder het Start-pakket. Met automatisch inplannen en meerdere kanalen is het Pro. Bekijk <a href="/wat-kost-een-ai-tool/">alle pakketten en prijzen</a>, of probeer ook de <a href="/gratis-ai-tool-proberen/">gratis AI-tool voor offertes en klantmails</a>.</p>
 
 <h2>Eerlijk over AI</h2>
-<p>De AI verzint geen acties, prijzen of feiten. Wat niet in je onderwerp staat, komt niet in de post. Volgens de Europese AI-regels is bij gewone marketingteksten die je zelf controleert een AI-label meestal niet nodig, maar beelden die echt lijken en met AI zijn gemaakt moet je wel herkenbaar maken. Daar letten we bij de versie op maat op.</p>'''
+<p>De AI verzint geen acties, prijzen of feiten. Wat niet in je onderwerp staat, komt niet in de post. Volgens de Europese AI-regels is bij gewone marketingteksten die je zelf controleert een AI-label meestal niet nodig, maar beelden die echt lijken en met AI zijn gemaakt, moet je wel herkenbaar maken. Daar letten we bij de versie op maat op.</p>'''
 faq = [("Kan ik met AI gratis social media posts maken?", "Ja. Met deze demo maak je gratis drie posts voor Facebook, Instagram en je Google Bedrijfsprofiel. Je hebt geen account nodig."),
        ("Kan ik de posts direct kopiëren?", "Nee. De demo laat zien wat de tool kan. In de versie op maat krijg je posts in je eigen huisstijl, klaar om in te plannen."),
        ("Schrijft de AI in mijn eigen stijl?", "In de versie op maat wel: de tool leert van je eerdere posts en teksten op je website, zodat het klinkt zoals jij."),

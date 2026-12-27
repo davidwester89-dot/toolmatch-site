@@ -48,7 +48,7 @@ NL = dict(
  inhoud='''<h2>Wat zit er in de contentkalender?</h2>
 <ul><li><strong>Kalender.</strong> 104 regels, twee per week. Per bericht vul je het kanaal, het thema, de tekst en het beeld in.</li><li><strong>Inhaakdagen.</strong> 41 dagen in 2027. De kalender laat zelf zien welke dag eraan komt.</li><li><strong>Ideeën.</strong> 20 onderwerpen die bij bijna elk bedrijf passen.</li><li><strong>Overzicht.</strong> Per maand zie je hoeveel berichten klaarstaan en hoeveel er geplaatst zijn.</li></ul>
 <h2>Hoe maak je een contentkalender?</h2>
-<ol class="stappen"><li><strong>Kies drie of vier thema’s.</strong> Bijvoorbeeld je werk, tips, je team en vragen van klanten.</li><li><strong>Zet vaste dagen vast.</strong> Twee per week is genoeg. Liever dat elke week dan een week lang elke dag.</li><li><strong>Kies je inhaakdagen.</strong> Neem er één of twee per maand die echt bij je bedrijf passen.</li><li><strong>Schrijf een maand vooruit.</strong> Maak alle teksten in één keer. Dat gaat sneller dan elke week opnieuw beginnen.</li><li><strong>Plan de berichten in.</strong> Met Meta Business Suite zet je Instagram en Facebook gratis klaar.</li></ol>
+<ol class="stappen"><li><strong>Kies drie of vier thema’s.</strong> Bijvoorbeeld je werk, tips, je team en vragen van klanten.</li><li><strong>Plaats op vaste dagen.</strong> Twee per week is genoeg. Liever dat elke week dan een week lang elke dag.</li><li><strong>Kies je inhaakdagen.</strong> Neem er één of twee per maand die echt bij je bedrijf passen.</li><li><strong>Schrijf een maand vooruit.</strong> Maak alle teksten in één keer. Dat gaat sneller dan elke week opnieuw beginnen.</li><li><strong>Plan de berichten in.</strong> Met Meta Business Suite zet je Instagram en Facebook gratis klaar.</li></ol>
 <h2>Voorbeeld van een contentkalender</h2>
 <p>Zo ziet januari eruit bij een schildersbedrijf. Het bedrijf is verzonnen.</p>
 <div class="tabel"><table><thead><tr><th>Wanneer</th><th>Bericht</th><th>Thema</th></tr></thead><tbody>
@@ -109,7 +109,7 @@ EN = dict(
       ('Is this content calendar template really free?', 'Yes. Enter your email and you’ll get a message with the download link. There’s no obligation.'),
       ('Does the template work in Google Sheets?', 'Yes. Upload the file to Google Drive and open it with Google Sheets. The dropdowns and formulas keep working.'),
       ('How often should a small business post on social media?', 'Twice a week is a good start. Keeping it up matters more than the number of posts.'),
-      ('Can I use other days than Tuesday and Thursday?', 'Yes. Change the date in the calendar. The day of the week and the key date update with it.'),
+      ('Can I use days other than Tuesday and Thursday?', 'Yes. Change the date in the calendar. The day of the week and the key date update with it.'),
       ('What do you do with my email address?', 'We send you the calendar and delete your address after 30 days. We only keep it longer if you tick the box saying we may email you about help with social media.')],
  meer=[('/en/social-media-packages/', 'Social media packages'), ('/en/social-media-posts-with-ai/', 'Free social media posts with AI'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/website-grader/', 'Free website grader'), ('/en/website-for-small-business/', 'Small business website design')])
 

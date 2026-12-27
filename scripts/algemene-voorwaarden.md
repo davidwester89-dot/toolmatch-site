@@ -1,6 +1,6 @@
 # Algemene voorwaarden ToolMatch
 
-Versie 21, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
+Versie 22, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 ---
 
@@ -229,12 +229,7 @@ Opzeggen kan per e-mail. Betaalde bedragen worden niet terugbetaald.
 
 15.5 ToolMatch streeft naar een goed werkende tool, maar garandeert geen beschikbaarheid, reactietijd of foutloze werking, tenzij dat schriftelijk is afgesproken.
 
-15.6 **Website 30 dagen gratis live.** Voor een website die ToolMatch op proef online zet geldt:
-- ToolMatch zet de website na een ‘ja’ van de klant gratis online, op een adres van ToolMatch of op het eigen domein van de klant als de klant dat zelf koppelt. De proef duurt 30 dagen vanaf de dag dat de site online staat.
-- Tijdens de proef betaalt de klant niets en zit hij nergens aan vast. ToolMatch stuurt 5 dagen voor het einde een herinnering met een betaallink.
-- Betaalt de klant vóór het einde van de proef, dan gaat het abonnement in dat in de herinnering staat: Website Compleet (€49 per maand of €490 per jaar, zoals in artikel 15.7) of Website Zelf (vanaf €179 per jaar, zoals in artikel 15.3). Betaalt hij niet, dan haalt ToolMatch de site offline en eindigt de proef zonder kosten.
-- De proef geldt één keer per bedrijf. Tijdens de proef verwerkt ToolMatch één kleine correctieronde; de site helemaal afmaken met eigen teksten en foto’s valt onder Website Compleet (artikel 15.7).
-- De klant zorgt dat hij de teksten, logo’s en foto’s op de site mag gebruiken. ToolMatch gebruikt daarvoor alleen wat al op de eigen website van de klant staat of wat de klant aanlevert.
+15.6 **Website 30 dagen gratis live.** Dit aanbod doet ToolMatch niet meer. Kreeg een bedrijf het vóór 28 december 2026 van ToolMatch in een e-mail of op een voorbeeldpagina? Dan houdt het dat aanbod, volgens artikel 15.6 van versie 21 van deze voorwaarden.
 
 15.7 **Website Compleet.** ToolMatch maakt de website af met de teksten en foto’s van de klant en verzorgt hosting en onderhoud, voor één maandbedrag (of jaarbedrag) zonder opstartkosten. De klant betaalt vanaf de bestelling. Bij betaling per maand geldt geen minimale looptijd: de klant kan op elk moment per e-mail opzeggen en het abonnement eindigt aan het einde van de betaalde maand. Bij betaling per jaar gelden artikel 15.3 en 15.9. Dit geldt ook voor de pakketten Website + AI (Website Compleet met AI-assistent en offerte- of waardebepalingstool) en Website + AI + telefoon (ook met de telefoonassistent, waarvoor daarnaast artikel 15.8 geldt). Wat in een pakket zit, kan de klant niet los opzeggen; overstappen naar een groter pakket kan altijd.
 
@@ -252,13 +247,7 @@ Opzeggen kan per e-mail. Betaalde bedragen worden niet terugbetaald.
 - Het aanbod geldt één keer per bedrijf en komt niet bovenop artikel 15.6 of de gratis maand uit artikel 5.7.
 - Kreeg een bedrijf vóór 28 december 2026 van ToolMatch een e-mail of voorbeeldpagina met het eerdere aanbod (de eerste drie maanden gratis, ook bij betaling per maand)? Dan houdt het dat aanbod, zoals het in die e-mail stond en volgens artikel 15.9 van versie 20 van deze voorwaarden.
 
-15.10 **Belgarantie.** Zolang ToolMatch dit aanbod doet, geldt voor een installateur, aannemer of ander bouwbedrijf die het pakket Website + AI + telefoon afneemt met de belgarantie, naast artikel 15.7 en 15.8:
-- De klant betaalt niets tot de telefoonassistent 10 gesprekken voor hem heeft opgevangen. Een opgevangen gesprek is een gesprek van minimaal 30 seconden dat de telefoonassistent met een beller voert.
-- Vanaf de kalendermaand na het tiende opgevangen gesprek betaalt de klant de pakketprijs per maand. Er geldt geen minimale looptijd: de klant kan op elk moment per e-mail opzeggen tegen het einde van de lopende kalendermaand.
-- Heeft de telefoonassistent drie maanden na livegang nog geen 10 gesprekken opgevangen, dan kan de klant kosteloos stoppen. Wil hij doorgaan, dan begint de betaling in de maand daarna.
-- Tot de betaling begint, zitten 100 belminuten per kalendermaand in het pakket; voor extra minuten geldt artikel 15.8.
-- ToolMatch houdt het aantal opgevangen gesprekken bij en laat de klant op verzoek zien hoeveel het er zijn.
-- De belgarantie geldt één keer per bedrijf en komt niet bovenop artikel 15.6, 15.9 of de gratis maand uit artikel 5.7.
+15.10 **Belgarantie.** Dit aanbod (pas betalen na 10 opgevangen gesprekken) doet ToolMatch niet meer. Kreeg een bedrijf het vóór 28 december 2026 van ToolMatch in een e-mail of op een voorbeeldpagina? Dan houdt het dat aanbod, volgens artikel 15.10 van versie 21 van deze voorwaarden.
 
 15.11 **Leadgeneratie.** Voor een abonnement op leadgeneratie geldt in plaats van artikel 15.3:
 - ToolMatch levert elke betaalde maand een lijst met 50 bedrijven die voldoen aan de eisen die vooraf schriftelijk zijn afgesproken, met per bedrijf een voorbeeldbericht. Het zijn koude leads: de bedrijven hebben niet om contact gevraagd. Zijn er minder passende bedrijven te vinden, dan laat ToolMatch dat weten en betaalt de klant naar verhouding minder.

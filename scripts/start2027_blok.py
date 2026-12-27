@@ -18,11 +18,10 @@ def blok(nl, href, href2):
             f'<p style="margin:0 0 16px;font-size:15.5px;line-height:1.55;color:#e9efe9">{p}</p>'
             f'<p style="margin:0;display:flex;gap:16px;flex-wrap:wrap;align-items:center"><a class="btn" href="{href}"{extra} data-klik="s27-blok" style="background:#5be07a;color:#121315">{b}</a>'
             f'<a href="{href2}" style="color:#5be07a;font-weight:600">{b2} →</a></p></aside><!--/s27-->')
+# Home staat er sinds 27-12-2026 niet meer bij: daar zit het startaanbod in de prijskaart (scripts/prijskaart.py)
 DOEL = [  # pagina, NL?, invoegen vóór dit stuk, knop, tweede link
-    ("index.html", True, '<section class="plain" id="prijzen">', "/website-maken/?start=1", "/start-2027/"),
     ("prijzen/index.html", True, "<h2>Wat heb je nodig?</h2>", "/website-maken/?start=1", "/start-2027/"),
     ("website-maken/index.html", True, '<h2 id="pakketten">', "#live", "/start-2027/"),
-    ("en/index.html", False, '<section class="plain" id="pricing">', "/en/start-2027/#aanmelden", "/en/start-2027/"),
     ("en/pricing/index.html", False, "<h2>What do you need?</h2>", "/en/start-2027/#aanmelden", "/en/start-2027/"),
     ("en/website-builder/index.html", False, '<h2 id="plans-done">', "/en/start-2027/#aanmelden", "/en/start-2027/"),
 ]

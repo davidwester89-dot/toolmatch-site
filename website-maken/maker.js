@@ -528,7 +528,7 @@ const ccBewaar = (besteld) => {
 if (BESTEL) {
   document.body.classList.add("bestelmodus"); document.title = "Bestellen | ToolMatch";
   const kop = document.createElement("div"); kop.className = "bm-kop";
-  kop.innerHTML = '<a class="bm-terug" href="javascript:history.back()">← Terug naar je website</a><ol class="bm-stap"><li class="ok"><span>1</span>Je website</li><li class="on"><span>2</span>Bestellen</li><li><span>3</span>Betalen</li></ol><h1>Bestel je website</h1><p class="bm-wie"><span id="bm-naam"></span> <button type="button" class="bm-bekijk" id="bm-bekijk">Bekijk je website</button></p>';
+  kop.innerHTML = '<a class="bm-terug" href="javascript:history.back()">Terug naar je website</a><ol class="bm-stap"><li class="ok"><span>1</span>Je website</li><li class="on"><span>2</span>Bestellen</li><li><span>3</span>Betalen</li></ol><h1>Bestel je website</h1><p class="bm-wie"><span id="bm-naam"></span> <button type="button" class="bm-bekijk" id="bm-bekijk">Bekijk je website</button></p>';
   const doc = document.querySelector(".doc"); doc.prepend(kop);
   $("bm-bekijk").addEventListener("click", () => { if (window.WMVoorbeeld) window.open("/voorbeeld/" + window.WMVoorbeeld + "/", "_blank", "noopener"); else vol(); });
   const zetNaam = () => { const n = $("wm-naam").value.trim(); $("bm-naam").textContent = n ? "Voor " + n + "." : ""; };

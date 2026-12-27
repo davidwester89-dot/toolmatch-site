@@ -168,6 +168,16 @@ if ("IntersectionObserver" in window) {
   document.querySelectorAll(".cta-reveal").forEach(c => c.classList.add("on"));
 }
 
+// Menu op telefoon en tablet
+(function () {
+  const k = document.querySelector(".menuknop"), m = document.getElementById("menu"); if (!k || !m) return;
+  const zetMenu = open => { m.classList.toggle("open", open); k.setAttribute("aria-expanded", open ? "true" : "false"); };
+  k.addEventListener("click", () => zetMenu(!m.classList.contains("open")));
+  m.addEventListener("click", e => { if (e.target.closest("a")) zetMenu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && m.classList.contains("open")) { zetMenu(false); k.focus(); } });
+  document.addEventListener("click", e => { if (!e.target.closest("header.top")) zetMenu(false); });
+})();
+
 // Knoppen vullen het formulier alvast in
 const zet = (id, v) => { const el = document.getElementById(id); if (el && v) el.value = v; };
 document.querySelectorAll("[data-branche]").forEach(a => a.addEventListener("click", () => zet("branche", a.dataset.branche)));
@@ -242,7 +252,7 @@ document.addEventListener("click", e => {
 const form = document.getElementById("form"), msg = document.getElementById("msg");
 if (form) form.addEventListener("submit", async e => {
   e.preventDefault();
-  if (!form.checkValidity()) { msg.textContent = EN ? "Please fill in the required fields and tick the privacy box." : "Vul de verplichte velden in en vink de privacyverklaring aan."; msg.style.color = "#ff8a8a"; return; }
+  if (!form.checkValidity()) { msg.textContent = EN ? "Please fill in the required fields and tick the privacy box." : "Vul de verplichte velden in en vink de privacyverklaring aan."; msg.style.color = "#b3261e"; return; }
   const data = Object.fromEntries(new FormData(form));
   delete data.soort; // alleen de keuzeknoppen op home; het veld pakket telt
   if (!data.bedrijf) data.bedrijf = (String(data.email || "").split("@")[1] || "-").slice(0, 80);
@@ -260,7 +270,7 @@ if (form) form.addEventListener("submit", async e => {
     msg.style.color = getComputedStyle(document.documentElement).getPropertyValue("--c-acc").trim()||"#1d7a3a";
     msg.textContent = form.dataset.dank || (/^Website/.test(data.pakket || "") ? (EN ? "Thank you! You'll hear from us within 1 working day." : "Dank je! Je hoort binnen 1 werkdag van ons.") : 0) || (EN ? "Thank you! You'll hear from us within 48 hours, with your demo." : "Dank je! Je hoort binnen 48 uur van ons, met je demo.");
   } catch (err) {
-    msg.style.color = "#ff8a8a";
+    msg.style.color = "#b3261e";
     msg.textContent = EN ? "Sending failed. Please email us at info@toolmatch.nl, or try again later." : "Versturen lukte niet. Mail ons op info@toolmatch.nl of probeer het later nog eens.";
   }
 });
@@ -268,7 +278,7 @@ if (form) form.addEventListener("submit", async e => {
 /* Huisstijl v2: inschuiven bij scrollen + lichtvlek op kaarten */
 (function(){
   if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var els=document.querySelectorAll('.block,.step,.plan,.trust .tile,section.plain h2,.formbox');
+  var els=document.querySelectorAll('.block,.trust .tile');
   var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
   els.forEach(function(e){if(e.getBoundingClientRect().top>innerHeight){e.classList.add('rv');io.observe(e)}});
   document.addEventListener('pointermove',function(e){var t=e.target.closest&&e.target.closest('.tile,.plan,.step');if(!t)return;var r=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-r.left)+'px');t.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
@@ -351,21 +361,18 @@ try {
     b.className = "s27-balk";
     b.setAttribute("role", "region");
     b.setAttribute("aria-label", en ? "Start 2027 offer" : "Startaanbod 2027");
-    b.style.cssText = "background:#121315;color:#e9efe9;font:500 14px/1.45 Inter,Arial,sans-serif;padding:9px 44px 9px 16px;text-align:center;position:relative";
     var t = document.createElement("span");
     var kort = window.innerWidth < 700;
     t.innerHTML = en
-      ? (kort ? '<b style="color:#5be07a">Start 2027 right:</b> first 3 months free. ' : '<b style="color:#5be07a">Start 2027 right:</b> order your website now and pay nothing for the first 3 months. After that you only continue if you say yes. ')
-      : (kort ? '<b style="color:#5be07a">Start 2027 goed:</b> eerste 3 maanden gratis. ' : '<b style="color:#5be07a">Start 2027 goed:</b> bestel nu je website en betaal de eerste 3 maanden niets. Daarna alleen door als jij ja zegt. ');
+      ? (kort ? '<b>Start 2027 right:</b> first 3 months free. ' : '<b>Start 2027 right:</b> order your website now and pay nothing for the first 3 months. After that you only continue if you say yes. ')
+      : (kort ? '<b>Start 2027 goed:</b> eerste 3 maanden gratis. ' : '<b>Start 2027 goed:</b> bestel nu je website en betaal de eerste 3 maanden niets. Daarna alleen door als jij ja zegt. ');
     var a = document.createElement("a");
     a.href = en ? "/en/start-2027/" : (p.indexOf("/website-maken/") === 0 ? "#live" : "/website-maken/?start=1");
     if (!en && p.indexOf("/website-maken/") === 0) a.setAttribute("data-wm-pakket", "Website afmaken per maand");
-    a.textContent = en ? (kort ? "See offer →" : "See the offer →") : (kort ? "Bekijk →" : "Bestel met startaanbod →");
-    a.style.cssText = "color:#5be07a;font-weight:700;white-space:nowrap";
+    a.textContent = en ? (kort ? "See offer" : "See the offer") : (kort ? "Bekijk" : "Bestel met startaanbod");
     a.addEventListener("click", function () { if (window.ktKlik) ktKlik("s27-balk", location.hostname + p, ""); });
     var x = document.createElement("button");
     x.type = "button"; x.textContent = "×"; x.setAttribute("aria-label", en ? "Close" : "Sluiten");
-    x.style.cssText = "position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#9aa39c;font-size:20px;line-height:1;cursor:pointer;padding:4px 8px";
     x.addEventListener("click", function () { b.remove(); try { sessionStorage.setItem("s27-weg", "1"); } catch (e) {} });
     t.appendChild(a); b.appendChild(t); b.appendChild(x);
     var h = document.querySelector("header"); if (h && h.parentNode) h.parentNode.insertBefore(b, h); else document.body.insertBefore(b, document.body.firstChild);

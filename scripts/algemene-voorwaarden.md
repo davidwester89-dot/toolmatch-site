@@ -1,6 +1,6 @@
 # Algemene voorwaarden ToolMatch
 
-Versie 19, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
+Versie 20, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 ---
 
@@ -265,6 +265,14 @@ Opzeggen kan per e-mail. Betaalde bedragen worden niet terugbetaald.
 - De klant betaalt per maand vooruit. Er geldt geen minimale looptijd: de klant kan op elk moment per e-mail opzeggen en het abonnement eindigt aan het einde van de betaalde maand.
 - Voldoet een bedrijf niet aan de afgesproken eisen en meldt de klant dat binnen 14 dagen na levering, dan levert ToolMatch een ander bedrijf. ToolMatch garandeert geen aantal reacties, afspraken of klanten.
 - De klant gebruikt de lijst alleen voor zijn eigen bedrijf en verkoopt of deelt die niet. De klant is zelf verantwoordelijk voor de manier waarop hij de bedrijven benadert en houdt zich aan de Telecommunicatiewet en de AVG, ook bij bellen en e-mailen. Vraagt een bedrijf om niet meer benaderd te worden, dan stopt de klant daarmee en geeft hij dat door aan ToolMatch.
+
+15.12 **Website overnemen na opzegging.** Een klant met een website-abonnement (Website Zelf of een pakket uit artikel 15.7, ook via artikel 15.9 of 15.10) kan de website bij opzegging overnemen. In aanvulling op artikel 14.5 geldt dan:
+- De klant vraagt de overname per e-mail aan, uiterlijk 30 dagen nadat de website offline is gegaan. Alle eerdere facturen zijn dan betaald.
+- De overname kost eenmalig €490 exclusief btw (bij een abonnement in dollars: $490). ToolMatch levert de kopie binnen 14 dagen na ontvangst van de betaling.
+- De kopie bestaat uit de pagina’s, teksten, beelden en vormgeving zoals die op de laatste dag online stonden, als bestanden die de klant bij een gewone webhostingpartij kan plaatsen.
+- Niet inbegrepen zijn hosting, onderhoud, het overzetten, het versturen van formulieren, de AI-assistent, de offerte- of waardebepalingstool en de telefoonassistent. Die onderdelen stoppen aan het einde van het abonnement.
+- Na betaling mag de klant de kopie voor onbepaalde tijd gebruiken en aanpassen voor zijn eigen bedrijf, en dat ook door een ander laten doen. In afwijking van artikel 13.2 mag hij de kopie met zijn bedrijf overdragen. Hij mag de kopie niet als website of ontwerp aan anderen doorverkopen. Op lettertypen, foto’s en software van derden blijven de voorwaarden van die derden van toepassing.
+- ToolMatch levert de kopie zoals de website op dat moment is en werkt hem daarna niet meer bij.
 
 ## Artikel 16. Opschorting en beëindiging
 

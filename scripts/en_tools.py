@@ -171,7 +171,7 @@ def social():
 '''
     body = nl_css("/social-media-posts-maken/") + demo + '''
   <h2>Why social media takes so much time</h2>
-  <p>Posting something looks quick, but every time you have to think of what to say, put it in the right tone, choose an image and write it differently for each channel. For a small business it often slips. Yet the businesses that regularly show what they do stay top of mind and are found more often on Google.</p>
+  <p>Posting something looks quick, but every time you have to think of what to say, put it in the right tone, choose an image and write it differently for each channel. So it often slips. Yet the businesses that regularly show what they do stay top of mind and are found more often on Google.</p>
   <p>With this tool you type in a few words what it is about. The AI turns it into three posts, each suited to its channel, in your own branding.</p>
   ''' + CTA("soc") + '''
   <h2>What does the tool create?</h2>

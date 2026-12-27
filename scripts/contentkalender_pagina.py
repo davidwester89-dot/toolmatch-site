@@ -71,7 +71,7 @@ NL = dict(
       ('Is deze contentkalender echt gratis?', 'Ja. Je vult je e-mailadres in en krijgt een mail met de downloadlink. Je zit nergens aan vast.'),
       ('Werkt de kalender ook in Google Sheets?', 'Ja. Zet het bestand in Google Drive en open het met Google Spreadsheets. De keuzelijsten en berekeningen blijven werken.'),
       ('Wat is een inhaakkalender?', 'Dat is een lijst met feestdagen en themadagen waar je een bericht over kunt maken, zoals Moederdag, Prinsjesdag of Dierendag. In onze contentkalender zit een inhaakkalender voor 2027.'),
-      ('Hoe vaak moet je iets plaatsen op social media?', 'Voor een klein bedrijf is twee keer per week een goed begin. Belangrijker dan het aantal is dat je het volhoudt.'),
+      ('Hoe vaak moet je iets plaatsen op social media?', 'Twee keer per week is een goed begin. Belangrijker dan het aantal is dat je het volhoudt.'),
       ('Kan ik andere dagen kiezen dan dinsdag en donderdag?', 'Ja. Pas de datum aan in de kalender. De dag van de week en de inhaakdag veranderen dan mee.'),
       ('Wat doen jullie met mijn e-mailadres?', 'We sturen je de kalender en wissen je adres na 30 dagen. Alleen als je aanvinkt dat we je mogen mailen over hulp bij social media, bewaren we het langer.')],
  meer=[('/social-media-uitbesteden/', 'Social media uitbesteden'), ('/social-media-posts-maken/', 'Gratis social media posts maken'), ('/google-bedrijfsprofiel/', 'Google Bedrijfsprofiel'), ('/website-check/', 'Gratis website check'), ('/website-laten-maken/', 'Website laten maken')])
@@ -108,7 +108,7 @@ EN = dict(
  faq=[('What is a content calendar?', 'A content calendar is an overview of all the posts you’re going to publish. For each post it shows when it goes live, on which channel, what it’s about and whether it’s ready.'),
       ('Is this content calendar template really free?', 'Yes. Enter your email and you’ll get a message with the download link. There’s no obligation.'),
       ('Does the template work in Google Sheets?', 'Yes. Upload the file to Google Drive and open it with Google Sheets. The dropdowns and formulas keep working.'),
-      ('How often should a small business post on social media?', 'Twice a week is a good start. Keeping it up matters more than the number of posts.'),
+      ('How often should a business post on social media?', 'Twice a week is a good start. Keeping it up matters more than the number of posts.'),
       ('Can I use days other than Tuesday and Thursday?', 'Yes. Change the date in the calendar. The day of the week and the key date update with it.'),
       ('What do you do with my email address?', 'We send you the calendar and delete your address after 30 days. We only keep it longer if you tick the box saying we may email you about help with social media.')],
  meer=[('/en/social-media-packages/', 'Social media packages'), ('/en/social-media-posts-with-ai/', 'Free social media posts with AI'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/website-grader/', 'Free website grader'), ('/en/website-for-small-business/', 'Small business website design')])

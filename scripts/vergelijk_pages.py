@@ -66,7 +66,7 @@ page("en", "/en/assistant/chatbase-alternative/", "/assistent/chatbase-alternati
      "A Chatbase alternative with zero set-up", "Joris Veenstra",
      "Looking for an alternative to Chatbase? The ToolMatch assistant reads your website by itself, answers customer questions with your own information and never makes up prices. It costs from $49 per month, or $490 per year with the first month free.",
      EN_TABEL + "  <h2>Switching from Chatbase in three steps</h2>" + ol(EN_STEPS),
-     [("What is a good alternative to Chatbase?", 'The <a href="/en/assistant/">ToolMatch assistant</a> is built for small businesses that want a chatbot without set-up work. You try it free with your own website, without an account.'),
+     [("What is a good alternative to Chatbase?", 'The <a href="/en/assistant/">ToolMatch assistant</a> is built for businesses that want a chatbot without set-up work. You try it free with your own website, without an account.'),
       ("Is it cheaper than Chatbase?", "Chatbase's entry plan is $40 per month, our Basic is $49. On the mid plan and without branding you pay less with us: Plus is $89 per month, Chatbase Basic $150, and removing the Chatbase branding costs an extra $99 per month there."),
       ("Can I bring my Chatbase settings?", "There is no need. The assistant reads your website itself. Answers that aren't on your site can be added through the weekly email with open questions."),
       ("Does it work on the same websites?", "Yes. On any site where you can paste one line of code: WordPress, WooCommerce, Shopify, Wix, Squarespace, Webflow and custom sites."),

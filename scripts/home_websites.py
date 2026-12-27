@@ -312,7 +312,7 @@ def schema(s, t):
     for g in d["@graph"]:
         if g["@type"] == "ProfessionalService":
             g["priceRange"] = "$49 - $590+ per month" if en else "€49 - €590+ per maand"
-            g["description"] = ("Websites, custom tools and AI assistants for small businesses worldwide." if en else
+            g["description"] = ("Websites, custom tools and AI assistants for businesses worldwide." if en else
                                 "Websites, tools op maat en AI-assistenten voor het mkb in Nederland en Vlaanderen.")
             if "knowsAbout" in g:
                 g["knowsAbout"] = ["website laten maken", "webdesign", "website onderhoud"] + g["knowsAbout"]

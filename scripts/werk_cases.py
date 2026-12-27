@@ -10,31 +10,31 @@ from apparaten import macbook, iphone
 from schil import alles as schil
 
 M = '/media/werk/'
-# kleur = bovenkant van de site op de telefoon; licht = lichte site (donkere statusbalk); v = versie van vernieuwde beelden; tegel = twee telefoons op de kaart. Stijl: apple.css en pagina.css
+# kleur = bovenkant van de site op de telefoon, loopt door in de statusbalk; licht = lichte site (donkere tekens in de statusbalk); v = versie van vernieuwde beelden; tegel = twee telefoons op de kaart. Stijl: apple.css en pagina.css
 P = {
 'van-langen-art': dict(adres='vanlangenart.nl', live={'nl': 'https://vanlangenart.nl/', 'en': 'https://vanlangenart.nl/'},
- kleur='#0a1a17', pc=('van-langen-art-galerie', '?v=2', False),
- tegel=(('van-langen-art-mobiel-780.webp?v=2', {'nl': 'Een schilderij op de website van Van Langen Art', 'en': 'A painting on the Van Langen Art website'}), ('van-langen-art-tel3-780.webp', {'nl': 'Galerie van Van Langen Art op een telefoon', 'en': 'Van Langen Art gallery on a phone'})),
-  tel=('van-langen-art-tel2-780.webp', 'van-langen-art-mobiel-780.webp?v=2', 'van-langen-art-tel3-780.webp'), teltaal=(),
+ kleur='#fcfaf6', pc=('van-langen-art-home', '?v=2', False),
+ tegel=(('van-langen-art-mobiel-780.webp?v=3', {'nl': 'De website van Van Langen Art op een telefoon', 'en': 'The Van Langen Art website on a phone'}), ('van-langen-art-tel2-780.webp?v=2', {'nl': 'Een schilderij boven een bank op de website van Van Langen Art', 'en': 'A painting above a sofa on the Van Langen Art website'})),
+  tel=('van-langen-art-tel2-780.webp?v=2', 'van-langen-art-mobiel-780.webp?v=3', 'van-langen-art-tel3-780.webp?v=2'), licht=True, v='?v=2',
  nl=dict(naam='Van Langen Art', label='Door ons gemaakt', h1='Website voor Van Langen Art',
   lead='Peter en Lia van Langen schilderen. Wij maakten hun website, met een galerie, een verkoopoverzicht, hun exposities en een blog.',
-  pcalt='Galerie op de website van Van Langen Art in de browser van een laptop',
-  rijen=[('van-langen-art-stijl', 0, 'Een eigen gezicht', 'Peter en Lia houden van art deco. Daarom kreeg de site donkergroen, goud en strakke lijnen, met een getekend portret van hen samen als logo.', 'Getekend portret van Peter en Lia van Langen als logo in goud op donkergroen'),
-         ('van-langen-art-wand', 0, 'Het werk staat voorop', 'De galerie toont de schilderijen met titel, techniek en maat. Wie een werk aanklikt, ziet het groot.', 'Drie schilderijen van Peter en Lia van Langen in gouden lijsten'),
+  pcalt='Homepage van Van Langen Art met schilderijen aan een museumwand, in de browser van een laptop',
+  rijen=[('van-langen-art-wand', 0, 'Het werk staat voorop', 'De homepage begint als een zaal in een museum, met de schilderijen naast elkaar aan de wand. Wie er een aanklikt, ziet meteen de titel, de maat en de prijs.', 'Vijf schilderijen van Peter en Lia van Langen aan een museumwand, met een bankje ervoor'),
+         ('van-langen-art-kamer', 0, 'Eerst zien hoe het hangt', 'Bezoekers hangen een schilderij boven een bank en kiezen de kleur van hun muur. Zo zien ze meteen hoe groot het is en of het bij hun kamer past.', 'Schilderij boven een bank in een kamer met een groene muur'),
          ('van-langen-art-prijzen', 0, 'Te koop, met alle gegevens erbij', 'Bezoekers zoeken op titel, maker of maat en zien bij de meeste werken meteen de prijs. Vragen gaan via één knop naar hun mail.', 'Schilderijen te koop met titel, techniek, maat en prijs')],
   telh='Ook goed op je telefoon', telt='Elk schilderij dat te koop is, heeft een eigen pagina. Die leest prettig op een klein scherm en is makkelijk door te sturen.',
   nah='Wat we blijven doen', nat='Nieuwe stukken komen erbij en prijzen worden bijgewerkt. We schrijven ook blogs over hun werk en hun exposities. Peter en Lia hoeven de site niet zelf te onderhouden.',
-  telalt=('Homepage op een telefoon', 'Pagina van één schilderij op een telefoon', 'Schilderijen te koop op een telefoon'),
+  telalt=('Schilderij boven een bank op een telefoon', 'Homepage op een telefoon', 'Pagina van één schilderij op een telefoon'),
   kaart='De website van schilders Peter en Lia van Langen, met galerie, verkoopoverzicht en blog.'),
  en=dict(naam='Van Langen Art', label='Built by us', h1='The Van Langen Art website',
   lead='Peter and Lia van Langen are painters. We built their website, with a gallery, a page of paintings for sale, their exhibitions and a blog. The site is in Dutch.',
-  pcalt='Gallery on the Van Langen Art website in a laptop browser',
-  rijen=[('van-langen-art-stijl', 0, 'A look of its own', 'Peter and Lia love art deco. So the site is dark green and gold with crisp lines, and a line drawing of the two of them as the logo.', 'Line drawing of Peter and Lia van Langen as a gold logo on dark green'),
-         ('van-langen-art-wand', 0, 'The paintings come first', 'The gallery shows each painting with its title, technique and size. Click a painting to see it large.', 'Three paintings by Peter and Lia van Langen in gold frames'),
+  pcalt='Van Langen Art homepage with paintings on a museum wall, in a laptop browser',
+  rijen=[('van-langen-art-wand', 0, 'The paintings come first', 'The homepage opens like a room in a museum, with the paintings side by side on the wall. Click one and you see its title, size and price.', 'Five paintings by Peter and Lia van Langen on a museum wall, with a bench in front'),
+         ('van-langen-art-kamer', 0, 'See how it looks at home', 'Visitors hang a painting above a sofa and pick a wall color. That way they see how big it is and whether it suits their room.', 'Painting above a sofa in a room with a green wall'),
          ('van-langen-art-prijzen', 0, 'For sale, with all the details', 'Visitors search by title, maker or size and see the price of most works straight away. One button sends a question to their inbox.', 'Paintings for sale with title, technique, size and price')],
   telh='Just as good on a phone', telt='Every painting for sale has its own page. It reads well on a small screen and is easy to share.',
   nah='What we keep doing', nat='New pieces are added and prices are updated. We also write blog posts about their work and their exhibitions. Peter and Lia don’t have to maintain the site themselves.',
-  telalt=('Homepage on a phone', 'Page for a single painting on a phone', 'Paintings for sale on a phone'),
+  telalt=('Painting above a sofa on a phone', 'Homepage on a phone', 'Page for a single painting on a phone'),
   kaart='The website of painters Peter and Lia van Langen, with a gallery, paintings for sale and a blog.')),
 'goodfellas': dict(adres='goodfellassimracing.nl', live={'nl': 'https://www.goodfellassimracing.nl/', 'en': 'https://www.goodfellassimracing.nl/en/'},
  kleur='#0b0f10', pc=('goodfellas-home', '', True),
@@ -68,7 +68,7 @@ P = {
   telalt=('Calculator on a phone', 'Goodfellas homepage on a phone', 'Goodfellas shop on a phone'),
   kaart='A website with calculators, guides, news and a shop. Shown 53,900 times on Google in three months.')),
 'simracingmatch': dict(adres='simracingmatch.com', live={'nl': 'https://simracingmatch.com/', 'en': 'https://simracingmatch.com/'},
- kleur='#101118', pc=('simracingmatch-home', '?v=2', False),
+ kleur='#fff', pc=('simracingmatch-home', '?v=2', False),
  tegel=(('simracingmatch-mobiel-780.webp?v=2', {'nl': 'De website van SimracingMatch op een telefoon', 'en': 'The SimracingMatch website on a phone'}), ('simracingmatch-stuur-780.webp', {'nl': 'Keuzehulp voor een stuur op SimracingMatch', 'en': 'Wheel finder on SimracingMatch'})),
   tel=('simracingmatch-tel2-780.webp?v=2', 'simracingmatch-mobiel-780.webp?v=2', 'simracingmatch-tel3-780.webp?v=2'), licht=True, v='?v=2', google='simracingmatch-google',
  nl=dict(naam='SimracingMatch', label='Ons eerste internationale project', h1='SimracingMatch, ons eerste internationale project',
@@ -114,7 +114,7 @@ def pc(slug, taal, sizes, lui='loading="lazy"', alt=None):
 
 def tel(slug, taal, i, lui='loading="lazy"', alt=None):
     p = P[slug]; f = p['tel'][i].format(t='-en' if taal == 'en' else '')
-    return iphone(f'<img src="{M}{f}" width="780" height="1600" {lui} decoding="async" alt="{p[taal]["telalt"][i] if alt is None else alt}">', "#fff" if p.get("licht") else p["kleur"], p.get("licht", False))
+    return iphone(f'<img src="{M}{f}" width="780" height="1600" {lui} decoding="async" alt="{p[taal]["telalt"][i] if alt is None else alt}">', p["kleur"], p.get("licht", False))
 
 def tekst(slug, taal):
     t = P[slug][taal]
@@ -124,7 +124,7 @@ def kaart(slug, taal, donker=False):
     """Tegel met twee telefoons. Van een rij is de eerste donker en de tweede licht."""
     p = P[slug]
     tels = ''.join(iphone(f'<img src="{M}{f.format(t="-en" if taal == "en" else "")}" width="780" height="1600" loading="lazy" decoding="async" alt="{alt[taal]}">',
-                          "#fff" if p.get("licht") else p["kleur"], p.get("licht", False)) for f, alt in p["tegel"])
+                          p["kleur"], p.get("licht", False)) for f, alt in p["tegel"])
     return f'<a class="wk{" donker" if donker else ""}" href="{url(slug, taal)}">{tekst(slug, taal)}<figure class="wk-vlak">{tels}</figure></a>'
 
 def rij(slugs, taal): return '<div class="wk-rij">' + ''.join(kaart(x, taal, i == 0) for i, x in enumerate(slugs)) + '</div>'

@@ -364,8 +364,8 @@ try {
     var t = document.createElement("span");
     var kort = window.innerWidth < 700;
     t.innerHTML = en
-      ? (kort ? '<b>Start 2027 right:</b> first 3 months free. ' : '<b>Start 2027 right:</b> order your website now and pay nothing for the first 3 months. After that you only continue if you say yes. ')
-      : (kort ? '<b>Start 2027 goed:</b> eerste 3 maanden gratis. ' : '<b>Start 2027 goed:</b> bestel nu je website en betaal de eerste 3 maanden niets. Daarna alleen door als jij ja zegt. ');
+      ? (kort ? '<b>Start 2027 right:</b> first 3 months free. ' : '<b>Start 2027 right:</b> order your website now and pay nothing for the first 3 months. ')
+      : (kort ? '<b>Start 2027 goed:</b> eerste 3 maanden gratis. ' : '<b>Start 2027 goed:</b> bestel nu je website en betaal de eerste 3 maanden niets. ');
     var a = document.createElement("a");
     a.href = en ? "/en/start-2027/" : (p.indexOf("/website-maken/") === 0 ? "#live" : "/website-maken/?start=1");
     if (!en && p.indexOf("/website-maken/") === 0) a.setAttribute("data-wm-pakket", "Website afmaken per maand");

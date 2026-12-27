@@ -7,7 +7,7 @@ import glob, re, sys
 from pathlib import Path
 
 APPLE_V, HOME_V, PAGINA_V = "2", "3", "1"    # apple.css, home.css, pagina.css
-APP_V, PRIJS_V = "20261229", "2"             # app.js, prijs.js
+APP_V, PRIJS_V = "20261230", "2"             # app.js, prijs.js
 sys.path.insert(0, str(Path(__file__).parent))
 from apparaten import iphone
 

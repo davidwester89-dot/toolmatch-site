@@ -91,7 +91,7 @@ NL = dict(
       ('Gebruiken jullie AI?', 'Ja, AI helpt bij het schrijven. We lezen elk bericht na en verzinnen geen acties, prijzen of klantverhalen. Jij keurt alles goed voordat het online gaat.'),
       ('Waar halen jullie de onderwerpen vandaan?', 'Van je website en uit wat je ons doorgeeft, zoals een klus, een nieuwe collega of een vraag die klanten vaak stellen. Eén mail per maand is genoeg.'),
       ('Krijg ik hier meer klanten door?', 'Dat kunnen we niet beloven. Met vaste berichten zien mensen dat je bedrijf actief is en wat je maakt. Hoeveel aanvragen dat oplevert, verschilt per bedrijf.')],
- meer=[('/contentkalender/', 'Gratis contentkalender 2027'), ('/social-media-posts-maken/', 'Gratis social media posts maken'), ('/google-bedrijfsprofiel/', 'Google Bedrijfsprofiel'), ('/website-check/', 'Gratis website check'), ('/website-laten-maken/', 'Website laten maken'), ('/voicemail-inspreken/', 'Voicemail inspreken'), ('/telefoonservice-voor-bedrijven/', 'Telefoonservice voor bedrijven')])
+ meer=[('/contentkalender/', 'Gratis contentkalender 2027'), ('/social-media-posts-maken/', 'Gratis social media posts maken'), ('/google-bedrijfsprofiel/', 'Google Bedrijfsprofiel'), ('/leadgeneratie/', 'Leadgeneratie voor B2B'), ('/website-check/', 'Gratis website check'), ('/website-laten-maken/', 'Website laten maken'), ('/voicemail-inspreken/', 'Voicemail inspreken'), ('/telefoonservice-voor-bedrijven/', 'Telefoonservice voor bedrijven')])
 
 EN = dict(
  lang='en', pad='/en/social-media-packages/', alt='/social-media-uitbesteden/', auteur='Eva Dijkstra',
@@ -138,7 +138,7 @@ EN = dict(
       ('Do you use AI?', 'Yes, AI helps with the writing. We read every post and never make up promotions, prices or customer stories. You approve everything before it goes online.'),
       ('Where do the topics come from?', 'From your website and from what you tell us, such as a job, a new colleague or a question customers often ask. One email a month is enough.'),
       ('Will this get me more customers?', 'We can’t promise that. Regular posts show people that your business is active and what you make. How many inquiries that brings varies by business.')],
- meer=[('/en/content-calendar-template/', 'Free content calendar template'), ('/en/social-media-posts-with-ai/', 'Free social media posts with AI'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/website-grader/', 'Free website grader'), ('/en/website-for-small-business/', 'Small business website design'), ('/en/professional-voicemail-greeting/', 'Professional voicemail greeting')])
+ meer=[('/en/content-calendar-template/', 'Free content calendar template'), ('/en/social-media-posts-with-ai/', 'Free social media posts with AI'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/lead-generation-for-small-business/', 'Lead generation for small business'), ('/en/website-grader/', 'Free website grader'), ('/en/website-for-small-business/', 'Small business website design'), ('/en/professional-voicemail-greeting/', 'Professional voicemail greeting')])
 
 # Eigen adres en wensen samen in het veld taak; app.js verstuurt het formulier.
 JS = '''<script>

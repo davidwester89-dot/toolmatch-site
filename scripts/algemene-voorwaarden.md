@@ -1,6 +1,6 @@
 # Algemene voorwaarden ToolMatch
 
-Versie 18, 26 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
+Versie 19, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 ---
 
@@ -259,6 +259,12 @@ Opzeggen kan per e-mail. Betaalde bedragen worden niet terugbetaald.
 - Tot de betaling begint, zitten 100 belminuten per kalendermaand in het pakket; voor extra minuten geldt artikel 15.8.
 - ToolMatch houdt het aantal opgevangen gesprekken bij en laat de klant op verzoek zien hoeveel het er zijn.
 - De belgarantie geldt één keer per bedrijf en komt niet bovenop artikel 15.6, 15.9 of de gratis maand uit artikel 5.7.
+
+15.11 **Leadgeneratie.** Voor een abonnement op leadgeneratie geldt in plaats van artikel 15.3:
+- ToolMatch levert elke betaalde maand een lijst met 50 bedrijven die voldoen aan de eisen die vooraf schriftelijk zijn afgesproken, met per bedrijf een voorbeeldbericht. Het zijn koude leads: de bedrijven hebben niet om contact gevraagd. Zijn er minder passende bedrijven te vinden, dan laat ToolMatch dat weten en betaalt de klant naar verhouding minder.
+- De klant betaalt per maand vooruit. Er geldt geen minimale looptijd: de klant kan op elk moment per e-mail opzeggen en het abonnement eindigt aan het einde van de betaalde maand.
+- Voldoet een bedrijf niet aan de afgesproken eisen en meldt de klant dat binnen 14 dagen na levering, dan levert ToolMatch een ander bedrijf. ToolMatch garandeert geen aantal reacties, afspraken of klanten.
+- De klant gebruikt de lijst alleen voor zijn eigen bedrijf en verkoopt of deelt die niet. De klant is zelf verantwoordelijk voor de manier waarop hij de bedrijven benadert en houdt zich aan de Telecommunicatiewet en de AVG, ook bij bellen en e-mailen. Vraagt een bedrijf om niet meer benaderd te worden, dan stopt de klant daarmee en geeft hij dat door aan ToolMatch.
 
 ## Artikel 16. Opschorting en beëindiging
 

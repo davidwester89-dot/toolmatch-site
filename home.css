@@ -8,6 +8,7 @@ section{padding-block:clamp(68px,10vw,140px)}
 .lead{max-width:660px;margin:18px auto 0;font-size:clamp(19px,2.1vw,23px);line-height:1.4;color:var(--grijs);text-align:center;text-wrap:balance}
 .meer-links{list-style:none}
 .meer-links a,.route-los a,.toon figcaption a,.bw-vn figcaption a,.hd p a{display:inline-flex;align-items:center;white-space:nowrap}
+@media(max-width:392px){.route-los a{font-size:4.2vw}}
 .meer-links a::after,.route-los a::after,.toon figcaption a::after,.bw-vn figcaption a::after,.hd p a::after{content:"";flex:none;width:7px;height:7px;margin-left:7px;border:solid currentColor;border-width:1.8px 1.8px 0 0;transform:rotate(45deg)}
 
 /* Kop */

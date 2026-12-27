@@ -381,9 +381,9 @@ def website():
     <button class="btn" type="submit">Send</button>
     <p class="msg" id="msg" role="status"></p>
   </form>"""
-    article("/en/website-builder/", "Website", "AI website builder for small business | ToolMatch",
+    article("/en/website-builder/", "Website", "Website builder for small business, free example | ToolMatch",
             "A professional business website built with AI, in English or several languages. Live on your own domain from $179 per year, or done for you for $49 per month.",
-            "AI website builder for small business",
+            "Website builder for small business with a free example",
             "We build a complete website for your business in English or several languages, with copy for your industry and the real photos from your current site. Live on your own domain with Website Self-Serve for $179 per year, or let us do everything for $49 per month.",
             body, faq, "article", top_cta='<div class="pcta"><a class="btn" href="#live">Get your website</a><a class="btn ghost" href="#website-pricing">See pricing</a></div>',
             extra_ld={"@type": "Service", "serviceType": "Business website", "provider": {"@type": "Organization", "name": "ToolMatch", "url": BASE + "/en/"}, "areaServed": "Worldwide", "offers": [{"@type": "Offer", "name": "Website Self-Serve per year", "price": "179", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Website Self-Serve per month", "price": "19", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Website Complete per month", "price": "49", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Website + AI per month", "price": "79", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Website + AI + phone per month", "price": "149", "priceCurrency": "USD"}]})

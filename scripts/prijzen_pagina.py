@@ -75,7 +75,7 @@ NL = dict(
     incl_h="Wat er altijd bij zit", incl=[
       "Hosting, onderhoud en updates als AI-modellen veranderen",
       "Support per mail, binnen 1 werkdag antwoord van een mens",
-      "Opslag van gegevens in de EU en een verwerkersovereenkomst",
+      'Opslag van gegevens in de EU (website en AI-assistent) en een <a href="/verwerkersovereenkomst/">verwerkersovereenkomst</a>',
       "Bij een tool op maat: 2 correctierondes en een demo vooraf, zonder kosten",
       "Bij de AI-assistent, de websitepakketten en de telefoonassistent: het AI-gebruik",
     ],
@@ -146,7 +146,7 @@ EN = dict(
     incl_h="Always included", incl=[
       "Hosting, maintenance and updates when AI models change",
       "Support by email, an answer from a human within 1 working day",
-      "Data stored in the EU and a data processing agreement",
+      'Data stored in the EU (website and AI assistant) and a <a href="/en/data-processing-agreement/">data processing agreement</a>',
       "With a custom tool: 2 revision rounds and a demo up front, free of charge",
       "With the AI assistant, website plans and phone assistant: the AI usage",
     ],

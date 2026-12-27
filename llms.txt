@@ -150,3 +150,5 @@ Kernfeiten:
 - [Contact](https://toolmatch.nl/contact/): info@toolmatch.nl
 - [Algemene voorwaarden](https://toolmatch.nl/algemene-voorwaarden/)
 - [Terms and conditions](https://toolmatch.nl/en/terms/): English translation
+- [Verwerkersovereenkomst](https://toolmatch.nl/verwerkersovereenkomst/): AVG, hoort bij de algemene voorwaarden
+- [Data processing agreement](https://toolmatch.nl/en/data-processing-agreement/): English translation

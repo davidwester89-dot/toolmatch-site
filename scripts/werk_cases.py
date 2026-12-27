@@ -10,11 +10,10 @@ from apparaten import macbook, iphone
 from schil import alles as schil
 
 M = '/media/werk/'
-# kleur = bovenkant van de site op de telefoon, loopt door in de statusbalk; licht = lichte site (donkere tekens in de statusbalk); v = versie van vernieuwde beelden; tegel = twee telefoons op de kaart. Stijl: apple.css en pagina.css
+# kleur = bovenkant van de site op de telefoon, loopt door in de statusbalk; licht = lichte site (donkere tekens in de statusbalk); v = versie van vernieuwde beelden; lang = lang beeld dat op de homepage meerolt in de laptop. Stijl: apple.css en pagina.css
 P = {
 'van-langen-art': dict(adres='vanlangenart.nl', live={'nl': 'https://vanlangenart.nl/', 'en': 'https://vanlangenart.nl/'},
  kleur='#fcfaf6', pc=('van-langen-art-home', '?v=2', False),
- tegel=(('van-langen-art-mobiel-780.webp?v=3', {'nl': 'De website van Van Langen Art op een telefoon', 'en': 'The Van Langen Art website on a phone'}), ('van-langen-art-tel2-780.webp?v=2', {'nl': 'Een schilderij boven een bank op de website van Van Langen Art', 'en': 'A painting above a sofa on the Van Langen Art website'})),
   tel=('van-langen-art-tel2-780.webp?v=2', 'van-langen-art-mobiel-780.webp?v=3', 'van-langen-art-tel3-780.webp?v=2'), licht=True, v='?v=2',
  nl=dict(naam='Van Langen Art', label='Door ons gemaakt', h1='Website voor Van Langen Art',
   lead='Peter en Lia van Langen schilderen. Wij maakten hun website, met een galerie, een verkoopoverzicht, hun exposities en een blog.',
@@ -37,39 +36,39 @@ P = {
   telalt=('Painting above a sofa on a phone', 'Homepage on a phone', 'Page for a single painting on a phone'),
   kaart='The website of painters Peter and Lia van Langen, with a gallery, paintings for sale and a blog.')),
 'goodfellas': dict(adres='goodfellassimracing.nl', live={'nl': 'https://www.goodfellassimracing.nl/', 'en': 'https://www.goodfellassimracing.nl/en/'},
- kleur='#0b0f10', pc=('goodfellas-home', '', True),
- tegel=(('goodfellas-mobiel{t}-780.webp', {'nl': 'De website van Goodfellas op een telefoon', 'en': 'The Goodfellas website on a phone'}), ('goodfellas-tel3{t}-780.webp', {'nl': 'De shop van Goodfellas op een telefoon', 'en': 'The Goodfellas shop on a phone'})),
-  tel=('goodfellas-tel2{t}-780.webp', 'goodfellas-mobiel{t}-780.webp', 'goodfellas-tel3{t}-780.webp'), google='goodfellas-google',
+ kleur='#fff', pc=('goodfellas-home', '?v=2', True), lang=('goodfellas-lang', '', True),
+  tel=('goodfellas-tel2{t}-780.webp?v=2', 'goodfellas-mobiel{t}-780.webp?v=2', 'goodfellas-tel3{t}-780.webp?v=2'), licht=True, v='?v=2', google='goodfellas-google',
  nl=dict(naam='Goodfellas Simracing', label='Communityproject', h1='Goodfellas Simracing, een communityproject',
   lead='Goodfellas is een community voor simracers in Nederland en België. We bouwden de site en houden hem elke week bij.',
-  pcalt='Homepage van Goodfellas Simracing in de browser van een laptop',
+  pcalt='Homepage van Goodfellas Simracing met een blauwe raceauto, in de browser van een laptop',
   # stand uit Google Search Console, 24-9 t/m 23-12-2026
   gh='Steeds vaker gevonden in Google', gt='Stand uit Google Search Console, van 24 september tot en met 23 december 2026.',
   cijfers=[('53.900', 'keer getoond in Google'), ('819', 'keer aangeklikt'), ('5×', 'zo vaak per dag getoond in december als eind september')],
   galt='Grafiek uit Google Search Console met 819 klikken en 53.900 vertoningen in drie maanden, met een stijgende lijn',
-  rijen=[('goodfellas-snel', 1, 'Meteen naar wat je zoekt', 'De tools staan bovenaan de homepage. Daaronder vinden bezoekers de meest gelezen gidsen en uitleg voor beginners.', 'Snelle links naar de rekentools en gidsen van Goodfellas'),
-         ('goodfellas-reken', 1, 'Een rekentool op maat', 'Een simracer vult zijn scherm en kijkafstand in en ziet direct welke instelling hij nodig heeft. Voor jouw bedrijf kan zo’n tool bijvoorbeeld <a href="/prijscalculator-website/">een prijs uitrekenen</a>.', 'Uitkomst van de rekentool op Goodfellas'),
-         ('goodfellas-posters', 1, 'Een shop in dezelfde stijl', 'Bezoekers kiezen een circuit en bestellen een poster, mok of shirt. De shop hoort bij de site en heeft dezelfde kleuren en letters.', 'Drie posters van racecircuits uit de shop van Goodfellas')],
+  rijen=[('goodfellas-snel', 1, 'Meteen naar wat je zoekt', 'De rekentools staan direct onder de grote foto op de homepage. Voor beginners zijn er gidsen over wat je nodig hebt en wat het kost.', 'Gidsen voor beginners op de homepage van Goodfellas'),
+         ('goodfellas-reken', 1, 'Een rekentool op maat', 'Een simracer schuift met zijn schermmaat en kijkafstand en ziet direct welke instelling hij nodig heeft. Voor jouw bedrijf kan zo’n tool bijvoorbeeld <a href="/prijscalculator-website/">een prijs uitrekenen</a>.', 'Rekentool van Goodfellas met twee schuiven en een uitkomst van 140 graden'),
+         ('goodfellas-posters', 1, 'Een shop in dezelfde stijl', 'Bezoekers kiezen een circuit en bestellen een poster, mok of shirt. De shop hoort bij de site en heeft dezelfde kleuren en letters.', 'Shop van Goodfellas met een circuitposter en een teamshirt')],
   telh='Net zo makkelijk op je telefoon', telt='De tools, gidsen en shop werken ook op een klein scherm. De knoppen zijn groot genoeg voor je duim.',
   nah='Elke week bijgewerkt', nat='Er komt elke week nieuws bij. De belangrijkste pagina’s staan ook in het Engels, voor racers uit andere landen.',
   telalt=('Rekentool op een telefoon', 'Homepage van Goodfellas op een telefoon', 'Shop van Goodfellas op een telefoon'),
-  kaart='Een website met rekentools, gidsen, nieuws en een shop. In drie maanden 53.900 keer getoond in Google.'),
+  kaart='Een website met rekentools, gidsen, nieuws en een shop. In drie maanden 53.900 keer getoond in Google.',
+  onder='een communityproject. In drie maanden 53.900 keer getoond in Google.'),
  en=dict(naam='Goodfellas Sim Racing', label='Community project', h1='Goodfellas Sim Racing, a community project',
   lead='Goodfellas is a community for sim racers in the Netherlands and Belgium. We built the site and update it every week.',
-  pcalt='Goodfellas Sim Racing homepage in a laptop browser',
+  pcalt='Goodfellas Sim Racing homepage with a blue race car, in a laptop browser',
   gh='Found on Google more and more', gt='From Google Search Console, September 24 to December 23, 2026.',
   cijfers=[('53,900', 'times shown on Google'), ('819', 'clicks'), ('5×', 'as many daily views on Google in December as in late September')],
   galt='Google Search Console chart with 819 clicks and 53,900 impressions in three months, trending up',
-  rijen=[('goodfellas-snel', 1, 'Straight to what you need', 'The tools sit at the top of the homepage. Below them, visitors find the most-read guides and help for beginners.', 'Quick links to the Goodfellas tools and guides'),
-         ('goodfellas-reken', 1, 'A custom calculator', 'A sim racer enters their screen and viewing distance and instantly sees the setting they need. For your business, a tool like this could <a href="/en/price-calculator-for-your-website/">work out a price</a>.', 'Result of the calculator on Goodfellas'),
-         ('goodfellas-posters', 1, 'A shop in the same style', 'Visitors pick a race track and order a poster, mug or shirt. The shop is part of the site and uses the same colors and fonts.', 'Three race track posters from the Goodfellas shop')],
+  rijen=[('goodfellas-snel', 1, 'Straight to what you need', 'The calculators sit right below the big photo on the homepage. Beginners find guides on what they need and what it costs.', 'Guides for beginners on the Goodfellas homepage'),
+         ('goodfellas-reken', 1, 'A custom calculator', 'A sim racer slides to their screen size and viewing distance and instantly sees the setting they need. For your business, a tool like this could <a href="/en/price-calculator-for-your-website/">work out a price</a>.', 'Goodfellas calculator with two sliders and a result of 140 degrees'),
+         ('goodfellas-posters', 1, 'A shop in the same style', 'Visitors pick a race track and order a poster, mug or shirt. The shop is part of the site and uses the same colors and fonts.', 'Goodfellas shop with a race track poster and a team shirt')],
   telh='Just as easy on a phone', telt='The tools, guides and shop work on a small screen too. The buttons are big enough for your thumb.',
   nah='Updated every week', nat='We add news every week. The main pages are available in Dutch and English, for racers from other countries.',
   telalt=('Calculator on a phone', 'Goodfellas homepage on a phone', 'Goodfellas shop on a phone'),
-  kaart='A website with calculators, guides, news and a shop. Shown 53,900 times on Google in three months.')),
+  kaart='A website with calculators, guides, news and a shop. Shown 53,900 times on Google in three months.',
+  onder='a community project. Shown 53,900 times on Google in three months.')),
 'simracingmatch': dict(adres='simracingmatch.com', live={'nl': 'https://simracingmatch.com/', 'en': 'https://simracingmatch.com/'},
- kleur='#fff', pc=('simracingmatch-home', '?v=2', False),
- tegel=(('simracingmatch-mobiel-780.webp?v=2', {'nl': 'De website van SimracingMatch op een telefoon', 'en': 'The SimracingMatch website on a phone'}), ('simracingmatch-stuur-780.webp', {'nl': 'Keuzehulp voor een stuur op SimracingMatch', 'en': 'Wheel finder on SimracingMatch'})),
+ kleur='#fff', pc=('simracingmatch-home', '?v=2', False), lang=('simracingmatch-lang', '', False),
   tel=('simracingmatch-tel2-780.webp?v=2', 'simracingmatch-mobiel-780.webp?v=2', 'simracingmatch-tel3-780.webp?v=2'), licht=True, v='?v=2', google='simracingmatch-google',
  nl=dict(naam='SimracingMatch', label='Ons eerste internationale project', h1='SimracingMatch, ons eerste internationale project',
   lead='SimracingMatch helpt simracers van over de hele wereld aan de juiste spullen. We bouwden de site voor onszelf, helemaal in het Engels.',
@@ -84,7 +83,8 @@ P = {
   telh='Ook goed op je telefoon', telt='De keuzehulp, de configurator en de shop werken net zo goed op een klein scherm.',
   nah='Wil jij ook klanten in het buitenland?', nat='We kunnen je website in het Nederlands en het Engels maken. Zet het in je aanvraag, dan nemen we het mee.',
   telalt=('Samengestelde set met totaalbedrag op een telefoon', 'Homepage van SimracingMatch op een telefoon', 'Poster in de shop op een telefoon'),
-  kaart='Een Engelstalige website met een keuzehulp, configurator en shop. Online sinds oktober 2026 en al ruim 3.700 keer getoond in Google.'),
+  kaart='Een Engelstalige website met een keuzehulp, configurator en shop. Online sinds oktober 2026 en al ruim 3.700 keer getoond in Google.',
+  onder='ons eerste internationale project. Online sinds oktober 2026 en al ruim 3.700 keer getoond in Google.'),
  en=dict(naam='SimracingMatch', label='Our first international project', h1='SimracingMatch, our first international project',
   lead='SimracingMatch helps sim racers around the world find the right gear. We built the site for ourselves, entirely in English.',
   pcalt='SimracingMatch homepage in a laptop browser',
@@ -97,7 +97,8 @@ P = {
   telh='Just as good on a phone', telt='The product finder, the configurator and the shop work just as well on a small screen.',
   nah='Do you want customers in other countries too?', nat='We can build your website in English and Dutch. Mention it in your request and we will include it.',
   telalt=('Complete set with total price on a phone', 'SimracingMatch homepage on a phone', 'Poster in the shop on a phone'),
-  kaart='An English website with a product finder, configurator and shop. Live since October 2026 and already shown more than 3,700 times on Google.')),
+  kaart='An English website with a product finder, configurator and shop. Live since October 2026 and already shown more than 3,700 times on Google.',
+  onder='our first international project. Live since October 2026 and already shown more than 3,700 times on Google.')),
 }
 ALG = {
  'nl': dict(home='/', pad='Kruimelpad', open='Open', c1=('/website-maken/', 'Maak een voorbeeldwebsite'), c2=('/website-laten-maken/', 'Website laten maken'), meer='Bekijk ook', lees='Bekijk hoe hij werkt', veeg='Veeg over de grafiek om alles te zien',
@@ -120,14 +121,12 @@ def tekst(slug, taal):
     t = P[slug][taal]
     return f'<span class="wk-tekst"><small>{t["label"]}</small><strong>{t["naam"]}</strong><span>{t["kaart"]}</span><b>{ALG[taal]["lees"]}</b></span>'
 
-def kaart(slug, taal, donker=False):
-    """Tegel met twee telefoons. Van een rij is de eerste donker en de tweede licht."""
-    p = P[slug]
-    tels = ''.join(iphone(f'<img src="{M}{f.format(t="-en" if taal == "en" else "")}" width="780" height="1600" loading="lazy" decoding="async" alt="{alt[taal]}">',
-                          p["kleur"], p.get("licht", False)) for f, alt in p["tegel"])
-    return f'<a class="wk{" donker" if donker else ""}" href="{url(slug, taal)}">{tekst(slug, taal)}<figure class="wk-vlak">{tels}</figure></a>'
-
-def rij(slugs, taal): return '<div class="wk-rij">' + ''.join(kaart(x, taal, i == 0) for i, x in enumerate(slugs)) + '</div>'
+def toon(slug, taal):
+    """Homepage: laptop met telefoon over de volle breedte, net als Van Langen Art bovenaan. Het lange beeld (1280x1900) rolt mee in de laptop (home.js)."""
+    p, t = P[slug], P[slug][taal]; naam, v, tweetalig = p['lang']; b = M + naam + ('-en' if tweetalig and taal == 'en' else '')
+    mac = macbook(f'<div class="mac-rol"><img src="{b}-1280.webp{v}" srcset="{b}-640.webp{v} 640w, {b}-1280.webp{v} 1280w" sizes="(max-width:1000px) 92vw, 980px" width="1280" height="1900" loading="lazy" decoding="async" alt="{t["pcalt"]}"></div>', p['adres'])
+    return (f'<figure class="toon"><a href="{url(slug, taal)}" class="toon-in">{mac}<div class="toon-tel">{tel(slug, taal, 1)}</div></a>'
+            f'<figcaption><b>{t["naam"]}</b>, {t["onder"]} <a href="{url(slug, taal)}">{ALG[taal]["lees"]}</a></figcaption></figure>')
 
 def breed(slug, taal):
     return f'<a class="wk breed" href="{url(slug, taal)}"><figure class="wk-vlak">{pc(slug, taal, "(max-width:820px) 88vw, 600px")}</figure>{tekst(slug, taal)}</a>'
@@ -153,7 +152,7 @@ def artikel(slug, taal):
     o.append(f'<section class="c-tel"><div class="c-in"><div class="c-trio">{tel(slug, taal, 0)}{tel(slug, taal, 1)}{tel(slug, taal, 2)}</div>'
              f'<div class="c-teltekst"><div><h2>{t["telh"]}</h2><p>{t["telt"]}</p></div><div><h2>{t["nah"]}</h2><p>{t["nat"]}</p></div></div></div></section>')
     o.append(f'<section class="c-slot"><div class="c-in"><h2>{a["eh"]}</h2><p>{a["et"]}</p><div class="pcta"><a class="btn" href="{a["c1"][0]}">{a["c1"][1]}</a><a class="btn ghost" href="{a["c2"][0]}">{a["c2"][1]}</a></div>'
-             f'<h2 class="c-meer">{a["meer"]}</h2>' + rij([x for x in P if x != slug], taal) + '</div></section>\n</article>')
+             f'<h2 class="c-meer">{a["meer"]}</h2>' + ''.join(breed(x, taal) for x in P if x != slug) + '</div></section>\n</article>')
     return '\n'.join(o)
 
 def vervang(pad, patroon, nieuw):
@@ -163,9 +162,8 @@ if __name__ == '__main__':
     for slug in P:
         for taal in ALG:
             vervang(url(slug, taal).strip('/') + '/index.html', r'<article class="doc werk.*?</article>', artikel(slug, taal))
-    for taal, paden in (('nl', ('index.html', 'website-laten-maken/index.html')), ('en', ('en/index.html', 'en/website-for-small-business/index.html'))):
-        eigen = '<!--werk-eigen-->' + rij(['goodfellas', 'simracingmatch'], taal) + '<!--/werk-eigen-->'
-        for pad in paden:
-            vervang(pad, r'<!--werk-eigen-->.*?<!--/werk-eigen-->', eigen)
-        vervang(paden[1], r'<!--werk-->.*?<!--/werk-->', '<!--werk-->' + breed('van-langen-art', taal) + '<!--/werk-->')
+    for taal, home, dienst in (('nl', 'index.html', 'website-laten-maken/index.html'), ('en', 'en/index.html', 'en/website-for-small-business/index.html')):
+        for pad, vorm in ((home, toon), (dienst, breed)):
+            vervang(pad, r'<!--werk-eigen-->.*?<!--/werk-eigen-->', '<!--werk-eigen-->' + ''.join(vorm(x, taal) for x in ('goodfellas', 'simracingmatch')) + '<!--/werk-eigen-->')
+        vervang(dienst, r'<!--werk-->.*?<!--/werk-->', '<!--werk-->' + breed('van-langen-art', taal) + '<!--/werk-->')
     schil()

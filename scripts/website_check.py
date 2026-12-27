@@ -70,7 +70,7 @@ NL = dict(
       ('Kijkt de check ook of mijn site er mooi uitziet?', 'Nee. We zien wel sporen van een oude site, zoals een oud jaartal of verouderde techniek. Of het ontwerp bij je bedrijf past, beoordeel je beter zelf.'),
       ('Kan ik hiermee zien of een webshop betrouwbaar is?', 'Nee, daar is deze check niet voor. De KvK legt uit <a href="https://www.kvk.nl/veilig-zakendoen/geld-kwijt-en-niets-ontvangen-zo-herken-je-een-nepwebshop/" rel="noopener" target="_blank">hoe je een nepwebshop herkent</a>.'),
       ('Waarom lukt de check niet bij mijn website?', 'Sommige websites houden automatische bezoekers tegen. Dan geven we liever geen score dan een verkeerde.'),
-      ('Hoe vaak moet ik mijn website controleren?', 'Twee keer per jaar is voor de meeste kleine bedrijven genoeg. Doe het ook na een grote wijziging of een verhuizing naar andere hosting.')],
+      ('Hoe vaak moet ik mijn website controleren?', 'Twee keer per jaar is voor de meeste bedrijven genoeg. Doe het ook na een grote wijziging of een verhuizing naar andere hosting.')],
  meer=[('/website-vernieuwen/', 'Website vernieuwen'), ('/website-onderhoud/', 'Website onderhoud'), ('/website-laten-maken/', 'Website laten maken'), ('/website-laten-maken-zzp/', 'Website voor zzp'),
        ('/website-maken/', 'Gratis voorbeeldwebsite'), ('/google-bedrijfsprofiel/', 'Google Bedrijfsprofiel aanmaken'), ('/start-2027/', 'Start 2027: 3 maanden gratis'), ('/prijzen/', 'Prijzen')])
 
@@ -105,7 +105,7 @@ EN = dict(
       ('Does it audit my whole website?', 'No, only your homepage, because that is where most visitors arrive. Other pages can score better or worse.'),
       ('Does it judge the design?', 'No. It does spot signs of an old site, such as an old year or outdated technology. Whether the design suits your business is better judged by you.'),
       ('Why can’t it grade my website?', 'Some websites block automatic visitors. In that case we’d rather give no score than a wrong one.'),
-      ('How often should I audit my website?', 'Twice a year is enough for most small businesses. Also do it after a big change or a move to a new host.')],
+      ('How often should I audit my website?', 'Twice a year is enough for most businesses. Also do it after a big change or a move to a new host.')],
  meer=[('/en/website-redesign/', 'Website redesign'), ('/en/website-maintenance/', 'Website maintenance'), ('/en/website-for-small-business/', 'Website for small business'), ('/en/website-builder/', 'Website builder'),
        ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/start-2027/', 'Start 2027: 3 months free'), ('/en/pricing/', 'Pricing')])
 

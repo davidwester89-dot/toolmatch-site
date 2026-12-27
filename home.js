@@ -1,4 +1,4 @@
-/* Homepage: de galerie rolt mee in de laptop, voor/na veegt één keer open, de site gaat aan in stap 3 */
+/* Homepage: de sites rollen mee in hun laptop, laptops verderop gaan open als je ze ziet, voor/na veegt één keer open, de site gaat aan in stap 3 */
 (function(){
   // het woord "Voor" verdwijnt als er te weinig van de oude site zichtbaar is
   var vn=document.querySelector("[data-vn]"),greep=vn&&vn.querySelector("input");
@@ -7,11 +7,14 @@
   if(matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window)){document.querySelectorAll(".st-3").forEach(function(e){e.classList.add("aan")});return}
   var zie=function(el,deel,doe){if(!el)return;var io=new IntersectionObserver(function(x){if(x[0].isIntersecting){io.disconnect();doe(el)}},{threshold:deel});io.observe(el)};
 
-  var rol=document.querySelector(".mac-rol"),scherm=rol&&rol.closest(".mac-scherm"),bezig=false;
+  var rollen=document.querySelectorAll(".mac-rol"),bezig=false;
   function mee(){bezig=false;
-    var r=scherm.getBoundingClientRect(),weg=Math.max(0,Math.min(1,(innerHeight*.52-r.top)/(innerHeight*.52+r.height*.55)));
-    rol.style.transform="translateY("+(-weg*(rol.offsetHeight-scherm.clientHeight+scherm.firstElementChild.offsetHeight)).toFixed(1)+"px)"}
-  if(rol){addEventListener("scroll",function(){if(!bezig){bezig=true;requestAnimationFrame(mee)}},{passive:true});addEventListener("resize",mee)}
+    rollen.forEach(function(rol){var scherm=rol.closest(".mac-scherm"),r=scherm.getBoundingClientRect();
+      if(r.bottom<-200||r.top>innerHeight+200)return;
+      var weg=Math.max(0,Math.min(1,(innerHeight*.52-r.top)/(innerHeight*.52+r.height*.55)));
+      rol.style.transform="translateY("+(-weg*(rol.offsetHeight-scherm.clientHeight+scherm.firstElementChild.offsetHeight)).toFixed(1)+"px)"})}
+  if(rollen.length){addEventListener("scroll",function(){if(!bezig){bezig=true;requestAnimationFrame(mee)}},{passive:true});addEventListener("resize",mee)}
+  document.querySelectorAll(".werk .toon").forEach(function(t){t.classList.add("wacht");zie(t,.3,function(){t.classList.remove("wacht")})});
 
   zie(document.querySelector("[data-vn] .bw-vn-in"),.55,function(v){
     var r=v.querySelector("input"),eind=+r.value,t0=null,stop=false;

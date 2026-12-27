@@ -1,6 +1,6 @@
 # Terms and conditions ToolMatch
 
-Version 22, 27 December 2026. Matchcheck (sole proprietorship), KvK 42213411, the Netherlands.
+Version 23, 28 December 2026. Matchcheck (sole proprietorship), KvK 42213411, the Netherlands.
 
 ---
 
@@ -22,7 +22,7 @@ Version 22, 27 December 2026. Matchcheck (sole proprietorship), KvK 42213411, th
 
 2.1 These terms apply to every demo, quote, order, delivery and service of ToolMatch.
 
-2.2 ToolMatch works for business clients only. Consumers cannot place an order. Anyone who nevertheless wrongly presents themselves as a business is liable for the resulting damage.
+2.2 ToolMatch works for business clients only. Consumers cannot place an order. By ordering or giving approval, the client declares that it is acting for its business, profession or organisation. Anyone who nevertheless wrongly presents themselves as a business is liable for the resulting damage.
 
 2.3 General terms and conditions or purchasing conditions of the client do not apply. ToolMatch expressly rejects them.
 
@@ -52,7 +52,7 @@ Version 22, 27 December 2026. Matchcheck (sole proprietorship), KvK 42213411, th
 
 4.2 ToolMatch decides how the order is carried out. It may use third-party services and auxiliary persons for this.
 
-4.3 Stated deadlines are target dates and not strict deadlines. If a deadline is exceeded, the client is not entitled to compensation or termination. The client must first give ToolMatch written notice of default and allow a reasonable period of at least 30 days.
+4.3 Stated deadlines are target dates and not strict deadlines. If ToolMatch misses a deadline, the client gives it written notice of default and allows at least 14 days to deliver after all. If ToolMatch still does not deliver, the client may terminate the order for the part that has not been delivered and gets back what it paid for that part. Article 10 applies to damage.
 
 4.4 The client provides all necessary information, data, access and cooperation on time. If the client does not do so, ToolMatch may suspend the work and charge the extra costs. The planning and deadlines then move accordingly.
 
@@ -60,7 +60,7 @@ Version 22, 27 December 2026. Matchcheck (sole proprietorship), KvK 42213411, th
 
 ## Article 5. Price and payment in steps
 
-5.1 Prices are fixed prices in euros, excluding VAT and excluding the costs of third-party services, for what is stated in the quote or package description.
+5.1 Prices are fixed prices for what is stated in the quote or package description, in the currency stated there and excluding VAT. The costs of third-party services are added, unless the quote or package description states that they are included.
 
 5.2 Payment works as follows:
 - **Start, Pro and Ultra with a monthly amount only:** the client pays nothing upfront. The build is included in the monthly amount. The monthly amount starts on delivery and is paid in advance per month or per year. The minimum term is stated in article 15.2.
@@ -74,7 +74,7 @@ Version 22, 27 December 2026. Matchcheck (sole proprietorship), KvK 42213411, th
 - extrajudicial collection costs are also due, with a minimum of €40;
 - ToolMatch may stop the work and take the tool offline or block access until everything has been paid.
 
-5.5 ToolMatch may adjust the prices of maintenance and hosting once a year. It may pass on the costs of third-party services immediately if those suppliers raise their prices.
+5.5 ToolMatch may adjust the prices of subscriptions, maintenance and hosting once a year. If suppliers of third-party services raise their prices, ToolMatch may also pass on that increase in between. ToolMatch announces every increase by email at least 2 months in advance. If the client does not agree, it may cancel with effect from the day the new price takes effect, even if a fixed term applies. A yearly amount that has already been paid does not change during that year.
 
 5.6 With the first payment of a subscription, the client gives ToolMatch an authorization (direct debit or credit card). ToolMatch uses it to collect the following subscription amounts automatically; the client receives the invoice beforehand. If Mollie cannot record an authorization, the client pays each instalment through a payment link. If a collection fails or the client reverses it, the amount remains due. The client then receives a payment link and article 5.4 applies.
 
@@ -110,7 +110,9 @@ Version 22, 27 December 2026. Matchcheck (sole proprietorship), KvK 42213411, th
 7.4 The tool is deemed accepted in each of these cases:
 - the client does not report an error within 10 working days;
 - the client uses the tool in its business;
-- the client pays the last instalment or the first monthly amount.
+- after delivery, the client pays the last instalment stated in the quote.
+
+A payment before delivery, as with a web order, does not count as acceptance.
 
 ## Article 8. Third-party services
 
@@ -130,15 +132,15 @@ Version 22, 27 December 2026. Matchcheck (sole proprietorship), KvK 42213411, th
 
 9.4 ToolMatch does not guarantee that AI output is free of third-party rights. Nor does it guarantee that the client itself obtains rights to AI output.
 
-9.5 The client is responsible for using the tool in accordance with the law. This includes the European AI Act, such as the obligation to let people know that they are talking to AI or that content has been made with AI, and the machine-readable marking of synthetic content. Rules on advertising, consumer protection and the GDPR are also included. At the client's request, ToolMatch builds in the legally required notices and/or marking. The client itself remains responsible for actually using and showing them and for all other obligations as a deployer. ToolMatch is not a provider within the meaning of the AI Act, unless expressly agreed otherwise.
+9.5 The client is responsible for its own use of the tool in accordance with the law, including the rules on advertising and consumer protection and the GDPR. Under the European AI Act, each party meets the obligations that belong to its own role:
+- ToolMatch makes sure that an AI assistant or phone assistant it supplies tells visitors and callers that they are dealing with AI. The client leaves that notice in place.
+- If the client publishes or sends text, images or audio made with the tool, the client itself provides the notice the law requires of it. ToolMatch builds in that notice on request.
 
 9.6 The client does not use the tool for high-risk applications or prohibited applications within the meaning of the AI Act. Nor does the client use the tool for automated decisions with legal effects for individuals, unless this has been agreed with ToolMatch in writing.
 
 ## Article 10. Liability
 
-10.1 ToolMatch's liability is limited to compensation for direct damage. Per event and per order it is limited to the lower of these two amounts:
-- the amount the client paid for that order in the 6 months before the event, excluding VAT and excluding third-party costs, with a maximum of €5,000;
-- the amount that an insurance policy of ToolMatch pays out in that case, if there is one.
+10.1 ToolMatch's liability is limited to compensation for direct damage. Per event and per order it is limited to the amount the client paid or owed for that order in the 12 months before the event, excluding VAT and excluding third-party costs, with a maximum of €5,000. If an insurance policy of ToolMatch pays out more for that damage, that higher amount applies.
 
 A series of related events counts as one event.
 
@@ -172,6 +174,8 @@ A series of related events counts as one event.
 - failure by the client to comply with the law, including the GDPR and the AI Act;
 - breach of these terms or of the terms of third-party services.
 
+This does not apply insofar as the claim results from an error by ToolMatch. In that case article 10 applies.
+
 ## Article 12. Force majeure
 
 12.1 ToolMatch does not have to fulfil its obligations in the event of force majeure. Force majeure also includes:
@@ -188,7 +192,7 @@ A series of related events counts as one event.
 
 13.1 All intellectual property rights to the tool, the demo, the source code, the prompts and the working methods remain with ToolMatch.
 
-13.2 After full payment the client receives a non-exclusive, non-transferable and perpetual right to use the tool for its own business. The client may not resell, rent out or sublicense the tool or have it imitated.
+13.2 As long as the subscription or the maintenance and hosting contract for the tool is running and the client has paid, the client has a non-exclusive and non-transferable right to use the tool for its own business. The client may not resell, rent out or sublicense the tool or have it imitated. A longer right of use applies only if the quote states so, or for the copy referred to in article 15.12.
 
 13.3 ToolMatch may reuse general building blocks, knowledge and working methods for other clients, without confidential data of the client.
 
@@ -198,7 +202,7 @@ A series of related events counts as one event.
 
 ## Article 14. Data, confidentiality and end of the agreement
 
-14.1 If ToolMatch processes personal data for the client as part of the order, the client is the controller and ToolMatch the processor. The parties then enter into a data processing agreement. Without a signed data processing agreement, the client may not supply personal data.
+14.1 If ToolMatch processes personal data for the client as part of the order, the client is the controller and ToolMatch the processor. The data processing agreement at toolmatch.nl/en/data-processing-agreement/ then applies. It forms part of these terms and is concluded together with the order, without a separate signature. If the client wants a signed copy, ToolMatch sends one on request.
 
 14.2 The client itself ensures there is a legal basis for processing personal data with the tool and that data subjects are informed.
 
@@ -206,7 +210,7 @@ A series of related events counts as one event.
 
 14.4 Both parties keep each other's confidential information secret. This does not apply to information that is already public, or that a party must provide by law or by order of a court.
 
-14.5 When the agreement ends, ToolMatch provides, at the client's written request and within a reasonable period, the data supplied by the client, insofar as it is still available and in a common format. The tool and access to it are discontinued. ToolMatch is not obliged to keep backups, configurations or other data after the end of the agreement.
+14.5 When the agreement ends, ToolMatch discontinues the tool and access to it. On request the client receives its own data free of charge in a common format. That is the texts, photos and documents it supplied, and the conversations and requests that came in through the tool and have not yet been deleted under the retention period. The client asks for this no later than 30 days after the end. After that ToolMatch deletes the data, except for what it must keep by law.
 
 ## Article 15. Maintenance, hosting and term
 
@@ -218,7 +222,7 @@ A series of related events counts as one event.
 - a yearly subscription runs for 12 months and is then renewed for 12 months each time. Cancellation is possible up to 1 month before the end of the current period;
 - a monthly subscription continues month by month. Cancellation is possible at any time and takes effect at the end of the paid month.
 
-Cancellation can be done by email. Amounts paid are not refunded.
+Cancellation can be done by email. Amounts paid are not refunded if the client cancels. ToolMatch can cancel too: a monthly subscription with 1 month's notice, a yearly subscription with the same notice, with effect from the end of the current period.
 
 15.4 **AI assistant for the website.** For a subscription to the AI assistant, the following applies in addition to article 15.3:
 - With a yearly subscription the first month is free (trial month). ToolMatch sends a reminder 7 days before the end of the trial month. During the trial month the client can cancel free of charge by email or in its account; the subscription then ends immediately and the client pays nothing. If the client does not cancel, the paid period of 12 months begins after the trial month. The yearly amount is invoiced or collected at the start of that period. After that the subscription is renewed for 12 months each time, as in article 15.3.
@@ -255,13 +259,26 @@ Cancellation can be done by email. Amounts paid are not refunded.
 - If a company does not meet the agreed requirements and the client reports this within 14 days after delivery, ToolMatch supplies another company. ToolMatch does not guarantee any number of responses, appointments or customers.
 - The client uses the list only for its own business and does not sell or share it. The client itself is responsible for the way it approaches the companies and complies with the Dutch Telecommunications Act (Telecommunicatiewet) and the GDPR, also when calling and emailing. If a company asks not to be approached any more, the client stops doing so and passes this on to ToolMatch.
 
-15.12 **Taking over the website after cancellation.** A client with a website subscription (Website Self-Serve or a package from article 15.7, also via article 15.9 or 15.10) can take over the website when cancelling. In addition to article 14.5, the following then applies:
+15.12 **Taking over the website after cancellation.** A client with a website subscription (Website Self-Serve or a package from article 15.7, also via article 15.9 or 15.10) can take over the website when cancelling. The client always receives its own texts and photos free of charge (article 14.5). For a separate copy of the whole website, with ToolMatch's design, the following applies:
 - The client requests the takeover by email, no later than 30 days after the website has gone offline. All earlier invoices have been paid by then.
 - The takeover costs a one-time €490 excluding VAT (for a subscription in dollars: $490). ToolMatch delivers the copy within 14 days after receiving the payment.
 - The copy consists of the pages, texts, images and design as they were online on the last day, as files that the client can place with an ordinary web hosting provider.
 - Not included are hosting, maintenance, the transfer, sending forms, the AI assistant, the quote or valuation tool and the phone assistant. Those parts stop at the end of the subscription.
 - After payment the client may use and adapt the copy for its own business indefinitely, and may have this done by someone else. In deviation from article 13.2, the client may transfer the copy together with its business. The client may not resell the copy to others as a website or design. Fonts, photos and software of third parties remain subject to the terms of those third parties.
 - ToolMatch delivers the copy as the website is at that moment and does not update it afterwards.
+
+15.13 **Social media.** For a social media subscription, the following applies in addition to article 15.3:
+- Each paid month ToolMatch makes 8 posts with text and images, and a calendar. One correction round per month is included.
+- The client approves the posts and publishes them itself. From its approval onwards, the client is responsible for the content. ToolMatch does not guarantee reach, followers or revenue.
+- The client may keep using posts that have been paid for after the subscription ends.
+
+15.14 **AI scan.** The AI scan is a one-off order of €149 excluding VAT (for an order in dollars: $149), payable in advance. The client receives a report by email within 3 working days after its payment. The results are estimates based on the figures the client provides. If the client then takes a custom tool, an AI assistant or a phone assistant, ToolMatch deducts that amount from its first monthly amounts.
+
+15.15 **Switching.** The client may always switch to another provider or to its own environment, even during a fixed term:
+- The client announces this by email, with a notice period of no more than 2 months. ToolMatch then helps within 30 days with transferring the client's own data as referred to in article 14.5. The tool keeps working until then.
+- ToolMatch does not charge for switching.
+- If the client thereby stops before the end of an agreed term, the amounts up to the end of that term remain due as compensation for stopping early. A yearly amount that has been paid is not refunded.
+- If the tool was largely custom-made for one client, the switching rules of the European Data Act apply only insofar as that act provides for custom-made services.
 
 ## Article 16. Suspension and termination
 
@@ -276,7 +293,7 @@ Cancellation can be done by email. Amounts paid are not refunded.
 
 ## Article 17. Changes to these terms
 
-17.1 ToolMatch may change these terms. New terms apply to current contracts 30 days after the client has received them. If the client does not agree, it may cancel a current maintenance contract within those 30 days.
+17.1 ToolMatch may change these terms. New terms apply to current contracts 30 days after the client has received them. If the client does not agree, it may within those 30 days cancel its subscription or maintenance and hosting contract with effect from the day the new terms take effect.
 
 ## Article 18. Law and disputes
 
@@ -285,3 +302,5 @@ Cancellation can be done by email. Amounts paid are not refunded.
 18.2 Disputes are submitted exclusively to the competent court of the District Court of Noord-Holland (rechtbank Noord-Holland).
 
 18.3 The parties first try to resolve a dispute together before going to court.
+
+18.4 These terms are available in Dutch and in English. If the texts differ, the Dutch text applies.

@@ -116,7 +116,7 @@ BESTEL = '''<section class="as-bestel" id="bestellen">
 <input name="via" placeholder="Aangeraden door een klant? (mag leeg)" aria-label="Aangeraden door">
 </div>
 <p class="as-som" id="as-som"></p>
-<label class="as-akk"><input type="checkbox" name="akkoord" required><span>Ik ga akkoord met de <a href="/algemene-voorwaarden/" target="_blank">algemene voorwaarden</a> en de <a href="/privacy.html" target="_blank">privacyverklaring</a>.</span></label>
+<label class="as-akk"><input type="checkbox" name="akkoord" required><span>Ik bestel voor mijn bedrijf of organisatie en ga akkoord met de <a href="/algemene-voorwaarden/" target="_blank">algemene voorwaarden</a> en de <a href="/privacy.html" target="_blank">privacyverklaring</a>.</span></label>
 <button class="btn" type="submit">Bestellen</button>
 <p class="as-msg" id="as-bmsg" role="alert"></p>
 </form>
@@ -147,7 +147,7 @@ BODY = '''<h2>Wat doet de AI-assistent?</h2>
 <h2>Prijzen</h2>
 ''' + PLANS + '''
 <h2>Privacy en veiligheid</h2>
-<p>Gesprekken worden opgeslagen in de EU, zodat jij ze kunt teruglezen, en na 12 maanden automatisch gewist. Bezoekers zien altijd dat ze met een AI-assistent chatten. Medisch, juridisch of financieel advies geeft hij niet. Een verwerkersovereenkomst zit standaard bij elk pakket.</p>
+<p>Gesprekken worden opgeslagen in de EU, zodat jij ze kunt teruglezen, en na 12 maanden automatisch gewist. Bezoekers zien altijd dat ze met een AI-assistent chatten. Medisch, juridisch of financieel advies geeft hij niet. Een <a href="/verwerkersovereenkomst/">verwerkersovereenkomst</a> zit standaard bij elk pakket.</p>
 '''
 
 FAQ = [

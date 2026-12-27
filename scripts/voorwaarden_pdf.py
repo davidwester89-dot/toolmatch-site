@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Maakt de pdf's van de voorwaarden: algemene-voorwaarden/algemene-voorwaarden-toolmatch.pdf uit scripts/algemene-voorwaarden.md
-en en/terms/terms-and-conditions-toolmatch.pdf uit scripts/terms-and-conditions.md (zelfde opmaak als versie 4)."""
+en en/terms/terms-and-conditions-toolmatch.pdf uit scripts/terms-and-conditions.md (zelfde opmaak als versie 4),
+en in dezelfde opmaak de pdf's van de verwerkersovereenkomst."""
 import re, html, pathlib
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
@@ -13,6 +14,8 @@ TALEN = {
     "nl": dict(bron="scripts/algemene-voorwaarden.md", pdf="algemene-voorwaarden/algemene-voorwaarden-toolmatch.pdf", kop="Algemene voorwaarden", versie="Versie", artikel="Artikel", pagina="Pagina", onder="Matchcheck (eenmanszaak) &nbsp;·&nbsp; KvK 42213411 &nbsp;·&nbsp; Nederland"),
     "en": dict(bron="scripts/terms-and-conditions.md", pdf="en/terms/terms-and-conditions-toolmatch.pdf", kop="Terms and conditions", versie="Version", artikel="Article", pagina="Page", onder="Matchcheck (sole proprietorship) &nbsp;·&nbsp; KvK 42213411 &nbsp;·&nbsp; The Netherlands"),
 }
+TALEN["avg-nl"] = dict(TALEN["nl"], bron="scripts/verwerkersovereenkomst.md", pdf="verwerkersovereenkomst/verwerkersovereenkomst-toolmatch.pdf", kop="Verwerkersovereenkomst")
+TALEN["avg-en"] = dict(TALEN["en"], bron="scripts/data-processing-agreement.md", pdf="en/data-processing-agreement/data-processing-agreement-toolmatch.pdf", kop="Data processing agreement")
 NAVY, GRIJS = HexColor("#1A365D"), HexColor("#5a6776")
 titel = ParagraphStyle("titel", fontName="Helvetica-Bold", fontSize=18, leading=28, alignment=TA_CENTER, textColor=NAVY)
 onder = ParagraphStyle("onder", fontName="Helvetica", fontSize=10, leading=14, alignment=TA_CENTER, textColor=GRIJS)
@@ -52,4 +55,4 @@ def maak(t):
 
 nl = maak(TALEN["nl"])
 (nl.parent / "algemene-voorwaarden-ai-tool-match.pdf").write_bytes(nl.read_bytes())  # oud adres, staat in verstuurde mails
-maak(TALEN["en"])
+for t in ("en", "avg-nl", "avg-en"): maak(TALEN[t])

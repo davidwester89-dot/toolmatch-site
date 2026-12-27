@@ -1,6 +1,6 @@
 # Algemene voorwaarden ToolMatch
 
-Versie 22, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
+Versie 23, 28 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 ---
 
@@ -22,7 +22,7 @@ Versie 22, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 2.1 Deze voorwaarden gelden voor elke demo, offerte, opdracht, levering en dienst van ToolMatch.
 
-2.2 ToolMatch werkt alleen voor zakelijke klanten. Consumenten kunnen geen opdracht geven. Als iemand zich toch ten onrechte als ondernemer voordoet, is hij aansprakelijk voor de schade die daardoor ontstaat.
+2.2 ToolMatch werkt alleen voor zakelijke klanten. Consumenten kunnen geen opdracht geven. Met zijn bestelling of akkoord verklaart de klant dat hij handelt voor zijn bedrijf, beroep of organisatie. Als iemand zich toch ten onrechte als ondernemer voordoet, is hij aansprakelijk voor de schade die daardoor ontstaat.
 
 2.3 Algemene voorwaarden of inkoopvoorwaarden van de klant gelden niet. ToolMatch wijst ze uitdrukkelijk af.
 
@@ -52,7 +52,7 @@ Versie 22, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 4.2 ToolMatch bepaalt zelf hoe de opdracht wordt uitgevoerd. Zij mag daarvoor diensten van derden en hulppersonen inschakelen.
 
-4.3 Opgegeven termijnen zijn streefdata en geen fatale termijnen. Als een termijn wordt overschreden, heeft de klant geen recht op schadevergoeding of ontbinding. De klant moet ToolMatch eerst schriftelijk in gebreke stellen en een redelijke termijn geven van minimaal 30 dagen.
+4.3 Opgegeven termijnen zijn streefdata en geen fatale termijnen. Haalt ToolMatch een termijn niet, dan stelt de klant haar schriftelijk in gebreke en geeft hij haar minimaal 14 dagen om alsnog te leveren. Levert ToolMatch ook dan niet, dan mag de klant de opdracht ontbinden voor het deel dat niet is geleverd en krijgt hij terug wat hij voor dat deel heeft betaald. Voor schade geldt artikel 10.
 
 4.4 De klant levert op tijd alle informatie, gegevens, toegang en medewerking die nodig zijn. Doet de klant dat niet, dan mag ToolMatch de uitvoering opschorten en de extra kosten in rekening brengen. Planning en termijnen schuiven dan op.
 
@@ -60,7 +60,7 @@ Versie 22, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 ## Artikel 5. Prijs en betaling in stappen
 
-5.1 Prijzen zijn vaste prijzen in euro, exclusief btw en exclusief kosten van diensten van derden, voor wat in de offerte of pakketomschrijving staat.
+5.1 Prijzen zijn vaste prijzen voor wat in de offerte of pakketomschrijving staat, in de valuta die daar staat en exclusief btw. Kosten van diensten van derden komen er nog bij, tenzij in de offerte of pakketomschrijving staat dat ze zijn inbegrepen.
 
 5.2 Betaling gaat als volgt:
 - **Start, Pro en Ultra met alleen een maandbedrag:** de klant betaalt niets vooraf. De bouw zit in het maandbedrag. Het maandbedrag start bij oplevering en wordt per maand of per jaar vooruit betaald. De minimale looptijd staat in artikel 15.2.
@@ -74,7 +74,7 @@ Versie 22, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 - zijn ook de buitengerechtelijke incassokosten verschuldigd, met een minimum van €40;
 - mag ToolMatch het werk stoppen en de tool offline zetten of de toegang blokkeren, tot alles is betaald.
 
-5.5 ToolMatch mag de prijzen van onderhoud en hosting één keer per jaar aanpassen. Zij mag de kosten van diensten van derden direct doorberekenen als die leveranciers hun prijzen verhogen.
+5.5 ToolMatch mag de prijzen van abonnementen, onderhoud en hosting één keer per jaar aanpassen. Verhogen leveranciers van diensten van derden hun prijzen, dan mag ToolMatch die verhoging ook tussentijds doorberekenen. ToolMatch kondigt elke verhoging minstens 2 maanden vooraf per e-mail aan. Is de klant het er niet mee eens, dan mag hij opzeggen tegen de dag waarop de nieuwe prijs ingaat, ook als er een vaste looptijd geldt. Een jaarbedrag dat al is betaald, verandert niet tijdens dat jaar.
 
 5.6 Met de eerste betaling van een abonnement geeft de klant ToolMatch een machtiging (automatische incasso of creditcard). Daarmee incasseert ToolMatch de volgende abonnementsbedragen automatisch; de klant krijgt vooraf de factuur. Kan Mollie geen machtiging vastleggen, dan betaalt de klant elke termijn via een betaallink. Mislukt een incasso of boekt de klant die terug, dan blijft het bedrag verschuldigd. De klant krijgt dan een betaallink en artikel 5.4 is van toepassing.
 
@@ -110,7 +110,9 @@ Versie 22, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 7.4 De tool geldt als geaccepteerd in elk van deze gevallen:
 - de klant meldt binnen 10 werkdagen geen fout;
 - de klant gebruikt de tool in zijn bedrijf;
-- de klant betaalt de laatste termijn of het eerste maandbedrag.
+- de klant betaalt na de oplevering de laatste termijn uit de offerte.
+
+Een betaling vóór de oplevering, zoals bij een webbestelling, telt niet als acceptatie.
 
 ## Artikel 8. Diensten van derden
 
@@ -130,15 +132,15 @@ Versie 22, 27 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 9.4 ToolMatch garandeert niet dat AI-uitvoer vrij is van rechten van derden. Zij garandeert ook niet dat de klant zelf rechten op AI-uitvoer krijgt.
 
-9.5 De klant is verantwoordelijk voor gebruik van de tool volgens de wet. Daaronder valt de Europese AI-verordening, zoals de plicht om mensen te laten weten dat ze met AI praten of dat inhoud met AI is gemaakt, en de machine-readable marking van synthetische inhoud. Ook regels voor reclame, consumentenbescherming en de AVG vallen eronder. ToolMatch bouwt op verzoek van de klant de wettelijk vereiste meldingen en/of marking in. De klant blijft zelf verantwoordelijk voor het daadwerkelijk gebruiken en tonen daarvan en voor alle andere verplichtingen als deployer. ToolMatch is geen provider in de zin van de AI-verordening, tenzij uitdrukkelijk anders overeengekomen.
+9.5 De klant is verantwoordelijk voor zijn eigen gebruik van de tool volgens de wet, waaronder de regels voor reclame en consumentenbescherming en de AVG. Voor de Europese AI-verordening komt elke partij de verplichtingen na die bij haar eigen rol horen:
+- ToolMatch zorgt dat een AI-assistent of telefoonassistent die zij levert, aan bezoekers en bellers meldt dat zij met AI te maken hebben. De klant laat die melding staan.
+- Publiceert of verstuurt de klant tekst, beeld of geluid dat met de tool is gemaakt, dan zorgt hij zelf voor de melding die de wet van hem vraagt. ToolMatch bouwt die melding op verzoek in.
 
 9.6 De klant gebruikt de tool niet voor toepassingen met een hoog risico of verboden toepassingen in de zin van de AI-verordening. Ook gebruikt hij de tool niet voor geautomatiseerde besluiten met rechtsgevolgen voor personen, tenzij dat schriftelijk met ToolMatch is afgesproken.
 
 ## Artikel 10. Aansprakelijkheid
 
-10.1 De aansprakelijkheid van ToolMatch is beperkt tot vergoeding van directe schade. Zij is per gebeurtenis en per opdracht beperkt tot het laagste van deze twee bedragen:
-- het bedrag dat de klant voor die opdracht heeft betaald in de 6 maanden vóór de gebeurtenis, exclusief btw en exclusief kosten van derden, met een maximum van €5.000;
-- het bedrag dat een verzekering van ToolMatch in dat geval uitkeert, als die er is.
+10.1 De aansprakelijkheid van ToolMatch is beperkt tot vergoeding van directe schade. Zij is per gebeurtenis en per opdracht beperkt tot het bedrag dat de klant voor die opdracht heeft betaald of verschuldigd was in de 12 maanden vóór de gebeurtenis, exclusief btw en exclusief kosten van derden, met een maximum van €5.000. Keert een verzekering van ToolMatch voor die schade meer uit, dan geldt dat hogere bedrag.
 
 Een reeks samenhangende gebeurtenissen telt als één gebeurtenis.
 
@@ -172,6 +174,8 @@ Een reeks samenhangende gebeurtenissen telt als één gebeurtenis.
 - het niet naleven van de wet, waaronder de AVG en de AI-verordening, door de klant;
 - het overtreden van deze voorwaarden of van de voorwaarden van diensten van derden.
 
+Dit geldt niet voor zover de aanspraak komt door een fout van ToolMatch. Dan geldt artikel 10.
+
 ## Artikel 12. Overmacht
 
 12.1 ToolMatch hoeft haar verplichtingen niet na te komen bij overmacht. Onder overmacht valt ook:
@@ -188,7 +192,7 @@ Een reeks samenhangende gebeurtenissen telt als één gebeurtenis.
 
 13.1 Alle intellectuele eigendomsrechten op de tool, de demo, de broncode, de prompts en de werkwijzen blijven bij ToolMatch.
 
-13.2 Na volledige betaling krijgt de klant een niet-exclusief, niet-overdraagbaar en eeuwigdurend recht om de tool te gebruiken voor zijn eigen bedrijf. Daarvoor mag hij de tool niet doorverkopen, verhuren, in sublicentie geven of laten namaken.
+13.2 Zolang het abonnement of het onderhouds- en hostingcontract voor de tool loopt en de klant heeft betaald, heeft hij een niet-exclusief en niet-overdraagbaar recht om de tool te gebruiken voor zijn eigen bedrijf. Hij mag de tool niet doorverkopen, verhuren, in sublicentie geven of laten namaken. Een langer gebruiksrecht geldt alleen als dat in de offerte staat, of voor de kopie uit artikel 15.12.
 
 13.3 ToolMatch mag algemene bouwstenen, kennis en werkwijzen opnieuw gebruiken voor andere klanten, zonder vertrouwelijke gegevens van de klant.
 
@@ -198,7 +202,7 @@ Een reeks samenhangende gebeurtenissen telt als één gebeurtenis.
 
 ## Artikel 14. Gegevens, geheimhouding en einde overeenkomst
 
-14.1 Als ToolMatch bij de opdracht persoonsgegevens verwerkt voor de klant, is de klant verwerkingsverantwoordelijke en ToolMatch verwerker. Partijen sluiten dan een verwerkersovereenkomst. Zonder getekende verwerkersovereenkomst mag de klant geen persoonsgegevens aanleveren.
+14.1 Als ToolMatch bij de opdracht persoonsgegevens verwerkt voor de klant, is de klant verwerkingsverantwoordelijke en ToolMatch verwerker. Daarvoor geldt de verwerkersovereenkomst op toolmatch.nl/verwerkersovereenkomst/. Die hoort bij deze voorwaarden en komt samen met de opdracht tot stand, zonder aparte handtekening. Wil de klant een getekend exemplaar, dan stuurt ToolMatch dat op verzoek.
 
 14.2 De klant zorgt zelf voor een grondslag voor het verwerken van persoonsgegevens met de tool en voor het informeren van betrokkenen.
 
@@ -206,7 +210,7 @@ Een reeks samenhangende gebeurtenissen telt als één gebeurtenis.
 
 14.4 Beide partijen houden vertrouwelijke informatie van de ander geheim. Dat geldt niet voor informatie die al openbaar is, of die een partij volgens de wet of een rechter moet geven.
 
-14.5 Bij beëindiging van de overeenkomst levert ToolMatch op schriftelijk verzoek van de klant binnen een redelijke termijn de door de klant aangeleverde gegevens aan, voor zover die nog beschikbaar zijn en in een gangbaar formaat. De tool en de toegang worden stopgezet. ToolMatch is niet verplicht back-ups, configuraties of andere gegevens te bewaren na beëindiging.
+14.5 Bij het einde van de overeenkomst stopt ToolMatch de tool en de toegang. De klant krijgt op verzoek kosteloos zijn eigen gegevens in een gangbaar formaat. Dat zijn de teksten, foto’s en documenten die hij aanleverde, en de gesprekken en aanvragen die via de tool zijn binnengekomen en nog niet volgens de bewaartermijn zijn gewist. Hij vraagt dat uiterlijk 30 dagen na het einde aan. Daarna wist ToolMatch de gegevens, behalve wat zij volgens de wet moet bewaren.
 
 ## Artikel 15. Onderhoud, hosting en looptijd
 
@@ -218,7 +222,7 @@ Een reeks samenhangende gebeurtenissen telt als één gebeurtenis.
 - een abonnement per jaar loopt 12 maanden en wordt daarna steeds met 12 maanden verlengd. Opzeggen kan tot 1 maand voor het einde van de lopende periode;
 - een abonnement per maand loopt per maand door. Opzeggen kan op elk moment en gaat in aan het einde van de betaalde maand.
 
-Opzeggen kan per e-mail. Betaalde bedragen worden niet terugbetaald.
+Opzeggen kan per e-mail. Betaalde bedragen worden bij opzegging door de klant niet terugbetaald. ToolMatch kan ook opzeggen: een abonnement per maand met een termijn van 1 maand, een abonnement per jaar met dezelfde termijn tegen het einde van de lopende periode.
 
 15.4 **AI-assistent voor de website.** Voor een abonnement op de AI-assistent geldt, naast artikel 15.3:
 - Bij een abonnement per jaar is de eerste maand gratis (proefmaand). ToolMatch stuurt 7 dagen voor het einde van de proefmaand een herinnering. De klant kan tijdens de proefmaand kosteloos opzeggen per e-mail of in zijn account; het abonnement eindigt dan direct en de klant betaalt niets. Zegt de klant niet op, dan begint na de proefmaand de betaalde periode van 12 maanden. Het jaarbedrag wordt bij de start van die periode in rekening gebracht of geïncasseerd. Daarna wordt het abonnement steeds met 12 maanden verlengd, zoals in artikel 15.3.
@@ -255,13 +259,26 @@ Opzeggen kan per e-mail. Betaalde bedragen worden niet terugbetaald.
 - Voldoet een bedrijf niet aan de afgesproken eisen en meldt de klant dat binnen 14 dagen na levering, dan levert ToolMatch een ander bedrijf. ToolMatch garandeert geen aantal reacties, afspraken of klanten.
 - De klant gebruikt de lijst alleen voor zijn eigen bedrijf en verkoopt of deelt die niet. De klant is zelf verantwoordelijk voor de manier waarop hij de bedrijven benadert en houdt zich aan de Telecommunicatiewet en de AVG, ook bij bellen en e-mailen. Vraagt een bedrijf om niet meer benaderd te worden, dan stopt de klant daarmee en geeft hij dat door aan ToolMatch.
 
-15.12 **Website overnemen na opzegging.** Een klant met een website-abonnement (Website Zelf of een pakket uit artikel 15.7, ook via artikel 15.9 of 15.10) kan de website bij opzegging overnemen. In aanvulling op artikel 14.5 geldt dan:
+15.12 **Website overnemen na opzegging.** Een klant met een website-abonnement (Website Zelf of een pakket uit artikel 15.7, ook via artikel 15.9 of 15.10) kan de website bij opzegging overnemen. Zijn eigen teksten en foto’s krijgt hij altijd kosteloos (artikel 14.5). Voor een losse kopie van de hele website, met het ontwerp van ToolMatch, geldt:
 - De klant vraagt de overname per e-mail aan, uiterlijk 30 dagen nadat de website offline is gegaan. Alle eerdere facturen zijn dan betaald.
 - De overname kost eenmalig €490 exclusief btw (bij een abonnement in dollars: $490). ToolMatch levert de kopie binnen 14 dagen na ontvangst van de betaling.
 - De kopie bestaat uit de pagina’s, teksten, beelden en vormgeving zoals die op de laatste dag online stonden, als bestanden die de klant bij een gewone webhostingpartij kan plaatsen.
 - Niet inbegrepen zijn hosting, onderhoud, het overzetten, het versturen van formulieren, de AI-assistent, de offerte- of waardebepalingstool en de telefoonassistent. Die onderdelen stoppen aan het einde van het abonnement.
 - Na betaling mag de klant de kopie voor onbepaalde tijd gebruiken en aanpassen voor zijn eigen bedrijf, en dat ook door een ander laten doen. In afwijking van artikel 13.2 mag hij de kopie met zijn bedrijf overdragen. Hij mag de kopie niet als website of ontwerp aan anderen doorverkopen. Op lettertypen, foto’s en software van derden blijven de voorwaarden van die derden van toepassing.
 - ToolMatch levert de kopie zoals de website op dat moment is en werkt hem daarna niet meer bij.
+
+15.13 **Social media.** Voor een abonnement op social media geldt, naast artikel 15.3:
+- ToolMatch maakt elke betaalde maand 8 berichten met tekst en beeld en een kalender. Eén correctieronde per maand is inbegrepen.
+- De klant keurt de berichten goed en plaatst ze zelf. Vanaf zijn goedkeuring is hij verantwoordelijk voor de inhoud. ToolMatch garandeert geen bereik, volgers of omzet.
+- Berichten die zijn betaald, mag de klant ook na het einde van het abonnement blijven gebruiken.
+
+15.14 **AI-scan.** De AI-scan is een eenmalige opdracht van €149 exclusief btw (bij een bestelling in dollars: $149), vooraf te betalen. De klant krijgt binnen 3 werkdagen na zijn betaling een rapport per e-mail. De uitkomsten zijn schattingen op basis van de aantallen die de klant opgeeft. Neemt de klant daarna een tool op maat, een AI-assistent of een telefoonassistent af, dan trekt ToolMatch dat bedrag af van zijn eerste maandbedragen.
+
+15.15 **Overstappen.** De klant mag altijd overstappen naar een andere aanbieder of naar een eigen omgeving, ook tijdens een vaste looptijd:
+- Hij kondigt dat per e-mail aan, met een termijn van maximaal 2 maanden. Daarna helpt ToolMatch binnen 30 dagen bij het overzetten van zijn eigen gegevens uit artikel 14.5. De tool blijft tot dat moment werken.
+- ToolMatch rekent geen kosten voor het overstappen.
+- Stopt de klant daarmee vóór het einde van een afgesproken looptijd, dan blijven als vergoeding voor het eerder stoppen de bedragen tot het einde van die looptijd verschuldigd. Een betaald jaarbedrag wordt niet terugbetaald.
+- Is de tool grotendeels voor één klant op maat gemaakt, dan gelden de overstapregels van de Europese dataverordening alleen voor zover die verordening dat voor maatwerk bepaalt.
 
 ## Artikel 16. Opschorting en beëindiging
 
@@ -276,7 +293,7 @@ Opzeggen kan per e-mail. Betaalde bedragen worden niet terugbetaald.
 
 ## Artikel 17. Wijziging van voorwaarden
 
-17.1 ToolMatch mag deze voorwaarden wijzigen. Nieuwe voorwaarden gelden voor lopende contracten 30 dagen nadat de klant ze heeft ontvangen. Is de klant het er niet mee eens, dan mag hij binnen die 30 dagen een lopend onderhoudscontract opzeggen.
+17.1 ToolMatch mag deze voorwaarden wijzigen. Nieuwe voorwaarden gelden voor lopende contracten 30 dagen nadat de klant ze heeft ontvangen. Is de klant het er niet mee eens, dan mag hij binnen die 30 dagen zijn abonnement of onderhouds- en hostingcontract opzeggen tegen de dag waarop de nieuwe voorwaarden ingaan.
 
 ## Artikel 18. Recht en geschillen
 
@@ -285,3 +302,5 @@ Opzeggen kan per e-mail. Betaalde bedragen worden niet terugbetaald.
 18.2 Geschillen gaan alleen naar de bevoegde rechter van de rechtbank Noord-Holland.
 
 18.3 Partijen proberen een geschil eerst samen op te lossen, voordat ze naar de rechter gaan.
+
+18.4 Deze voorwaarden zijn er in het Nederlands en in het Engels. Verschillen de teksten, dan geldt de Nederlandse.

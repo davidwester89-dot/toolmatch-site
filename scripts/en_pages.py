@@ -452,7 +452,7 @@ def assistant():
 <input name="via" placeholder="Referred by a customer? (optional)" aria-label="Referred by">
 </div>
 <p class="as-som" id="as-som"></p>
-<label class="as-akk"><input type="checkbox" name="akkoord" required><span>I agree to the <a href="/en/terms/" target="_blank">terms and conditions</a> and the <a href="/privacy.html" target="_blank">privacy statement</a>.</span></label>
+<label class="as-akk"><input type="checkbox" name="akkoord" required><span>I am ordering for my business or organisation and agree to the <a href="/en/terms/" target="_blank">terms and conditions</a> and the <a href="/privacy.html" target="_blank">privacy statement</a>.</span></label>
 <button class="btn" type="submit">Order</button>
 <p class="as-msg" id="as-bmsg" role="alert"></p>
 </form>
@@ -483,7 +483,7 @@ def assistant():
 <h2>Pricing</h2>
 """ + plans + """
 <h2>Privacy and security</h2>
-<p>Conversations are stored in the EU so you can read them back, and deleted automatically after 12 months. Visitors always see that they're chatting with an AI assistant. It doesn't give medical, legal or financial advice. A data processing agreement (GDPR) is included with every plan.</p>
+<p>Conversations are stored in the EU so you can read them back, and deleted automatically after 12 months. Visitors always see that they're chatting with an AI assistant. It doesn't give medical, legal or financial advice. A <a href="/en/data-processing-agreement/">data processing agreement</a> (GDPR) is included with every plan.</p>
 """
     a = author(path)
     graph = [{"@type": "Article", "headline": "AI chatbot for your website, live in 2 minutes", "inLanguage": "en", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Person", "name": a}, "publisher": {"@type": "Organization", "name": "ToolMatch"}, "mainEntityOfPage": BASE + path},

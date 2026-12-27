@@ -354,7 +354,7 @@ try {
 (function () {
   try {
     var p = location.pathname;
-    if (/^\/(en\/)?(voorbeeld|betalen|betaald|start-2027|pilot|algemene-voorwaarden|demo|afmelden|correcties|koppelingen|klant|portaal|assistent\/app)/.test(p)) return;
+    if (/^\/(en\/)?(voorbeeld|betalen|betaald|start-2027|pilot|algemene-voorwaarden|terms|demo|afmelden|correcties|koppelingen|klant|portaal|assistent\/app)/.test(p)) return;
     if (document.querySelector(".s27-balk") || sessionStorage.getItem("s27-weg")) return;
     var en = document.documentElement.lang === "en";
     var b = document.createElement("div");

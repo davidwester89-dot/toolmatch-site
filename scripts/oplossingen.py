@@ -87,7 +87,7 @@ VOET = {
         ("Over ToolMatch", [("/over-ons/", "Over ons"), ("/prijzen/", "Prijzen"), ("/contact/", "Contact"), ("/algemene-voorwaarden/", "Voorwaarden"), ("/privacy.html", "Privacy"), ("#cookies", "Cookie-instellingen")], ("mailto:info@toolmatch.nl", "info@toolmatch.nl"))],
  "en": [("Services", [("/en/website-for-small-business/", "Small business websites"), ("/en/website-redesign/", "Website redesign"), ("/en/website-maintenance/", "Website maintenance"), ("/en/assistant/", "AI assistant"), ("/en/phone-assistant/", "Phone assistant"), ("/en/automate-quotes-with-ai/", "Automate quotes")], ("/en/solutions/", "All solutions")),
         ("Popular industries", [("/en/ai-for-hvac-and-plumbing/", "HVAC and plumbing"), ("/en/ai-for-contractors/", "Contractors"), ("/en/ai-for-real-estate-agents/", "Real estate agents"), ("/en/ai-for-online-stores/", "Online stores"), ("/en/ai-for-restaurants/", "Restaurants"), ("/en/ai-for-hair-salons/", "Hair salons")], ("/en/solutions/#industries", "All industries")),
-        ("About ToolMatch", [("/en/about/", "About us"), ("/en/pricing/", "Pricing"), ("/en/contact/", "Contact"), ("/privacy.html", "Privacy"), ("#cookies", "Cookie settings"), ("/", "Nederlands")], ("mailto:info@toolmatch.nl", "info@toolmatch.nl"))],
+        ("About ToolMatch", [("/en/about/", "About us"), ("/en/pricing/", "Pricing"), ("/en/contact/", "Contact"), ("/en/terms/", "Terms"), ("/privacy.html", "Privacy"), ("#cookies", "Cookie settings"), ("/", "Nederlands")], ("mailto:info@toolmatch.nl", "info@toolmatch.nl"))],
 }
 
 def voettekst(taal):

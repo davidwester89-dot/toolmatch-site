@@ -452,7 +452,7 @@ def assistant():
 <input name="via" placeholder="Referred by a customer? (optional)" aria-label="Referred by">
 </div>
 <p class="as-som" id="as-som"></p>
-<label class="as-akk"><input type="checkbox" name="akkoord" required><span>I agree to the <a href="/algemene-voorwaarden/" target="_blank">terms and conditions</a> (in Dutch) and the <a href="/privacy.html" target="_blank">privacy statement</a>.</span></label>
+<label class="as-akk"><input type="checkbox" name="akkoord" required><span>I agree to the <a href="/en/terms/" target="_blank">terms and conditions</a> and the <a href="/privacy.html" target="_blank">privacy statement</a>.</span></label>
 <button class="btn" type="submit">Order</button>
 <p class="as-msg" id="as-bmsg" role="alert"></p>
 </form>

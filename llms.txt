@@ -149,3 +149,4 @@ Kernfeiten:
 - [Over ons](https://toolmatch.nl/over-ons/)
 - [Contact](https://toolmatch.nl/contact/): info@toolmatch.nl
 - [Algemene voorwaarden](https://toolmatch.nl/algemene-voorwaarden/)
+- [Terms and conditions](https://toolmatch.nl/en/terms/): English translation

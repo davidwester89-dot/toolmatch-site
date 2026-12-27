@@ -1,43 +1,61 @@
 #!/usr/bin/env python3
-"""Maakt /algemene-voorwaarden/index.html uit scripts/algemene-voorwaarden.md (definitieve tekst, gelijk aan de pdf)."""
+"""Maakt /algemene-voorwaarden/index.html uit scripts/algemene-voorwaarden.md en /en/terms/index.html uit scripts/terms-and-conditions.md.
+De Nederlandse tekst is leidend voor de inhoud: wijzig je die, vertaal de wijziging dan ook in de Engelse en draai dit script en voorwaarden_pdf.py."""
 import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
-md = (R / "scripts/algemene-voorwaarden.md").read_text(encoding="utf-8")
-basis = (R / "over-ons/index.html").read_text(encoding="utf-8")
-versie = md.split("\n")[2].split(".")[0]  # "Versie 4, 10 december 2026"
+TALEN = {
+    "nl": dict(bron="scripts/algemene-voorwaarden.md", basis="over-ons/index.html", van="https://toolmatch.nl/over-ons/", pad="/algemene-voorwaarden/", kop="Algemene voorwaarden",
+               artikel="Artikel", anker="artikel", titel="Algemene voorwaarden | ToolMatch", og="Algemene voorwaarden ToolMatch", tekst="De algemene voorwaarden van ToolMatch, ook als pdf.",
+               home="/", onder="Matchcheck (eenmanszaak) · KvK 42213411 · Nederland", pdf="/algemene-voorwaarden/algemene-voorwaarden-toolmatch.pdf", knop="Download als pdf", extra=""),
+    "en": dict(bron="scripts/terms-and-conditions.md", basis="en/about/index.html", van="https://toolmatch.nl/en/about/", pad="/en/terms/", kop="Terms and conditions",
+               artikel="Article", anker="article", titel="Terms and conditions | ToolMatch", og="Terms and conditions ToolMatch", tekst="The terms and conditions of ToolMatch, also available as a PDF.",
+               home="/en/", onder="Matchcheck (sole proprietorship) · KvK 42213411 · The Netherlands", pdf="/en/terms/terms-and-conditions-toolmatch.pdf", knop="Download as PDF",
+               extra='<p>This is a translation of our <a href="/algemene-voorwaarden/" hreflang="nl">Dutch terms and conditions</a>.</p>\n'),
+}
 
 def inline(t):
     t = html.escape(t, quote=False)
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
 
-uit, lijst = [], False
-for regel in md[md.find("## Artikel 1."):].split("\n"):
-    r = regel.rstrip()
-    if r.startswith("- "):
-        if not lijst: uit.append("<ul>"); lijst = True
-        uit.append("<li>" + inline(r[2:]) + "</li>"); continue
-    if lijst: uit.append("</ul>"); lijst = False
-    if not r or r == "---": continue
-    m = re.match(r"## (Artikel (\d+)\. .*)", r)
-    if m: uit.append(f'<h2 id="artikel-{m.group(2)}">{inline(m.group(1))}</h2>'); continue
-    m = re.match(r"(\d{1,2}\.\d{1,2}) (.*)", r)
-    uit.append(f'<p><strong>{m.group(1)}</strong> {inline(m.group(2))}</p>' if m else f"<p>{inline(r)}</p>")
-if lijst: uit.append("</ul>")
+def maak(taal):
+    t = TALEN[taal]
+    md = (R / t["bron"]).read_text(encoding="utf-8")
+    basis = (R / t["basis"]).read_text(encoding="utf-8")
+    versie = md.split("\n")[2].split(".")[0]  # "Versie 4, 10 december 2026"
+    uit, lijst = [], False
+    for regel in md[md.find(f"## {t['artikel']} 1."):].split("\n"):
+        r = regel.rstrip()
+        if r.startswith("- "):
+            if not lijst: uit.append("<ul>"); lijst = True
+            uit.append("<li>" + inline(r[2:]) + "</li>"); continue
+        if lijst: uit.append("</ul>"); lijst = False
+        if not r or r == "---": continue
+        m = re.match(rf"## ({t['artikel']} (\d+)\. .*)", r)
+        if m: uit.append(f'<h2 id="{t["anker"]}-{m.group(2)}">{inline(m.group(1))}</h2>'); continue
+        m = re.match(r"(\d{1,2}\.\d{1,2}) (.*)", r)
+        uit.append(f'<p><strong>{m.group(1)}</strong> {inline(m.group(2))}</p>' if m else f"<p>{inline(r)}</p>")
+    if lijst: uit.append("</ul>")
 
-titel = "Algemene voorwaarden | ToolMatch"
-kop = basis[:basis.find("<body")]
-kop = re.sub(r"<title>.*?</title>", f"<title>{titel}</title>", kop, flags=re.S)
-kop = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="De algemene voorwaarden van ToolMatch, ook als pdf.">\n<meta name="robots" content="noindex">', kop)
-kop = kop.replace("https://toolmatch.nl/over-ons/", "https://toolmatch.nl/algemene-voorwaarden/")
-kop = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Algemene voorwaarden ToolMatch">', kop)
-kop = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="De algemene voorwaarden van ToolMatch, ook als pdf.">', kop)
-kop = re.sub(r'<link rel="alternate" hreflang="en"[^>]*>\n?', "", kop)  # geen Engelse voorwaardenpagina
-kop = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', "", kop, flags=re.S)
-start = re.search(r"<body.*?<main[^>]*>", basis, re.S).group(0)
-eind = basis[basis.find("</main>"):]
-pagina = (kop + start + '\n<article class="doc">\n<p class="crumbs"><a href="/">ToolMatch</a> › Algemene voorwaarden</p>\n<h1>Algemene voorwaarden</h1>\n'
-          f'<p class="byline">{html.escape(versie)} · Matchcheck (eenmanszaak) · KvK 42213411 · Nederland</p>\n'
-          '<p><a class="btn sm" href="/algemene-voorwaarden/algemene-voorwaarden-toolmatch.pdf">Download als pdf</a></p>\n'
-          + "\n".join(uit) + "\n</article>\n" + eind)
-(R / "algemene-voorwaarden/index.html").write_text(pagina, encoding="utf-8")
-print("geschreven", len(pagina), "tekens,", sum(1 for x in uit if x.startswith("<h2")), "artikelen")
+    kop = basis[:basis.find("<body")]
+    kop = re.sub(r"<title>.*?</title>", f"<title>{t['titel']}</title>", kop, flags=re.S)
+    kop = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{t["tekst"]}">\n<meta name="robots" content="noindex">', kop)
+    kop = kop.replace(t["van"], "https://toolmatch.nl" + t["pad"])
+    kop = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{t["og"]}">', kop)
+    kop = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{t["tekst"]}">', kop)
+    for hl, pad in (("nl", TALEN["nl"]["pad"]), ("en", TALEN["en"]["pad"]), ("x-default", TALEN["nl"]["pad"])):
+        kop = re.sub(rf'(<link rel="alternate" hreflang="{hl}" href=")[^"]*', rf"\1https://toolmatch.nl{pad}", kop)
+    kop = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', "", kop, flags=re.S)
+    start = re.search(r"<body.*?<main[^>]*>", basis, re.S).group(0)
+    ander = "en" if taal == "nl" else "nl"
+    start = re.sub(r'(<a class="lang" href=")[^"]*', rf"\1{TALEN[ander]['pad']}", start)  # taalknop naar dezelfde pagina
+    eind = basis[basis.find("</main>"):]
+    pagina = (kop + start + f'\n<article class="doc">\n<p class="crumbs"><a href="{t["home"]}">ToolMatch</a> › {t["kop"]}</p>\n<h1>{t["kop"]}</h1>\n'
+              f'<p class="byline">{html.escape(versie)} · {t["onder"]}</p>\n' + t["extra"] +
+              f'<p><a class="btn sm" href="{t["pdf"]}">{t["knop"]}</a></p>\n'
+              + "\n".join(uit) + "\n</article>\n" + eind)
+    doel = R / t["pad"].strip("/") / "index.html"
+    doel.parent.mkdir(parents=True, exist_ok=True)
+    doel.write_text(pagina, encoding="utf-8")
+    print("geschreven", doel.relative_to(R), len(pagina), "tekens,", sum(1 for x in uit if x.startswith("<h2")), "artikelen")
+
+for taal in TALEN: maak(taal)

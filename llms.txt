@@ -3,7 +3,7 @@
 > ToolMatch maakt websites voor bedrijven in Nederland en België: teksten, ontwerp, hosting en onderhoud voor één bedrag per maand. Daarnaast een AI-assistent voor je website, een telefoonassistent en tools op maat voor offertes, klantmails en koppelingen met bestaande software. ToolMatch is een handelsnaam van Matchcheck (KvK 42213411), uit Nederland. Tot 25 december 2026 heette ToolMatch AI Tool Match (aitoolmatch.nl).
 
 Kernfeiten:
-- Website: Website Zelf €179 per jaar of €19 per maand; Website Compleet (wij maken hem af, hosting en onderhoud inbegrepen) €49 per maand of €490 per jaar, maandelijks opzegbaar; Website + AI (met AI-assistent en offertetool) €79 per maand of €790 per jaar; Website + AI + telefoon (ook AI-telefoonassistent, 300 belminuten) €149 per maand of €1.490 per jaar. Los bij Website Zelf: AI-chatbot of offertetool +€29 per maand.
+- Website: Website Compleet (wij maken hem af, hosting en onderhoud inbegrepen) €49 per maand of €490 per jaar, maandelijks opzegbaar; Website + AI (met AI-assistent en offertetool) €79 per maand of €790 per jaar; Website + AI + telefoon (ook AI-telefoonassistent, 300 belminuten) €149 per maand of €1.490 per jaar.
 - Nieuwe website: €49 per maand vanaf de bestelling, of €79 met AI-assistent en offertetool, maandelijks opzegbaar. Bij een jaarabonnement krijgt de klant 3 maanden gratis: €490 (of €790) voor de eerste 15 maanden, daarna per jaar.
 - Opzeggen: een website is een abonnement. Na opzegging blijft hij online tot het einde van de betaalde periode en gaat hij daarna offline. Domeinnaam, mail en de teksten en foto's die de klant zelf aanleverde, blijven van de klant. De klant kan de website bij opzegging overnemen voor eenmalig €490 excl. btw: een kopie voor eigen hosting, zonder werkende assistent en contactformulier.
 - Contact: Dave maakt de websites en beantwoordt de mail, binnen 1 werkdag.
@@ -54,7 +54,7 @@ Kernfeiten:
 - [AI-scan](https://toolmatch.nl/ai-scan/): vragenlijst en kort rapport met drie taken die slimmer kunnen, wat dat oplevert en wat het kost; vaste prijs €149 excl. btw, gaat van de eerste maandbedragen af bij een tool van ToolMatch
 - [AI readiness assessment](https://toolmatch.nl/en/ai-readiness-assessment/): the same assessment in English, $149
 - [Software op maat laten maken: kosten](https://toolmatch.nl/wat-kost-een-ai-tool/): alle prijzen en wat de prijs bepaalt
-- [Website maken met gratis voorbeeld](https://toolmatch.nl/website-maken/): gratis websitemaker, Website Zelf en Website Compleet
+- [Website maken met gratis voorbeeld](https://toolmatch.nl/website-maken/): gratis websitemaker; daarna live voor €49 per maand
 - [Prijscalculator op je website](https://toolmatch.nl/prijscalculator-website/)
 - [Klantportaal laten maken](https://toolmatch.nl/klantportaal-laten-maken/)
 - [Social media posts maken met AI](https://toolmatch.nl/social-media-posts-maken/)

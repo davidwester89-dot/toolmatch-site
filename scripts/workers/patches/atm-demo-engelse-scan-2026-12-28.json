@@ -10,5 +10,9 @@
  [
   "{ AI: env.AI, MODEL }); } catch",
   "{ AI: env.AI, MODEL }, b.taal === \"en\" ? \"en\" : \"nl\"); } catch"
+ ],
+ [
+  "if (m) v = JSON.parse(m[0]);",
+  "if (m) v = JSON.parse(m[0]);\n      for (const k of Object.keys(v)) if (typeof v[k] === \"string\" && /^\\W*(leeg|empty|onbekend|unknown|niet (gevonden|bekend|vermeld)|not (found|specified)|geen|none|null|n\\/?a)?\\W*$/i.test(v[k])) v[k] = \"\"; // het model schrijft soms letterlijk \"leeg\""
  ]
 ]

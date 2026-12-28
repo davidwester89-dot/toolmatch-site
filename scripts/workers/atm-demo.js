@@ -351,6 +351,7 @@ async function scanSite(u, env, taal) {
       const r = await env.AI.run(env.MODEL || "@cf/google/gemma-4-26b-a4b-it", { messages: [{ role: "system", content: prompt }, { role: "user", content: "<invoer>\n" + modelContext(x) + "\n</invoer>" }], max_tokens: 900, temperature: 0.2, chat_template_kwargs: { enable_thinking: false } });
       const t = String(r && (r.response || (r.choices && r.choices[0] && r.choices[0].message && r.choices[0].message.content)) || "");
       const m = t.match(/\{[\s\S]*\}/); if (m) v = JSON.parse(m[0]);
+      for (const k of Object.keys(v)) if (typeof v[k] === "string" && /^\W*(leeg|empty|onbekend|unknown|niet (gevonden|bekend|vermeld)|not (found|specified)|geen|none|null|n\/?a)?\W*$/i.test(v[k])) v[k] = ""; // het model schrijft soms letterlijk "leeg"
     } catch (e) {}
   }
 

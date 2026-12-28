@@ -35,6 +35,7 @@ Kernfeiten:
 - [Offerte maken bouw](https://toolmatch.nl/offerte-maken-bouw/): opbouw en voorbeeld van een bouwofferte
 - [Offerte voorbeeld](https://toolmatch.nl/offerte-voorbeeld/): drie ingevulde voorbeeldoffertes (schilder, installateur, schoonmaak) met btw, gratis te kopiëren
 - [Google Bedrijfsprofiel](https://toolmatch.nl/google-bedrijfsprofiel/): aanmaken, verifiëren en optimaliseren in 7 stappen
+- [Vindbaar in ChatGPT](https://toolmatch.nl/vindbaar-in-chatgpt/): GEO-optimalisatie, wat AI-zoekmachines nodig hebben, wat er standaard in een website van ToolMatch zit en eigen metingen
 - [Muse in WhatsApp](https://toolmatch.nl/muse-whatsapp/): risico's van de AI-assistent van Meta, loskoppelen en wat onze website-assistent anders doet
 
 ## Diensten
@@ -145,6 +146,7 @@ Kernfeiten:
 - [Construction estimate template](https://toolmatch.nl/en/construction-estimate-template/): structure and worked example
 - [Quote template](https://toolmatch.nl/en/quote-template/): free quote and estimate template to copy, with three completed sample quotes
 - [Google Business Profile setup](https://toolmatch.nl/en/google-business-profile-setup/): create, verify and optimize your profile in 7 steps
+- [AI search optimization](https://toolmatch.nl/en/ai-search-optimization/): how to show up in ChatGPT, what a ToolMatch website includes for AI search and our own measurements
 - [Muse on WhatsApp](https://toolmatch.nl/en/muse-whatsapp/): risks of Meta's AI agent, how to disconnect it and how our website assistant differs
 
 ## Bedrijf

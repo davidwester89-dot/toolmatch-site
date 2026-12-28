@@ -115,7 +115,9 @@ def pagina(p, lang):
     faqkop = 'Veelgestelde vragen' if lang == 'nl' else 'Frequently asked questions'
     meerkop = ('Meer lezen', 'Meer onderwerpen') if lang == 'nl' else ('Read more', 'More topics')
     meer = ''.join(f'<li><a href="{h}">{t}</a></li>' for h, t in p['meer'])
-    if lang == 'nl':
+    if p.get('zonderform'):    # één knop in de kop, geen aanvraagformulier (blog_chatgpt.py)
+        top = f'''<p class="answer">{p['answer']}</p><div class="pcta">{p['topknoppen']}</div>'''
+    elif lang == 'nl':
         top = f'''<div class="lp"><div class="lp-l"><p class="answer">{p['answer']}</p><ul class="voordelen">{voordelen}</ul><p class="lp-demo">{p['toplink']}</p></div>{formulier(p, lang)}</div>'''
     else:
         top = f'''<p class="answer">{p['answer']}</p><ul class="voordelen">{voordelen}</ul><div class="pcta">{p['topknoppen']}</div>'''

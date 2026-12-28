@@ -98,6 +98,7 @@ PAGINAS = {
     "website-vernieuwen": P("site:installateur", ["site:notaris", "installateur-3", "avondwerk"], "installateur-2"),
     "website-check": P("mac:check", ["site:fysio", "auto-2"], slot="vakman-telefoon", tekst="site"),
     "google-bedrijfsprofiel": P("tel:profiel", ["bakker-4", "site:bakker"], "horeca-4"),
+    "vindbaar-in-chatgpt": P("foto:vakman-telefoon", ["hovenier-2", "site:hovenier"], "bakker-4"),
     "prijzen": P("site:kapper", [], "kapper-2"),
     "start-2027": P("site:makelaar", [], None),
     # telefoon

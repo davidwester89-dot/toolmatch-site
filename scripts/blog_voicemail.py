@@ -93,7 +93,7 @@ NL = dict(
 <div class="tabel"><table><thead><tr><th>Provider</th><th>Zo spreek je je begroeting in</th><th>Uitleg van de provider</th></tr></thead><tbody>
 <tr><td>KPN</td><td>Bel 1233, ga naar het hoofdmenu, toets 1 voor begroetingen en daarna 1 of 2 voor je eigen tekst</td><td>{bron('https://www.kpn.com/zakelijk/service/ugs/voicemail', 'KPN Zakelijk')}</td></tr>
 <tr><td>Odido</td><td>Bel 1233, kies 2 voor de welkomstboodschap en daarna de persoonlijke boodschap</td><td>{bron('https://www.odido.nl/blog/voicemail-instellen', 'Odido')}</td></tr>
-<tr><td>Vodafone</td><td>Bel 1233, toets 11 voor het hoofdmenu, 2 voor persoonlijke instellingen en 1 voor de welkomstboodschap</td><td>{bron('https://community.vodafone.nl/xokyu66525/attachments/xokyu66525/tipsvanvodafone/259/1/Vodafone%20Voicemail_handleiding.pdf', 'Vodafone (pdf)')}</td></tr>
+<tr><td>Vodafone</td><td>Bel 1233, toets 11 voor het hoofdmenu, 2 voor persoonlijke instellingen en 1 voor de welkomstboodschap</td><td>{bron('https://community.vodafoneziggo.nl/phxsb37772/attachments/phxsb37772/updates/18439/1/Vodafone%20Voicemail_handleiding.pdf', 'Vodafone (pdf)')}</td></tr>
 </tbody></table></div>
 <p>Zit je bij een andere provider, bel dan ook eerst 1233 en luister naar het keuzemenu. KPN heeft ruimte voor twee eigen begroetingen. Handig: zet er één in voor gewone dagen en één voor je vakantie.</p>
 <h2>Voicemail inspreken op iPhone en Samsung</h2>

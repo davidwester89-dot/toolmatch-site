@@ -3,8 +3,9 @@
 > ToolMatch maakt websites voor bedrijven in Nederland en België: teksten, ontwerp, hosting en onderhoud voor één bedrag per maand. Daarnaast een AI-assistent voor je website, een telefoonassistent en tools op maat voor offertes, klantmails en koppelingen met bestaande software. ToolMatch is een handelsnaam van Matchcheck (KvK 42213411), uit Nederland. Tot 25 december 2026 heette ToolMatch AI Tool Match (aitoolmatch.nl).
 
 Kernfeiten:
-- Website: Website Compleet (wij maken hem af, hosting en onderhoud inbegrepen) €49 per maand of €490 per jaar, maandelijks opzegbaar; Website + AI (met AI-assistent en offertetool) €79 per maand of €790 per jaar; Website + AI + telefoon (ook AI-telefoonassistent, 300 belminuten) €149 per maand of €1.490 per jaar.
+- Website: Website Compleet (wij maken hem af, hosting en onderhoud inbegrepen, tekst en foto’s past de klant zelf aan) €49 per maand of €490 per jaar, maandelijks opzegbaar; Website + AI (met AI-assistent en offertetool) €79 per maand of €790 per jaar; Website + AI + telefoon (ook AI-telefoonassistent, 300 belminuten) €149 per maand of €1.490 per jaar.
 - Nieuwe website: €49 per maand vanaf de bestelling, of €79 met AI-assistent en offertetool, maandelijks opzegbaar. Bij een jaarabonnement krijgt de klant 3 maanden gratis: €490 (of €790) voor de eerste 15 maanden, daarna per jaar.
+- Zelf aanpassen: de klant logt in met een link in zijn mail, klikt op een tekst of foto of typt wat er anders moet, en de wijziging staat direct online. Met één klik staat de vorige versie terug. Zonder inloggen te proberen: https://toolmatch.nl/mijn-site/#proef
 - Opzeggen: een website is een abonnement. Na opzegging blijft hij online tot het einde van de betaalde periode en gaat hij daarna offline. Domeinnaam, mail en de teksten en foto's die de klant zelf aanleverde, blijven van de klant. De klant kan de website bij opzegging overnemen voor eenmalig €490 excl. btw: een kopie voor eigen hosting, zonder werkende assistent en contactformulier.
 - Contact: Dave maakt de websites en beantwoordt de mail, binnen 1 werkdag.
 - Tool op maat Start: €99 per maand (of €990 per jaar). Eén taak, zoals offertes, teksten of klantmails. Live binnen 5 werkdagen.
@@ -23,7 +24,7 @@ Kernfeiten:
 - [Website voor Van Langen Art](https://toolmatch.nl/werk/van-langen-art/): een live website die we maakten voor twee schilders, met galerie, schilderijen te koop en blog
 - [Website laten maken](https://toolmatch.nl/website-laten-maken/): complete website voor €49 per maand met teksten, hosting en onderhoud, plus kosten vergeleken met een webdesigner
 - [Website laten maken zzp](https://toolmatch.nl/website-laten-maken-zzp/): website voor zzp'ers
-- [Website onderhoud](https://toolmatch.nl/website-onderhoud/): hosting, updates en wijzigingen voor €49 per maand
+- [Website onderhoud](https://toolmatch.nl/website-onderhoud/): hosting, updates en back-ups voor €49 per maand, tekst en foto’s pas je zelf aan
 - [Website vernieuwen](https://toolmatch.nl/website-vernieuwen/): bestaande site vernieuwen voor een vast bedrag per maand
 - [Gratis website check](https://toolmatch.nl/website-check/): controleert gratis een homepage op telefoon, snelheid, veiligheid en Google, zonder e-mailadres
 - [Free website grader](https://toolmatch.nl/en/website-grader/): the same free homepage check in English

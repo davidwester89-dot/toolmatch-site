@@ -153,7 +153,7 @@ return {site, B, S, esc, cssUrl, hex2, rgb, lum, contrast, mix};
 
 // Websitemaker v5: bouwt in de browser een voorbeeldsite. Met "Ik heb al een website" lezen we de huidige site
 // volledig in (logo, merkkleuren, teksten, diensten, foto's, contactgegevens) en bouwen daar de nieuwe site mee.
-// Niets wordt opgeslagen tot iemand Pro aanvraagt.
+// Niets wordt opgeslagen tot iemand bestelt.
 (() => {
 const $ = id => document.getElementById(id);
 const {site, B, S, esc, cssUrl, hex2, rgb, lum, contrast, mix} = WMSite;
@@ -195,12 +195,11 @@ const ERVARINGEN = [
   // {tekst: "…", naam: "Voornaam", bedrijf: "Bedrijf, Plaats"},
 ];
 const OPTIES = [
-  {k: "Website Zelf · €179 per jaar", t: "Live op je eigen domein", s: "Je site op jouwbedrijf.nl, met een werkend contactformulier en aangemeld bij Google. Of €19 per maand, maandelijks opzegbaar."},
-  {k: "Optie · €29 p/m, met websitekorting", t: "AI-assistent (chatbot) op je site", s: "Dezelfde assistent als los voor €49 p/m. Beantwoordt vragen van bezoekers met de teksten van je eigen site, ook 's avonds en in het weekend."},
-  {k: "Optie · €29 p/m", t: "Offerte- of waardebepalingstool", s: "Bezoekers krijgen direct een indicatie, jij een warme aanvraag in je mail."},
+  {k: "Website · €49 p/m", t: "Live op je eigen domein", s: "Je site op jouwbedrijf.nl, met een werkend contactformulier en aangemeld bij Google. Maandelijks opzegbaar."},
+  {k: "Erbij · €30 p/m", t: "AI-assistent op je site", s: "Beantwoordt vragen van bezoekers met de teksten van je eigen site, ook 's avonds en in het weekend."},
   {k: "Optie · op maat", t: "Koppelingen", s: "Je site praat met je agenda, boekhouding of CRM."},
   {k: "Tip", t: "Aanpassen via chat", s: "Is je site live, dan vraag je een wijziging gewoon in een berichtje. Wij passen het aan."},
-  {k: "Website Compleet · €49 p/m", t: "Wij maken het af", s: "Wij schrijven alle teksten en zetten je foto's en projecten erin. Hosting en onderhoud inbegrepen, dus je oude webhosting kun je opzeggen. Domein en mail houd je. Live in 5 werkdagen."},
+  {k: "Website · €49 p/m", t: "Wij maken het af", s: "Wij schrijven alle teksten en zetten je foto's en projecten erin. Hosting en onderhoud inbegrepen, dus je oude webhosting kun je opzeggen. Domein en mail houd je. Live in 5 werkdagen."},
 ];
 const STAP_SCAN = ["Je website openen", "Logo zoeken", "Merkkleuren bepalen", "Teksten en diensten lezen", "Foto's en contactgegevens verzamelen", "Je nieuwe site opbouwen"];
 const STAP_MAAK = ["Branche en diensten verwerken", "Stijl en kleuren toepassen", "Teksten plaatsen", "Je nieuwe site opbouwen"];
@@ -323,12 +322,12 @@ $("wm-maak").addEventListener("click", async () => {
   laadStart(STAP_MAAK); laadLoop(550); toon();
   try { await laadKlaar(2400); } finally { knop.disabled = false; gemaakt(); const eb = $("wm-eerst"); if (eb) eb.remove(); }
 });
-// Pro of afmaken aanvragen: stuurt de gekozen instellingen mee naar het bestaande aanvraagformulier (Worker /aanvraag)
+// Website bestellen: stuurt de gekozen instellingen mee naar het bestaande aanvraagformulier (Worker /aanvraag)
 const f = $("wm-form"), m = $("wm-msg");
 // Bestelstap: kopen opent een eigen bestelpagina in een nieuw tabblad (?bestel=1), met de website uit dit tabblad
 const BESTEL = new URLSearchParams(location.search).get("bestel") === "1";
 const naarBestel = (pk) => {
-  const wd = window.WMWagen ? WMWagen.data() : {}; const wagen = {pakket: /\+ AI \+ telefoon/i.test(pk) ? "aitel" : /\+ AI/i.test(pk) ? "ai" : /afmaken/i.test(pk) ? "afmaken" : "pro", per: /maand/i.test(pk) ? "maand" : /jaar/i.test(pk) ? "jaar" : wd.per || "jaar", addons: wd.addons || []};
+  const wd = window.WMWagen ? WMWagen.data() : {}; const wagen = {pakket: /\+ AI \+ telefoon/i.test(pk) ? "aitel" : /\+ AI/i.test(pk) ? "ai" : "afmaken", per: /maand/i.test(pk) ? "maand" : /jaar/i.test(pk) ? "jaar" : wd.per || "maand", addons: wd.addons || []};
   try { localStorage.setItem("atm-overdracht", JSON.stringify({t: Date.now(), v: pakket(lees()), pakket: pk, wagen, dom: ($("wm-fdom") || {}).value || ""})); } catch (e) { try { const v = pakket(lees()); v.logo = ""; localStorage.setItem("atm-overdracht", JSON.stringify({t: Date.now(), v, pakket: pk, wagen})); } catch (x) { return false; } }
   location.href = "/website-maken/?overdracht=1&bestel=1&utm_source=websitemaker";
   return true;
@@ -435,14 +434,7 @@ if ($("wm-volknop")) $("wm-volknop").addEventListener("click", e => { e.preventD
 addEventListener("resize", schaal); zetModus(modus);
 const T0 = $("wm-trots").value;
 $("wm-branche").addEventListener("change", () => { if ($("wm-trots").value === T0) { $("wm-trots").value = ""; toon(); } });
-// Pro: kies per jaar (standaard, voordeligst) of per maand
-const PER = {jaar: ["€179 <small>per jaar</small>", "Komt neer op €14,92 per maand", "Websitemaker Pro per jaar", "Kies Website Zelf per jaar"], maand: ["€19 <small>per maand</small>", "Maandelijks opzegbaar", "Websitemaker Pro per maand", "Kies Website Zelf per maand"]};
-document.querySelectorAll(".ptog button").forEach(b => b.addEventListener("click", () => {
-  const v = PER[b.dataset.per]; document.querySelectorAll(".ptog button").forEach(x => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-checked", on); });
-  $("pro-prijs").innerHTML = v[0]; $("pro-mo").textContent = v[1]; const k = $("pro-knop"); k.dataset.wmPakket = v[2]; k.textContent = v[3];
-  if (window.ktKlik) ktKlik("websitemaker-pro-" + b.dataset.per, "aitoolmatch.nl/website-maken/prijs", "");
-}));
-// Eigen logo uploaden: blijft in de browser (gaat alleen mee als je het voorbeeld laat mailen of Pro aanvraagt)
+// Eigen logo uploaden: blijft in de browser (gaat alleen mee als je het voorbeeld laat mailen of bestelt)
 if ($("wm-logo")) $("wm-logo").addEventListener("change", e => { const fl = e.target.files && e.target.files[0]; if (!fl || fl.size > 2e6 || !/^image\//.test(fl.type)) return; const rd = new FileReader(); rd.onload = async () => { scan.logo = rd.result; logoInfo = await bekijkLogo(rd.result); toon(); }; rd.readAsDataURL(fl); });
 const gm = $("wm-gmsg");
 // Voorbeeld bewaren (gratis per mail): platte velden (oude opslag) + v2 met alle scanvelden. Logo als data-URI alleen tot ~300 kB.
@@ -473,7 +465,7 @@ const GV = "https://post.aitoolmatch.nl/gratis";
 const bk = new URLSearchParams(location.search).get("bekijk");
 if (bk && /^[a-f0-9]{32}$/.test(bk)) fetch(GV + "/" + bk, {credentials: "omit"}).then(r => r.json()).then(j => {
   if (!j.ok) { melding("Dit voorbeeld is verlopen en automatisch gewist. Maak hieronder in een minuut een nieuw voorbeeld.", true); return; }
-  herstel(j.voorbeeld); melding("Dit is je voorbeeldwebsite. Hij blijft bewaard tot en met " + new Date(j.verloopt).toLocaleDateString("nl-NL", {day: "numeric", month: "long"}) + ". Wil je hem live? Kies onderaan Website Zelf of Website Compleet.");
+  herstel(j.voorbeeld); melding("Dit is je voorbeeldwebsite. Hij blijft bewaard tot en met " + new Date(j.verloopt).toLocaleDateString("nl-NL", {day: "numeric", month: "long"}) + ". Wil je hem live? Dan maken wij hem af voor €49 per maand.");
   if (window.ktKlik) ktKlik("websitemaker-bekijk", "aitoolmatch.nl/website-maken/bekijk", "");
   // vanuit de bestelbevestiging: de bestelde website direct op volledig scherm
   const qv = new URLSearchParams(location.search);
@@ -548,7 +540,7 @@ if (BESTEL) {
   const live = $("live");
   if (live) {
     const k = document.createElement("p"); k.className = "bm-naar";
-    k.innerHTML = '<a class="btn" href="/website-maken/?bestel=1" data-wm-pakket="' + (new URLSearchParams(location.search).has("start") ? "Website afmaken per jaar" : "Websitemaker Pro per jaar") + '">Zet je website live</a>'; // ?start=1: startaanbod 2027
+    k.innerHTML = '<a class="btn" href="/website-maken/?bestel=1" data-wm-pakket="' + (new URLSearchParams(location.search).has("start") ? "Website afmaken per jaar" : "Website afmaken per maand") + '">Zet je website live</a>'; // ?start=1: startaanbod 2027
     live.nextElementSibling.insertAdjacentElement("afterend", k);
     k.querySelector("a").addEventListener("click", e => { e.preventDefault(); if (!window.WMGemaakt) { eerstMaken(); return; } naarBestel(k.querySelector("a").dataset.wmPakket); });
   }

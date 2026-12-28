@@ -146,11 +146,11 @@ TEKST = {   # slotblok voor pagina's die er nog geen hadden
                social=("Volgende maand staat het klaar", "Acht berichten in jouw stijl, jij keurt ze goed en wij plaatsen ze.", [("/contact/#aanvragen", "Vraag social media aan"), ("/contentkalender/", "Gratis contentkalender")]),
                leads=("Nieuwe klanten vinden?", "Vertel wie je zoekt. Je krijgt eerst te horen hoeveel bedrijven er aan je eisen voldoen.", [("/contact/#aanvragen", "Vraag leads aan"), ("/website-laten-maken/", "Eerst een betere website")]),
                scan=("Weten waar je tijd blijft?", "De AI-scan laat zien welke drie taken slimmer kunnen en wat dat oplevert.", [("#top", "Terug naar de scan"), ("/contact/#aanvragen", "Stel eerst een vraag")])),
-    "en": dict(site=("Let us build it", "A website with your own copy and photos for $49 a month, live within 5 working days.", [("/en/website-for-small-business/#aanvragen", "Request your website"), ("/en/pricing/", "See pricing")]),
-               demo=("See what it does for you", "Send one example from your own work. Within 48 hours you see a working demo.", [("/en/contact/#aanvragen", "Request a free demo"), ("/en/pricing/", "See pricing")]),
-               social=("Ready for next month", "Eight posts in your style. You approve them, we publish them.", [("/en/contact/#aanvragen", "Request social media"), ("/en/content-calendar-template/", "Free content calendar")]),
-               leads=("Looking for new customers?", "Tell us who you’re looking for. We first tell you how many companies match.", [("/en/contact/#aanvragen", "Request leads"), ("/en/website-for-small-business/", "A better website first")]),
-               scan=("Where does your time go?", "The AI scan shows which three tasks can be done smarter and what that saves you.", [("#top", "Back to the scan"), ("/en/contact/#aanvragen", "Ask a question first")])),
+    "en": dict(site=("Let us build it", "A website with your own copy and photos for $49 a month, live within 5 working days.", [("/en/#request", "Request your website"), ("/en/pricing/", "See pricing")]),
+               demo=("See what it does for you", "Send one example from your own work. Within 48 hours you see a working demo.", [("/en/contact/#request", "Request a free demo"), ("/en/pricing/", "See pricing")]),
+               social=("Ready for next month", "Eight posts in your style. You approve them, we publish them.", [("/en/contact/#request", "Request social media"), ("/en/content-calendar-template/", "Free content calendar")]),
+               leads=("Looking for new customers?", "Tell us who you’re looking for. We first tell you how many companies match.", [("/en/contact/#request", "Request leads"), ("/en/website-for-small-business/", "A better website first")]),
+               scan=("Where does your time go?", "The AI scan shows which three tasks can be done smarter and what that saves you.", [("#top", "Back to the scan"), ("/en/contact/#request", "Ask a question first")])),
 }
 WOORD = {"nl": dict(site="Zo kan jouw website eruitzien", open="Open de voorbeeldsite", basis="/website-voorbeeld/"),
          "en": dict(site="This could be your website", open="Open the example site", basis="/en/website-example/")}

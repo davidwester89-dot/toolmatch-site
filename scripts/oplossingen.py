@@ -16,6 +16,7 @@ BLOKKEN = [
   ("/website-vernieuwen/", "Website vernieuwen", "Van verouderd naar snel en mobiel", "/en/website-redesign/", "Website redesign", "From outdated to fast and mobile"),
   ("/website-laten-maken-zzp/", "Website laten maken voor zzp", "Voor wie voor zichzelf werkt", "/en/contractor-website-design/", "Contractor website design", "For trades and home services"),
   ("/website-onderhoud/", "Website onderhoud", "Updates en back-ups, tekst en foto’s pas je zelf aan", "/en/website-maintenance/", "Website maintenance", "Updates and backups, you edit text and photos"),
+  ("/wordpress-onderhoud/", "WordPress onderhoud", "Servicecontract voor een site die een ander bouwde", "/en/wordpress-maintenance-services/", "WordPress maintenance", "A plan for a site someone else built"),
   ("/start-2027/", "Startaanbod 2027", "3 maanden gratis bij een jaar", "/en/start-2027/", "Start 2027 offer", "3 months free when you pay for a year")]),
  (("Door ons gemaakt", "werk"), ("Our work", "work"), [
   ("/werk/van-langen-art/", "Van Langen Art", "Galerie met schilderijen te koop", "/en/work/van-langen-art/", "Van Langen Art", "Gallery with paintings for sale"),
@@ -42,6 +43,7 @@ BLOKKEN = [
   ("/offertes-automatiseren-met-ai/", "Offertes automatiseren", "Van notities naar offerte in minuten", "/en/automate-quotes-with-ai/", "Automate quotes", "From notes to quote in minutes"),
   ("/ai-agent-laten-maken/", "AI-agent laten maken", "Voert vaste taken stap voor stap uit", "/en/ai-agent-for-business/", "AI agent for business", "Handles routine tasks step by step"),
   ("/prijscalculator-website/", "Prijscalculator op je website", "Klanten rekenen zelf hun prijs uit", "/en/price-calculator-for-your-website/", "Price calculator for your website", "Customers work out their own price"),
+  ("/dashboard-laten-maken/", "Dashboard laten maken", "Je cijfers op één scherm", "/en/small-business-dashboard/", "Small business dashboard", "Your numbers on one screen"),
   ("/klantportaal-laten-maken/", "Klantportaal laten maken", "Voortgang, bestanden en akkoord op één plek", "/en/client-portal/", "Client portal", "Progress, files and approvals in one place"),
   ("/ai-scan/", "AI-scan voor je bedrijf", "Welke drie taken kunnen slimmer?", "/en/ai-readiness-assessment/", "AI readiness assessment", "Which three tasks could run smarter?")]),
  (("Per branche", "branches"), ("By industry", "industries"), [
@@ -61,6 +63,7 @@ BLOKKEN = [
   ("/ai-voor-advocaten/", "AI voor advocaten", "Wat mag en wat werkt", "/en/ai-for-law-firms/", "AI for law firms", "Intake and the rules"),
   ("/ai-voor-notarissen/", "AI voor notarissen", "Wat kan veilig in het notariaat", "/en/ai-for-notaries/", "AI for notaries", "Calls and client questions")]),
  (("Klanten vinden", "klanten"), ("Getting customers", "marketing"), [
+  ("/merkstrategie/", "Merkstrategie", "Waarom klanten jou kiezen, voor €490", "/en/brand-strategy-services/", "Brand strategy", "Why customers pick you, for $490"),
   ("/social-media-uitbesteden/", "Social media uitbesteden", "8 berichten per maand voor €79", "/en/social-media-packages/", "Social media packages", "8 posts a month for $79"),
   ("/leadgeneratie/", "Leadgeneratie", "Elke maand 50 leads die passen", "/en/lead-generation-for-small-business/", "Lead generation", "50 matching leads a month"),
   ("/google-bedrijfsprofiel/", "Google Bedrijfsprofiel", "Aanmaken en verbeteren in 7 stappen", "/en/google-business-profile-setup/", "Google Business Profile", "Set it up step by step"),

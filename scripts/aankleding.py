@@ -55,8 +55,8 @@ def toestellen(soort, taal, eerst, alt=""):
                 f'<div class="voor">{iphone(scherm("/media/werk/van-langen-art-mobiel-780.webp", 780, 1600, "", eerst), "#fff", licht=True)}</div></div>')
     raise SystemExit("onbekend toestel: " + soort)
 
-ADRES = {"nl": dict(assistent="jouwbakkerij.nl", offerte="tool.jouwbedrijf.nl", postvak="tool.jouwbedrijf.nl", portaal="portaal.jouwbedrijf.nl", leads="toolmatch.nl", check="toolmatch.nl/website-check", kalender="toolmatch.nl"),
-         "en": dict(assistent="yourbakery.com", offerte="tool.yourcompany.com", postvak="tool.yourcompany.com", portaal="portal.yourcompany.com", leads="toolmatch.nl", check="toolmatch.nl/en/website-grader", kalender="toolmatch.nl")}
+ADRES = {"nl": dict(dashboard="dashboard.jouwbedrijf.nl", merk="jouwhovenier.nl", assistent="jouwbakkerij.nl", offerte="tool.jouwbedrijf.nl", postvak="tool.jouwbedrijf.nl", portaal="portaal.jouwbedrijf.nl", leads="toolmatch.nl", check="toolmatch.nl/website-check", kalender="toolmatch.nl"),
+         "en": dict(dashboard="dashboard.yourcompany.com", merk="yourlandscaping.com", assistent="yourbakery.com", offerte="tool.yourcompany.com", postvak="tool.yourcompany.com", portaal="portal.yourcompany.com", leads="toolmatch.nl", check="toolmatch.nl/en/website-grader", kalender="toolmatch.nl")}
 
 def beeld3d(naam, eerst, alt="", taal="nl"):
     if taal == "en" and (WORTEL / f"media/3d/{naam}-en.webp").exists(): naam += "-en"      # beeld met tekst erin
@@ -95,6 +95,7 @@ PAGINAS = {
     "website-maken": P("site:hovenier", ["bakker-4"], slot="kapper-1", tekst="site"),
     "website-laten-maken-zzp": P("foto:vakman-telefoon", ["site:aannemer", "aannemer-3", "fysio-1"], "hovenier-3"),
     "website-onderhoud": P("3d:onderhoud", ["site:auto", "auto-5", "tel:chat"], "auto-1"),
+    "wordpress-onderhoud": P("tel:storing", ["avondwerk", "administratie-4"], slot="vakman-telefoon", tekst="service"),
     "website-vernieuwen": P("site:installateur", ["site:notaris", "installateur-3", "avondwerk"], "installateur-2"),
     "website-check": P("mac:check", ["site:fysio", "auto-2"], slot="vakman-telefoon", tekst="site"),
     "google-bedrijfsprofiel": P("tel:profiel", ["bakker-4", "site:bakker"], "horeca-4"),
@@ -114,6 +115,7 @@ PAGINAS = {
     "ai-automatisering-mkb": P("foto:vakman", [], slot="avondwerk", tekst="demo"),
     "wat-kost-een-ai-tool": P("3d:rekenen", [], "vakman-telefoon"),
     "klantportaal-laten-maken": P("mac:portaal", ["administratie-3", "makelaar-1", "3d:portaal"], "administratie-1"),
+    "dashboard-laten-maken": P("mac:dashboard", ["administratie-2", "installateur-2"], slot="horeca-3", tekst="dash"),
     "prijscalculator-website": P("tel:calculator", ["hovenier-2", "schoon-5"], "aannemer-4"),
     # klantvragen
     "assistent": P("mactel:assistent:chat", ["site:fysio", "assistent-avond", "3d:privacy"], "assistent-avond"),
@@ -129,6 +131,7 @@ PAGINAS = {
     "social-media-posts-maken": P("tel:bericht", ["mac:kalender", "bakker-3"], "horeca-2"),
     "social-media-uitbesteden": P("mactel:kalender:bericht", ["bakker-2", "kapper-1", "avondwerk"], slot="horeca-2", tekst="social"),
     "contentkalender": P("3d:kalender", ["bakker-3"], "horeca-2"),
+    "merkstrategie": P("mac:merk", ["hovenier-2", "bakker-4"], slot="hovenier-3", tekst="merk"),
     "leadgeneratie": P("mac:leads", ["advocaat-4", "transport-1", "schoon-2"], slot="advocaat-3", tekst="leads"),
     # proberen en over
     "gratis-ai-tool-proberen": P("foto:vakman-telefoon", ["mac:postvak", "administratie-2"], "avondwerk"),
@@ -145,11 +148,17 @@ TEKST = {   # slotblok voor pagina's die er nog geen hadden
                demo=("Zien wat het voor jou doet?", "Stuur één voorbeeld uit je eigen werk. Binnen 48 uur zie je een werkende demo.", [("/contact/#aanvragen", "Vraag een gratis demo aan"), ("/prijzen/", "Bekijk de prijzen")]),
                social=("Volgende maand staat het klaar", "Acht berichten in jouw stijl, jij keurt ze goed en wij plaatsen ze.", [("/contact/#aanvragen", "Vraag social media aan"), ("/contentkalender/", "Gratis contentkalender")]),
                leads=("Nieuwe klanten vinden?", "Vertel wie je zoekt. Je krijgt eerst te horen hoeveel bedrijven er aan je eisen voldoen.", [("/contact/#aanvragen", "Vraag leads aan"), ("/website-laten-maken/", "Eerst een betere website")]),
+               dash=("Jouw cijfers op één scherm", "Vertel wat je wilt zien en waar het nu staat. Binnen 48 uur heb je een gratis demo.", [("#aanvragen", "Vraag een gratis demo aan"), ("/prijzen/", "Bekijk de prijzen")]),
+               service=("Wie houdt jouw website bij?", "Stuur je webadres. Je hoort gratis of wij het onderhoud kunnen overnemen.", [("#aanvragen", "Laat je website bekijken"), ("/website-vernieuwen/", "Liever een nieuwe website")]),
+               merk=("Eén verhaal, overal hetzelfde", "Binnen 10 werkdagen weet je wat je zegt, tegen wie en waarom het klopt.", [("#aanvragen", "Vraag je merkstrategie aan"), ("#voorbeeld", "Bekijk het voorbeeld")]),
                scan=("Weten waar je tijd blijft?", "De AI-scan laat zien welke drie taken slimmer kunnen en wat dat oplevert.", [("#top", "Terug naar de scan"), ("/contact/#aanvragen", "Stel eerst een vraag")])),
     "en": dict(site=("Let us build it", "A website with your own copy and photos for $49 a month, live within 5 working days.", [("/en/#request", "Request your website"), ("/en/pricing/", "See pricing")]),
                demo=("See what it does for you", "Send one example from your own work. Within 48 hours you see a working demo.", [("/en/contact/#request", "Request a free demo"), ("/en/pricing/", "See pricing")]),
                social=("Ready for next month", "Eight posts in your style. You approve them, we publish them.", [("/en/contact/#request", "Request social media"), ("/en/content-calendar-template/", "Free content calendar")]),
                leads=("Looking for new customers?", "Tell us who you’re looking for. We first tell you how many companies match.", [("/en/contact/#request", "Request leads"), ("/en/website-for-small-business/", "A better website first")]),
+               dash=("Your numbers on one screen", "Tell us what you want to see and where it is now. Within 48 hours you have a free demo.", [("#request", "Request a free demo"), ("/en/pricing/", "See pricing")]),
+               service=("Who looks after your website?", "Send your web address. We’ll tell you for free whether we can take over the maintenance.", [("#request", "Have your website checked"), ("/en/website-redesign/", "Get a new website instead")]),
+               merk=("One story, the same everywhere", "Within 10 working days you know what to say, to whom and why it’s true.", [("#request", "Request your brand strategy"), ("#example", "See the example")]),
                scan=("Where does your time go?", "The AI scan shows which three tasks can be done smarter and what that saves you.", [("#top", "Back to the scan"), ("/en/contact/#request", "Ask a question first")])),
 }
 WOORD = {"nl": dict(site="Zo kan jouw website eruitzien", open="Open de voorbeeldsite", basis="/website-voorbeeld/"),
@@ -270,7 +279,7 @@ def kaarten(b, taal):
 KAART = {"werk/van-langen-art": "/media/werk/van-langen-art-home-640.webp", "werk/goodfellas": "/media/werk/goodfellas-home-640.webp", "werk/simracingmatch": "/media/werk/simracingmatch-home-640.webp",
          "website-laten-maken": "/media/voorbeeldsite/hovenier-{t}.webp", "website-maken": "/media/voorbeeldsite/kapper-{t}.webp", "website-vernieuwen": "/media/voorbeeldsite/installateur-{t}.webp", "website-onderhoud": "/media/voorbeeldsite/auto-{t}.webp",
          "website-laten-maken-zzp": "/media/voorbeeldsite/aannemer-{t}.webp", "start-2027": "/media/voorbeeldsite/makelaar-{t}.webp", "website-check": "/media/scherm/check-{t}.webp", "assistent": "/media/scherm/assistent-{t}.webp",
-         "klantportaal-laten-maken": "/media/scherm/portaal-{t}.webp", "offerte-voorbeeld": "/media/scherm/offerte-{t}.webp", "ai-agent-laten-maken": "/media/scherm/postvak-{t}.webp", "leadgeneratie": "/media/scherm/leads-{t}.webp",
+         "klantportaal-laten-maken": "/media/scherm/portaal-{t}.webp", "offerte-voorbeeld": "/media/scherm/offerte-{t}.webp", "ai-agent-laten-maken": "/media/scherm/postvak-{t}.webp", "leadgeneratie": "/media/scherm/leads-{t}.webp", "dashboard-laten-maken": "/media/scherm/dashboard-{t}.webp", "merkstrategie": "/media/scherm/merk-{t}.webp",
          "social-media-uitbesteden": "/media/scherm/kalender-{t}.webp", "ai-voor-webshops": "/media/voorbeeldsite/webshop-{t}.webp", "contentkalender": "/media/contentkalender-2027-voorbeeld-760.webp", "over-ons": "/media/dave-800.webp",
          "assistent/wordpress": "/media/voorbeeldsite/fysio-{t}.webp", "assistent/shopify": "/media/voorbeeldsite/webshop-{t}.webp", "assistent/wix": "/media/voorbeeldsite/notaris-{t}.webp", "assistent/chatbase-alternatief": "/media/branche/advocaat-4-800.webp",
          "assistent/tidio-alternatief": "/media/branche/administratie-5-800.webp", "antwoordservice": "/media/branche/hovenier-1-800.webp", "ai-chatbot-laten-maken": "/media/voorbeeldsite/horeca-{t}.webp", "wat-kost-een-ai-tool": "/media/branche/administratie-2-800.webp",

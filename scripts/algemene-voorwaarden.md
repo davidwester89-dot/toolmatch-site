@@ -1,6 +1,6 @@
 # Algemene voorwaarden ToolMatch
 
-Versie 23, 28 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
+Versie 24, 29 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 ---
 
@@ -279,6 +279,19 @@ Opzeggen kan per e-mail. Betaalde bedragen worden bij opzegging door de klant ni
 - ToolMatch rekent geen kosten voor het overstappen.
 - Stopt de klant daarmee vóór het einde van een afgesproken looptijd, dan blijven als vergoeding voor het eerder stoppen de bedragen tot het einde van die looptijd verschuldigd. Een betaald jaarbedrag wordt niet terugbetaald.
 - Is de tool grotendeels voor één klant op maat gemaakt, dan gelden de overstapregels van de Europese dataverordening alleen voor zover die verordening dat voor maatwerk bepaalt.
+
+15.16 **Servicecontract.** Voor een servicecontract op een website of tool geldt in plaats van artikel 15.2:
+- ToolMatch bekijkt de website of tool eerst gratis en laat weten of zij het onderhoud kan overnemen. Pas daarna kan de klant bestellen. ToolMatch mag een aanvraag weigeren.
+- Het contract kost €99 per maand exclusief btw (bij een contract in dollars: $99), per website of tool, vooruit te betalen. Er geldt geen minimale looptijd: de klant kan op elk moment per e-mail opzeggen en het contract eindigt aan het einde van de betaalde maand.
+- Inbegrepen zijn updates, back-ups, controle of de website bereikbaar is en 1 uur werk per maand voor aanpassingen. Ongebruikte tijd schuift niet door. Voor meer werk geldt artikel 6.7: eerst een prijs, dan pas aan de slag.
+- Bij een storing reageert ToolMatch binnen 4 werkuren en begint zij met het onderzoek. Een storing betekent dat de website of tool niet bereikbaar is, of dat bezoekers geen formulier kunnen versturen of niet kunnen bestellen. Op andere vragen reageert ToolMatch binnen 1 werkdag.
+- Werkuren zijn maandag tot en met vrijdag van 9.00 tot 17.00 uur Nederlandse tijd, behalve op officiële feestdagen. Een reactietijd is geen hersteltijd: ToolMatch belooft niet binnen welke tijd een storing is opgelost.
+- Hosting, domeinnaam en licenties van software van derden blijven op naam en voor rekening van de klant. Fouten die er al waren toen het contract begon, herstelt ToolMatch als meerwerk.
+
+15.17 **Merkstrategie.** De merkstrategie is een eenmalige opdracht van €490 exclusief btw (bij een bestelling in dollars: $490), vooraf te betalen:
+- De klant vult een vragenlijst in. Binnen 10 werkdagen nadat ToolMatch de betaling en de ingevulde vragenlijst heeft, krijgt de klant een document met zijn doelgroep, zijn positie tegenover concurrenten, zijn belofte, zijn kernboodschappen en zijn schrijfstijl. Daar horen 2 correctierondes bij, volgens artikel 6.
+- In afwijking van artikel 13 mag de klant het document na betaling voor onbepaalde tijd gebruiken, aanpassen en door anderen laten uitwerken.
+- Niet inbegrepen zijn een logo, een huisstijl en de registratie van een merk. ToolMatch onderzoekt niet of een naam of slogan al door een ander als merk is vastgelegd.
 
 ## Artikel 16. Opschorting en beëindiging
 

@@ -58,9 +58,12 @@ Kernfeiten:
 - [Website maken met gratis voorbeeld](https://toolmatch.nl/website-maken/): gratis websitemaker; daarna live voor €49 per maand
 - [Prijscalculator op je website](https://toolmatch.nl/prijscalculator-website/)
 - [Klantportaal laten maken](https://toolmatch.nl/klantportaal-laten-maken/)
+- [Dashboard laten maken](https://toolmatch.nl/dashboard-laten-maken/): eigen cijfers op één scherm, vanaf €99 per maand uit een bestand, €249 gekoppeld aan één programma, vanaf €590 bij meer programma’s; eerst een gratis demo
 - [Social media posts maken met AI](https://toolmatch.nl/social-media-posts-maken/)
 - [Social media uitbesteden](https://toolmatch.nl/social-media-uitbesteden/): 8 berichten per maand voor Instagram en Facebook met tekst, beeld en contentkalender, €79 per maand excl. btw, maandelijks opzegbaar; de klant plaatst zelf
 - [Leadgeneratie](https://toolmatch.nl/leadgeneratie/): elke maand 50 koude B2B-leads die aan de eisen van de klant voldoen, per bedrijf gecontroleerd en met een bericht, €149 per maand excl. btw, maandelijks opzegbaar; de klant neemt zelf contact op
+- [WordPress onderhoud met servicecontract](https://toolmatch.nl/wordpress-onderhoud/): voor een website die een ander bouwde, €99 per maand excl. btw met updates, back-ups en 1 uur werk; bij een storing reactie binnen 4 werkuren (ma-vr 9.00-17.00), andere vragen binnen 1 werkdag; maandelijks opzegbaar
+- [Merkstrategie](https://toolmatch.nl/merkstrategie/): document met doelgroep, positie, belofte, kernboodschappen en schrijfstijl, eenmalig €490 excl. btw, klaar binnen 10 werkdagen
 - [Contentkalender 2027](https://toolmatch.nl/contentkalender/): gratis template in Excel en Google Sheets met 41 inhaakdagen en 20 ideeën, per mail
 
 ## Per branche
@@ -117,9 +120,12 @@ Kernfeiten:
 - [AI automation for small businesses](https://toolmatch.nl/en/ai-automation-for-small-business/)
 - [Price calculator for your website with online approval](https://toolmatch.nl/en/price-calculator-for-your-website/)
 - [Client portal in your own branding](https://toolmatch.nl/en/client-portal/)
+- [Small business dashboard](https://toolmatch.nl/en/small-business-dashboard/): your own numbers on one screen, from $99 a month from a file, $249 connected to one program, from $590 for several programs; free demo first
 - [Social media posts with AI](https://toolmatch.nl/en/social-media-posts-with-ai/)
 - [Social media package for small businesses](https://toolmatch.nl/en/social-media-packages/): 8 posts a month for Instagram and Facebook with copy, images and a content calendar, $79 a month, cancel any month
 - [Lead generation for small business](https://toolmatch.nl/en/lead-generation-for-small-business/): 50 cold B2B leads a month that match your criteria, checked one by one, each with a message, $149 a month, cancel any month; you contact the companies yourself
+- [WordPress maintenance services](https://toolmatch.nl/en/wordpress-maintenance-services/): for a website someone else built, $99 a month with updates, backups and 1 hour of work; response within 4 working hours if the site is down (Mon-Fri 9-17 Dutch time); cancel any month
+- [Brand strategy services](https://toolmatch.nl/en/brand-strategy-services/): document with audience, position, promise, key messages and writing style, $490 once, ready within 10 working days
 - [Content calendar template 2027](https://toolmatch.nl/en/content-calendar-template/): free template for Excel and Google Sheets with 32 US key dates and 20 post ideas, sent by email
 - [AI chatbot for WordPress](https://toolmatch.nl/en/assistant/wordpress/): free plugin, live in 5 minutes
 - [AI chatbot for Shopify](https://toolmatch.nl/en/assistant/shopify/): add to your theme

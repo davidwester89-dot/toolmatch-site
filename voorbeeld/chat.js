@@ -45,7 +45,8 @@
     ["tool", /\btools?\b|offertes?|koppel|software|automatis|\bcrm\b|boekhoud|exact|moneybird|portaal|rekentool|calculator|op maat|\bquot(e|es|ing)\b|integrat|automat|portal|custom/i],
     ["site", /website|\bsites?\b|webshop|webwinkel|domein|hosting|\blogo|foto|teksten|google|gevonden|\bseo\b|wordpress|wix|online|\blive\b|e-?mail (houden|behouden)|onderhoud|domain|photos?|web ?shop|online store|maintenance|\bcopy\b|homepage|pagina/i],
     ["privacy", /privacy|\bavg\b|gdpr|gegevens|\bdata\b|veilig|\bsafe|secure/i],
-    ["wie", /wie (ben|is|zijn|zit|maakt)|waar (zit|zijn|ben)|\bkvk\b|ervaring|voorbeelden|gemaakt voor|andere klanten|referent|review|\bwho\b|where are|examples?|your work|portfolio/i]
+    ["werk", /voorbeelden|al gemaakt|gemaakt voor|andere klanten|referent|portfolio|examples|your work|made for|other clients/i],
+    ["wie", /wie (ben|is|zijn|zit|maakt)|waar (zit|zijn|ben|kom)|\bkvk\b|ervaring|review|beoordeling|\bwho\b|where are|based|experience/i]
   ];
   var PRIJS = /kost|prijs|prijzen|tarief|duur|betaal|euro|€|\$|\bbtw\b|korting|gratis|\bcosts?\b|price|pricing|\bpay\b|cheap|expensive|\bfree\b|\bvat\b|discount/i;
   var BESTEL = /\b(bestel|bestellen|afnemen|aanschaffen|kopen|aanmelden|aanvragen|order|buy|sign up)\b/i;
@@ -63,7 +64,7 @@
     basis: "ToolMatch (toolmatch.nl) is run by Dave, from the Netherlands. Dave builds websites and AI tools for businesses worldwide and answers email himself, within 1 working day.\n" +
       "You are the AI assistant on toolmatch.nl. The visitor is on the page: " + kop + ". Answer only what is asked, in 1 to 3 short sentences, starting with the answer itself. Do not list other plans or prices. If the answer is not in this text, reply only: I'm not sure about that.\n" +
       "Prices excl. VAT: website $49 per month, with AI assistant $79, with AI and phone assistant $149. AI assistant on an existing website from $49 per month. Phone assistant alone $99.95 per month. Custom tool from $99 per month. Social media $79 per month. B2B leads $149 per month. AI assessment $149 once. EU customers pay the same amounts in euros.",
-    site: "Website: we write all the copy and use the customer's own logo, photos and projects. Hosting, maintenance, small changes, a contact form and submission to Google are included. No setup fee. The customer sees an example for free first; if it isn't right, they pay nothing. Two rounds of changes. Live within 5 working days after we have the logo, photos and information. We put it on the customer's own domain; domain and email stay theirs and email keeps working. If they already have a site, the web address is enough to start. For changes they send an email. We build without WordPress; copy and photos from a WordPress site are moved over. A Google position cannot be promised. Per year $490 (first time 3 months free, so 15 months).",
+    site: "Website: we write all the copy and use the customer's own logo, photos and projects. Hosting, maintenance, small changes, a contact form and submission to Google are included. No setup fee. The customer sees an example for free first; if it isn't right, they pay nothing. Two rounds of changes. Live within 5 working days after we have the logo, photos and information. We put it on the customer's own domain; domain and email stay theirs and email keeps working. If they already have a site, the web address is enough to start. For changes they send an email. Compared with building it yourself (Wix, WordPress): we make it and keep it up to date, so it costs no evenings. We build without WordPress; copy and photos from a WordPress site are moved over. A Google position cannot be promised. Per year $490 (first time 3 months free, so 15 months).",
     opzeggen: "Cancelling: website, AI assistant and phone assistant can be cancelled any month. Paid yearly, the plan runs for the year. A cancelled website stays online until the end of the paid period, then goes offline. Domain, email and the customer's own copy and photos stay theirs. They can keep the website for a one-time $490: a copy for their own hosting, without the assistant and contact form. Only a custom tool runs for at least 12 months.",
     tool: "Custom tool: Start $99 per month, one tool for one task such as quotes, customer emails or copy, live in 5 working days. Pro $249 per month: connected to one of the customer's own systems, live in 10 working days. Ultra from $590 per month: several tasks, 3 to 6 weeks. First a free working demo with the customer's own example, within 48 hours. Nothing upfront: the monthly fee starts when the tool is live, minimum 12 months. AI usage runs through an account in the customer's name, usually $1 to $30 per month. The tool writes drafts, the customer checks them. Whether a specific package can be connected, Dave checks for the demo.",
     assistent: "AI assistant for a website: answers visitors' questions using only what is on the customer's own site and never makes up prices. Basic $49 per month (500 conversations), Plus $89 (1,500), Premium $129 (4,000). Per year $490, $890 or $1,290 with the first month free. The customer enters a web address, tries it for free without an account and puts it live with one line of code, also on WordPress, Shopify and Wix. AI usage is included. Cancel any month.",
@@ -72,14 +73,15 @@
     leads: "Leads: every month 50 B2B companies that match the customer's requirements, checked one by one, each with an opening message, $149 per month, cancel any month. They are cold leads; the customer makes contact. First five leads for free.",
     scan: "AI assessment: a questionnaire and a short report with three tasks AI can speed up, what it saves and what it costs. $149 once, report within 3 working days after payment. If the customer then takes a tool from us, the $149 is deducted.",
     privacy: "Privacy: website and AI assistant data is stored in the EU and a data processing agreement is included. We don't store what is typed in this chat.",
-    wie: "About us: Dave runs more than ten websites himself. Built by us: vanlangenart.nl (painters, with a gallery and paintings for sale), goodfellassimracing.nl (community, calculators and shop) and simracingmatch.com (our own international site). ToolMatch is a trade name of Matchcheck, registered in the Netherlands, KvK 42213411. There are no customer reviews on the site yet. Payment via Mollie."
+    werk: "Our work: vanlangenart.nl (two painters, with a gallery and paintings for sale), goodfellassimracing.nl (community, calculators and shop) and simracingmatch.com (our own international site).",
+    wie: "About us: ToolMatch is Dave, based in the Netherlands, working online for customers worldwide. Dave runs more than ten websites himself. ToolMatch is a trade name of Matchcheck, registered in the Netherlands, KvK 42213411. There are no customer reviews on the site yet. Payment via Mollie."
   } : {
     basis: "ToolMatch (toolmatch.nl) is van Dave, uit Nederland. Dave maakt websites en AI-tools voor bedrijven en beantwoordt zelf de mail, binnen 1 werkdag.\n" +
       "U bent de AI-assistent van ToolMatch. De bezoeker bekijkt " + (site ? "een voorbeeld van een nieuwe homepage voor " + (naam || "zijn bedrijf") + ", gemaakt met teksten en foto's van de huidige site" : alg ? "de pagina: " + kop : "een voorbeeld van een tool op maat voor " + (naam || "zijn bedrijf") + ": " + kop) + ".\n" +
       "Beantwoord alleen wat gevraagd is, in 1 tot 3 korte zinnen, en begin met het antwoord zelf. Som geen andere pakketten of prijzen op. Staat het antwoord niet in deze tekst, antwoord dan alleen: Dat weet ik niet zeker.\n" +
       "Prijzen excl. btw: website €49 per maand, met AI-assistent €79, met AI- en telefoonassistent €149. AI-assistent op een bestaande website vanaf €49 per maand. Losse telefoonassistent €99,95 per maand. Tool op maat vanaf €99 per maand. Social media €79 per maand. B2B-leads €149 per maand. AI-scan €149 eenmalig." +
       (site ? "\n" + (window.__atmOud ? STARTOUD : NIEUW) : ""),
-    site: "Website: wij schrijven alle teksten en gebruiken het logo, de foto's en de projecten van de klant. Hosting, onderhoud, kleine wijzigingen, een contactformulier en aanmelding bij Google zitten erin. Geen opstartkosten. De klant ziet eerst gratis een voorbeeld; past het niet, dan betaalt hij niets. Twee correctierondes. Live binnen 5 werkdagen nadat we logo, foto's en informatie hebben. De site komt op het eigen domein van de klant; domein en mail blijven van hem en de mail blijft gewoon werken. De oude hosting kan hij opzeggen, dat scheelt vaak €10 tot €30 per maand. Is er al een site, dan is het webadres genoeg om te beginnen. Iets wijzigen: een mail sturen, wij passen het aan. Wij bouwen zonder WordPress; teksten en foto's van een WordPress-site zetten we over. Een plek in Google beloven we niet." +
+    site: "Website: wij schrijven alle teksten en gebruiken het logo, de foto's en de projecten van de klant. Hosting, onderhoud, kleine wijzigingen, een contactformulier en aanmelding bij Google zitten erin. Geen opstartkosten. De klant ziet eerst gratis een voorbeeld; past het niet, dan betaalt hij niets. Twee correctierondes. Live binnen 5 werkdagen nadat we logo, foto's en informatie hebben. De site komt op het eigen domein van de klant; domein en mail blijven van hem en de mail blijft gewoon werken. De oude hosting kan hij opzeggen, dat scheelt vaak €10 tot €30 per maand. Is er al een site, dan is het webadres genoeg om te beginnen. Iets wijzigen: een mail sturen, wij passen het aan. Verschil met zelf bouwen (Wix, WordPress): wij maken hem en houden hem bij, dat scheelt avonden werk. Een webdesigner vraagt meestal €500 tot €2.000 eenmalig, plus hosting en onderhoud. Wij bouwen zonder WordPress; teksten en foto's van een WordPress-site zetten we over. Een plek in Google beloven we niet." +
       (site ? "" : " Per jaar €490, de eerste keer met 3 maanden gratis (dus 15 maanden)."),
     opzeggen: "Opzeggen: website, AI-assistent en telefoonassistent zijn elke maand opzegbaar. Betaalt de klant per jaar, dan loopt het dat jaar. Een opgezegde website blijft online tot het einde van de betaalde periode en gaat daarna offline. Domein, mail en eigen teksten en foto's blijven van de klant. De website houden kan voor eenmalig €490: een kopie voor eigen hosting, zonder werkende assistent en contactformulier. Alleen een tool op maat loopt minimaal 12 maanden.",
     tool: "Tool op maat: Start €99 per maand, één tool voor één taak zoals offertes, klantmails of teksten, live in 5 werkdagen. Pro €249 per maand: gekoppeld aan één eigen systeem van de klant, live in 10 werkdagen. Ultra vanaf €590 per maand: meerdere taken, 3 tot 6 weken. Eerst binnen 48 uur een gratis werkende demo met een eigen voorbeeld van de klant. Geen kosten vooraf: het maandbedrag start als de tool live staat, minimaal 12 maanden. Het AI-gebruik loopt via een account op naam van de klant, meestal €1 tot €30 per maand. De tool maakt concepten, de klant controleert ze. Of een bepaald pakket te koppelen is, bekijkt Dave bij de demo.",
@@ -89,7 +91,8 @@
     leads: "Leads: elke maand 50 zakelijke bedrijven die aan de eisen van de klant voldoen, één voor één gecontroleerd, met een openingsbericht, €149 per maand, elke maand opzegbaar. Het zijn koude leads; de klant neemt zelf contact op. Eerst vijf leads gratis.",
     scan: "AI-scan: een vragenlijst en een kort rapport met drie taken die slimmer kunnen, wat dat oplevert en wat het kost. €149 eenmalig, rapport binnen 3 werkdagen na betaling. Neemt de klant daarna een tool bij ons, dan gaat de €149 eraf.",
     privacy: "Privacy: gegevens van website en AI-assistent staan in de EU en een verwerkersovereenkomst zit erbij." + (alg ? " Wat in deze chat wordt getypt, bewaren we niet." : " Vragen in deze chat bewaren we maximaal 90 dagen."),
-    wie: "Over ons: Dave houdt zelf ruim tien eigen websites in de lucht. Door ons gemaakt: vanlangenart.nl (schilders, met galerie en schilderijen te koop), goodfellassimracing.nl (community, rekentools en shop) en simracingmatch.com (onze eigen internationale site). ToolMatch is een handelsnaam van Matchcheck, KvK 42213411. Er staan nog geen klantbeoordelingen op de site. Betalen gaat met iDEAL via Mollie."
+    werk: "Ons werk: vanlangenart.nl (twee schilders, met galerie en schilderijen te koop), goodfellassimracing.nl (community, rekentools en shop) en simracingmatch.com (onze eigen internationale site).",
+    wie: "Over ons: ToolMatch is Dave, uit Nederland. We werken online voor bedrijven in heel Nederland en België. Dave houdt zelf ruim tien eigen websites in de lucht. ToolMatch is een handelsnaam van Matchcheck, KvK 42213411. Er staan nog geen klantbeoordelingen op de site. Betalen gaat met iDEAL via Mollie."
   };
   // geld terug: vast antwoord, want hier mag de AI niets beloven
   var GARANTIE = w("Een geld-terug-garantie hebben we niet. " + (site ? (window.__atmOud ? "U ziet het voorbeeld voordat u bestelt, de eerste drie maanden zijn gratis en daarna gaat het alleen door als u ja zegt." : "U ziet het voorbeeld voordat u bestelt en u kunt elke maand opzeggen.") : "U krijgt wel eerst een gratis demo met uw eigen voorbeeld. U betaalt pas als de tool live staat."),
@@ -100,11 +103,11 @@
   var KNOP = en ? {
     bestelsite: { t: "Get your website", f: "site" }, site: { t: "Get your website", f: "site" }, tool: { t: "Request a free demo", f: "tool" },
     assistent: { t: "Try it free on your own site", h: "/en/assistant/#probeer" }, telefoon: { t: "How the phone assistant works", h: "/en/phone-assistant/" },
-    social: { t: "See sample posts", h: "/en/social-media-packages/" }, leads: { t: "See a sample lead", h: "/en/lead-generation-for-small-business/" }, scan: { t: "See the sample report", h: "/en/ai-readiness-assessment/" }
+    social: { t: "See sample posts", h: "/en/social-media-packages/" }, leads: { t: "See a sample lead", h: "/en/lead-generation-for-small-business/" }, scan: { t: "See the sample report", h: "/en/ai-readiness-assessment/" }, werk: { t: "See a website we built", h: "/en/work/van-langen-art/" }
   } : alg ? {
     bestelsite: { t: "Vraag je website aan", f: "site" }, site: { t: "Bekijk gratis een voorbeeld van je site", h: "/website-maken/" }, tool: { t: "Vraag een gratis demo aan", f: "tool" },
     assistent: { t: "Probeer hem gratis op je eigen site", h: "/assistent/#probeer" }, telefoon: { t: "Zo werkt de telefoonassistent", h: "/telefoonassistent/" },
-    social: { t: "Bekijk voorbeeldberichten", h: "/social-media-uitbesteden/" }, leads: { t: "Bekijk een voorbeeld van een lead", h: "/leadgeneratie/" }, scan: { t: "Bekijk het voorbeeldrapport", h: "/ai-scan/" }
+    social: { t: "Bekijk voorbeeldberichten", h: "/social-media-uitbesteden/" }, leads: { t: "Bekijk een voorbeeld van een lead", h: "/leadgeneratie/" }, scan: { t: "Bekijk het voorbeeldrapport", h: "/ai-scan/" }, werk: { t: "Bekijk een site die wij maakten", h: "/werk/van-langen-art/" }
   } : site ? { bestelsite: { t: "Ja, zet hem live", f: "ja" } } : { bestelsite: { t: "Vraag een gratis demo aan", f: "tool" }, tool: { t: "Vraag een gratis demo aan", f: "tool" } };
   function knopVoor(t) {
     var ts = themas(t), k = ts.filter(function (x) { return KNOP[x]; }), th = k.indexOf("site") > -1 && /website|\bsites?\b/i.test(t) ? "site" : k[0];
@@ -410,12 +413,12 @@
   }
 
   // ---------- vraag en antwoord
-  var BEL = /\b(bel|bellen|terugbellen|telefonisch|call me|speak to|talk to (dave|someone))\b/i;
+  var BEL = /\b(bel|bellen|terugbellen|telefonisch|spreken|call me|speak to|talk to)\b/i, NUMMER = /\b(wat is|hebben jullie|heb je|heeft u|what is|what's|do you have).{0,24}(telefoonnummer|06|phone number)/i;
   function invoer(t) {
     var vorige = hist.length ? hist[hist.length - 1].v : "", ts = themas(t);
     if (!ts.length && t.length < 60) ts = themas(vorige); // korte vervolgvraag: onderwerp van de vorige vraag
     if (!ts.length) ts = [paginaThema];
-    if (alg && ts.length === 1 && (ts[0] === "privacy" || ts[0] === "wie" || ts[0] === "opzeggen")) ts.push(paginaThema);
+    if (alg && ts.length === 1 && (ts[0] === "privacy" || ts[0] === "wie" || ts[0] === "werk" || ts[0] === "opzeggen")) ts.push(paginaThema);
     var d = KEN.basis; ts.forEach(function (x) { if (KEN[x] && d.length + KEN[x].length < 2150) d += "\n" + KEN[x]; });
     var vr = "\n\n" + (en ? "Visitor's question: " : "Vraag van de bezoeker: ") + t + (alg && !en ? "\n(De bezoeker gebruikt je en jij. Antwoord met je, jij en jouw, niet met u.)" : "");
     var h = hist.slice(-2).map(function (x) { return (en ? "Visitor: " : "Bezoeker: ") + x.v.slice(0, 140) + (en ? "\nAssistant: " : "\nAssistent: ") + x.a.slice(0, 220); }).join("\n");
@@ -436,7 +439,7 @@
       if (!alg) return aanvraag(site ? "ja" : "tool");
       return th === "site" ? aanvraag("site") : th === "tool" ? aanvraag("tool") : mailDave(t);
     }
-    if (BEL.test(t) && /\b(mij|me|ons|dave|jullie|you|someone)\b/i.test(t) && ts.indexOf("telefoon") < 0) { onthoud(t, "(formulier getoond)"); return alg ? mailDave(t, true) : bel(); }
+    if (NUMMER.test(t) || BEL.test(t) && /\b(mij|me|ons|dave|jullie|iemand|you|someone)\b/i.test(t) && ts.indexOf("telefoon") < 0) { onthoud(t, "(formulier getoond)"); return alg ? mailDave(t, true) : bel(); }
     if (/garantie|geld terug|geld-terug|niet goed,? geld|money.?back|refund|guarantee/i.test(t)) { onthoud(t, GARANTIE); zeg("bot", GARANTIE); return; }
     bezig = true; sendBtn.disabled = true;
     var d = dots(), body = { modus: "chat", invoer: invoer(t), pagina: pad, bron: ("chat-" + utm).slice(0, 60), test: test ? 1 : 0, branche: "chat-popup" };
@@ -446,7 +449,7 @@
       .then(function (r) { return r.json(); })
       .then(function (r) {
         if (d.parentNode) d.remove();
-        if (!m) { if (r && r.ok && r.tekst) onthoud(t, schoon(r.tekst).tekst); return; } // intussen gesloten: antwoord staat klaar bij heropenen
+        if (!m) { if (r && r.ok && r.tekst) onthoud(t, schoon(r.tekst, t).tekst); return; } // intussen gesloten: antwoord staat klaar bij heropenen
         if (r && r.ok && r.tekst) return antwoord(t, String(r.tekst));
         if (r && r.fout === "limiet") { meet("chat-mislukt", "limiet"); return mailDave(t); }
         if (r && r.fout === "onderwerp") return antwoord(t, "");
@@ -462,16 +465,19 @@
 
   // antwoord opschonen; weet de AI het niet, dan een eerlijke vaste zin met de weg naar Dave
   var WEETNIET = w("Dat weet ik niet zeker. Dave wel: stuur hem uw vraag, dan heeft u binnen één werkdag antwoord.", "Dat weet ik niet zeker. Dave wel: stuur hem je vraag, dan heb je binnen één werkdag antwoord.", "I'm not sure about that. Dave is: send him your question and you'll hear back within one working day.");
-  function schoon(a) {
-    var onb = false, rest = String(a).replace(/\*\*/g, "").replace(/\s*\((de bezoeker|antwoord met)[^)]*\)/gi, "").trim().replace(/([.!?])\s+/g, "$1\u0001").split("\u0001").filter(function (z) {
+  var BUITEN = w("Daar kan ik u niet mee helpen. Ik beantwoord vragen over websites en AI-tools van ToolMatch.", "Daar kan ik je niet mee helpen. Ik beantwoord vragen over websites en AI-tools van ToolMatch.", "I can't help with that. I answer questions about websites and AI tools from ToolMatch.");
+  function schoon(a, t) {
+    var onb = false, buiten = false, rest = String(a).replace(/\*\*/g, "").replace(/(\d[\d.]*(?:,\d\d)?) euro\b/g, "€$1").replace(/\s*\((de bezoeker|antwoord met)[^)]*\)/gi, "").trim().replace(/([.!?])\s+/g, "$1\u0001").split("\u0001").filter(function (z) {
       if (/weet ik (het )?niet( zeker)?|niet zeker|(komt|kom) (hier|daar|er)?.{0,40}op terug|persoonlijk op terug|staat niet in|not sure about that|get back to you|contactpagina|contact page/i.test(z)) { onb = true; return false; }
+      if (/alleen vragen|only answer questions|only help with questions/i.test(z)) { buiten = true; return false; }
       return !/(heb je|heeft u|hebt u|do you have) (verder )?(nog )?(andere |any )?(other )?(vragen|questions)|laat het (me|ons|gerust) weten|let me know if/i.test(z);
     }).join(" ").trim();
-    if (rest.length < 12) { rest = ""; onb = true; }
-    return { tekst: rest || WEETNIET, onbekend: onb };
+    if (rest.length >= 40) return { tekst: rest, onbekend: false };
+    if (rest.length >= 12 && !onb) return { tekst: rest, onbekend: false };
+    return buiten && !onb && !themas(t).length && !PRIJS.test(t) ? { tekst: BUITEN, onbekend: false } : { tekst: WEETNIET, onbekend: true };
   }
   function antwoord(t, a) {
-    var s = schoon(a), b = s.onbekend ? null : knopVoor(t);
+    var s = schoon(a, t), b = s.onbekend ? null : knopVoor(t);
     onthoud(t, s.tekst); zeg("bot", s.tekst);
     var html = "";
     if (s.onbekend) { html = '<button type="button" class="atc-go" data-a="mail">' + w("Stuur uw vraag naar Dave", "Stuur je vraag naar Dave", "Send your question to Dave") + "</button>"; meet("chat-weetniet", themas(t)[0] || "overig"); }

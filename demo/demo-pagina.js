@@ -201,9 +201,10 @@ const meld = (html, fout, p = msg) => { p.innerHTML = html; p.className = "dm-ms
 const goedAdres = u => /^[^\s@]+\.[a-z]{2,}(\/.*)?$/i.test(String(u).replace(/^https?:\/\//i, ""));
 const contact = w => { let k = {}; try { k = JSON.parse(sessionStorage.getItem("atm-demo-contact") || "null") || {}; if (w) sessionStorage.setItem("atm-demo-contact", JSON.stringify(Object.assign(k, w))); } catch (e) {} return k; };
 const klaarMelding = q => {
+  const tel = (n, een, meer) => n && `${n} ${n === 1 ? een : meer}`;
   const S2 = c.scan || {}, tl = (S2.contact || {}).telefoon;
-  const gevonden = EN ? [q.logo && "your logo", c.kleur && "your colors", q.diensten && `${q.diensten} services`, q.fotos && `${q.fotos} photos`, tl && "your contact details"].filter(Boolean)
-    : [q.logo && "je logo", c.kleur && "je kleuren", q.diensten && `${q.diensten} diensten`, q.fotos && `${q.fotos} foto's`, tl && "je contactgegevens"].filter(Boolean);
+  const gevonden = EN ? [q.logo && "your logo", c.kleur && "your colors", tel(q.diensten, "service", "services"), tel(q.fotos, "photo", "photos"), tl && "your contact details"].filter(Boolean)
+    : [q.logo && "je logo", c.kleur && "je kleuren", tel(q.diensten, "dienst", "diensten"), tel(q.fotos, "foto", "foto's"), tl && "je contactgegevens"].filter(Boolean);
   const lijst = gevonden.length > 1 ? gevonden.slice(0, -1).join(", ") + T(" en ", " and ") + gevonden.slice(-1) : gevonden[0] || T("je teksten", "your copy");
   if (EN) return info(q.sterk ? `Taken from your site: ${lijst}. We write the rest for you.` : `Taken from your site: ${lijst}. We found ${!q.logo ? "no logo" : q.fotos < 3 ? "few photos" : "few services"} on your homepage. Send them along with your order and we add them.`, !q.sterk);
   info(q.sterk ? `Overgenomen van je site: ${lijst}. Bekijk ook het tabblad <b>Je tool</b>.` : `Overgenomen van je site: ${lijst}. We vonden ${!q.logo ? "geen logo" : q.fotos < 3 ? "weinig foto's" : "weinig diensten"} op je homepage. <a href="/website-maken/?demo=1">Vul het aan in de websitemaker</a> of laat ons de site voor je afmaken.`, !q.sterk);

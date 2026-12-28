@@ -69,7 +69,7 @@ BLOGS.append(dict(
  h1='Google Business Profile setup: a step-by-step guide',
  answer='A Google Business Profile is free and puts your business on Google Maps and in local search results when people look for your trade nearby. You create it at business.google.com, verify that you own the business, then add your category, service area, hours, photos and website. The more complete your profile, the more often customers find you and call.',
  voordelen=[('check', 'Free', 'A Google Business Profile costs nothing.'), ('phone', 'Customers call directly', 'With the call button in Google Maps.'), ('euro', 'Add a website', 'From $49 a month, cancel any month.')],
- topknoppen='<a class="btn" href="/en/website-for-small-business/">Get a website for your profile</a><a class="btn ghost" href="/en/start-2027/">Start 2027: 3 months free with a year</a>',
+ topknoppen='<a class="btn" href="/en/website-for-small-business/">Get a website for your profile</a><a class="btn ghost" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a>',
  inhoud='''<h2>What is a Google Business Profile?</h2>
 <p>A Google Business Profile (formerly Google My Business) is the panel with your business name, address, phone number, hours, photos and reviews that shows up in Google Search and Google Maps. It is free and you manage it yourself.</p>
 <p>When someone searches \u201cplumber near me\u201d, Google first shows a map with three businesses. That is where you want to be.</p>
@@ -105,7 +105,7 @@ BLOGS.append(dict(
       ('Do I need a website for a Google Business Profile?', 'You can do without, but with a good website customers see more of your work and call sooner. Our complete website costs $49 a month.'),
       ('Is there a Google Business Profile setup service?', 'Many agencies offer it, but the setup itself is free and takes about an hour with the steps above. We build the website your profile links to.')],
  endkop='Get found and get chosen', endtekst='Get a website that turns profile visits into calls: $49 a month, cancel any month.',
- endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
+ endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
  meer=meer(MEER_EN, '')))
 
 

@@ -166,7 +166,7 @@ EN = dict(
     faq=[("Are there setup costs?","No. Every plan is just a monthly or yearly fee. The build is included."),
          ("What is the difference between the AI assistant and a custom chatbot?","You add the AI assistant to your site yourself for $49 a month. It answers questions with what is on your site. A custom chatbot (Pro, $249 a month) also looks into your systems, such as your calendar or orders, and we build it for you."),
          ("What does the AI usage cost?","With the AI assistant, website plans and phone assistant it is included. With a custom tool it runs through an account in your name. That is usually $1 to $30 a month, and you see exactly what it costs."),
-         ("How long am I committed?","You can cancel website plans, the AI assistant and the phone assistant any month. If you pay yearly, you save money and your plan runs for a year. With a website you get 3 months free on top the first time. Only a custom tool runs for at least 12 months."),
+         ("How long am I committed?","You can cancel website plans, the AI assistant and the phone assistant any month. If you pay yearly, you save money and your plan runs for a year. With a website, you also get 3 months free the first time. Only a custom tool runs for at least 12 months."),
          ("What if I don't know which plan fits?","Request a demo and describe the task that takes your time. You get advice and one fixed price.")],
     lees=("More on what an AI tool costs","/en/ai-tool-pricing/"),
     endh="Rather see what it does first?", endp="You get a working demo with your own example within 48 hours.",

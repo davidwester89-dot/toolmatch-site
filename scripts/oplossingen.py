@@ -28,7 +28,7 @@ BLOKKEN = [
   ("/assistent/wordpress/", "Chatbot voor WordPress", "In 5 minuten op je site", "/en/assistant/wordpress/", "Chatbot for WordPress", "On your site in 5 minutes"),
   ("/assistent/shopify/", "Chatbot voor Shopify", "Voor levering en retouren", "/en/assistant/shopify/", "Chatbot for Shopify", "For shipping and returns"),
   ("/assistent/wix/", "Chatbot voor Wix", "Zo zet je hem erop", "/en/assistant/wix/", "Chatbot for Wix", "How to add it"),
-  ("/assistent/chatbase-alternatief/", "Alternatief voor Chatbase", "In het Nederlands, in euro’s", "/en/assistant/chatbase-alternative/", "Chatbase alternative", "Zero set-up, from $49 a month"),
+  ("/assistent/chatbase-alternatief/", "Alternatief voor Chatbase", "In het Nederlands, in euro’s", "/en/assistant/chatbase-alternative/", "Chatbase alternative", "Zero setup, from $49 a month"),
   ("/assistent/tidio-alternatief/", "Alternatief voor Tidio", "In het Nederlands, in euro’s", "/en/assistant/tidio-alternative/", "Tidio alternative", "500 conversations from $49 a month"),
   ("/muse-whatsapp/", "Muse in WhatsApp", "De risico’s en hoe je het uitzet", "/en/muse-whatsapp/", "Muse on WhatsApp", "The risks and how to turn it off")]),
  (("Telefoon", "telefoon"), ("Phone", "phone"), [
@@ -43,7 +43,7 @@ BLOKKEN = [
   ("/ai-agent-laten-maken/", "AI-agent laten maken", "Voert vaste taken stap voor stap uit", "/en/ai-agent-for-business/", "AI agent for business", "Handles routine tasks step by step"),
   ("/prijscalculator-website/", "Prijscalculator op je website", "Klanten rekenen zelf hun prijs uit", "/en/price-calculator-for-your-website/", "Price calculator for your website", "Customers work out their own price"),
   ("/klantportaal-laten-maken/", "Klantportaal laten maken", "Voortgang, bestanden en akkoord op één plek", "/en/client-portal/", "Client portal", "Progress, files and approvals in one place"),
-  ("/ai-scan/", "AI-scan voor je bedrijf", "Welke drie taken kunnen slimmer?", "/en/ai-readiness-assessment/", "AI readiness assessment", "Which three tasks can be smarter?")]),
+  ("/ai-scan/", "AI-scan voor je bedrijf", "Welke drie taken kunnen slimmer?", "/en/ai-readiness-assessment/", "AI readiness assessment", "Which three tasks could run smarter?")]),
  (("Per branche", "branches"), ("By industry", "industries"), [
   ("/ai-voor-installateurs/", "AI voor installateurs", "Offerte in 2 minuten", "/en/ai-for-hvac-and-plumbing/", "AI for HVAC and plumbing", "Quotes from your site notes"),
   ("/ai-voor-aannemers/", "AI voor aannemers", "Offertes en meerwerkbonnen", "/en/ai-for-contractors/", "AI for contractors", "Quotes and change orders"),
@@ -55,13 +55,13 @@ BLOKKEN = [
   ("/ai-voor-autobedrijven/", "AI voor autobedrijven", "Occasionteksten en vragen", "/en/ai-for-auto-repair-shops/", "AI for auto repair shops", "Quotes and listings"),
   ("/ai-voor-schoonmaakbedrijven/", "AI voor schoonmaakbedrijven", "Offertes en werkinstructies", "/en/ai-for-cleaning-companies/", "AI for cleaning companies", "Quotes and work instructions"),
   ("/ai-voor-hoveniers/", "AI voor hoveniers", "Telefoon en aanvragen", "/en/ai-for-landscapers/", "AI for landscapers", "Calls and job requests"),
-  ("/ai-voor-transportbedrijven/", "AI voor transportbedrijven", "Ritoffertes en planning", "/en/ai-for-transport-companies/", "AI for transport companies", "Quotes and planning"),
+  ("/ai-voor-transportbedrijven/", "AI voor transportbedrijven", "Ritoffertes en planning", "/en/ai-for-transport-companies/", "AI for transport companies", "Quotes and scheduling"),
   ("/ai-voor-bakkers/", "AI voor bakkers", "Bestellingen en telefoon", "/en/ai-for-bakeries/", "AI for bakeries", "Orders and calls"),
   ("/ai-voor-fysiotherapeuten/", "AI voor fysiotherapeuten", "Afspraken en vragen", "/en/ai-for-physiotherapists/", "AI for physiotherapists", "Appointments and questions"),
   ("/ai-voor-advocaten/", "AI voor advocaten", "Wat mag en wat werkt", "/en/ai-for-law-firms/", "AI for law firms", "Intake and the rules"),
   ("/ai-voor-notarissen/", "AI voor notarissen", "Wat kan veilig in het notariaat", "/en/ai-for-notaries/", "AI for notaries", "Calls and client questions")]),
  (("Klanten vinden", "klanten"), ("Getting customers", "marketing"), [
-  ("/social-media-uitbesteden/", "Social media uitbesteden", "Wij plaatsen voor €79 per maand", "/en/social-media-packages/", "Social media packages", "We post for you at $79 a month"),
+  ("/social-media-uitbesteden/", "Social media uitbesteden", "8 berichten per maand voor €79", "/en/social-media-packages/", "Social media packages", "8 posts a month for $79"),
   ("/leadgeneratie/", "Leadgeneratie", "Elke maand 50 leads die passen", "/en/lead-generation-for-small-business/", "Lead generation", "50 matching leads a month"),
   ("/google-bedrijfsprofiel/", "Google Bedrijfsprofiel", "Aanmaken en verbeteren in 7 stappen", "/en/google-business-profile-setup/", "Google Business Profile", "Set it up step by step"),
   ("/social-media-posts-maken/", "Social media posts maken", "Drie posts in jouw kleuren uit één zin", "/en/social-media-posts-with-ai/", "Social media post generator", "Three posts in your colors from one line")]),

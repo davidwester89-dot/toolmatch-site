@@ -30,7 +30,7 @@ NL = dict(
 <tr><td>Hun website</td><td>Heeft geen webshop of is verouderd</td></tr>
 <tr><td>Wie je niet wilt</td><td>Bestaande klanten en grote ketens</td></tr>
 </tbody></table></div>
-<p>Vooral eisen aan wat een bedrijf doet of op zijn website laat zien, vind je niet in een gewoon adressenbestand. Daarvoor bekijken we de site.</p>
+<p>Wat een bedrijf precies doet of op zijn website laat zien, staat niet in een gewoon adressenbestand. Daarvoor bekijken we de site.</p>
 <h2>Voorbeeld van een lead</h2>
 <p>Stel, je verkoopt werkkleding en zoekt groeiende installatiebedrijven. Dan ziet een lead er zo uit. Dit bedrijf is verzonnen.</p>
 <div class="tabel"><table><tbody>

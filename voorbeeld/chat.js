@@ -496,7 +496,7 @@
       if (/\[[^\]]*\]/.test(z)) { onb = true; return false; } // invulveld in plaats van een antwoord: nooit tonen
       if (/weet ik (het )?niet( zeker)?|niet (met )?zeker|contact op(nemen)? (via|met)|neem .{0,20}contact op|contact us|(komt|kom) (hier|daar|er)?.{0,40}op terug|persoonlijk op terug|staat niet in|not sure about that|get back to you|contactpagina|contact page/i.test(z)) { onb = true; return false; }
       if (/alleen vragen|only answer questions|only help with questions/i.test(z)) { buiten = true; return false; }
-      return !/(heb je|heeft u|hebt u|do you have) (verder )?(nog )?(andere |any )?(other )?(vragen|questions)|laat het (me|ons|gerust) weten|let me know if|(any|have) (further|other|more) questions|for more (details|information)/i.test(z);
+      return !/(heb je|heeft u|hebt u|do you have) (verder )?(nog )?(andere |any )?(other )?(vragen|questions)|laat het (me|ons|gerust) weten|let me know if|(any|have) (further|other|more) questions|for more (details|information)|contact you (personally|with|about|regarding)|(will )?be in touch/i.test(z);
     }).join(" ").trim();
     if (rest.length >= 40) return { tekst: rest, onbekend: false };
     if (rest.length >= 12 && !onb) return { tekst: rest, onbekend: false };

@@ -43,7 +43,7 @@
     ["social", /social|instagram|facebook|linkedin|tiktok/i],
     ["leads", /\bleads?\b|klanten (vinden|werven|zoeken)|acquisitie|find (new )?(customers|clients)/i],
     ["scan", /ai-?\s?scan|assessment/i],
-    ["tool", /\btools?\b|offertes?|koppel|software|automatis|\bcrm\b|boekhoud|exact|moneybird|portaal|rekentool|calculator|op maat|\bquot(e|es|ing)\b|integrat|automat|portal|custom/i],
+    ["tool", /\btools?\b|offertes?|koppel|software|automatis|\bcrm\b|boekhoud|exact|moneybird|portaal|rekentool|calculator|op maat|\bquot(e|es|ing)\b|integrat|automat|portal|\bcustom\b|\bconnect|quickbooks|xero\b/i],
     ["site", /website|\bsites?\b|webshop|webwinkel|domein|hosting|\blogo|foto|teksten|google|gevonden|\bseo\b|wordpress|wix|online|\blive\b|e-?mail (houden|behouden)|onderhoud|domain|photos?|web ?shop|online store|maintenance|\bcopy\b|homepage|pagina|aanlever|hoe werkt|how does it work/i],
     ["privacy", /privacy|\bavg\b|gdpr|gegevens|\bdata\b|veilig|\bsafe|secure/i],
     ["werk", /voorbeelden|al gemaakt|gemaakt voor|andere klanten|referent|portfolio|examples|your work|made for|other clients/i],
@@ -423,7 +423,7 @@
     var vorige = hist.length ? hist[hist.length - 1].v : "", ts = themas(t);
     if (!ts.length && t.length < 60) ts = themas(vorige); // korte vervolgvraag: onderwerp van de vorige vraag
     if (!ts.length) ts = [paginaThema];
-    var vr = "\n\n" + (en ? "Visitor's question: " : "Vraag van de bezoeker: ") + t + (alg && !en ? "\n(De bezoeker gebruikt je en jij. Antwoord met je, jij en jouw, niet met u.)" : "");
+    var vr = "\n\n" + (en ? "Visitor's question: " : "Vraag van de bezoeker: ") + t + (en ? "\n(Write out the real prices and names from the text above, such as $49, ToolMatch and Dave. Never write square brackets or fill-in fields.)" : alg ? "\n(De bezoeker gebruikt je en jij. Antwoord met je, jij en jouw, niet met u.)" : "");
     var h = hist.slice(-2).map(function (x) { return (en ? "Visitor: " : "Bezoeker: ") + x.v.slice(0, 140) + (en ? "\nAssistant: " : "\nAssistent: ") + x.a.slice(0, 220); }).join("\n");
     if (h) h = "\n\n" + (en ? "Earlier messages:\n" : "Eerdere berichten:\n") + h;
     // eerst de kennis bij de vraag, dan die van de pagina zelf als er nog plek is, dan het vorige bericht
@@ -470,7 +470,11 @@
       .then(function (r) {
         if (d.parentNode) d.remove();
         if (!m) { if (r && r.ok && r.tekst) onthoud(t, schoon(r.tekst, t).tekst); return; } // intussen gesloten: antwoord staat klaar bij heropenen
-        if (r && r.ok && r.tekst) return antwoord(t, String(r.tekst));
+        if (r && r.ok && r.tekst) {
+          if (!/\[(?!(company )?name\]|naam)[^\]]*\]/i.test(r.tekst)) return antwoord(t, String(r.tekst));
+          d = dots();
+          return haal(body).then(function (r2) { if (d.parentNode) d.remove(); if (m) antwoord(t, String((r2 && r2.ok && r2.tekst) || r.tekst)); }); // invulvelden: nog één keer proberen
+        }
         if (r && r.fout === "limiet") { meet("chat-mislukt", "limiet"); return mailDave(t); }
         if (r && r.fout === "onderwerp") return antwoord(t, "");
         throw new Error("fout");
@@ -484,13 +488,14 @@
   }
 
   // antwoord opschonen; weet de AI het niet, dan een eerlijke vaste zin met de weg naar Dave
-  var WEETNIET = w("Dat weet ik niet zeker. Dave wel: stuur hem uw vraag, dan heeft u binnen één werkdag antwoord.", "Dat weet ik niet zeker. Dave wel: stuur hem je vraag, dan heb je binnen één werkdag antwoord.", "I'm not sure about that. Dave is: send him your question and you'll hear back within one working day.");
+  var WEETNIET = w("Dat weet ik niet zeker. Dave wel: stuur hem uw vraag, dan heeft u binnen één werkdag antwoord.", "Dat weet ik niet zeker. Dave wel: stuur hem je vraag, dan heb je binnen één werkdag antwoord.", "I'm not sure about that. Send Dave your question and you'll hear back within one working day.");
   var BUITEN = w("Daar kan ik u niet mee helpen. Ik beantwoord vragen over websites en AI-tools van ToolMatch.", "Daar kan ik je niet mee helpen. Ik beantwoord vragen over websites en AI-tools van ToolMatch.", "I can't help with that. I answer questions about websites and AI tools from ToolMatch.");
   function schoon(a, t) {
-    var onb = false, buiten = false, rest = String(a).replace(/\*\*/g, "").replace(/(\d[\d.]*(?:,\d\d)?) euro\b/g, "€$1").replace(/\s*\((de bezoeker|antwoord met)[^)]*\)/gi, "").trim().replace(/([.!?])\s+/g, "$1\u0001").split("\u0001").filter(function (z) {
+    var onb = false, buiten = false, rest = String(a).replace(/\*\*/g, "").replace(/(\d[\d.]*(?:,\d\d)?) euro\b/g, "€$1").replace(/\s*\((de bezoeker|antwoord met|write out)[^)]*\)/gi, "").replace(/\[company name\]|\[naam bedrijf\]|\[bedrijf\]/gi, "ToolMatch").replace(/\[name\]|\[naam\]/gi, "Dave").trim().replace(/([.!?])\s+/g, "$1\u0001").split("\u0001").filter(function (z) {
+      if (/\[[^\]]*\]/.test(z)) { onb = true; return false; } // invulveld in plaats van een antwoord: nooit tonen
       if (/weet ik (het )?niet( zeker)?|niet (met )?zeker|contact op(nemen)? (via|met)|neem .{0,20}contact op|contact us|(komt|kom) (hier|daar|er)?.{0,40}op terug|persoonlijk op terug|staat niet in|not sure about that|get back to you|contactpagina|contact page/i.test(z)) { onb = true; return false; }
       if (/alleen vragen|only answer questions|only help with questions/i.test(z)) { buiten = true; return false; }
-      return !/(heb je|heeft u|hebt u|do you have) (verder )?(nog )?(andere |any )?(other )?(vragen|questions)|laat het (me|ons|gerust) weten|let me know if/i.test(z);
+      return !/(heb je|heeft u|hebt u|do you have) (verder )?(nog )?(andere |any )?(other )?(vragen|questions)|laat het (me|ons|gerust) weten|let me know if|(any|have) (further|other|more) questions|for more (details|information)/i.test(z);
     }).join(" ").trim();
     if (rest.length >= 40) return { tekst: rest, onbekend: false };
     if (rest.length >= 12 && !onb) return { tekst: rest, onbekend: false };

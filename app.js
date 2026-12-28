@@ -232,6 +232,7 @@ const ktBron = (() => {
 })();
 function ktKlik(label, doel, pos) {
   try {
+    if (!window.ktKlik.__ktm && window.ktWacht !== 0) (window.ktWacht = window.ktWacht || []).push([label, pos]); // meet.js laadt later en haalt deze op
     const w = innerWidth || 1200, grof = matchMedia("(pointer: coarse)").matches;
     const d = w < 768 ? "mobiel" : (grof && w < 1280 ? "tablet" : "desktop");
     fetch(KT, {method: "POST", keepalive: true, credentials: "omit", mode: "no-cors", headers: {"Content-Type": "text/plain"},

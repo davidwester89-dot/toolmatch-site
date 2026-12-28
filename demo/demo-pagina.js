@@ -153,7 +153,7 @@ $("dm-kopieer").addEventListener("click", async () => { try { await navigator.cl
 
 // ---- tabbladen ----
 const CTA = {
-  site: ["Zet deze website live op je eigen domein", "Met werkend contactformulier en aangemeld bij Google. Vanaf €179 per jaar.", "Bestel deze website", "Pas hem eerst aan"],
+  site: ["Zet deze website live op je eigen domein", "Wij maken hem af met je eigen teksten en foto's, voor €49 per maand.", "Bestel deze website", "Pas hem eerst aan"],
   tool: ["Deze tool met je eigen prijzen, toon en voorbeelden", "Eerst een gratis demo met jouw materiaal, daarna een vaste prijs. Vanaf €99 per maand.", "Vraag je tool op maat aan", "Bekijk de prijzen"]
 };
 let tab = "site";

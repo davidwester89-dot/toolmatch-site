@@ -101,11 +101,11 @@
 
   // ---------- één knop onder het antwoord, passend bij de vraag
   var KNOP = en ? {
-    bestelsite: { t: "Get your website", f: "site" }, site: { t: "Get your website", f: "site" }, tool: { t: "Request a free demo", f: "tool" },
+    bestelsite: { t: "Get your website", f: "site" }, site: { t: "See a free example of your site", h: "/en/#voorbeeld" }, tool: { t: "Request a free demo", f: "tool" },
     assistent: { t: "Try it free on your own site", h: "/en/assistant/#probeer" }, telefoon: { t: "How the phone assistant works", h: "/en/phone-assistant/" },
     social: { t: "See sample posts", h: "/en/social-media-packages/" }, leads: { t: "See a sample lead", h: "/en/lead-generation-for-small-business/" }, scan: { t: "See the sample report", h: "/en/ai-readiness-assessment/" }, werk: { t: "See a website we built", h: "/en/work/van-langen-art/" }
   } : alg ? {
-    bestelsite: { t: "Vraag je website aan", f: "site" }, site: { t: "Bekijk gratis een voorbeeld van je site", h: "/website-maken/" }, tool: { t: "Vraag een gratis demo aan", f: "tool" },
+    bestelsite: { t: "Vraag je website aan", f: "site" }, site: { t: "Bekijk gratis een voorbeeld van je site", h: "/#voorbeeld" }, tool: { t: "Vraag een gratis demo aan", f: "tool" },
     assistent: { t: "Probeer hem gratis op je eigen site", h: "/assistent/#probeer" }, telefoon: { t: "Zo werkt de telefoonassistent", h: "/telefoonassistent/" },
     social: { t: "Bekijk voorbeeldberichten", h: "/social-media-uitbesteden/" }, leads: { t: "Bekijk een voorbeeld van een lead", h: "/leadgeneratie/" }, scan: { t: "Bekijk het voorbeeldrapport", h: "/ai-scan/" }, werk: { t: "Bekijk een site die wij maakten", h: "/werk/van-langen-art/" }
   } : site ? { bestelsite: { t: "Ja, zet hem live", f: "ja" } } : { bestelsite: { t: "Vraag een gratis demo aan", f: "tool" }, tool: { t: "Vraag een gratis demo aan", f: "tool" } };
@@ -520,11 +520,13 @@
   // kleine knop meteen; de uitnodiging één keer: 5 s na laden (gewone pagina's 12 s), na de cookiemelding en nooit terwijl iemand een formulier invult
   var start = Date.now();
   var typt = function () { var a = document.activeElement; return !!a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && !root.contains(a); };
+  // homepage: het veld voor je websiteadres gaat voor; pas uitnodigen als dat uit beeld is
+  var hoofdveld = function () { var f = alg && document.querySelector("form#voorbeeld,form#example,form.hd"), r = f && f.getBoundingClientRect(); return !!r && r.height > 0 && r.bottom > 60 && r.top < innerHeight; };
   var wacht = function () {
     var t = Date.now() - start, c = cons(), vrij = !c || t >= (alg ? 25000 : 15000);
     if (!root.parentNode && (!c || naast(c) || t >= 8000)) klein();
     if (root.parentNode && get(KEY) === "dicht") return;
-    if (root.parentNode && vrij && t >= (alg ? 12000 : 5000) && !typt()) return teaser();
+    if (root.parentNode && vrij && t >= (alg ? 12000 : 5000) && !typt() && !hoofdveld()) return teaser();
     setTimeout(wacht, 500);
   };
   setTimeout(wacht, 1000);

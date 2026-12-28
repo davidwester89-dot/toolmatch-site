@@ -204,7 +204,15 @@ function kies(ja) {
   if (ja) laadGA(); else if (gaGeladen) gtag("consent", "update", {analytics_storage: "denied"});
   if (ban) ban.hidden = true;
 }
-if (keuze === "ja") laadGA(); else if (!keuze && ban) ban.hidden = false;
+if (keuze === "ja") laadGA();
+else if (!keuze && ban) {
+  const toon = () => { if (!keuze) ban.hidden = false; };
+  // Telefoon: pas na echt scrollen (of onderaan een korte pagina), zodat de melding het invulveld en de knop bovenaan niet bedekt
+  if (matchMedia("(max-width:700px)").matches) {
+    const kijk = () => { if (scrollY > 240 || (scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 40)) { removeEventListener("scroll", kijk); toon(); } };
+    addEventListener("scroll", kijk, {passive: true}); kijk();
+  } else toon();
+}
 if (ban) ban.addEventListener("click", e => { const b = e.target.closest("button[data-c]"); if (b) kies(b.dataset.c === "yes"); });
 document.querySelectorAll("[data-consent-open]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); if (ban) ban.hidden = false; }));
 const track = (n, p) => { if (keuze === "ja") gtag("event", n, p || {}); };

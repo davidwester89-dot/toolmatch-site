@@ -15,7 +15,7 @@ BLOKKEN = [
   ("/website-maken/", "Website maken met gratis voorbeeld", "Zie in 2 minuten een voorbeeld van jouw site", "/en/website-builder/", "Website builder with a free example", "Done for you or do it yourself"),
   ("/website-vernieuwen/", "Website vernieuwen", "Van verouderd naar snel en mobiel", "/en/website-redesign/", "Website redesign", "From outdated to fast and mobile"),
   ("/website-laten-maken-zzp/", "Website laten maken voor zzp", "Voor wie voor zichzelf werkt", "/en/contractor-website-design/", "Contractor website design", "For trades and home services"),
-  ("/website-onderhoud/", "Website onderhoud", "Updates, back-ups en kleine wijzigingen", "/en/website-maintenance/", "Website maintenance", "Updates, backups and small changes"),
+  ("/website-onderhoud/", "Website onderhoud", "Updates en back-ups, tekst en foto’s pas je zelf aan", "/en/website-maintenance/", "Website maintenance", "Updates and backups, you edit text and photos"),
   ("/start-2027/", "Startaanbod 2027", "3 maanden gratis bij een jaar", "/en/start-2027/", "Start 2027 offer", "3 months free when you pay for a year")]),
  (("Door ons gemaakt", "werk"), ("Our work", "work"), [
   ("/werk/van-langen-art/", "Van Langen Art", "Galerie met schilderijen te koop", "/en/work/van-langen-art/", "Van Langen Art", "Gallery with paintings for sale"),

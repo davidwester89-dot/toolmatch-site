@@ -216,7 +216,7 @@ const OPTIES = [
   {k: "Website · €49 p/m", t: "Live op je eigen domein", s: "Je site op jouwbedrijf.nl, met een werkend contactformulier en aangemeld bij Google. Maandelijks opzegbaar."},
   {k: "Erbij · €30 p/m", t: "AI-assistent op je site", s: "Beantwoordt vragen van bezoekers met de teksten van je eigen site, ook 's avonds en in het weekend."},
   {k: "Optie · op maat", t: "Koppelingen", s: "Je site praat met je agenda, boekhouding of CRM."},
-  {k: "Tip", t: "Aanpassen via chat", s: "Is je site live, dan vraag je een wijziging gewoon in een berichtje. Wij passen het aan."},
+  {k: "Website · €49 p/m", t: "Zelf aanpassen", s: "Is je site live, dan typ je wat er anders moet of klik je op een tekst of foto. Het staat direct online."},
   {k: "Website · €49 p/m", t: "Wij maken het af", s: "Wij schrijven alle teksten en zetten je foto's en projecten erin. Hosting en onderhoud inbegrepen, dus je oude webhosting kun je opzeggen. Domein en mail houd je. Live in 5 werkdagen."},
 ];
 const STAP_SCAN = ["Je website openen", "Logo zoeken", "Merkkleuren bepalen", "Teksten en diensten lezen", "Foto's en contactgegevens verzamelen", "Je nieuwe site opbouwen"];

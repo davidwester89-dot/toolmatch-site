@@ -40,7 +40,7 @@ PAGINAS.append(dict(
  inhoud='''<h2>Wat kost een website laten maken?</h2>
 <p>Bij een webbureau betaal je voor een zakelijke website vaak tussen de €1.000 en €5.000 eenmalig. Daar komen hosting, updates en kleine wijzigingen nog bij, meestal €10 tot €30 per maand of een uurtarief. Bij ons is dat één bedrag:</p>
 <div class="tabel"><table><thead><tr><th>Pakket</th><th>Per maand</th><th>Wat je krijgt</th></tr></thead><tbody>
-<tr><td>Website</td><td>€49</td><td>Complete site met je eigen teksten en foto’s, hosting, onderhoud en kleine wijzigingen</td></tr>
+<tr><td>Website</td><td>€49</td><td>Complete site met je eigen teksten en foto’s, hosting en onderhoud</td></tr>
 <tr><td>Website + AI</td><td>€79</td><td>Plus een assistent die vragen van bezoekers beantwoordt en een offertetool</td></tr>
 <tr><td>Website + AI + telefoon</td><td>€149</td><td>Plus een telefoonassistent die opneemt als jij het niet kunt</td></tr>
 </tbody></table></div>
@@ -53,7 +53,7 @@ PAGINAS.append(dict(
 <p>Je klanten zoeken op je vak en hun woonplaats, zoals <em>cv installateur Zeist</em> of <em>aannemer Haarlem</em>. Een site die daarop gevonden wordt, laat duidelijk zien wat je doet, waar je werkt en hoe snel iemand je kan bereiken. Daarom maken we voor elk vak en werkgebied een eigen stuk tekst, met je projecten erbij. Kijk ook bij <a href="/ai-voor-installateurs/">installateurs</a>, <a href="/ai-voor-aannemers/">aannemers</a>, <a href="/ai-voor-hoveniers/">hoveniers</a> en <a href="/ai-voor-kappers-en-salons/">kappers</a>.</p>
 <h2>Laten maken of zelf maken?</h2>
 <p>Zelf een site bouwen met een websitebouwer kan, maar het kost vaak meer avonden dan je denkt, en teksten schrijven die klanten overtuigen is een vak apart. Wil je dat het gewoon goed staat, dan doen wij het. Met een <a href="/website-maken/">gratis voorbeeld</a> zie je vooraf hoe jouw site eruit komt te zien.</p>''',
- faq=[('Wat kost een website laten maken?', 'Bij ToolMatch €49 per maand excl. btw, zonder opstartkosten. Daarin zitten de teksten, het ontwerp, hosting, onderhoud en kleine wijzigingen. Kies je voor een jaar, dan krijg je 3 maanden gratis: €490 voor de eerste 15 maanden.'),
+ faq=[('Wat kost een website laten maken?', 'Bij ToolMatch €49 per maand excl. btw, zonder opstartkosten. Daarin zitten de teksten, het ontwerp, hosting en onderhoud. Tekst en foto’s pas je daarna zelf aan. Kies je voor een jaar, dan krijg je 3 maanden gratis: €490 voor de eerste 15 maanden.'),
       ('Hoe snel staat mijn website live?', 'Binnen 5 werkdagen nadat we je logo, foto’s en informatie hebben.'),
       ('Kan ik mijn eigen domeinnaam en mail houden?', 'Ja. We zetten de site op je eigen domein en je mail blijft werken zoals nu.'),
       ('Wie schrijft de teksten?', 'Wij. Je vertelt kort wat je doet en voor wie, of we gebruiken je huidige site. Jij leest mee en keurt alles goed voordat het live gaat.'),
@@ -68,24 +68,24 @@ PAGINAS.append(dict(
 PAGINAS.append(dict(
  lang='nl', pad='/website-onderhoud/', alt='/en/website-maintenance/', auteur='Joris Veenstra',
  title='Website onderhoud en hosting: €49 per maand | ToolMatch',
- desc='Website onderhoud uitbesteden: hosting, updates, back-ups, beveiliging en kleine wijzigingen voor €49 per maand. Geen uurtje-factuurtje.',
+ desc='Website onderhoud uitbesteden: hosting, updates, back-ups en beveiliging voor €49 per maand. Tekst en foto’s pas je zelf aan.',
  crumb='Website onderhoud',
  h1='Website onderhoud uitbesteden: één vast bedrag per maand',
- answer='Website onderhoud kost bij ToolMatch €49 per maand, inclusief hosting. Wij doen de updates, back-ups en beveiliging, en passen kleine dingen aan als jij een mail stuurt: een nieuwe foto, andere openingstijden, een extra dienst. Je betaalt geen uurtarief en krijgt geen losse rekeningen.',
+ answer='Website onderhoud kost bij ToolMatch €49 per maand, inclusief hosting. Wij doen de updates, back-ups en beveiliging. Een nieuwe foto of andere openingstijden zet je zelf op je site, ook ’s avonds en zonder technische kennis. Je betaalt geen uurtarief en krijgt geen losse rekeningen.',
  voordelen=[('euro', 'Vast bedrag', '€49 per maand, hosting inbegrepen.'),
             ('shield', 'Veilig en bijgewerkt', 'Updates, back-ups en een beveiligde verbinding.'),
-            ('check', 'Wijzigingen per mail', 'Je mailt wat er anders moet, wij passen het aan.')],
+            ('check', 'Zelf aanpassen', 'Tekst of foto veranderen? Je doet het zelf en het staat direct online.')],
  toplink='<a href="/start-2027/">Overstappen in 2027? Bij een jaar krijg je 3 maanden gratis →</a>',
  formkop='Vraag een voorstel aan', formvraag='Wat is het adres van je huidige website?',
  formplaceholder='Bijv. jouwbedrijf.nl, nu bij een webbureau of zelf in WordPress', pakket='Website (onderhoud)', formknop='Vraag een voorstel aan',
  inhoud='''<h2>Wat valt onder website onderhoud?</h2>
-<ul><li><strong>Hosting.</strong> Je site staat op snelle servers in Europa, met een beveiligde verbinding (het slotje in de adresbalk).</li><li><strong>Updates en beveiliging.</strong> Geen verouderde plugins of thema’s die je site kwetsbaar maken.</li><li><strong>Back-ups.</strong> Gaat er iets mis, dan zetten we een eerdere versie terug.</li><li><strong>Kleine wijzigingen.</strong> Teksten, foto’s, openingstijden, een nieuw project of een extra dienst.</li><li><strong>Controle.</strong> We houden in de gaten of je site bereikbaar is en of formulieren aankomen.</li></ul>
+<ul><li><strong>Hosting.</strong> Je site staat op snelle servers in Europa, met een beveiligde verbinding (het slotje in de adresbalk).</li><li><strong>Updates en beveiliging.</strong> Geen verouderde plugins of thema’s die je site kwetsbaar maken.</li><li><strong>Back-ups.</strong> Gaat er iets mis, dan zetten we een eerdere versie terug.</li><li><strong>Je eigen aanpasscherm.</strong> Teksten, foto’s, prijzen en openingstijden verander je zelf.</li><li><strong>Controle.</strong> We houden in de gaten of je site bereikbaar is en of formulieren aankomen.</li></ul>
 <h2>Wat kost website onderhoud?</h2>
 <p>Bij veel webbureaus betaal je voor onderhoud een pakket van €25 tot €100 per maand, en daarnaast een uurtarief voor elke wijziging. Hosting komt er vaak los bij. Bij ons zit alles in één bedrag:</p>
 <div class="tabel"><table><thead><tr><th></th><th>Gebruikelijk</th><th>ToolMatch</th></tr></thead><tbody>
 <tr><td>Hosting</td><td>€10 tot €30 per maand</td><td>Inbegrepen</td></tr>
 <tr><td>Updates en back-ups</td><td>Los onderhoudspakket</td><td>Inbegrepen</td></tr>
-<tr><td>Kleine wijzigingen</td><td>Per uur</td><td>Inbegrepen</td></tr>
+<tr><td>Tekst of foto aanpassen</td><td>Per uur</td><td>Doe je zelf, zonder kosten</td></tr>
 <tr><td>Totaal</td><td>Wisselend per maand</td><td>€49 per maand</td></tr>
 </tbody></table></div>
 <p>Prijzen excl. btw. Per jaar betaal je €490, dat is 10 maanden in plaats van 12.</p>
@@ -96,10 +96,10 @@ PAGINAS.append(dict(
 <p>Een WordPress-site draait op plugins van verschillende makers. Worden die niet bijgewerkt, dan wordt je site traag of onveilig, en soms breekt hij na een update. Dat is precies het werk dat je als ondernemer niet wilt doen. Daarom maken wij sites zonder die stapel plugins: minder onderhoud, sneller en veiliger.</p>
 <h2>Meer dan onderhoud</h2>
 <p>Wil je dat je site ook vragen van bezoekers beantwoordt of direct een prijsindicatie geeft? Voor €79 per maand komt er een <a href="/assistent/">AI-assistent</a> en een <a href="/offertes-automatiseren-met-ai/">offertetool</a> bij. Voor €149 per maand neemt ook een <a href="/telefoonassistent/">telefoonassistent</a> op als jij het niet kunt.</p>''',
- faq=[('Wat kost website onderhoud per maand?', 'Bij ToolMatch €49 per maand excl. btw, met hosting, updates, back-ups, beveiliging en kleine wijzigingen inbegrepen.'),
+ faq=[('Wat kost website onderhoud per maand?', 'Bij ToolMatch €49 per maand excl. btw, met hosting, updates, back-ups en beveiliging inbegrepen. Tekst en foto’s pas je zelf aan.'),
       ('Kan ik mijn huidige website houden?', 'We maken een nieuwe versie met je bestaande teksten en foto’s, omdat we alleen onderhoud doen op sites die we zelf beheren. Zo weten we zeker dat alles veilig en snel blijft.'),
       ('Houd ik mijn domein en mail?', 'Ja. Je domeinnaam en je mailadressen blijven van jou en blijven werken.'),
-      ('Hoe snel worden wijzigingen gedaan?', 'Kleine wijzigingen doen we meestal binnen 1 werkdag na je mail.'),
+      ('Hoe snel worden wijzigingen gedaan?', 'Tekst en foto’s pas je zelf aan en die staan direct online. Voor iets groters, zoals een extra dienst of een nieuw blok, mail je ons. Dat is meestal binnen 1 werkdag klaar.'),
       ('Wat als ik wil stoppen?', 'Je kunt elke maand opzeggen. Betaal je per jaar, dan loopt je abonnement een jaar. Je domein blijft altijd van jou.'),
       ('Doen jullie ook WordPress onderhoud?', 'We zetten WordPress-sites over naar een eigen, snelle site met dezelfde inhoud. Losse WordPress-updates op een site die bij een ander staat doen we niet.')],
  endkop='Nooit meer omkijken naar je website', endtekst='Stuur je huidige adres mee. Binnen 1 werkdag krijg je een voorstel, met wat je bespaart op je oude hosting.',
@@ -208,7 +208,7 @@ PAGINAS.append(dict(
  inhoud='''<h2>What does a business website cost?</h2>
 <p>A web agency often charges $1,000 to $5,000 up front for a business website, plus hosting, updates and small changes every month. With us it is one amount:</p>
 <div class="tabel"><table><thead><tr><th>Plan</th><th>Per month</th><th>What you get</th></tr></thead><tbody>
-<tr><td>Website</td><td>$49</td><td>Complete site with your own copy and photos, hosting, maintenance and small changes</td></tr>
+<tr><td>Website</td><td>$49</td><td>Complete site with your own copy and photos, hosting and maintenance</td></tr>
 <tr><td>Website + AI</td><td>$79</td><td>Plus an assistant that answers visitors’ questions and a quote tool</td></tr>
 <tr><td>Website + AI + phone</td><td>$149</td><td>Plus a phone assistant that answers when you can’t</td></tr>
 </tbody></table></div>
@@ -218,7 +218,7 @@ PAGINAS.append(dict(
 <h2>How it works</h2><ol class="stappen"><li><strong>Request.</strong> You sign up. You hear from us within 1 working day.</li><li><strong>Content.</strong> You send your logo, photos and what you do.</li><li><strong>Live.</strong> Within 5 working days your site is on your own domain.</li><li><strong>Updates.</strong> Want a change? Send an email and we make it.</li></ol>
 <h2>For trades, contractors and freelancers</h2>
 <p>Your customers search for your trade and their town, like <em>plumber in Denver</em> or <em>contractor near me</em>. A site that shows up makes it clear what you do, where you work and how fast someone can reach you. See also <a href="/en/ai-for-hvac-and-plumbing/">HVAC and plumbing</a> and <a href="/en/ai-for-contractors/">contractors</a>.</p>''',
- faq=[('What does a website cost?', '$49 per month excl. tax with no setup fee. Copy, design, hosting, maintenance and small changes are included. Pay for a year and you get 3 months free: $490 for the first 15 months.'),
+ faq=[('What does a website cost?', '$49 per month excl. tax with no setup fee. Copy, design, hosting and maintenance are included. You edit text and photos yourself. Pay for a year and you get 3 months free: $490 for the first 15 months.'),
       ('How soon will my website be live?', 'Within 5 working days once we have your logo, photos and information.'),
       ('Can I keep my domain and email?', 'Yes. We put the site on your own domain and your email keeps working as it does now.'),
       ('Who writes the copy?', 'We do. You tell us briefly what you do, or we use your current site. You approve everything before it goes live.'),
@@ -230,26 +230,26 @@ PAGINAS.append(dict(
 PAGINAS.append(dict(
  lang='en', pad='/en/website-maintenance/', alt='/website-onderhoud/', auteur='Joris Veenstra',
  title='Website maintenance and hosting: $49/month | ToolMatch',
- desc='Website maintenance for small businesses: hosting, updates, backups, security and small changes for one fixed price of $49 a month.',
+ desc='Website maintenance for small businesses: hosting, updates, backups and security for one fixed price of $49 a month.',
  crumb='Website maintenance',
  h1='Website maintenance for small businesses: one fixed monthly price',
- answer='Website maintenance with ToolMatch costs $49 per month, hosting included. We handle updates, backups and security, and make small changes when you send an email: a new photo, new opening hours, an extra service. No hourly rate, no surprise invoices.',
+ answer='Website maintenance with ToolMatch costs $49 per month, hosting included. We handle updates, backups and security. A new photo or new opening hours? You change them yourself, any time, with no technical skills. No hourly rate, no surprise invoices.',
  voordelen=[('euro', 'Fixed price', '$49 a month, hosting included.'),
             ('shield', 'Safe and up to date', 'Updates, backups and a secure connection.'),
-            ('check', 'Changes by email', 'Tell us what to change, we do it.')],
+            ('check', 'Edit it yourself', 'Change text or a photo and it is live right away.')],
  topknoppen='<a class="btn" href="/en/start-2027/">Switch in 2027</a><a class="btn ghost" href="/en/pricing/">See pricing</a>',
  inhoud='''<h2>What does website maintenance include?</h2>
-<ul><li><strong>Hosting</strong> on fast servers in Europe with a secure connection.</li><li><strong>Updates and security</strong>, so nothing on your site goes out of date.</li><li><strong>Backups</strong>, so we can roll back if something goes wrong.</li><li><strong>Small changes</strong> to text, photos, opening hours or services.</li><li><strong>Monitoring</strong> that your site is up and your forms arrive.</li></ul>
+<ul><li><strong>Hosting</strong> on fast servers in Europe with a secure connection.</li><li><strong>Updates and security</strong>, so nothing on your site goes out of date.</li><li><strong>Backups</strong>, so we can roll back if something goes wrong.</li><li><strong>Your own editor</strong>, so you change text, photos, prices and opening hours yourself.</li><li><strong>Monitoring</strong> that your site is up and your forms arrive.</li></ul>
 <h2>What does website maintenance cost?</h2>
 <p>Agencies often charge a maintenance plan of $25 to $100 a month, plus an hourly rate for every change and hosting on top. With us it is all in one price: $49 a month, or $490 a year. Prices excl. sales tax/VAT; EU customers pay in euros.</p>
 <h2>Moving your existing website</h2>
 <p>Running WordPress or a site with another agency? We build a new, fast version with your existing copy and photos. You keep your domain and email, and once the new site is live you can cancel your old hosting.</p>
 <h2>More than maintenance</h2>
 <p>For $79 a month your site also gets an <a href="/en/assistant/">AI assistant</a> and a quote tool. For $149 a month a <a href="/en/phone-assistant/">phone assistant</a> answers when you can’t.</p>''',
- faq=[('What does website maintenance cost per month?', '$49 per month excl. tax, including hosting, updates, backups, security and small changes.'),
+ faq=[('What does website maintenance cost per month?', '$49 per month excl. tax, including hosting, updates, backups and security. You edit text and photos yourself.'),
       ('Can I keep my current website?', 'We build a new version with your existing copy and photos, because we only maintain sites we host ourselves.'),
       ('Do I keep my domain and email?', 'Yes. Your domain name and email addresses stay yours and keep working.'),
-      ('How fast are changes made?', 'Small changes are usually done within 1 working day of your email.')],
+      ('How fast are changes made?', 'You edit text and photos yourself, and they are live right away. For something bigger, such as an extra service or a new section, email us. That is usually done within 1 working day.')],
  endkop='Never worry about your website again', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.',
  endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
  meer=meer(MEER_EN, '/en/website-maintenance/')))
@@ -382,7 +382,7 @@ PAGINAS.append(dict(
  inhoud='''<h2>Wanneer is het tijd om je website te vernieuwen?</h2>
 <ul><li>Hij is lastig te lezen op een telefoon, terwijl de meeste bezoekers daar zitten.</li><li>Hij laadt traag, zodat mensen al weg zijn voordat ze iets zien.</li><li>Je diensten, prijzen of foto’s kloppen niet meer.</li><li>Je weet niet meer wie hem beheert, of elke wijziging kost een rekening.</li><li>Je wordt niet gevonden op je vak en je plaats.</li></ul>
 <h2>Wat kost website vernieuwen?</h2>
-<p>Bij een bureau is vernieuwen vaak bijna net zo duur als een nieuwe site: €1.000 tot €5.000 eenmalig. Bij ons betaal je €49 per maand, met hosting, onderhoud en kleine wijzigingen inbegrepen. Zeg je je oude hosting op, dan bespaar je vaak €10 tot €30 per maand. Prijzen excl. btw.</p>
+<p>Bij een bureau is vernieuwen vaak bijna net zo duur als een nieuwe site: €1.000 tot €5.000 eenmalig. Bij ons betaal je €49 per maand, met hosting en onderhoud inbegrepen. Zeg je je oude hosting op, dan bespaar je vaak €10 tot €30 per maand. Prijzen excl. btw.</p>
 <div class="pcta"><a class="btn" href="#aanvragen">Vraag een voorstel aan</a><a class="btn ghost" href="/start-2027/">Start 2027: 3 maanden gratis bij een jaar</a></div>
 <h2>Zo vernieuwen we je site</h2>
 <ol class="stappen"><li><strong>We lezen je huidige site.</strong> Teksten, diensten, foto’s en projecten die bruikbaar zijn, gaan mee.</li><li><strong>We schrijven bij.</strong> Duidelijk wat je doet, voor wie en waar, met je vak en werkgebied voor Google.</li><li><strong>Jij keurt goed.</strong> Pas als jij tevreden bent, gaat de nieuwe site live.</li><li><strong>Overzetten.</strong> We zetten de site op je eigen domein. Oude adressen sturen we door, zodat je vindbaarheid niet verloren gaat.</li></ol>
@@ -606,7 +606,7 @@ PAGINAS.append(dict(
  inhoud='''<h2>Signs it is time for a redesign</h2>
 <ul><li>It is hard to read on a phone.</li><li>It loads slowly.</li><li>Your services, prices or photos are out of date.</li><li>Every change costs an invoice.</li><li>You are not found for your trade and town.</li></ul>
 <h2>What does a redesign cost?</h2>
-<p>With an agency a redesign often costs nearly as much as a new site: $1,000 to $5,000. With us it is $49 a month with hosting, maintenance and small changes included. Prices excl. sales tax/VAT; EU customers pay in euros.</p>
+<p>With an agency a redesign often costs nearly as much as a new site: $1,000 to $5,000. With us it is $49 a month with hosting and maintenance included. Prices excl. sales tax/VAT; EU customers pay in euros.</p>
 <h2>Keeping your Google rankings</h2>
 <p>When page addresses change, you lose visitors from Google unless old pages redirect to new ones. We set up those redirects and submit the new site to Google.</p>''',
  faq=[('What does a website redesign cost?', '$49 per month excl. tax with no setup fee. Pay for a year and you get 3 months free: $490 for the first 15 months.'),
@@ -730,9 +730,9 @@ _EN['/en/website-for-small-business/']['faq'].insert(0, ('What is the average co
 
 _EN['/en/website-maintenance/'].update(
  title='Website maintenance plans: $49/month | ToolMatch',
- desc='Website maintenance services for your business: hosting, updates, backups, security and small changes in one plan for $49 a month.',
+ desc='Website maintenance services for your business: hosting, updates, backups and security in one plan for $49 a month. Edit text and photos yourself.',
  h1='Website maintenance services: one simple monthly plan',
- answer='Our website maintenance plan costs $49 per month, hosting included. We handle updates, backups and security, and make small changes when you send an email: a new photo, new opening hours, an extra service. No hourly rate, no surprise invoices. ' + _W)
+ answer='Our website maintenance plan costs $49 per month, hosting included. We handle updates, backups and security. A new photo or new opening hours? You change them yourself, any time, with no technical skills. No hourly rate, no surprise invoices. ' + _W)
 _EN['/en/website-maintenance/']['inhoud'] = _EN['/en/website-maintenance/']['inhoud'].replace(
  '<h2>Moving your existing website</h2>',
  '<h2>WordPress website maintenance</h2>\n<p>WordPress sites run on plugins from many different makers. Skip the updates and your site gets slow or unsafe; run them and something may break. We move WordPress sites to a fast site without that pile of plugins, so there is far less to maintain.</p>\n<h2>Moving your existing website</h2>')

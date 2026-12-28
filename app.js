@@ -183,7 +183,7 @@ const zet = (id, v) => { const el = document.getElementById(id); if (el && v) el
 document.querySelectorAll("[data-branche]").forEach(a => a.addEventListener("click", () => zet("branche", a.dataset.branche)));
 document.querySelectorAll("[data-pakket]").forEach(a => a.addEventListener("click", () => zet("pakket", a.dataset.pakket)));
 // Vanaf een branchepagina: /#aanvragen?b=Makelaar vult de branche alvast in
-try { const q = new URLSearchParams(location.search); zet("branche", q.get("branche")); zet("pakket", q.get("pakket")); } catch (e) {}
+try { const q = new URLSearchParams(location.search); zet("branche", q.get("branche")); zet("pakket", q.get("pakket")); const st = (q.get("site") || "").slice(0, 80); if (/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(st)) { zet("software", st); zet("taak", (document.documentElement.lang === "en" ? "I would like the website from the free example of " : "Graag de website uit het gratis voorbeeld van ") + st + "."); } } catch (e) {}
 
 // Cookiebanner + Google Analytics 4 (laadt pas na "Accepteren", Consent Mode v2)
 const GA_ID = "G-28P11JNPY1", CKEY = "atm-consent";

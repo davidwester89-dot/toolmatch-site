@@ -1,0 +1,18 @@
+[
+ [
+  "async function scanSite(u, env) {",
+  "async function scanSite(u, env, taal) {"
+ ],
+ [
+  "Schrijf in dezelfde aanspreekvorm als de site (u of je). Geen markdown. \" +",
+  "\" + (taal === \"en\" ? \"Write every text value in American English, also when the site is in another language: translate headline, intro, services, usps, about and button. Keep names of people, places and the company as they are. The value of branche stays one of the Dutch words from the list. No markdown. \" : \"Schrijf in dezelfde aanspreekvorm als de site (u of je). Geen markdown. \") +"
+ ],
+ [
+  "{ AI: env.AI, MODEL }); } catch",
+  "{ AI: env.AI, MODEL }, b.taal === \"en\" ? \"en\" : \"nl\"); } catch"
+ ],
+ [
+  "if (m) v = JSON.parse(m[0]);",
+  "if (m) v = JSON.parse(m[0]);\n      for (const k of Object.keys(v)) if (typeof v[k] === \"string\" && /^\\W*(leeg|empty|onbekend|unknown|niet (gevonden|bekend|vermeld)|not (found|specified)|geen|none|null|n\\/?a)?\\W*$/i.test(v[k])) v[k] = \"\"; // het model schrijft soms letterlijk \"leeg\""
+ ]
+]

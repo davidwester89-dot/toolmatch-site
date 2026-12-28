@@ -1,8 +1,11 @@
-// Gratis demo (/demo/): website plakken → nieuwe website (sjabloon van de websitemaker) + tool voor de branche.
+// Gratis demo (/demo/ en /en/demo/): website plakken → nieuwe website (sjabloon van de websitemaker) + tool voor de branche (alleen NL).
+// Sinds 28-12-2026 (Dave) staat het resultaat er meteen, zonder e-mail. Bewaren per mail kan daarna, onder het voorbeeld.
+// /demo/?u=jouwbedrijf.nl (het invulveld bovenaan de homepage) start vanzelf.
 // Scan en AI lopen via Worker atm-demo (niets bewaard). De demo zelf wordt 14 dagen bewaard via de gratis-voorbeeldmodule
 // (Worker mailsync, POST /gratis met bron "demo"); de link gaat per mail. ?d=<id> opent een bewaarde demo.
 (() => {
 const $ = id => document.getElementById(id);
+const EN = document.documentElement.lang === "en", T = (nl, en) => EN ? en : nl;
 if (typeof WMSite === "undefined" || !$("dm-form")) return;
 const {site, B, hex2, bekijkLogo} = WMSite;
 const SCAN = "https://tool.aitoolmatch.nl/", GV = "https://post.aitoolmatch.nl/gratis";
@@ -17,7 +20,7 @@ const uitScan = async (j, url) => {
   const li = await bekijkLogo(j.logo);
   const dn = (j.dienstenRijk && j.dienstenRijk.length ? j.dienstenRijk.map(d => d.naam) : j.diensten || []).join(", ");
   return {naam: j.naam || "", branche: B[j.branche] ? j.branche : "anders", plaats: j.plaats || "", diensten: dn, trots: "", stijl: "klassiek", logo: j.logo || "",
-    kleur: hex2(li.kleur) || hex2(j.kleur) || "", logoLicht: !!li.licht, scan: j, kopUitScan: true, dienstenOngewijzigd: true, url};
+    kleur: hex2(li.kleur) || hex2(j.kleur) || "", logoLicht: !!li.licht, scan: j, kopUitScan: true, dienstenOngewijzigd: true, url, taal: T("", "en")};
 };
 const pakket = c => {
   const sc = c.scan || {}, dr = (sc.dienstenRijk || []).filter(d => d && d.naam), ct = sc.contact || {};
@@ -32,7 +35,7 @@ const uitOpslag = v => {
   const scan = v.v2 ? Object.assign({}, w) : {kop: v.kop || "", intro: v.intro || "", cta: v.cta || "", dienstenRijk: dn.map((n, i) => ({naam: n, tekst: (v.dt || [])[i] || ""})), contact: {telefoon: v.tel || "", email: v.mail || ""}, usps: []};
   scan.ok = true; scan.fotos = (w.fotos || v.fotos || []).filter(okUrl).slice(0, 6); scan.logo = okLogo(v.logo) ? v.logo : ""; scan.kleur = hex2(v.kleur);
   return {naam: v.naam || "", branche: B[v.branche] ? v.branche : "anders", plaats: v.plaats || "", diensten: v.diensten || "", trots: v.trots || "", stijl: v.stijl || "klassiek", logo: scan.logo,
-    kleur: hex2(v.kleur) || "", logoLicht: !!v.logoLicht, scan, kopUitScan: v.v2 ? !!v.kopUitScan : !!v.kop, dienstenOngewijzigd: !!v.dienstenOngewijzigd, url: v.url || ""};
+    kleur: hex2(v.kleur) || "", logoLicht: !!v.logoLicht, scan, kopUitScan: v.v2 ? !!v.kopUitScan : !!v.kop, dienstenOngewijzigd: !!v.dienstenOngewijzigd, url: v.url || "", taal: T("", "en")};
 };
 
 // ---- voorbeeld tonen: desktop/mobiel en volledig scherm ----
@@ -49,8 +52,8 @@ document.querySelectorAll("[data-dm-modus]").forEach(x => x.addEventListener("cl
 const vol = () => {
   let o = $("dm-vol");
   if (!o) {
-    o = document.createElement("div"); o.id = "dm-vol"; o.setAttribute("role", "dialog"); o.setAttribute("aria-label", "Je nieuwe website op volledig scherm");
-    o.innerHTML = '<div class="vb"><span>Je nieuwe website</span><div class="dm-seg"><button type="button" data-dm-modus="desktop">Desktop</button><button type="button" data-dm-modus="mobiel">Mobiel</button></div><button type="button" class="vd">Sluiten ✕</button></div><div class="vw"><iframe title="Je nieuwe website op volledig scherm" sandbox="allow-same-origin"></iframe></div>';
+    o = document.createElement("div"); o.id = "dm-vol"; o.setAttribute("role", "dialog"); o.setAttribute("aria-label", T("Je nieuwe website op volledig scherm", "Your new website, full screen"));
+    o.innerHTML = '<div class="vb"><span>' + T("Je nieuwe website", "Your new website") + '</span><div class="dm-seg"><button type="button" data-dm-modus="desktop">Desktop</button><button type="button" data-dm-modus="mobiel">' + T("Mobiel", "Mobile") + '</button></div><button type="button" class="vd">' + T("Sluiten", "Close") + ' ✕</button></div><div class="vw"><iframe title="' + T("Je nieuwe website op volledig scherm", "Your new website, full screen") + '" sandbox="allow-same-origin"></iframe></div>';
     o.addEventListener("contextmenu", e => e.preventDefault());
     const dicht = () => { o.hidden = true; document.body.style.overflow = ""; };
     o.querySelector(".vd").addEventListener("click", dicht);
@@ -68,7 +71,8 @@ $("dm-volknop").addEventListener("click", vol);
 addEventListener("resize", schaal);
 
 // ---- laadscherm ----
-const STAPPEN = ["Je website openen", "Logo en merkkleuren bepalen", "Teksten en diensten lezen", "Foto's en contactgegevens verzamelen", "Je nieuwe website opbouwen", "Je tool klaarzetten"];
+const STAPPEN = EN ? ["Opening your website", "Finding your logo and brand colors", "Reading your copy and services", "Collecting photos and contact details", "Building your new website"]
+  : ["Je website openen", "Logo en merkkleuren bepalen", "Teksten en diensten lezen", "Foto's en contactgegevens verzamelen", "Je nieuwe website opbouwen", "Je tool klaarzetten"];
 let laadTimer = 0;
 const laadStart = () => {
   const ol = $("dm-stappen"); ol.innerHTML = STAPPEN.map(s => `<li>${s}</li>`).join(""); let i = 0;
@@ -120,19 +124,20 @@ const herken = c => {
   if (UIT_SCAN[c.branche]) return UIT_SCAN[c.branche];
   const zwak = HERKEN.find(([, re]) => re.test(bron)); return zwak ? zwak[0] : "algemeen";
 };
-const bSel = $("dm-branche"); bSel.innerHTML = Object.entries(TB).map(([k, v]) => `<option value="${k}">${v.w}</option>`).join("");
+const TOOL = !!$("dm-tool-pane"), bSel = $("dm-branche") || document.createElement("select"); bSel.innerHTML = Object.entries(TB).map(([k, v]) => `<option value="${k}">${v.w}</option>`).join("");
 let tool = null, aangepast = false, bezig = false;
 const zetTool = i => {
+  if (!TOOL) return;
   const lijst = TB[bSel.value].tools; tool = lijst[i] || lijst[0];
   $("dm-kies").innerHTML = lijst.map((t, n) => `<button type="button" data-n="${n}" class="${t === tool ? "on" : ""}" aria-pressed="${t === tool}">${t.t}</button>`).join("");
   $("dm-inlabel").textContent = tool.l; $("dm-in").value = tool.vb(c || {diensten: "", plaats: ""}); aangepast = false;
   const u = $("dm-uit"); u.className = "dm-uit leeg"; u.textContent = "Klik op de knop. Binnen een paar seconden staat hier je concept."; $("dm-kopieer").hidden = true;
 };
-$("dm-kies").addEventListener("click", e => { const b = e.target.closest("button[data-n]"); if (b) { zetTool(+b.dataset.n); kt("demo-tool-" + tool.m, "tool", bSel.value); } });
-bSel.addEventListener("change", () => { zetTool(0); kt("demo-branche-" + bSel.value, "tool"); });
-$("dm-in").addEventListener("input", () => { aangepast = true; });
+if (TOOL) $("dm-kies").addEventListener("click", e => { const b = e.target.closest("button[data-n]"); if (b) { zetTool(+b.dataset.n); kt("demo-tool-" + tool.m, "tool", bSel.value); } });
+if (TOOL) bSel.addEventListener("change", () => { zetTool(0); kt("demo-branche-" + bSel.value, "tool"); });
+if (TOOL) $("dm-in").addEventListener("input", () => { aangepast = true; });
 const FOUT = {limiet: "Je hebt de gratis tool nu een paar keer gebruikt. Over een uur kan het weer.", onderwerp: "Hier kan de tool niets mee. Beschrijf een klus, een klantvraag of een product van je bedrijf.", invoer: "Typ iets meer, minstens één volledige zin."};
-$("dm-maak").addEventListener("click", async () => {
+if (TOOL) $("dm-maak").addEventListener("click", async () => {
   if (bezig || !tool) return; const inv = $("dm-in").value.trim(), u = $("dm-uit"), knop = $("dm-maak");
   if (inv.length < 15) { u.className = "dm-uit leeg"; u.textContent = FOUT.invoer; return; }
   bezig = true; knop.disabled = true; knop.textContent = "Bezig…"; u.className = "dm-uit leeg"; u.textContent = "De tool schrijft je concept…"; $("dm-kopieer").hidden = true;
@@ -149,10 +154,12 @@ $("dm-maak").addEventListener("click", async () => {
   } catch (e) { u.className = "dm-uit leeg"; u.textContent = e.message || "Het is nu druk. Probeer het zo nog eens."; }
   finally { bezig = false; knop.disabled = false; knop.textContent = "Maak het concept"; }
 });
-$("dm-kopieer").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("dm-uit").textContent); $("dm-kopieer").textContent = "Gekopieerd"; setTimeout(() => { $("dm-kopieer").textContent = "Kopieer"; }, 1600); } catch (e) {} });
+if (TOOL) $("dm-kopieer").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("dm-uit").textContent); $("dm-kopieer").textContent = "Gekopieerd"; setTimeout(() => { $("dm-kopieer").textContent = "Kopieer"; }, 1600); } catch (e) {} });
 
 // ---- tabbladen ----
-const CTA = {
+const CTA = EN ? {
+  site: ["Put this website live on your own domain", "We finish it with your own copy and photos, for $49 a month.", "Get this website", "See what is included"]
+} : {
   site: ["Zet deze website live op je eigen domein", "Wij maken hem af met je eigen teksten en foto's, voor €49 per maand.", "Bestel deze website", "Pas hem eerst aan"],
   tool: ["Deze tool met je eigen prijzen, toon en voorbeelden", "Eerst een gratis demo met jouw materiaal, daarna een vaste prijs. Vanaf €99 per maand.", "Vraag je tool op maat aan", "Bekijk de prijzen"]
 };
@@ -160,11 +167,12 @@ let tab = "site";
 const links = () => {
   const basis = bewaardId ? "/website-maken/?bekijk=" + bewaardId : "/website-maken/?demo=1";
   const v = CTA[tab]; $("dm-ctakop").textContent = v[0]; $("dm-ctasub").textContent = v[1]; $("dm-bestel").textContent = v[2]; $("dm-pasaan").textContent = v[3];
+  if (EN) { $("dm-bestel").href = "/en/website-builder/?pakket=Website+Complete&site=" + encodeURIComponent(kaal(c && c.url)) + "&utm_source=demo#live"; $("dm-pasaan").href = "/en/website-builder/#plans-done"; return; }
   $("dm-bestel").href = tab === "site" ? basis + "&bestel=1&utm_source=demo" : "/?utm_source=demo#aanvragen"; $("dm-pasaan").href = tab === "site" ? basis : "/wat-kost-een-ai-tool/";
 };
 const zetTab = t => {
   tab = t; document.querySelectorAll("[data-dm-tab]").forEach(x => { const on = x.dataset.dmTab === t; x.classList.toggle("on", on); x.setAttribute("aria-selected", on); });
-  $("dm-site-pane").hidden = t !== "site"; $("dm-tool-pane").hidden = t !== "tool"; links(); if (t === "site") schaal();
+  $("dm-site-pane").hidden = t !== "site"; if (TOOL) $("dm-tool-pane").hidden = t !== "tool"; links(); if (t === "site") schaal();
 };
 document.querySelectorAll("[data-dm-tab]").forEach(x => x.addEventListener("click", () => { zetTab(x.dataset.dmTab); kt("demo-tab-" + x.dataset.dmTab, x.dataset.dmTab); }));
 $("dm-bestel").addEventListener("click", () => kt(tab === "site" ? "demo-bestel-website" : "demo-tool-op-maat", "bestel", tab));
@@ -172,13 +180,14 @@ $("dm-pasaan").addEventListener("click", () => kt(tab === "site" ? "demo-pas-aan
 
 // ---- demo tonen ----
 const info = (html, zwak) => { const p = $("dm-info"); p.innerHTML = html; p.className = "dm-info" + (zwak ? " zwak" : ""); p.hidden = !html; };
+const zetAdres = d => { const b = $("dm-url"), i = d.indexOf("."); b.textContent = i > 0 ? d.slice(0, i) : d; b.nextSibling.textContent = i > 0 ? d.slice(i) : ""; };
 const toon = () => {
   const sc = c.scan || {};
   fr.srcdoc = site(c);
-  $("dm-url").textContent = kaal(c.url).replace(/\.[a-z.]+$/, "") || (c.naam || "jouwbedrijf").toLowerCase().replace(/[^a-z0-9]+/g, "").slice(0, 24) || "jouwbedrijf";
-  $("dm-titel").textContent = c.naam ? "Demo voor " + c.naam : "Je demo";
-  $("dm-tintro").innerHTML = "";
-  const s = document.createElement("span"); s.textContent = `Deze tool kent ${c.naam || "je bedrijf"}${c.diensten ? " en je diensten" : ""} al. Probeer het voorbeeld of typ een echte klus of klantvraag.`; $("dm-tintro").appendChild(s);
+  zetAdres(kaal(c.url) || ((c.naam || "").toLowerCase().replace(/[^a-z0-9]+/g, "").slice(0, 24) || T("jouwbedrijf", "yourbusiness")) + T(".nl", ".com"));
+  $("dm-titel").textContent = c.naam ? T("De nieuwe website van ", "The new website of ") + c.naam : T("Je nieuwe website", "Your new website");
+  if (TOOL) $("dm-tintro").innerHTML = "";
+  const s = document.createElement("span"); s.textContent = `Deze tool kent ${c.naam || "je bedrijf"}${c.diensten ? " en je diensten" : ""} al. Probeer het voorbeeld of typ een echte klus of klantvraag.`; if (TOOL) $("dm-tintro").appendChild(s);
   bSel.value = herken(c); zetTool(0);
   $("dm-res").hidden = false; zetTab("site"); zetModus(modus);
   const n = (sc.fotos || []).length, nd = String(c.diensten || "").split(",").filter(x => x.trim()).length;
@@ -186,50 +195,81 @@ const toon = () => {
 };
 const bewaarLokaal = () => { try { sessionStorage.setItem("atm-demo", JSON.stringify(pakket(c))); } catch (e) { try { const p = pakket(c); p.logo = ""; sessionStorage.setItem("atm-demo", JSON.stringify(p)); } catch (e2) {} } };
 
-// ---- start: scan, tonen, link mailen ----
-const f = $("dm-form"), msg = $("dm-msg");
-const meld = (html, fout) => { msg.innerHTML = html; msg.className = "dm-msg" + (fout ? " fout" : ""); };
-f.addEventListener("submit", async e => {
-  e.preventDefault();
-  const u = $("dm-site").value.trim(), mail = $("dm-mail").value.trim(), knop = $("dm-knop");
-  if (!/^[^\s@]+\.[a-z]{2,}(\/.*)?$/i.test(u.replace(/^https?:\/\//i, "")) || /@/.test(u)) { meld("Vul het adres van je website in, bijvoorbeeld jouwbedrijf.nl.", true); $("dm-site").focus(); return; }
-  if (!/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i.test(mail)) { meld("Vul je e-mailadres in. Daar sturen we de link naar je demo heen.", true); $("dm-mail").focus(); return; }
-  if (!$("dm-ok").checked) { meld("Vink aan dat we je de link mogen mailen.", true); $("dm-ok").focus(); return; }
-  knop.disabled = true; knop.textContent = "Bezig…"; meld(""); bewaardId = ""; info("");
-  kt("demo-start", "start");
-  $("dm-res").hidden = false; zetTab("site"); fr.srcdoc = "<!doctype html><body style='margin:0;background:#0a0a0a'></body>"; zetModus(modus);
-  const klaar = laadStart(); $("dm-res").scrollIntoView({behavior: "smooth", block: "start"});
+// ---- start: scan en meteen tonen; daarna kun je de link laten mailen ----
+const f = $("dm-form"), msg = $("dm-msg"), bw = $("dm-bewaar");
+const meld = (html, fout, p = msg) => { p.innerHTML = html; p.className = "dm-msg" + (fout ? " fout" : ""); };
+const goedAdres = u => /^[^\s@]+\.[a-z]{2,}(\/.*)?$/i.test(String(u).replace(/^https?:\/\//i, ""));
+const contact = w => { let k = {}; try { k = JSON.parse(sessionStorage.getItem("atm-demo-contact") || "null") || {}; if (w) sessionStorage.setItem("atm-demo-contact", JSON.stringify(Object.assign(k, w))); } catch (e) {} return k; };
+const klaarMelding = q => {
+  const tel = (n, een, meer) => n && `${n} ${n === 1 ? een : meer}`;
+  const S2 = c.scan || {}, tl = (S2.contact || {}).telefoon;
+  const gevonden = EN ? [q.logo && "your logo", c.kleur && "your colors", tel(q.diensten, "service", "services"), tel(q.fotos, "photo", "photos"), tl && "your contact details"].filter(Boolean)
+    : [q.logo && "je logo", c.kleur && "je kleuren", tel(q.diensten, "dienst", "diensten"), tel(q.fotos, "foto", "foto's"), tl && "je contactgegevens"].filter(Boolean);
+  const lijst = gevonden.length > 1 ? gevonden.slice(0, -1).join(", ") + T(" en ", " and ") + gevonden.slice(-1) : gevonden[0] || T("je teksten", "your copy");
+  if (EN) return info(q.sterk ? `Taken from your site: ${lijst}. We write the rest for you.` : `Taken from your site: ${lijst}. We found ${!q.logo ? "no logo" : q.fotos < 3 ? "few photos" : "few services"} on your homepage. Send them along with your order and we add them.`, !q.sterk);
+  info(q.sterk ? `Overgenomen van je site: ${lijst}. Bekijk ook het tabblad <b>Je tool</b>.` : `Overgenomen van je site: ${lijst}. We vonden ${!q.logo ? "geen logo" : q.fotos < 3 ? "weinig foto's" : "weinig diensten"} op je homepage. <a href="/website-maken/?demo=1">Vul het aan in de websitemaker</a> of laat ons de site voor je afmaken.`, !q.sterk);
+};
+const bewaarOpen = () => { if (bw) { bw.hidden = false; bw.classList.remove("klaar"); meld("", false, $("dm-mmsg")); } };
+let loopt = false;
+const start = async (u, snel) => {
+  if (loopt) return; loopt = true;
+  const knop = $("dm-knop"), tekst = knop.textContent;
+  knop.disabled = true; knop.textContent = T("Bezig…", "Working…"); meld(""); bewaardId = ""; info(""); if (bw) bw.hidden = true;
+  kt("demo-start", "start", snel ? "homepage" : "demopagina");
+  $("dm-titel").textContent = T("Je nieuwe website", "Your new website"); zetAdres(kaal(u));
+  $("dm-res").hidden = false; zetTab("site"); fr.srcdoc = "<!doctype html><body style='margin:0;background:#fff'></body>"; zetModus(modus);
+  const klaar = laadStart(); $("dm-res").scrollIntoView({behavior: snel ? "auto" : "smooth", block: "start"});
   try {
-    const r = await fetch(SCAN, {method: "POST", credentials: "omit", headers: {"Content-Type": "application/json"}, body: JSON.stringify({modus: "scan", url: u})});
+    const r = await fetch(SCAN, {method: "POST", credentials: "omit", headers: {"Content-Type": "application/json"}, body: JSON.stringify({modus: "scan", url: u, taal: T("nl", "en")})});
     const j = await r.json().catch(() => ({}));
     if (!j.ok) throw new Error(j.fout || String(r.status));
-    c = await uitScan(j, u); const q = toon(); await klaar(); bewaarLokaal(); try { sessionStorage.setItem("atm-demo-contact", JSON.stringify({email: mail, dom: kaal(u)})); } catch (e) {}
+    c = await uitScan(j, u); const q = toon(); await klaar(); bewaarLokaal(); contact({dom: kaal(u), taal: T("nl", "en")});
     kt("demo-gemaakt-" + bSel.value, "gemaakt", q.sterk ? "sterk" : "zwak");
-    const gevonden = [q.logo && "je logo", (c.kleur) && "je kleuren", q.diensten && `${q.diensten} diensten`, q.fotos && `${q.fotos} foto's`, (c.scan.contact || {}).telefoon && "je contactgegevens"].filter(Boolean);
-    const lijst = gevonden.length > 1 ? gevonden.slice(0, -1).join(", ") + " en " + gevonden.slice(-1) : gevonden[0] || "je teksten";
-    info(q.sterk ? `Overgenomen van je site: ${lijst}. Bekijk ook het tabblad <b>Je tool</b>.` : `Overgenomen van je site: ${lijst}. We vonden ${!q.logo ? "geen logo" : q.fotos < 3 ? "weinig foto's" : "weinig diensten"} op je homepage. <a href="/website-maken/?demo=1">Vul het aan in de websitemaker</a> of laat ons de site voor je afmaken.`, !q.sterk);
-    // link mailen (demo 14 dagen bewaard); lukt dat niet, dan blijft de demo gewoon op het scherm staan
-    try {
-      const rm = await fetch(GV, {method: "POST", credentials: "omit", headers: {"Content-Type": "text/plain"}, body: JSON.stringify({bron: "demo", naam: "", bedrijf: c.naam, email: mail, akkoord: true, toestemming: $("dm-tips").checked, website: $("dm-web").value, voorbeeld: pakket(c)})});
-      const jm = await rm.json().catch(() => ({}));
-      if (rm.ok && jm.ok) { meld("De link naar je demo staat in je mail. Hij werkt 14 dagen."); kt("aanvraag-gratis-demo", "gemaild", bSel.value); }
-      else meld(rm.status === 429 ? "Je demo staat hieronder. Mailen lukte niet omdat je er net al een paar hebt gemaakt." : "Je demo staat hieronder. De link mailen lukte nu niet.");
-    } catch (e2) { meld("Je demo staat hieronder. De link mailen lukte nu niet."); }
+    klaarMelding(q); bewaarOpen();
   } catch (err) {
     clearInterval(laadTimer); $("dm-laad").hidden = true; $("dm-res").hidden = true; c = null;
-    const waarom = err.message === "limiet" ? "Je hebt net al een paar demo's gemaakt. Over een uur kan het weer." : err.message === "url" ? "Dit adres herkennen we niet. Controleer het en probeer het opnieuw." : "We konden je website nu niet lezen.";
-    meld(`${waarom} Je kunt je site ook zelf opbouwen in de <a href="/website-maken/">websitemaker</a>.`, true); kt("demo-mislukt", "mislukt", err.message);
+    const waarom = err.message === "limiet" ? T("Je hebt net al een paar voorbeelden gemaakt. Over een uur kan het weer.", "You just made a few examples. You can try again in an hour.") : err.message === "url" ? T("Dit adres herkennen we niet. Controleer het en probeer het opnieuw.", "We do not recognize this address. Please check it and try again.") : T("We konden je website nu niet lezen.", "We could not read your website right now.");
+    meld(waarom + T(' Je kunt je site ook zelf opbouwen in de <a href="/website-maken/">websitemaker</a>.', ' You can also <a href="/en/website-builder/#live">tell us about your business</a> and we make the example for you.'), true); kt("demo-mislukt", "mislukt", err.message);
     f.scrollIntoView({behavior: "smooth", block: "center"});
-  } finally { knop.disabled = false; knop.textContent = "Maak mijn demo"; }
+  } finally { loopt = false; knop.disabled = false; knop.textContent = tekst; }
+};
+f.addEventListener("submit", e => {
+  e.preventDefault();
+  const u = $("dm-site").value.trim();
+  if (!goedAdres(u)) { meld(T("Vul het adres van je website in, bijvoorbeeld jouwbedrijf.nl.", "Enter the address of your website, for example yourbusiness.com."), true); $("dm-site").focus(); return; }
+  start(u);
+});
+// link mailen (voorbeeld 14 dagen bewaard)
+if (bw) bw.addEventListener("submit", async e => {
+  e.preventDefault(); if (!c) return;
+  const mail = $("dm-mail").value.trim(), knop = $("dm-mailknop"), mm = $("dm-mmsg");
+  if (!/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i.test(mail)) { meld("Vul je e-mailadres in, dan mailen we de link.", true, mm); $("dm-mail").focus(); return; }
+  if (!$("dm-ok").checked) { meld("Vink aan dat je akkoord bent met de privacyverklaring.", true, mm); $("dm-ok").focus(); return; }
+  knop.disabled = true; knop.textContent = "Bezig…"; meld("", false, mm);
+  try {
+    const rm = await fetch(GV, {method: "POST", credentials: "omit", headers: {"Content-Type": "text/plain"}, body: JSON.stringify({bron: "demo", naam: "", bedrijf: c.naam, email: mail, akkoord: true, toestemming: $("dm-tips").checked, website: $("dm-web").value, voorbeeld: pakket(c)})});
+    const jm = await rm.json().catch(() => ({}));
+    if (rm.ok && jm.ok) { contact({email: mail}); bw.classList.add("klaar"); meld("De link staat in je mail. Hij werkt 14 dagen.", false, mm); kt("aanvraag-gratis-demo", "gemaild", bSel.value); }
+    else meld(rm.status === 429 ? "Mailen lukte niet, omdat je er net al een paar hebt gemaakt. Probeer het over een uur nog eens." : "De link mailen lukte nu niet. Probeer het zo nog eens.", true, mm);
+  } catch (e2) { meld("De link mailen lukte nu niet. Probeer het zo nog eens.", true, mm); }
+  finally { knop.disabled = false; knop.textContent = "Mail mij de link"; }
 });
 
 // ---- binnenkomst: bewaarde demo (?d=) of adres vooraf ingevuld (?u=) ----
 const qs = new URLSearchParams(location.search), d = qs.get("d"), uq = qs.get("u");
-if (uq && /^[a-z0-9.-]+\.[a-z]{2,}$/i.test(kaal(uq))) { $("dm-site").value = kaal(uq); setTimeout(() => $("dm-mail").focus(), 50); }
+if (uq && !d) {
+  $("dm-site").value = kaal(uq) || uq.slice(0, 200);
+  if (/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(kaal(uq))) {
+    // terug in de browser of opnieuw laden: het voorbeeld van net staat er meteen weer, zonder nieuwe scan
+    const k = contact(); let v = null; try { v = JSON.parse(sessionStorage.getItem("atm-demo") || "null"); } catch (e) {}
+    if (v && v.naam && k.dom === kaal(uq) && k.taal === T("nl", "en")) { c = uitOpslag(v); klaarMelding(toon()); bewaarOpen(); $("dm-res").scrollIntoView({block: "start"}); }
+    else start(kaal(uq), true);
+  } else meld(T("Vul het adres van je website in, bijvoorbeeld jouwbedrijf.nl.", "Enter the address of your website, for example yourbusiness.com."), true);
+}
 if (d && /^[a-f0-9]{32}$/.test(d)) {
   fetch(GV + "/" + d, {credentials: "omit"}).then(r => r.json()).then(j => {
     if (!j.ok) { meld("Deze demo is verlopen en automatisch gewist. Maak hierboven in 2 minuten een nieuwe.", true); return; }
-    bewaardId = d; c = uitOpslag(j.voorbeeld); toon(); f.hidden = true; if (f.nextElementSibling) f.nextElementSibling.hidden = true;
+    bewaardId = d; c = uitOpslag(j.voorbeeld); toon(); f.hidden = true; if (f.nextElementSibling) f.nextElementSibling.hidden = true; if (bw) bw.hidden = true;
     info(`Dit is je demo. Hij blijft bewaard tot en met ${new Date(j.verloopt).toLocaleDateString("nl-NL", {day: "numeric", month: "long"})}. Bekijk ook het tabblad <b>Je tool</b>.`);
     kt("demo-bekijk", "bekijk");
     // vanuit de bestelbevestiging: de bestelde website direct op volledig scherm

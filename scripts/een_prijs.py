@@ -37,7 +37,7 @@ def kaart(taal, punten, ai, tel, keuzes):
 
 PUNTEN = {"nl": ["Wij schrijven alle teksten", "Jouw foto’s en projecten erin", "Hosting en onderhoud inbegrepen", "Live in 5 werkdagen", "Maandelijks opzegbaar"],
           "en": ["We write all the copy", "Your photos and projects included", "Hosting and maintenance included", "Live in 5 working days", "Cancel any month"]}
-AI = {"nl": "Beantwoordt vragen van bezoekers. Met offerte- of waardebepalingstool.", "en": "Answers your visitors' questions. Includes a quote or valuation tool."}
+AI = {"nl": "Beantwoordt vragen van bezoekers.", "en": "Answers your visitors' questions."}
 TEL = {"nl": "Neemt op als jij het niet kunt.", "en": "Answers when you can't."}
 
 def lees(p): return open(p, encoding="utf8").read()

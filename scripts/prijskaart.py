@@ -9,7 +9,7 @@ T = {"nl": dict(cur="€", pm="per maand", ex="excl. btw", gratis="Kies je voor 
                 knop="Kies deze website", ai="AI-assistent", tel="Telefoonassistent"),
      "en": dict(cur="$", pm="per month", ex="excl. VAT", gratis="Pay for a year and get 3 months free.", jaarkop="Per year, 3 months free", maandkop="Per month", kop="Add if you like",
                 knop="Choose this website", ai="AI assistant", tel="Phone assistant")}
-AI = {"nl": "Beantwoordt vragen van bezoekers. Met offerte- of waardebepalingstool.", "en": "Answers your visitors' questions. Includes a quote or valuation tool."}
+AI = {"nl": "Beantwoordt vragen van bezoekers.", "en": "Answers your visitors' questions."}
 TEL = {"nl": "Neemt op als jij het niet kunt. Samen met de AI-assistent, 300 belminuten per maand.", "en": "Answers when you can't. Works with the AI assistant, 300 call minutes a month."}
 
 def kaart(taal, punten, ai, tel, keuzes):

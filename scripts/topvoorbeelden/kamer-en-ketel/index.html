@@ -1,0 +1,47 @@
+<body>
+<header class="kop">
+<a class="merk" href="#top" aria-label="Kamer &amp; Ketel"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 34V12a6 6 0 0 1 6-6h12a6 6 0 0 1 6 6v4" fill="none" stroke="#f04a1d" stroke-width="7" stroke-linecap="round"/><path d="M32 26v2a6 6 0 0 1-6 6h-6V20" fill="none" stroke="#1657ff" stroke-width="7" stroke-linecap="round"/></svg><b>Kamer &amp; Ketel</b></a>
+<nav aria-label="[[Hoofdmenu||Main menu]]"><a href="#huis">[[Het huis||The house]]</a><a href="#werkwijze">[[Zo werken we||How we work]]</a><a href="#storing">[[Storing||Emergency]]</a></nav>
+<a class="knop" href="#aanvraag">[[Vraag offerte||Get a quote]] <span class="tel" hidden></span></a>
+</header>
+<main id="top">
+<section class="huis" id="huis" data-kleuren="#dfe8f3,#ffd3bf,#cbe5ff,#bfd4ff,#ffe39a,#ffd95e,#171d44,#171d44">
+<div class="baan"><div class="toneel"><canvas aria-hidden="true"></canvas><div class="punten"></div></div></div>
+<article class="p0"><div><h1>[[Eén huis.<br>Alles geregeld.||One house.<br>All taken care of.]]</h1><p>[[Van warmtepomp tot laadpaal, geplaatst door één vast team. Scroll door het huis en tik aan wat jij nodig hebt.||From heat pump to car charger, installed by one team. Scroll through the house and tap what you need.]]</p><a class="knop" href="#warmtepomp">[[Loop naar binnen||Step inside]]</a></div></article>
+<article id="warmtepomp" data-k="warmtepomp" data-kl="rood"><div><h2>[[Warmtepomp||Heat pump]]</h2><p>[[Buiten een stille unit, binnen warmte op elke verdieping. We rekenen eerst uit hoeveel vermogen je huis echt nodig heeft.||A quiet unit outside, warmth on every floor inside. We first work out how much power your house really needs.]]</p></div></article>
+<article id="badkamer" data-k="badkamer" data-kl="blauw"><div><h2>[[Badkamer||Bathroom]]</h2><p>[[Leidingwerk, inloopdouche en designradiator in één keer goed. Je hebt één aanspreekpunt, van sloop tot kitvoeg.||Pipework, walk-in shower and towel warmer, right first time. One contact, from demolition to the final seal.]]</p></div></article>
+<article id="airco" data-k="airco" data-kl="blauw"><div><h2>[[Airco||Air conditioning]]</h2><p>[[Koel slapen in augustus en snel warm in oktober. We hangen de unit waar je hem niet in je nek voelt blazen.||Sleep cool in August, warm up fast in October. We place the unit where you won't feel it on your neck.]]</p></div></article>
+<article id="meterkast" data-k="meterkast" data-kl="geel"><div><h2>[[Meterkast||Electrical panel]]</h2><p>[[Inductie, een warmtepomp en een auto aan de stekker vragen om extra groepen. Wij maken je kast klaar voor alles wat nog komt.||An induction stove, a heat pump and an electric car all need extra circuits. We get your panel ready for whatever comes next.]]</p></div></article>
+<article id="zonnepanelen" data-k="zonnepanelen" data-kl="geel"><div><h2>[[Zonnepanelen||Solar panels]]</h2><p>[[Twaalf panelen op het zuiden, een omvormer op zolder en een batterij ernaast. We tekenen het legplan op jouw dak.||Twelve panels facing south, an inverter in the attic and a battery beside it. We draw the layout on your own roof.]]</p></div></article>
+<article id="laadpaal" data-k="laadpaal" data-kl="geel"><div><h2>[[Laadpaal||Car charger]]</h2><p>[[Auto erin, stekker erop, morgen weer vol. De lader stemt zelf af op wat er in huis aanstaat.||Park, plug in, full by morning. The charger adjusts to whatever else is running in the house.]]</p></div></article>
+<article class="slot"><div><h2>[[Warm, licht en stil.||Warm, bright and quiet.]]</h2><p>[[Zo hoort een huis te werken. Wat mogen we voor jou regelen?||That's how a house should work. What can we take care of for you?]]</p><a class="knop" href="#aanvraag">[[Naar je aanvraag||Go to your request]]</a></div></article>
+</section>
+
+<section class="aanvraag" id="aanvraag">
+<h2>[[Jouw aanvraag||Your request]]</h2>
+<form novalidate>
+<fieldset class="keuze"><legend>[[Wat heb je nodig?||What do you need?]]</legend><div class="chips"></div></fieldset>
+<fieldset><legend>[[Wat voor huis is het?||What kind of house is it?]]</legend><div class="rij" role="radiogroup">
+<label><input type="radio" name="huis" value="[[Tussenwoning||Row house]]" checked><span>[[Tussenwoning||Row house]]</span></label><label><input type="radio" name="huis" value="[[Hoekwoning||End unit]]"><span>[[Hoekwoning||End unit]]</span></label><label><input type="radio" name="huis" value="[[Vrijstaand huis||Detached house]]"><span>[[Vrijstaand||Detached]]</span></label><label><input type="radio" name="huis" value="[[Appartement||Apartment]]"><span>[[Appartement||Apartment]]</span></label></div></fieldset>
+<div class="schuif"><label for="jaar">[[Bouwjaar||Year built]] <output for="jaar">1985</output></label><input type="range" id="jaar" min="1900" max="2026" value="1985"></div>
+<div class="twee"><label>[[Je naam||Your name]]<input name="naam" autocomplete="name" required></label><label>[[Je e-mailadres||Your email]]<input name="mail" type="email" autocomplete="email" required></label></div>
+<label>[[Wil je nog iets kwijt?||Anything else?]]<textarea name="extra" rows="3"></textarea></label>
+<p class="fout" role="alert" hidden></p>
+<button class="knop groot" type="submit">[[Verstuur je aanvraag||Send your request]]</button>
+</form>
+<div class="brief" hidden tabindex="-1" aria-live="polite"><p class="brief-kop">[[Zo komt de aanvraag bij het bedrijf binnen||This is how the request reaches the business]]</p><div class="mail"></div><button class="link" type="button">[[Pas je aanvraag aan||Change your request]]</button></div>
+</section>
+
+<section class="werkwijze" id="werkwijze">
+<h2>[[Drie afspraken, dan draait het||Three visits and it's running]]</h2>
+<svg class="buis" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path class="dof" d="M0 60H170V20H430V100H770V20H1030V60H1200"/><path class="vol" pathLength="1" d="M0 60H170V20H430V100H770V20H1030V60H1200"/></svg>
+<ol><li><h3>[[We komen kijken||We come and look]]</h3><p>[[Een monteur meet je huis op en stelt de vragen die je zelf niet had bedacht.||An installer measures your house and asks the questions you hadn't thought of.]]</p></li>
+<li><h3>[[Je krijgt één prijs||You get one price]]</h3><p>[[Alles staat erin, ook het weghalen van je oude ketel. Pas als jij tekent, bestellen we.||Everything is in it, including removing your old boiler. We only order once you sign.]]</p></li>
+<li><h3>[[We bouwen en leggen uit||We install it and explain it]]</h3><p>[[Je krijgt uitleg bij je eigen installatie, met een kaartje voor in de meterkast.||We walk you through your own system and leave a card by the panel.]]</p></li></ol>
+</section>
+
+<section class="ploeg"><img src="/media/branche/installateur-2-1600.webp" srcset="/media/branche/installateur-2-800.webp 800w,/media/branche/installateur-2-1600.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" decoding="async" alt="[[Monteur sluit een lamp aan in een verbouwde keuken||Installer wiring a light in a renovated kitchen]]"><div><h2>[[Dezelfde gezichten, van begin tot eind||The same faces from start to finish]]</h2><p>[[Wie komt opmeten, komt ook installeren. En wie installeert, neemt op als je belt.||Whoever takes the measurements also does the installation. And whoever does the installation answers when you call.]]</p></div></section>
+
+<section class="storing" id="storing"><h2>[[Koud water of geen stroom?||No hot water or no power?]]</h2><p>[[Meld het hier, dan staat je storing bovenaan de lijst.||Report it here and your call goes to the top of the list.]]</p><button class="knop" type="button">[[Meld een storing||Report a problem]]</button></section>
+</main>
+<a class="mandje" href="#aanvraag" hidden></a>

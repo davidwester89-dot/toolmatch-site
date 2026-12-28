@@ -1,0 +1,800 @@
+[
+ {
+  "map": "kamer-en-ketel",
+  "en": "kamer-en-ketel",
+  "kleur": "#dfe8f3",
+  "fonts": [
+   "bricolage.woff2"
+  ],
+  "titel": {
+   "nl": "Kamer & Ketel: voorbeeldwebsite voor een installateur",
+   "en": "Kamer & Ketel: example website for an HVAC company"
+  },
+  "omschrijving": {
+   "nl": "Voorbeeldwebsite voor een installatiebedrijf: loop door een 3D-huis, tik aan wat je nodig hebt en vraag een offerte aan.",
+   "en": "Example website for an HVAC and plumbing company: scroll through a 3D house, tap what you need and ask for a quote."
+  },
+  "t": {
+   "naam": {
+    "warmtepomp": {
+     "nl": "Warmtepomp",
+     "en": "Heat pump"
+    },
+    "badkamer": {
+     "nl": "Badkamer",
+     "en": "Bathroom"
+    },
+    "airco": {
+     "nl": "Airco",
+     "en": "Air conditioning"
+    },
+    "meterkast": {
+     "nl": "Meterkast",
+     "en": "Electrical panel"
+    },
+    "zonnepanelen": {
+     "nl": "Zonnepanelen",
+     "en": "Solar panels"
+    },
+    "laadpaal": {
+     "nl": "Laadpaal",
+     "en": "Car charger"
+    },
+    "storing": {
+     "nl": "Storing",
+     "en": "Something broke"
+    }
+   },
+   "kleur": {
+    "warmtepomp": "rood",
+    "badkamer": "blauw",
+    "airco": "blauw",
+    "meterkast": "geel",
+    "zonnepanelen": "geel",
+    "laadpaal": "geel"
+   },
+   "voeg": {
+    "nl": "Zet op mijn aanvraag",
+    "en": "Add to my request"
+   },
+   "staat": {
+    "nl": "Staat op je aanvraag",
+    "en": "On your request"
+   },
+   "mand": {
+    "nl": "op je aanvraag",
+    "en": "on your request"
+   },
+   "f1": {
+    "nl": "Kies eerst wat je nodig hebt.",
+    "en": "First choose what you need."
+   },
+   "f2": {
+    "nl": "Vul je naam in.",
+    "en": "Fill in your name."
+   },
+   "f3": {
+    "nl": "Dit e-mailadres klopt niet. Kijk het even na.",
+    "en": "That email address isn't right. Please check it."
+   },
+   "van": {
+    "nl": "Van",
+    "en": "From"
+   },
+   "nodig": {
+    "nl": "Nodig",
+    "en": "Needs"
+   },
+   "woning": {
+    "nl": "Woning",
+    "en": "House"
+   },
+   "extra": {
+    "nl": "Opmerking",
+    "en": "Note"
+   },
+   "ond": {
+    "nl": "Nieuwe aanvraag: %",
+    "en": "New request: %"
+   }
+  }
+ },
+ {
+  "map": "nagloed",
+  "en": "nagloed",
+  "kleur": "#eeb999",
+  "fonts": [
+   "leaguegothic.woff2",
+   "spectral.woff2"
+  ],
+  "titel": {
+   "nl": "Nagloed: voorbeeldwebsite voor een restaurant",
+   "en": "Nagloed: example website for a restaurant"
+  },
+  "omschrijving": {
+   "nl": "Voorbeeldwebsite voor een restaurant: bekijk de kaart, kies je eigen tafel op de plattegrond en reserveer.",
+   "en": "Example website for a restaurant: browse the menu, pick your own table on the floor plan and book."
+  },
+  "t": {
+   "tafels": {
+    "1": {
+     "p": [
+      0.1393,
+      0.3012
+     ],
+     "v": "r4",
+     "s": 4
+    },
+    "2": {
+     "p": [
+      0.3895,
+      0.3303
+     ],
+     "v": "rond",
+     "s": 4
+    },
+    "3": {
+     "p": [
+      0.6222,
+      0.3303
+     ],
+     "v": "rond",
+     "s": 4
+    },
+    "4": {
+     "p": [
+      0.116,
+      0.5145
+     ],
+     "v": "v2",
+     "s": 2
+    },
+    "5": {
+     "p": [
+      0.116,
+      0.6697
+     ],
+     "v": "v2",
+     "s": 2
+    },
+    "6": {
+     "p": [
+      0.116,
+      0.8248
+     ],
+     "v": "v2",
+     "s": 2
+    },
+    "7": {
+     "p": [
+      0.3836,
+      0.5533
+     ],
+     "v": "r4",
+     "s": 4
+    },
+    "8": {
+     "p": [
+      0.6338,
+      0.5727
+     ],
+     "v": "r4",
+     "s": 4
+    },
+    "9": {
+     "p": [
+      0.4127,
+      0.7909
+     ],
+     "v": "lang",
+     "s": 8
+    },
+    "10": {
+     "p": [
+      0.82,
+      0.8103
+     ],
+     "v": "rond6",
+     "s": 6
+    }
+   },
+   "tafel": {
+    "nl": "Tafel",
+    "en": "Table"
+   },
+   "plekken": {
+    "nl": "plekken",
+    "en": "seats"
+   },
+   "bezet": {
+    "nl": "bezet",
+    "en": "taken"
+   },
+   "maat": {
+    "nl": "past niet bij je gezelschap",
+    "en": "not the right size for your party"
+   },
+   "vrij": {
+    "nl": "vrij",
+    "en": "free"
+   },
+   "kies": {
+    "nl": "Er zijn % tafels vrij op %d. Tik er een aan op de plattegrond.",
+    "en": "There are % tables free on %d. Tap one on the floor plan."
+   },
+   "vol": {
+    "nl": "Op dit tijdstip is er geen tafel vrij voor jullie. Probeer een ander tijdstip.",
+    "en": "No table is free for your party at this time. Try another time."
+   },
+   "knop": {
+    "nl": "Reserveer tafel %t voor %n",
+    "en": "Book table %t for %n"
+   },
+   "gast": {
+    "nl": "gast",
+    "en": "guest"
+   },
+   "gasten": {
+    "nl": "gasten",
+    "en": "guests"
+   },
+   "f1": {
+    "nl": "Vul je naam in.",
+    "en": "Fill in your name."
+   },
+   "f2": {
+    "nl": "Dit e-mailadres klopt niet. Kijk het even na.",
+    "en": "That email address isn't right. Please check it."
+   },
+   "wat": {
+    "1": {
+     "nl": "vierpersoons, in de hoek bij de open keuken",
+     "en": "seats four, in the corner by the open kitchen"
+    },
+    "2": {
+     "nl": "rond, pal voor het vuur",
+     "en": "round, right in front of the fire"
+    },
+    "3": {
+     "nl": "rond, met zicht op de koks",
+     "en": "round, with a view of the chefs"
+    },
+    "4": {
+     "nl": "voor twee, aan de muur en dicht bij de warmte",
+     "en": "for two, against the wall and close to the heat"
+    },
+    "5": {
+     "nl": "voor twee, halverwege de zaal",
+     "en": "for two, halfway down the room"
+    },
+    "6": {
+     "nl": "voor twee, de rustigste plek",
+     "en": "for two, the quietest spot"
+    },
+    "7": {
+     "nl": "vierpersoons, midden in de zaal",
+     "en": "seats four, in the middle of the room"
+    },
+    "8": {
+     "nl": "vierpersoons, naast de bar",
+     "en": "seats four, next to the bar"
+    },
+    "9": {
+     "nl": "de lange tafel, voor een groot gezelschap",
+     "en": "the long table, for a big party"
+    },
+    "10": {
+     "nl": "grote ronde tafel in de hoek",
+     "en": "large round table in the corner"
+    }
+   }
+  }
+ },
+ {
+  "map": "eb-en-ontbijt",
+  "en": "ebb-and-breakfast",
+  "kleur": "#0e2f2d",
+  "fonts": [
+   "ysabeau.woff2"
+  ],
+  "titel": {
+   "nl": "Eb & Ontbijt: voorbeeldwebsite voor een bed and breakfast",
+   "en": "Ebb & Breakfast: example website for a bed and breakfast"
+  },
+  "omschrijving": {
+   "nl": "Voorbeeldwebsite voor een hotel of bed and breakfast: bekijk de kamers, kies je dagen in de kalender en boek direct.",
+   "en": "Example website for a hotel or bed and breakfast: browse the rooms, pick your dates in the calendar and book directly."
+  },
+  "t": {
+   "kamers": {
+    "vloed": {
+     "n": "Vloed",
+     "p": 185
+    },
+    "zandbank": {
+     "n": "Zandbank",
+     "p": 205
+    },
+    "nok": {
+     "n": "Nok",
+     "p": 149
+    }
+   },
+   "vanaf": {
+    "nl": "vanaf",
+    "en": "from"
+   },
+   "pernacht": {
+    "nl": "per nacht, met ontbijt",
+    "en": "per night, with breakfast"
+   },
+   "bezet": {
+    "nl": "bezet",
+    "en": "taken"
+   },
+   "kiesdag": {
+    "nl": "Kies een dag",
+    "en": "Pick a date"
+   },
+   "weg": {
+    "nl": "% is dan niet vrij. Kies andere dagen in de kalender.",
+    "en": "% isn't free on those dates. Choose other dates in the calendar."
+   },
+   "h1": {
+    "nl": "Kies in de kalender de dag dat je aankomt.",
+    "en": "Choose your arrival date in the calendar."
+   },
+   "h2": {
+    "nl": "En nu de dag dat je weer vertrekt.",
+    "en": "Now choose the day you leave."
+   },
+   "tot": {
+    "nl": "tot",
+    "en": "to"
+   },
+   "nacht": {
+    "nl": "nacht",
+    "en": "night"
+   },
+   "nachten": {
+    "nl": "nachten",
+    "en": "nights"
+   },
+   "fiets": {
+    "nl": "Twee fietsen",
+    "en": "Two bikes"
+   },
+   "laat": {
+    "nl": "Uitslapen tot 13:00",
+    "en": "Late checkout, 1 pm"
+   },
+   "f0": {
+    "nl": "Kies eerst je dagen in de kalender.",
+    "en": "Choose your dates in the calendar first."
+   },
+   "f1": {
+    "nl": "Vul je naam in.",
+    "en": "Fill in your name."
+   },
+   "f2": {
+    "nl": "Dit e-mailadres klopt niet. Kijk het even na.",
+    "en": "That email address isn't right. Please check it."
+   }
+  }
+ },
+ {
+  "map": "peer-en-kap",
+  "en": "peer-en-kap",
+  "kleur": "#e9e4fb",
+  "fonts": [
+   "caprasimo.woff2",
+   "figtree.woff2"
+  ],
+  "titel": {
+   "nl": "Peer & Kap: voorbeeldwebshop met lampen",
+   "en": "Peer & Kap: example online shop for lamps"
+  },
+  "omschrijving": {
+   "nl": "Voorbeeld van een webshop: zet de lampen aan, kies een kleur, vul je winkelwagen en reken af.",
+   "en": "Example of an online shop: switch the lamps on, pick a color, fill your bag and check out."
+  },
+  "t": {
+   "plek": {
+    "breed": [
+     [
+      0.102,
+      0.651
+     ],
+     [
+      0.261,
+      0.651
+     ],
+     [
+      0.42,
+      0.651
+     ],
+     [
+      0.58,
+      0.651
+     ],
+     [
+      0.739,
+      0.651
+     ],
+     [
+      0.898,
+      0.651
+     ]
+    ],
+    "hoog": [
+     [
+      0.2,
+      0.62
+     ],
+     [
+      0.5,
+      0.62
+     ],
+     [
+      0.8,
+      0.62
+     ]
+    ]
+   },
+   "lampen": {
+    "padde": {
+     "n": "Padde",
+     "p": 119,
+     "v": "kast",
+     "k": [
+      "rood",
+      "geel",
+      "groen"
+     ],
+     "o": {
+      "nl": "Schijnt naar beneden, nooit in je ogen.",
+      "en": "Shines down, never in your eyes."
+     },
+     "l": {
+      "nl": "Een hoed van gelakt staal met het licht eronder. Je tafel is verlicht en de rest van de kamer blijft rustig.",
+      "en": "A lacquered steel hat with the light underneath. Your table is lit and the rest of the room stays calm."
+     },
+     "m": [
+      {"nl": "42 cm", "en": "16.5 in"},
+      {"nl": "43 cm", "en": "16.9 in"},
+      "E14",
+      {
+       "nl": "2 meter, met stof bekleed",
+       "en": "6.5 ft, fabric covered"
+      }
+     ]
+    },
+    "bolle": {
+     "n": "Bolle",
+     "p": 89,
+     "v": "nacht",
+     "k": [
+      "blauw",
+      "rood",
+      "groen"
+     ],
+     "o": {
+      "nl": "Een maan voor op je nachtkastje.",
+      "en": "A moon for your bedside table."
+     },
+     "l": {
+      "nl": "Mondgeblazen melkglas op een voet van hout. Geeft zacht licht naar alle kanten, dus één is genoeg.",
+      "en": "Mouth-blown milk glass on a wooden foot. It glows softly in every direction, so one is enough."
+     },
+     "m": [
+      {"nl": "38 cm", "en": "15 in"},
+      {"nl": "29 cm", "en": "11.4 in"},
+      "E27",
+      {
+       "nl": "2 meter, met stof bekleed",
+       "en": "6.5 ft, fabric covered"
+      }
+     ]
+    },
+    "boog": {
+     "n": "Buk",
+     "p": 129,
+     "v": "bureau",
+     "k": [
+      "geel",
+      "rood",
+      "zwart"
+     ],
+     "o": {
+      "nl": "Buigt zich over je werk.",
+      "en": "Bends over your work."
+     },
+     "l": {
+      "nl": "De kap draait rond, dus het licht valt precies op je papier en niet op je scherm.",
+      "en": "The shade turns, so the light falls on your paper and not on your screen."
+     },
+     "m": [
+      {"nl": "45 cm", "en": "17.7 in"},
+      {"nl": "38 cm", "en": "15 in"},
+      "E14",
+      {
+       "nl": "2 meter, met stof bekleed",
+       "en": "6.5 ft, fabric covered"
+      }
+     ]
+    },
+    "totem": {
+     "n": "Stapel",
+     "p": 99,
+     "v": "kast",
+     "k": [
+      "groen",
+      "blauw",
+      "roze"
+     ],
+     "o": {
+      "nl": "Vijf vormen, zelf te stapelen.",
+      "en": "Five shapes, stack them yourself."
+     },
+     "l": {
+      "nl": "Je zet hem zelf in elkaar en kiest de volgorde. Morgen toch liever andersom? Dat kan.",
+      "en": "You build it yourself and choose the order. Changed your mind tomorrow? Just restack."
+     },
+     "m": [
+      {"nl": "45 cm", "en": "17.7 in"},
+      {"nl": "20 cm", "en": "7.9 in"},
+      "E14",
+      {
+       "nl": "2 meter, met stof bekleed",
+       "en": "6.5 ft, fabric covered"
+      }
+     ]
+    },
+    "maan": {
+     "n": {
+      "nl": "Maan",
+      "en": "Moon"
+     },
+     "p": 149,
+     "v": "kast",
+     "k": [
+      "rood",
+      "geel",
+      "blauw"
+     ],
+     "o": {
+      "nl": "De schijf kleurt het licht.",
+      "en": "The disc colors the light."
+     },
+     "l": {
+      "nl": "Een klein bolletje voor een grote schijf. Het licht kaatst terug in de kleur van de lak.",
+      "en": "A small globe in front of a large disc. The light bounces back in the color of the lacquer."
+     },
+     "m": [
+      {"nl": "48 cm", "en": "18.9 in"},
+      {"nl": "42 cm", "en": "16.5 in"},
+      "G9",
+      {
+       "nl": "2 meter, met stof bekleed",
+       "en": "6.5 ft, fabric covered"
+      }
+     ]
+    },
+    "plooi": {
+     "n": "Plooi",
+     "p": 79,
+     "v": "nacht",
+     "k": [
+      "lila",
+      "rood",
+      "groen"
+     ],
+     "o": {
+      "nl": "De lamp van oma, maar dan nu.",
+      "en": "Grandma's lamp, but for today."
+     },
+     "l": {
+      "nl": "De kap is met de hand geplisseerd. Overdag is hij crème, met het licht aan wordt hij honing.",
+      "en": "The shade is pleated by hand. Cream by day, honey once you switch it on."
+     },
+     "m": [
+      {"nl": "37 cm", "en": "14.6 in"},
+      {"nl": "41 cm", "en": "16.1 in"},
+      "E27",
+      {
+       "nl": "2 meter, met stof bekleed",
+       "en": "6.5 ft, fabric covered"
+      }
+     ]
+    }
+   },
+   "kleur": {
+    "rood": {
+     "nl": "Rood",
+     "en": "Red"
+    },
+    "geel": {
+     "nl": "Geel",
+     "en": "Yellow"
+    },
+    "groen": {
+     "nl": "Groen",
+     "en": "Green"
+    },
+    "blauw": {
+     "nl": "Blauw",
+     "en": "Blue"
+    },
+    "zwart": {
+     "nl": "Zwart",
+     "en": "Black"
+    },
+    "roze": {
+     "nl": "Roze",
+     "en": "Pink"
+    },
+    "lila": {
+     "nl": "Lila",
+     "en": "Lilac"
+    }
+   },
+   "hex": {
+    "rood": "#e2391f",
+    "geel": "#f5b915",
+    "groen": "#1c6b4c",
+    "blauw": "#2f4fe0",
+    "zwart": "#1a1b1f",
+    "roze": "#f08fb0",
+    "lila": "#9b7be8"
+   },
+   "filter": {
+    "alles": {
+     "nl": "Alles",
+     "en": "All"
+    },
+    "nacht": {
+     "nl": "Nachtkastje",
+     "en": "Bedside"
+    },
+    "bureau": {
+     "nl": "Bureau",
+     "en": "Desk"
+    },
+    "kast": {
+     "nl": "Kast en vensterbank",
+     "en": "Shelf and windowsill"
+    }
+   },
+   "maten": [
+    {
+     "nl": "Hoogte",
+     "en": "Height"
+    },
+    {
+     "nl": "Breedte",
+     "en": "Width"
+    },
+    {
+     "nl": "Fitting",
+     "en": "Socket"
+    },
+    {
+     "nl": "Snoer",
+     "en": "Cord"
+    }
+   ],
+   "telt": {
+    "nl": "% van de # aan",
+    "en": "% of # on"
+   },
+   "alles": {
+    "nl": "Alles aan",
+    "en": "All on"
+   },
+   "uit": {
+    "nl": "Alles uit",
+    "en": "All off"
+   },
+   "kleurkies": {
+    "nl": "Kleur",
+    "en": "Color"
+   },
+   "bekijk": {
+    "nl": "Bekijk",
+    "en": "See"
+   },
+   "knip": {
+    "nl": "Zet het licht aan of uit:",
+    "en": "Switch the light:"
+   },
+   "intas": {
+    "nl": "In je tas",
+    "en": "Add to bag"
+   },
+   "ligt": {
+    "nl": "Zit in je tas",
+    "en": "In your bag"
+   },
+   "lichtaan": {
+    "nl": "Licht aan",
+    "en": "Lights on"
+   },
+   "lichtuit": {
+    "nl": "Licht uit",
+    "en": "Lights off"
+   },
+   "sluit": {
+    "nl": "Sluiten",
+    "en": "Close"
+   },
+   "min": {
+    "nl": "Eén minder",
+    "en": "One fewer"
+   },
+   "plus": {
+    "nl": "Eén meer",
+    "en": "One more"
+   },
+   "jetas": {
+    "nl": "Je tas",
+    "en": "Your bag"
+   },
+   "leeg": {
+    "nl": "Er zit nog niets in. Zet eerst een paar lampen aan.",
+    "en": "It's still empty. Switch on a few lamps first."
+   },
+   "kijk": {
+    "nl": "Bekijk de lampen",
+    "en": "See the lamps"
+   },
+   "verzend": {
+    "nl": "Bezorgen",
+    "en": "Delivery"
+   },
+   "gratis": {
+    "nl": "Gratis",
+    "en": "Free"
+   },
+   "nog": {
+    "nl": "Nog % en we bezorgen gratis.",
+    "en": "Spend % more for free delivery."
+   },
+   "totaal": {
+    "nl": "Totaal",
+    "en": "Total"
+   },
+   "naam": {
+    "nl": "Je naam",
+    "en": "Your name"
+   },
+   "mail": {
+    "nl": "Je e-mailadres",
+    "en": "Your email"
+   },
+   "bestel": {
+    "nl": "Bestel je lampen",
+    "en": "Order your lamps"
+   },
+   "f1": {
+    "nl": "Vul je naam in.",
+    "en": "Fill in your name."
+   },
+   "f2": {
+    "nl": "Dit e-mailadres klopt niet. Kijk het even na.",
+    "en": "That email address isn't right. Please check it."
+   },
+   "zo": {
+    "nl": "Zo komt de bestelling bij de winkel binnen",
+    "en": "This is how the order reaches the shop"
+   },
+   "nieuw": {
+    "nl": "Nieuwe bestelling",
+    "en": "New order"
+   },
+   "verder": {
+    "nl": "Verder kijken",
+    "en": "Keep browsing"
+   }
+  }
+ }
+]

@@ -33,6 +33,8 @@ NAAM = {"nl": dict(bakker="jouwbakkerij.nl", horeca="jouwrestaurant.nl", kapper=
                    makelaar="jouwmakelaar.nl", advocaat="jouwadvocaat.nl", notaris="jouwnotaris.nl", administratie="jouwadministratiekantoor.nl", fysio="jouwfysio.nl", schoon="jouwschoonmaakbedrijf.nl", transport="jouwtransportbedrijf.nl", webshop="jouwwebshop.nl"),
         "en": dict(bakker="yourbakery.com", horeca="yourrestaurant.com", kapper="yourhairsalon.com", installateur="yourhvac.com", aannemer="yourcontractor.com", hovenier="yourlandscaping.com", auto="yourgarage.com",
                    makelaar="yourrealestate.com", advocaat="yourlawfirm.com", notaris="yournotary.com", administratie="youraccountant.com", fysio="yourphysio.com", schoon="yourcleaning.com", transport="yourtransport.com", webshop="yourstore.com")}
+# deze branches tonen het topvoorbeeld (scripts/topvoorbeelden.py): map, Engelse map, kleur bovenaan op de telefoon
+TOP = {"installateur": ("kamer-en-ketel", "kamer-en-ketel", "#dfe8f3"), "horeca": ("nagloed", "nagloed", "#eeb999"), "webshop": ("peer-en-kap", "peer-en-kap", "#e9e4fb")}
 LICHT = lambda k: int(BALK[k][1:3], 16) > 120
 
 def toestellen(soort, taal, eerst, alt=""):
@@ -43,6 +45,10 @@ def toestellen(soort, taal, eerst, alt=""):
         k = p[1]
         return (f'<div class="toneel">{macbook(scherm(f"/media/voorbeeldsite/{k}-{taal}.webp", 1280, 800, alt, eerst), NAAM[taal][k])}'
                 f'<div class="voor">{iphone(scherm(f"/media/voorbeeldsite/{k}-{taal}-mobiel.webp", 780, 1500, "", eerst), BALK[k], licht=LICHT(k))}</div></div>')
+    if p[0] == "top":
+        m = TOP[p[1]]
+        return (f'<div class="toneel">{macbook(scherm(f"/media/voorbeeldsite/top-{m[0]}-{taal}.webp", 1280, 800, alt, eerst), NAAM[taal][p[1]])}'
+                f'<div class="voor">{iphone(scherm(f"/media/voorbeeldsite/top-{m[0]}-{taal}-mobiel.webp", 780, 1500, "", eerst), m[2], licht=True)}</div></div>')
     if p[0] == "mac":
         return f'<div class="toneel solo">{macbook(scherm(f"/media/scherm/{p[1]}-{taal}.webp", 1280, 800, alt, eerst), ADRES[taal].get(p[1], "toolmatch.nl"))}</div>'
     if p[0] == "tel":
@@ -141,6 +147,7 @@ PAGINAS = {
     "ai-scan": P("3d:check", ["avondwerk", "administratie-4"], slot="administratie-5", tekst="scan"),
     "over-ons": P("werk", ["vakman", "avondwerk"], "bakker-4"),
     "contact": P("3d:contact"),
+    "website-voorbeelden": P("top:webshop", [], "vakman-telefoon"),
     "oplossingen": P("mactel:assistent:chat", kaarten=True),
 }
 TEKST = {   # slotblok voor pagina's die er nog geen hadden
@@ -247,8 +254,8 @@ def aankleden(b, c, taal):
         for e in E:
             if "pkblok" in klas(e):
                 binnen = re.search(r"</h2>\s*<p>.*?</p>", b[e[2]:e[3]], re.S)
-                w = WOORD[taal]; url = w["basis"] + SITES[c["site"]][taal == "en"] + "/"
-                zet(e[2] + binnen.end(), f'<a class="vbsite" href="{url}">{toestellen("site:" + c["site"], taal, False, w["site"])}<span><b>{w["site"]}</b><em>{w["open"]}</em></span></a>')
+                w = WOORD[taal]; top = TOP.get(c["site"]); url = w["basis"] + (top or SITES[c["site"]])[taal == "en"] + "/"
+                zet(e[2] + binnen.end(), f'<a class="vbsite" href="{url}">{toestellen(("top:" if top else "site:") + c["site"], taal, False, w["site"])}<span><b>{w["site"]}</b><em>{w["open"]}</em></span></a>')
     # slotblok
     if c["slot"]:
         f = foto(c["slot"], "", False, "slot-foto", "(max-width:1120px) 100vw, 1080px")

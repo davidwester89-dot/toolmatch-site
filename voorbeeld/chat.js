@@ -195,6 +195,7 @@
   // positie boven de bestelbalk; op de telefoon vult het gesprek precies het zichtbare deel (ook met toetsenbord open)
   var bar = function () { return document.querySelector(".atm-bb.op"); };
   var cons = function () { var c = document.getElementById("consent"); return c && !c.hidden && c.getBoundingClientRect().height > 0 && getComputedStyle(c).display !== "none" ? c : null; };
+  var naast = function (c) { return c.getBoundingClientRect().right < innerWidth - 210; }; // kleine knop past naast de cookiemelding
   var plaats = function () {
     var vol = root.classList.contains("vol") && smal(), vv = window.visualViewport;
     document.documentElement.style.overflow = vol ? "hidden" : "";
@@ -202,7 +203,7 @@
     if (vol) { root.style.bottom = vv ? "auto" : ""; return; }
     var off = smal() ? 12 : 24, b = bar(), c = cons(), h = 0;
     if (b) h = b.offsetHeight;
-    if (c) h = Math.max(h, innerHeight - c.getBoundingClientRect().top);
+    if (c && !(root.classList.contains("klein") && naast(c))) h = Math.max(h, innerHeight - c.getBoundingClientRect().top);
     root.style.bottom = (h ? h + off : off) + "px";
   };
   setInterval(function () { if (root.parentNode) plaats(); }, 800);
@@ -520,8 +521,8 @@
   var start = Date.now();
   var typt = function () { var a = document.activeElement; return !!a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && !root.contains(a); };
   var wacht = function () {
-    var t = Date.now() - start, vrij = !cons() || t >= (alg ? 25000 : 15000);
-    if (vrij && !root.parentNode) klein();
+    var t = Date.now() - start, c = cons(), vrij = !c || t >= (alg ? 25000 : 15000);
+    if (!root.parentNode && (!c || naast(c) || t >= 8000)) klein();
     if (root.parentNode && get(KEY) === "dicht") return;
     if (root.parentNode && vrij && t >= (alg ? 12000 : 5000) && !typt()) return teaser();
     setTimeout(wacht, 500);

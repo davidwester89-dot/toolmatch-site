@@ -2,11 +2,12 @@
 """Zet de vormgeving van 27-12-2026 (Apple-stijl) om elke pagina heen: kop met menuknop, lettertype en de CSS.
 Oudere scripts in deze map schrijven nog de vorige kop en style.css. Draai daarom na elke nieuwe of opnieuw gemaakte pagina:
     python3 scripts/schil.py
+Daarna zet het de foto's, toestellen en slotblokken erop (scripts/aankleding.py).
 Het script mag je zo vaak draaien als je wilt. voorbeeld/ (voorbeelden voor anderen) blijft zoals het is; de homepage krijgt alleen de versienummers."""
 import glob, re, sys
 from pathlib import Path
 
-APPLE_V, HOME_V, PAGINA_V = "3", "4", "2"    # apple.css, home.css, pagina.css
+APPLE_V, HOME_V, PAGINA_V = "3", "4", "3"    # apple.css, home.css, pagina.css
 APP_V, PRIJS_V = "20261231", "3"
 sys.path.insert(0, str(Path(__file__).parent))
 from apparaten import iphone
@@ -67,6 +68,8 @@ def alles():
         f = Path(p); o = f.read_text(encoding="utf8")
         s = versies(o if p in HOME else omzetten(o))
         if s != o: f.write_text(s, encoding="utf8"); n += 1
+    import aankleding
+    aankleding.main()    # foto's, toestellen en slotblokken
     return n
 
 if __name__ == "__main__":

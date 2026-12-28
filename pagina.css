@@ -16,7 +16,7 @@ main :is(input:not([type=checkbox],[type=radio],[type=range]),select,textarea):f
 .doc{position:relative;width:min(760px,100% - 40px);margin:0 auto;padding:22px 0 clamp(72px,9vw,130px)}
 .doc.opl,.doc:has(>.lp){width:min(1080px,100% - 40px)}
 /* met formulier naast de tekst is de pagina breed; de rest van de tekst blijft een smalle kolom in het midden */
-.doc.doc:has(>.lp)>:not(.lp,.crumbs,h1,.byline,.plans,.pr-routes,.as-plans,.pkeuze,.wk-rij,.wk.breed,.wm,.dm-wide,.su-posts,.addons){max-width:760px;margin-inline:auto}
+.doc.doc:has(>.lp)>:not(.kop,.duo,.stappen,.endcta:has(.slot-foto),.lp,.crumbs,h1,.byline,.plans,.pr-routes,.as-plans,.pkeuze,.wk-rij,.wk.breed,.wm,.dm-wide,.su-posts,.addons){max-width:760px;margin-inline:auto}
 .crumbs{margin:0 0 clamp(26px,3.4vw,44px);font-size:14px;color:var(--grijs)}.crumbs a{color:var(--grijs)}
 .doc h1{margin:0 0 18px;font-size:clamp(38px,5.7vw,64px);line-height:1.04;letter-spacing:-.045em}
 .doc:has(>.lp) h1{max-width:17em}
@@ -379,3 +379,59 @@ body .wagen .wa label{display:grid;grid-template-columns:auto minmax(0,1fr) auto
 /* deze pagina's gaan niet over een website: het startaanbod voor websites hoort daar niet boven */
 body:has(.doc:is(.su,.ck)) .s27-balk{display:none}
 @media print{header.top,footer,.s27-balk,.consent{display:none!important}}
+
+/* Aankleding (scripts/aankleding.py): kop met beeld, tekst met beeld ernaast, voorbeeldsite en slotblok met foto */
+.kop{position:relative;margin:-22px calc(50% - 50vw) clamp(40px,5vw,64px)}
+.kop-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,64px);width:min(1080px,100% - 40px);margin-inline:auto}
+.kop .crumbs{margin:0 0 clamp(18px,2.4vw,30px)}
+.doc .kop h1{max-width:none;margin:0 0 18px;font-size:clamp(36px,4.5vw,56px);line-height:1.05;text-wrap:balance}
+.doc .kop .byline{margin:0}.doc .kop .answer{margin:16px 0 0;font-size:clamp(18px,1.6vw,20px);line-height:1.45}.doc .kop .byline+.answer{margin-top:18px}
+.doc .kop :is(.pcta,.pr-cta,.kop-knop){margin:26px 0 0}.kop .pr-hero{margin:0;padding:0;text-align:left}.kop .opl-in{max-width:none}
+.kop img{display:block}
+/* licht: grijze baan met een toestel of 3D-beeld */
+.kop-licht{overflow:clip;background:var(--vlak)}.kop-licht .kop-in{min-height:clamp(380px,34vw,480px);padding:clamp(26px,3vw,40px) 0}
+.kop-licht .kop-b{display:grid;place-items:center}.kop-licht .los{width:100%;height:auto;max-height:400px;object-fit:contain}
+/* donker: foto rechts die links in het zwart verdwijnt */
+.kop-foto{overflow:hidden;background:#0b0b0c;color:#f5f5f7}.kop-foto .kop-in{position:static;min-height:clamp(430px,36vw,580px);padding:clamp(26px,3vw,40px) 0}
+.kop-foto .kop-t{position:relative;z-index:2}.kop-foto .kop-b{position:absolute;inset:0 0 0 auto;width:min(66%,1300px)}
+.kop-foto .kop-b img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;-webkit-mask-image:linear-gradient(90deg,transparent 2%,rgba(0,0,0,.5) 24%,#000 46%);mask-image:linear-gradient(90deg,transparent 2%,rgba(0,0,0,.5) 24%,#000 46%)}
+.doc .kop-foto h1{color:#fff}.kop-foto :is(.crumbs,.crumbs a,.byline),.doc .kop-foto .answer{color:#b6b6bb}
+.kop~.lp .lp-naar,.kop~* .lp-naar{display:none}
+@media(max-width:860px){
+  .kop{margin-bottom:36px}.kop-in{grid-template-columns:minmax(0,1fr);gap:26px}
+  .kop-licht .kop-in{min-height:0;padding:20px 0 34px}.kop-licht .kop-b{width:min(100%,520px);margin-inline:auto}.kop-licht .los{max-height:270px}
+  .kop-foto .kop-in{min-height:0;padding:0 0 34px}.kop-foto .kop-b{position:relative;inset:auto;order:-1;width:100vw;margin-left:-20px;margin-bottom:-74px}
+  .kop-foto .kop-b img{height:auto;aspect-ratio:1.45;-webkit-mask-image:linear-gradient(#000 52%,transparent 99%);mask-image:linear-gradient(#000 52%,transparent 99%)}
+  .kop-foto :is(.crumbs,.crumbs a){color:#e4e4e8}.kop-foto .crumbs{margin-bottom:12px;text-shadow:0 1px 8px rgba(0,0,0,.6)}.doc .kop :is(.pcta,.pr-cta,.kop-knop) .btn{flex:1 1 auto}
+}
+/* laptop met telefoon ervoor */
+.toneel{position:relative;width:100%;padding:0 5% 4% 0}.toneel.solo{padding:0}.toneel .voor{position:absolute;right:0;bottom:0;width:23%;filter:drop-shadow(0 10px 18px rgba(0,0,0,.3))}.doc .toneel img{border-radius:0}
+.toneel.tel{width:min(270px,68%);padding:0;margin-inline:auto}
+.kop-licht .kop-b .toneel:not(.tel){width:112%;margin-right:-12%}.kop-licht .toneel.tel{width:252px;margin-bottom:-64px}
+@media(max-width:860px){.kop-licht .kop-b .toneel:not(.tel){width:100%;margin:0}.kop-licht .toneel.tel{width:min(230px,62vw);margin-bottom:-90px}}
+/* tekst met beeld ernaast */
+.doc.doc .duo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:clamp(28px,5vw,72px);width:min(1080px,100vw - 40px);max-width:none;margin:clamp(56px,7vw,96px) calc(50% - min(540px,50vw - 20px))}
+.duo.om .duo-t{order:2}.duo-t>h2:first-child{margin-top:0}.duo-t>:last-child{margin-bottom:0}.doc .duo h2{font-size:clamp(28px,3.2vw,38px)}
+.duo-b{overflow:hidden;border-radius:28px;background:var(--vlak)}.duo-b>img:not(.los){display:block;width:100%;height:100%;aspect-ratio:4/3.3;object-fit:cover}
+.duo-b.vlak{display:grid;place-items:center;aspect-ratio:4/3.3;padding:7%}.duo-b.vlak .los{width:100%;height:auto;max-height:100%;object-fit:contain}
+.duo-b.vlak:has(.tel){align-items:start;padding-bottom:0}.duo-b .toneel.tel{width:min(250px,64%)}
+@media(max-width:760px){.doc.doc .duo{grid-template-columns:minmax(0,1fr);gap:24px}.duo.om .duo-t{order:0}.duo-b>img:not(.los),.duo-b.vlak{aspect-ratio:4/3}.duo-b{border-radius:24px}}
+/* stappen als kaarten op brede pagina's */
+@media(min-width:761px){.doc.doc:has(>.kop)>ol.stappen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:min(1080px,100vw - 40px);max-width:none;margin:26px calc(50% - min(540px,50vw - 20px)) 0}
+.doc.doc:has(>.kop)>ol.stappen:has(>li:nth-child(3):last-child),.doc.doc:has(>.kop)>ol.stappen:has(>li:nth-child(6):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+.doc.doc:has(>.kop)>ol.stappen>li{padding:26px 28px 28px;border:0;border-radius:28px;background:var(--vlak)}.doc.doc:has(>.kop)>ol.stappen>li::before{position:static;margin-bottom:16px;background:var(--ink);color:#fff}
+.doc.doc:has(>.kop)>ol.stappen>li:nth-child(odd):last-child:not(:nth-child(3)){grid-column:1/-1}}
+/* voorbeeldsite bij het websiteblok */
+.doc.doc .vbsite{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,56px);width:min(1080px,100vw - 40px);margin:32px calc(50% - min(540px,50vw - 20px));padding:clamp(24px,4.4vw,56px);border-radius:32px;background:var(--vlak);color:var(--ink);text-decoration:none}
+.vbsite>span b{display:block;font-size:clamp(25px,3vw,36px);line-height:1.1;letter-spacing:-.037em}.vbsite em{display:block;margin-top:14px;font-style:normal;font-size:18px;font-weight:600;color:var(--groen)}.vbsite:hover em{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.doc.doc .vbsite{grid-template-columns:minmax(0,1fr);gap:22px;border-radius:28px}.vbsite em{margin-top:8px;font-size:17px}}
+/* slotblok met foto */
+.endcta:has(.slot-foto){position:relative;isolation:isolate;overflow:hidden;display:grid;justify-items:center;align-content:center;min-height:clamp(340px,34vw,440px)}
+.doc.doc .endcta:has(.slot-foto){width:min(1080px,100vw - 40px);max-width:none;margin-inline:calc(50% - min(540px,50vw - 20px))}
+.endcta .slot-foto{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 30%}.endcta:has(.slot-foto)::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(0,0,0,.52),rgba(0,0,0,.72))}
+.doc .endcta:has(.slot-foto) h2{max-width:16em;font-size:clamp(30px,4.2vw,50px)}.doc .endcta:has(.slot-foto) p{max-width:36em;color:#e3e3e6}
+/* overzicht met beeld */
+.doc .opl-l li a{text-decoration:none}
+.doc .opl-l:has(img){gap:26px 20px;margin-top:22px}.doc .opl-l:has(img) li{border:0}.doc .opl-l:has(img) a{padding:0 26px 0 0}.opl-l:has(img) a::after{display:none}
+.opl-l img{display:block;width:calc(100% + 26px);max-width:none;height:auto;aspect-ratio:16/10;margin-bottom:14px;object-fit:cover;object-position:50% 0;border-radius:20px;background:var(--vlak)}
+@media(max-width:560px){.doc .opl-l:has(img){grid-template-columns:1fr 1fr;gap:22px 14px}.doc .opl-l:has(img) a{padding:0}.opl-l:has(img) img{width:100%;border-radius:16px}.opl-l:has(img) b{font-size:17px}.opl-l:has(img) span{font-size:15px}}

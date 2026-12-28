@@ -9,7 +9,7 @@
   var slug = (location.pathname.match(/^\/voorbeeld\/([a-z0-9-]+)\/?$/) || [])[1];
   // 12-12 (Dave): ook op de gewone pagina's (bezoekers via Google/AI-zoekmachines), zonder belafspraak. Geladen door app.js.
   var alg = !slug;
-  if (alg && (/^\/(en|voorbeeld|betalen|betaald|website-maken|afmelden|koppelingen|correcties|demo|algemene-voorwaarden|privacy)(\/|\.|$)/.test(location.pathname))) return;
+  if (alg && (/^\/(en|voorbeeld|betalen|betaald|website-maken|mijn-site|afmelden|koppelingen|correcties|demo|algemene-voorwaarden|privacy)(\/|\.|$)/.test(location.pathname))) return;
   if (alg) slug = "pagina-" + (location.pathname.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-").toLowerCase() || "home");
   var API = "https://tool.aitoolmatch.nl/", KT = "https://meten.aitoolmatch.nl/";
   var FOTO = "/brand/mail-portret.png";

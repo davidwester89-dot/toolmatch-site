@@ -132,7 +132,7 @@ PAGINAS = {
     "leadgeneratie": P("mac:leads", ["advocaat-4", "transport-1", "schoon-2"], slot="advocaat-3", tekst="leads"),
     # proberen en over
     "gratis-ai-tool-proberen": P("foto:vakman-telefoon", ["mac:postvak", "administratie-2"], "avondwerk"),
-    "demo": P("mactel:assistent:chat", ["bakker-5"], slot="bakker-1", tekst="demo"),
+    "demo": P("site:installateur", ["bakker-5"], slot="bakker-1", tekst="site"),
     "na-de-demo": P("3d:koppelen", [], slot="vakman", tekst="demo"),
     "voorbeeldbibliotheek": P("mac:offerte", [], "vakman-telefoon"),
     "ai-scan": P("3d:check", ["avondwerk", "administratie-4"], slot="administratie-5", tekst="scan"),

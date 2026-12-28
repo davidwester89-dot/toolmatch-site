@@ -67,7 +67,7 @@ BLOKKEN = [
   ("/social-media-posts-maken/", "Social media posts maken", "Drie posts in jouw kleuren uit één zin", "/en/social-media-posts-with-ai/", "Social media post generator", "Three posts in your colors from one line")]),
  (("Gratis hulpmiddelen", "gratis"), ("Free tools", "free"), [
   ("/website-check/", "Website check", "Zie wat er beter kan aan je site", "/en/website-grader/", "Website grader", "See what to fix first"),
-  ("/demo/", "Voorbeeld van je nieuwe site", "Op basis van je eigen website", None, None, None),
+  ("/demo/", "Voorbeeld van je nieuwe site", "Op basis van je eigen website", "/en/demo/", "See your new website", "Based on your current website"),
   ("/gratis-ai-tool-proberen/", "Gratis AI-tool proberen", "Maak een offerte of klantmail", "/en/try-ai-free/", "Try a free AI tool", "Create a quote or customer email"),
   ("/offerte-voorbeeld/", "Offerte voorbeeld", "Opbouw en voorbeelden per vak", "/en/quote-template/", "Quote template", "Structure and examples per trade"),
   ("/offerte-maken-bouw/", "Offerte maken in de bouw", "Voorbeeld, opbouw en tips", "/en/construction-estimate-template/", "Construction estimate template", "Structure and example"),

@@ -72,7 +72,7 @@
     social: "Social media: 8 posts per month for Instagram and Facebook with text, image and a calendar, $79 per month, cancel any month. The customer approves and publishes them. First two posts for free. We don't publish, reply to comments or run ads.",
     leads: "Leads: every month 50 B2B companies that match the customer's requirements, checked one by one, each with an opening message, $149 per month, cancel any month. They are cold leads; the customer makes contact. First five leads for free.",
     scan: "AI assessment: a questionnaire and a short report with three tasks AI can speed up, what it saves and what it costs. $149 once, report within 3 working days after payment. If the customer then takes a tool from us, the $149 is deducted.",
-    privacy: "Privacy: website and AI assistant data is stored in the EU and a data processing agreement is included. We don't store what is typed in this chat.",
+    privacy: "Privacy: website and AI assistant data is stored in the EU and a data processing agreement is included. We don't store what is typed in this chat, unless the visitor sends a form.",
     werk: "Our work: vanlangenart.nl (two painters, with a gallery and paintings for sale), goodfellassimracing.nl (community, calculators and shop) and simracingmatch.com (our own international site).",
     wie: "About us: ToolMatch is Dave, based in the Netherlands, working online for customers worldwide. Dave runs more than ten websites himself. ToolMatch is a trade name of Matchcheck, registered in the Netherlands, KvK 42213411. There are no customer reviews on the site yet. Payment via Mollie."
   } : {
@@ -90,7 +90,7 @@
     social: "Social media: 8 berichten per maand voor Instagram en Facebook met tekst, beeld en een kalender, €79 per maand, elke maand opzegbaar. De klant keurt ze goed en plaatst ze zelf. Eerst twee berichten gratis. Wij plaatsen niet, beantwoorden geen reacties en doen geen advertenties.",
     leads: "Leads: elke maand 50 zakelijke bedrijven die aan de eisen van de klant voldoen, één voor één gecontroleerd, met een openingsbericht, €149 per maand, elke maand opzegbaar. Het zijn koude leads; de klant neemt zelf contact op. Eerst vijf leads gratis.",
     scan: "AI-scan: een vragenlijst en een kort rapport met drie taken die slimmer kunnen, wat dat oplevert en wat het kost. €149 eenmalig, rapport binnen 3 werkdagen na betaling. Neemt de klant daarna een tool bij ons, dan gaat de €149 eraf.",
-    privacy: "Privacy: gegevens van website en AI-assistent staan in de EU en een verwerkersovereenkomst zit erbij." + (alg ? " Wat in deze chat wordt getypt, bewaren we niet." : " Vragen in deze chat bewaren we maximaal 90 dagen."),
+    privacy: "Privacy: gegevens van website en AI-assistent staan in de EU en een verwerkersovereenkomst zit erbij." + (alg ? " Wat in deze chat wordt getypt, bewaren we niet, behalve als de bezoeker een formulier verstuurt." : " Vragen in deze chat bewaren we maximaal 90 dagen."),
     werk: "Ons werk: vanlangenart.nl (twee schilders, met galerie en schilderijen te koop), goodfellassimracing.nl (community, rekentools en shop) en simracingmatch.com (onze eigen internationale site).",
     wie: "Over ons: ToolMatch is Dave, uit Nederland. We werken online voor bedrijven in heel Nederland en België. Dave houdt zelf ruim tien eigen websites in de lucht. ToolMatch is een handelsnaam van Matchcheck, KvK 42213411. Er staan nog geen klantbeoordelingen op de site. Betalen gaat met iDEAL via Mollie."
   };
@@ -321,7 +321,7 @@
   function mailDave(v, belWens) {
     ruimOp();
     zeg("bot", w("Dave beantwoordt uw vraag zelf, per mail binnen één werkdag." + (belWens ? " Belt u liever? Zet dan uw nummer erbij." : ""), "Dave beantwoordt je vraag zelf, per mail binnen één werkdag." + (belWens ? " Bel je liever? Zet dan je nummer in je vraag." : ""), "Dave answers your question himself, by email within one working day." + (belWens ? " Prefer a call? Add your number to your question." : "")));
-    var k = blok(rond(NAAM + MAIL + vak("vraag", w("Uw vraag", "Je vraag", "Your question")), w("Verstuur naar Dave", "Verstuur naar Dave", "Send to Dave"), w("We gebruiken dit alleen om uw vraag te beantwoorden.", "We gebruiken dit alleen om je vraag te beantwoorden.", "We only use this to answer your question.")) +
+    var k = blok(rond(NAAM + MAIL + vak("vraag", w("Uw vraag", "Je vraag", "Your question")), w("Verstuur naar Dave", "Verstuur naar Dave", "Send to Dave"), w("We gebruiken dit en dit gesprek alleen om uw vraag te beantwoorden.", "We gebruiken dit en dit gesprek alleen om je vraag te beantwoorden.", "We only use this and this chat to answer your question.")) +
       (alg ? "" : '<button type="button" class="atc-bel-klein" data-a="bel">Liever bellen? Plan een belafspraak</button>'));
     k.querySelector("[name=vraag]").value = String(v || "").slice(0, 600); meet("chat-mail", "open"); daveLink = true;
     koppelForm(k, "vraag", function (d) { return w("Dank u wel, " + voor(d.naam) + ". Dave mailt u binnen één werkdag op " + d.email + ".", "Dank je, " + voor(d.naam) + ". Dave mailt je binnen één werkdag op " + d.email + ".", "Thank you, " + voor(d.naam) + ". Dave will email you at " + d.email + " within one working day."); });
@@ -334,7 +334,7 @@
       w("Welke taak kost u te veel tijd? Binnen 48 uur heeft u een gratis demo met uw eigen voorbeeld.", "Welke taak kost je te veel tijd? Binnen 48 uur heb je een gratis demo met je eigen voorbeeld.", "Which task takes up too much of your time? You get a free demo with your own example within 48 hours."));
     var k = blok(rond(NAAM + MAIL + (s ? INP("bedrijf", "text", "", w("", "Je webadres of je bedrijf", "Your web address or business"), 1) : vak("vraag", w("Bijvoorbeeld: offertes uitwerken na een klantbezoek", "Bijvoorbeeld: offertes uitwerken na een klantbezoek", "For example: writing quotes after a customer visit"))),
       s ? w("", "Vraag je website aan", "Get your website") : w("Vraag een gratis demo aan", "Vraag een gratis demo aan", "Request a free demo"),
-      w("We gebruiken dit alleen voor uw aanvraag.", "We gebruiken dit alleen voor je aanvraag.", "We only use this for your request.")));
+      w("We gebruiken dit en dit gesprek alleen voor uw aanvraag.", "We gebruiken dit en dit gesprek alleen voor je aanvraag.", "We only use this and this chat for your request.")));
     koppelForm(k, soort, function (d) { return s ? w("", "Dank je, " + voor(d.naam) + ". Dave mailt je binnen één werkdag op " + d.email + ".", "Thank you, " + voor(d.naam) + ". Dave will email you at " + d.email + " within one working day.") :
       w("Dank u wel, " + voor(d.naam) + ". Binnen 48 uur heeft u uw demo, per mail op " + d.email + ".", "Dank je, " + voor(d.naam) + ". Binnen 48 uur heb je je demo, per mail op " + d.email + ".", "Thank you, " + voor(d.naam) + ". You'll have your demo within 48 hours, by email at " + d.email + "."); });
   }

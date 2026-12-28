@@ -1,0 +1,1631 @@
+[
+ {
+  "key": "bakker",
+  "vorm": "a",
+  "font": "fraunces",
+  "kleur": "#e2a44c",
+  "donker": "#2a1a10",
+  "licht": "#fbf4ea",
+  "opkleur": "#2a1a10",
+  "fotos": [
+   "bakker-1",
+   "bakker-2",
+   "bakker-3",
+   "bakker-5",
+   "bakker-4"
+  ],
+  "nl": {
+   "slug": "bakkerij",
+   "naam": "Jouw Bakkerij",
+   "menu": "Assortiment",
+   "kop": "Elke ochtend vers uit de oven",
+   "sub": "Desembrood, gebak en taarten uit eigen bakkerij. Vandaag besteld, morgen klaar in de winkel.",
+   "knop": "Bestel een taart",
+   "dkop": "Vers van vandaag",
+   "diensten": [
+    [
+     "Brood",
+     "Desem, volkoren en speltbrood met lange rijstijd."
+    ],
+    [
+     "Gebak",
+     "Klein gebak, soesjes en vlaaien, elke dag vers gevuld."
+    ],
+    [
+     "Uit de vitrine",
+     "Belegde broodjes en hartige snacks voor de lunch."
+    ]
+   ],
+   "okop": "Bakken zoals het hoort",
+   "over": "Om vier uur gaan de lampen aan en het eerste deeg op de bank. We werken met meel van de molen en geven brood de tijd om te rijzen. Dat proef je.",
+   "lkop": "Openingstijden",
+   "lijst": [
+    [
+     "Dinsdag t/m vrijdag",
+     "7:30 - 17:30"
+    ],
+    [
+     "Zaterdag",
+     "7:00 - 16:00"
+    ],
+    [
+     "Zondag en maandag",
+     "gesloten"
+    ],
+    [
+     "Taart bestellen",
+     "2 dagen vooraf"
+    ]
+   ],
+   "skop": "Een taart voor een feest?",
+   "slot": "Vertel voor hoeveel personen, welke smaak en welke tekst erop moet. We bevestigen je bestelling dezelfde dag."
+  },
+  "en": {
+   "slug": "bakery",
+   "naam": "Your Bakery",
+   "menu": "Our range",
+   "kop": "Fresh from the oven every morning",
+   "sub": "Sourdough, pastries and cakes from our own bakery. Order today, pick up tomorrow.",
+   "knop": "Order a cake",
+   "dkop": "Fresh today",
+   "diensten": [
+    [
+     "Bread",
+     "Sourdough, wholegrain and spelt, slowly proofed."
+    ],
+    [
+     "Pastries",
+     "Cream puffs, tarts and small cakes, filled every morning."
+    ],
+    [
+     "From the counter",
+     "Filled rolls and savoury bites for lunch."
+    ]
+   ],
+   "okop": "Baking the way it should be",
+   "over": "At four in the morning the lights go on and the first dough hits the bench. We use stone-ground flour and give bread the time it needs. You can taste it.",
+   "lkop": "Opening hours",
+   "lijst": [
+    [
+     "Tuesday to Friday",
+     "7:30 am - 5:30 pm"
+    ],
+    [
+     "Saturday",
+     "7 am - 4 pm"
+    ],
+    [
+     "Sunday and Monday",
+     "closed"
+    ],
+    [
+     "Order a cake",
+     "2 days ahead"
+    ]
+   ],
+   "skop": "A cake for a party?",
+   "slot": "Tell us how many people, which flavour and what it should say. We confirm your order the same day."
+  }
+ },
+ {
+  "key": "horeca",
+  "vorm": "a",
+  "font": "dmserif",
+  "kleur": "#d98a4a",
+  "donker": "#14100d",
+  "licht": "#f7f1ea",
+  "opkleur": "#14100d",
+  "fotos": [
+   "horeca-2",
+   "horeca-1",
+   "horeca-3",
+   "horeca-4",
+   "horeca-5"
+  ],
+  "nl": {
+   "slug": "restaurant",
+   "naam": "Jouw Restaurant",
+   "menu": "Menukaart",
+   "kop": "Koken met vuur en seizoen",
+   "sub": "Een kleine kaart die elke maand verandert, met groenten en vis uit de buurt. Reserveer je tafel online.",
+   "knop": "Reserveer een tafel",
+   "dkop": "Op tafel deze maand",
+   "diensten": [
+    [
+     "Van het vuur",
+     "Geroosterde groenten, vis en vlees van de houtskool."
+    ],
+    [
+     "Uit de houtoven",
+     "Flatbread en pizza met lang gerezen deeg."
+    ],
+    [
+     "Samen eten",
+     "Gerechten om te delen, vanaf twee personen."
+    ]
+   ],
+   "okop": "Een avond waar je voor gaat zitten",
+   "over": "Wij koken wat het seizoen geeft en schenken er wijnen bij van kleine makers. Kom met z’n tweeën, of neem de hele familie mee.",
+   "lkop": "Openingstijden",
+   "lijst": [
+    [
+     "Woensdag t/m zondag",
+     "vanaf 17:00"
+    ],
+    [
+     "Lunch in het weekend",
+     "12:00 - 15:00"
+    ],
+    [
+     "Driegangenmenu",
+     "€ 42,50"
+    ],
+    [
+     "Groepen",
+     "tot 30 personen"
+    ]
+   ],
+   "skop": "Reserveer je tafel",
+   "slot": "Laat weten met hoeveel jullie zijn, welke avond en of er allergieën zijn. Je krijgt meteen een bevestiging."
+  },
+  "en": {
+   "slug": "restaurant",
+   "naam": "Your Restaurant",
+   "menu": "Menu",
+   "kop": "Fire, seasons and good company",
+   "sub": "A short menu that changes every month, with local vegetables and fish. Book your table online.",
+   "knop": "Book a table",
+   "dkop": "On the table this month",
+   "diensten": [
+    [
+     "From the fire",
+     "Roasted vegetables, fish and meat from the charcoal grill."
+    ],
+    [
+     "From the wood oven",
+     "Flatbread and pizza made with slow dough."
+    ],
+    [
+     "Made to share",
+     "Dishes for the middle of the table, for two or more."
+    ]
+   ],
+   "okop": "An evening worth sitting down for",
+   "over": "We cook what the season gives and pour wines from small makers. Come as a couple or bring the whole family.",
+   "lkop": "Opening hours",
+   "lijst": [
+    [
+     "Wednesday to Sunday",
+     "from 5 pm"
+    ],
+    [
+     "Weekend lunch",
+     "12 - 3 pm"
+    ],
+    [
+     "Three-course menu",
+     "$48"
+    ],
+    [
+     "Groups",
+     "up to 30 people"
+    ]
+   ],
+   "skop": "Book your table",
+   "slot": "Tell us how many you are, which evening and any allergies. You get a confirmation right away."
+  }
+ },
+ {
+  "key": "kapper",
+  "vorm": "c",
+  "font": "dmserif",
+  "kleur": "#8a5a2b",
+  "donker": "#2b1c12",
+  "licht": "#f8f0e6",
+  "opkleur": "#fff",
+  "fotos": [
+   "kapper-1",
+   "kapper-4",
+   "kapper-2",
+   "kapper-3",
+   "kapper-5"
+  ],
+  "nl": {
+   "slug": "kapsalon",
+   "naam": "Jouw Kapsalon",
+   "menu": "Behandelingen",
+   "kop": "Haar dat morgen ook nog goed zit",
+   "sub": "Knippen, kleuren en verzorgen in een rustige salon. Boek je afspraak online, ook ’s avonds.",
+   "knop": "Maak een afspraak",
+   "dkop": "Waarvoor kom je?",
+   "diensten": [
+    [
+     "Kleuren",
+     "Balayage, highlights en uitgroei, op maat gemengd."
+    ],
+    [
+     "Knippen",
+     "Met een kop koffie en tijd om eerst te overleggen."
+    ],
+    [
+     "Verzorging",
+     "Producten die bij jouw haar passen, ook voor thuis."
+    ]
+   ],
+   "okop": "Eerst kijken, dan knippen",
+   "over": "We beginnen met een gesprek voor de spiegel. Wat wil je, hoeveel tijd heb je ’s ochtends en wat doet je haar vanzelf? Daarna pakken we pas de schaar.",
+   "lkop": "Prijzen",
+   "lijst": [
+    [
+     "Knippen dames",
+     "vanaf € 38"
+    ],
+    [
+     "Knippen heren",
+     "vanaf € 28"
+    ],
+    [
+     "Uitgroei kleuren",
+     "vanaf € 52"
+    ],
+    [
+     "Balayage",
+     "vanaf € 120"
+    ]
+   ],
+   "skop": "Maak een afspraak",
+   "slot": "Kies een dag en een behandeling. Je krijgt een bevestiging en een herinnering op je telefoon."
+  },
+  "en": {
+   "slug": "hair-salon",
+   "naam": "Your Hair Salon",
+   "menu": "Treatments",
+   "kop": "Hair that still looks good tomorrow",
+   "sub": "Cuts, colour and care in a calm salon. Book your appointment online, evenings included.",
+   "knop": "Book an appointment",
+   "dkop": "What can we do for you?",
+   "diensten": [
+    [
+     "Colour",
+     "Balayage, highlights and root touch-ups, mixed for you."
+    ],
+    [
+     "Cuts",
+     "With a cup of coffee and time to talk first."
+    ],
+    [
+     "Care",
+     "Products that suit your hair, also for at home."
+    ]
+   ],
+   "okop": "Look first, then cut",
+   "over": "We start with a chat in front of the mirror. What do you want, how much time do you have in the morning and what does your hair do by itself? Only then do we pick up the scissors.",
+   "lkop": "Prices",
+   "lijst": [
+    [
+     "Women’s cut",
+     "from $45"
+    ],
+    [
+     "Men’s cut",
+     "from $32"
+    ],
+    [
+     "Root colour",
+     "from $60"
+    ],
+    [
+     "Balayage",
+     "from $140"
+    ]
+   ],
+   "skop": "Book an appointment",
+   "slot": "Pick a day and a treatment. You get a confirmation and a reminder on your phone."
+  }
+ },
+ {
+  "key": "installateur",
+  "vorm": "b",
+  "font": "manrope",
+  "kleur": "#f2b632",
+  "donker": "#1c232b",
+  "licht": "#f3f5f7",
+  "opkleur": "#1c232b",
+  "fotos": [
+   "installateur-1",
+   "installateur-5",
+   "installateur-2",
+   "installateur-3",
+   "installateur-4"
+  ],
+  "nl": {
+   "slug": "installatiebedrijf",
+   "naam": "Jouw Installatiebedrijf",
+   "menu": "Diensten",
+   "kop": "Storing of verbouwing? Wij komen eraan",
+   "sub": "Elektra, cv en warmtepompen, netjes aangelegd en goed uitgelegd. Vraag je offerte aan in twee minuten.",
+   "knop": "Vraag een offerte",
+   "dkop": "Hier helpen we je mee",
+   "diensten": [
+    [
+     "Groepenkast",
+     "Uitbreiden of vervangen, klaar voor laadpaal en warmtepomp."
+    ],
+    [
+     "Verlichting en klimaat",
+     "Van leidingwerk tot de laatste lamp in huis."
+    ],
+    [
+     "Onderhoud",
+     "Vaste monteur, vaste afspraak, alles in één bezoek."
+    ]
+   ],
+   "okop": "Een monteur die je kent",
+   "over": "Je krijgt vooraf een prijs op papier en een naam bij de afspraak. We ruimen op, leggen uit wat we gedaan hebben en zijn bereikbaar als er iets is.",
+   "lkop": "Zo werken we",
+   "lijst": [
+    [
+     "Offerte",
+     "binnen 2 werkdagen"
+    ],
+    [
+     "Storing",
+     "zelfde dag als het kan"
+    ],
+    [
+     "Garantie",
+     "op werk en materiaal"
+    ],
+    [
+     "Werkgebied",
+     "30 km rondom"
+    ]
+   ],
+   "skop": "Vraag je offerte aan",
+   "slot": "Beschrijf de klus en stuur gerust foto’s mee. Hoe duidelijker de aanvraag, hoe sneller de prijs."
+  },
+  "en": {
+   "slug": "hvac-and-plumbing",
+   "naam": "Your HVAC & Plumbing",
+   "menu": "Services",
+   "kop": "A breakdown or a big job? We’re on our way",
+   "sub": "Electrical work, heating and heat pumps, neatly installed and clearly explained. Request a quote in two minutes.",
+   "knop": "Get a quote",
+   "dkop": "How we can help",
+   "diensten": [
+    [
+     "Electrical panels",
+     "Upgrades and replacements, ready for a charger or heat pump."
+    ],
+    [
+     "Lighting and climate",
+     "From the first pipe to the last light in the house."
+    ],
+    [
+     "Maintenance",
+     "Same technician, fixed appointment, all in one visit."
+    ]
+   ],
+   "okop": "A technician you know",
+   "over": "You get a price on paper upfront and a name with every appointment. We tidy up, explain what we did and stay reachable if anything comes up.",
+   "lkop": "How we work",
+   "lijst": [
+    [
+     "Quote",
+     "within 2 working days"
+    ],
+    [
+     "Breakdowns",
+     "same day when possible"
+    ],
+    [
+     "Warranty",
+     "on labour and parts"
+    ],
+    [
+     "Area",
+     "30 km around"
+    ]
+   ],
+   "skop": "Request your quote",
+   "slot": "Describe the job and feel free to add photos. The clearer the request, the faster the price."
+  }
+ },
+ {
+  "key": "aannemer",
+  "vorm": "b",
+  "font": "archivo",
+  "kleur": "#3e6b5a",
+  "donker": "#1d2a25",
+  "licht": "#f1f4f1",
+  "opkleur": "#fff",
+  "fotos": [
+   "aannemer-3",
+   "aannemer-2",
+   "aannemer-1",
+   "aannemer-5",
+   "aannemer-4"
+  ],
+  "nl": {
+   "slug": "aannemer",
+   "naam": "Jouw Aannemer",
+   "menu": "Werk",
+   "kop": "Verbouwen zonder verrassingen",
+   "sub": "Schilderwerk, verbouwing en afbouw door één vast team. Je weet vooraf wat het kost en wanneer het klaar is.",
+   "knop": "Plan een opname",
+   "dkop": "Wat we voor je maken",
+   "diensten": [
+    [
+     "Timmerwerk",
+     "Deuren, kozijnen en kasten op maat, strak afgewerkt."
+    ],
+    [
+     "Schilderwerk",
+     "Binnen en buiten, met goed voorwerk als basis."
+    ],
+    [
+     "Vloeren",
+     "Leggen, schuren en afwerken, ook in bewoonde huizen."
+    ]
+   ],
+   "okop": "Eén team van begin tot eind",
+   "over": "Je hebt met dezelfde mensen te maken, van de eerste opname tot de laatste kwast. Elke vrijdag hoor je hoe ver we zijn en wat er volgende week gebeurt.",
+   "lkop": "Zo gaat het",
+   "lijst": [
+    [
+     "Opname aan huis",
+     "gratis"
+    ],
+    [
+     "Offerte",
+     "binnen 5 werkdagen"
+    ],
+    [
+     "Planning",
+     "vaste startdatum"
+    ],
+    [
+     "Oplevering",
+     "samen nalopen"
+    ]
+   ],
+   "skop": "Vertel over je klus",
+   "slot": "Wat wil je laten doen, hoe groot is het en wanneer moet het klaar zijn? We plannen een opname op een moment dat jou uitkomt."
+  },
+  "en": {
+   "slug": "contractor",
+   "naam": "Your Contracting Co.",
+   "menu": "Our work",
+   "kop": "Renovation without surprises",
+   "sub": "Painting, remodelling and finishing by one dedicated team. You know the price and the end date upfront.",
+   "knop": "Plan a site visit",
+   "dkop": "What we make for you",
+   "diensten": [
+    [
+     "Carpentry",
+     "Doors, frames and built-in storage, cleanly finished."
+    ],
+    [
+     "Painting",
+     "Inside and out, always with proper prep work."
+    ],
+    [
+     "Flooring",
+     "Laying, sanding and finishing, also in occupied homes."
+    ]
+   ],
+   "okop": "One team from start to finish",
+   "over": "You deal with the same people from the first visit to the last brushstroke. Every Friday you hear how far we are and what happens next week.",
+   "lkop": "How it goes",
+   "lijst": [
+    [
+     "Site visit",
+     "free"
+    ],
+    [
+     "Quote",
+     "within 5 working days"
+    ],
+    [
+     "Planning",
+     "fixed start date"
+    ],
+    [
+     "Handover",
+     "we walk through it together"
+    ]
+   ],
+   "skop": "Tell us about your project",
+   "slot": "What do you want done, how big is it and when should it be ready? We plan a visit at a time that suits you."
+  }
+ },
+ {
+  "key": "hovenier",
+  "vorm": "a",
+  "font": "manrope",
+  "kleur": "#b7d36a",
+  "donker": "#16241a",
+  "licht": "#f2f5ec",
+  "opkleur": "#16241a",
+  "fotos": [
+   "hovenier-3",
+   "hovenier-4",
+   "hovenier-2",
+   "hovenier-1",
+   "hovenier-5"
+  ],
+  "nl": {
+   "slug": "hovenier",
+   "naam": "Jouw Hovenier",
+   "menu": "Tuinen",
+   "kop": "Een tuin waar je elke dag naar buiten wilt",
+   "sub": "Ontwerp, aanleg en onderhoud door dezelfde mensen. We komen graag langs om je tuin te bekijken.",
+   "knop": "Plan een tuinbezoek",
+   "dkop": "Van ontwerp tot onderhoud",
+   "diensten": [
+    [
+     "Beplanting",
+     "Borders die het hele jaar iets te zien geven."
+    ],
+    [
+     "Bestrating",
+     "Terrassen en paden die vlak blijven liggen."
+    ],
+    [
+     "Snoeien",
+     "Hagen, heesters en bomen op het juiste moment."
+    ]
+   ],
+   "okop": "We kijken eerst waar de zon staat",
+   "over": "Een goede tuin past bij de grond, het licht en hoe jij hem gebruikt. Daarom beginnen we buiten, met laarzen aan, en tekenen we daarna pas.",
+   "lkop": "Zo gaat het",
+   "lijst": [
+    [
+     "Eerste bezoek",
+     "gratis"
+    ],
+    [
+     "Ontwerp",
+     "binnen 2 weken"
+    ],
+    [
+     "Aanleg",
+     "voorjaar en najaar"
+    ],
+    [
+     "Onderhoud",
+     "per bezoek of per jaar"
+    ]
+   ],
+   "skop": "Laat je tuin zien",
+   "slot": "Stuur een paar foto’s en vertel wat je mist. Je krijgt een voorstel voor een bezoek per mail."
+  },
+  "en": {
+   "slug": "landscaper",
+   "naam": "Your Landscaping Co.",
+   "menu": "Gardens",
+   "kop": "A garden that pulls you outside every day",
+   "sub": "Design, build and maintenance by the same people. We’d love to come and see your garden.",
+   "knop": "Plan a garden visit",
+   "dkop": "From design to maintenance",
+   "diensten": [
+    [
+     "Planting",
+     "Borders with something to see all year round."
+    ],
+    [
+     "Paving",
+     "Patios and paths that stay level."
+    ],
+    [
+     "Pruning",
+     "Hedges, shrubs and trees at the right moment."
+    ]
+   ],
+   "okop": "We start with where the sun is",
+   "over": "A good garden fits the soil, the light and the way you use it. So we begin outside, boots on, and only then start drawing.",
+   "lkop": "How it goes",
+   "lijst": [
+    [
+     "First visit",
+     "free"
+    ],
+    [
+     "Design",
+     "within 2 weeks"
+    ],
+    [
+     "Build",
+     "spring and autumn"
+    ],
+    [
+     "Maintenance",
+     "per visit or per year"
+    ]
+   ],
+   "skop": "Show us your garden",
+   "slot": "Send a few photos and tell us what’s missing. You get a proposal for a visit by email."
+  }
+ },
+ {
+  "key": "auto",
+  "vorm": "b",
+  "font": "archivo",
+  "kleur": "#e5532d",
+  "donker": "#121a2b",
+  "licht": "#f2f4f7",
+  "opkleur": "#fff",
+  "fotos": [
+   "auto-1",
+   "auto-3",
+   "auto-2",
+   "auto-4",
+   "auto-5"
+  ],
+  "nl": {
+   "slug": "autobedrijf",
+   "naam": "Jouw Autobedrijf",
+   "menu": "Werkplaats",
+   "kop": "Je auto in goede handen, voor een prijs vooraf",
+   "sub": "Onderhoud, apk en reparatie voor alle merken. Plan je afspraak online en rijd dezelfde dag weer weg.",
+   "knop": "Plan je afspraak",
+   "dkop": "In de werkplaats",
+   "diensten": [
+    [
+     "Onderhoud",
+     "Kleine en grote beurt volgens het schema van je merk."
+    ],
+    [
+     "Banden en remmen",
+     "Wisselen, uitlijnen en opslaan in ons bandenhotel."
+    ],
+    [
+     "Occasions",
+     "Nagekeken auto’s met nieuwe apk en garantie."
+    ]
+   ],
+   "okop": "Eerst bellen, dan pas repareren",
+   "over": "Zien we iets extra’s, dan hoor je dat voordat we eraan beginnen, met de prijs erbij. Zo staat er nooit iets op de rekening wat je niet wist.",
+   "lkop": "Prijzen",
+   "lijst": [
+    [
+     "Apk",
+     "€ 39"
+    ],
+    [
+     "Kleine beurt",
+     "vanaf € 149"
+    ],
+    [
+     "Banden wisselen",
+     "€ 45"
+    ],
+    [
+     "Leenauto",
+     "op aanvraag"
+    ]
+   ],
+   "skop": "Plan je afspraak",
+   "slot": "Vul je kenteken in en vertel wat er moet gebeuren. Je krijgt een voorstel voor een dag en een richtprijs."
+  },
+  "en": {
+   "slug": "auto-repair-shop",
+   "naam": "Your Auto Repair Shop",
+   "menu": "Workshop",
+   "kop": "Your car in good hands, with a price upfront",
+   "sub": "Service, inspection and repairs for all makes. Book online and drive home the same day.",
+   "knop": "Book your slot",
+   "dkop": "In the workshop",
+   "diensten": [
+    [
+     "Servicing",
+     "Minor and major services to your maker’s schedule."
+    ],
+    [
+     "Tyres and brakes",
+     "Swaps, alignment and seasonal storage."
+    ],
+    [
+     "Used cars",
+     "Checked cars with fresh inspection and warranty."
+    ]
+   ],
+   "okop": "We ask first, then repair",
+   "over": "If we spot something extra, you hear about it before we start, with the price. So there’s never anything on the bill you didn’t know about.",
+   "lkop": "Prices",
+   "lijst": [
+    [
+     "Inspection",
+     "$45"
+    ],
+    [
+     "Minor service",
+     "from $165"
+    ],
+    [
+     "Tyre swap",
+     "$50"
+    ],
+    [
+     "Loan car",
+     "on request"
+    ]
+   ],
+   "skop": "Book your slot",
+   "slot": "Enter your plate number and tell us what’s needed. You get a proposed day and an estimate."
+  }
+ },
+ {
+  "key": "makelaar",
+  "vorm": "c",
+  "font": "manrope",
+  "kleur": "#20406b",
+  "donker": "#13243c",
+  "licht": "#f1f4f8",
+  "opkleur": "#fff",
+  "fotos": [
+   "makelaar-3",
+   "makelaar-2",
+   "makelaar-4",
+   "makelaar-5",
+   "makelaar-1"
+  ],
+  "nl": {
+   "slug": "makelaar",
+   "naam": "Jouw Makelaar",
+   "menu": "Diensten",
+   "kop": "Verkopen met een goed gevoel",
+   "sub": "Van waardebepaling tot sleuteloverdracht, met één vaste makelaar die de buurt kent.",
+   "knop": "Vraag een waardebepaling",
+   "dkop": "Zo helpen we je",
+   "diensten": [
+    [
+     "Verkoopklaar",
+     "Styling en advies, zodat je huis op zijn best is."
+    ],
+    [
+     "Fotografie",
+     "Foto’s, plattegrond en video in één ochtend."
+    ],
+    [
+     "Inmeten",
+     "Officieel meetrapport, klaar voor de verkoop."
+    ]
+   ],
+   "okop": "Eén makelaar, van begin tot eind",
+   "over": "Degene die je huis komt bekijken, doet ook de bezichtigingen en de onderhandeling. Je weet dus altijd wie je moet hebben.",
+   "lkop": "Goed om te weten",
+   "lijst": [
+    [
+     "Waardebepaling",
+     "gratis"
+    ],
+    [
+     "Online binnen",
+     "5 werkdagen"
+    ],
+    [
+     "Bezichtigingen",
+     "ook zaterdag"
+    ],
+    [
+     "Tarief",
+     "vast bedrag vooraf"
+    ]
+   ],
+   "skop": "Wat is je huis waard?",
+   "slot": "Vul je adres in en vertel kort iets over je huis. Je krijgt een eerste inschatting en een voorstel voor een afspraak."
+  },
+  "en": {
+   "slug": "real-estate-agent",
+   "naam": "Your Real Estate Agency",
+   "menu": "Services",
+   "kop": "Sell with a good feeling",
+   "sub": "From valuation to handing over the keys, with one agent who knows the neighbourhood.",
+   "knop": "Request a valuation",
+   "dkop": "How we help you",
+   "diensten": [
+    [
+     "Staging",
+     "Styling and advice, so your home looks its best."
+    ],
+    [
+     "Photography",
+     "Photos, floor plan and video in one morning."
+    ],
+    [
+     "Measuring",
+     "An official floor area report, ready for the sale."
+    ]
+   ],
+   "okop": "One agent from start to finish",
+   "over": "The person who comes to see your home also does the viewings and the negotiation. So you always know who to call.",
+   "lkop": "Good to know",
+   "lijst": [
+    [
+     "Valuation",
+     "free"
+    ],
+    [
+     "Online within",
+     "5 working days"
+    ],
+    [
+     "Viewings",
+     "Saturdays too"
+    ],
+    [
+     "Fee",
+     "fixed and agreed upfront"
+    ]
+   ],
+   "skop": "What is your home worth?",
+   "slot": "Enter your address and tell us a little about your home. You get a first estimate and a proposal for a visit."
+  }
+ },
+ {
+  "key": "advocaat",
+  "vorm": "a",
+  "font": "dmserif",
+  "kleur": "#c7a76b",
+  "donker": "#14171c",
+  "licht": "#f5f3ef",
+  "opkleur": "#14171c",
+  "fotos": [
+   "advocaat-2",
+   "advocaat-1",
+   "advocaat-3",
+   "advocaat-5",
+   "advocaat-4"
+  ],
+  "nl": {
+   "slug": "advocatenkantoor",
+   "naam": "Jouw Advocatenkantoor",
+   "menu": "Rechtsgebieden",
+   "kop": "Helder advies als het erop aankomt",
+   "sub": "Arbeidsrecht, ondernemingsrecht en huur. Je weet na het eerste gesprek waar je staat en wat het kost.",
+   "knop": "Plan een kennismaking",
+   "dkop": "Waar we je bij helpen",
+   "diensten": [
+    [
+     "Arbeidsrecht",
+     "Ontslag, contracten en conflicten op het werk."
+    ],
+    [
+     "Ondernemingsrecht",
+     "Overeenkomsten, overnames en aandeelhouders."
+    ],
+    [
+     "Procederen",
+     "Als praten niet meer werkt, staan we naast je."
+    ]
+   ],
+   "okop": "Geen vakjargon, wel een plan",
+   "over": "In het eerste gesprek zetten we de feiten op een rij en hoor je eerlijk wat je kansen zijn. Daarna krijg je de aanpak en de kosten op papier.",
+   "lkop": "Goed om te weten",
+   "lijst": [
+    [
+     "Eerste gesprek",
+     "30 minuten gratis"
+    ],
+    [
+     "Reactie",
+     "binnen 1 werkdag"
+    ],
+    [
+     "Kosten",
+     "vooraf op papier"
+    ],
+    [
+     "Afspraken",
+     "ook in de avond"
+    ]
+   ],
+   "skop": "Leg je vraag voor",
+   "slot": "Vertel in het kort wat er speelt. Je bericht wordt vertrouwelijk behandeld en je hoort binnen een werkdag van ons."
+  },
+  "en": {
+   "slug": "law-firm",
+   "naam": "Your Law Firm",
+   "menu": "Practice areas",
+   "kop": "Clear advice when it matters",
+   "sub": "Employment, business and tenancy law. After the first meeting you know where you stand and what it costs.",
+   "knop": "Plan an introduction",
+   "dkop": "What we help with",
+   "diensten": [
+    [
+     "Employment law",
+     "Dismissal, contracts and conflicts at work."
+    ],
+    [
+     "Business law",
+     "Agreements, acquisitions and shareholders."
+    ],
+    [
+     "Litigation",
+     "When talking no longer works, we stand next to you."
+    ]
+   ],
+   "okop": "No jargon, but a plan",
+   "over": "In the first meeting we set out the facts and tell you honestly what your chances are. After that you get the approach and the costs on paper.",
+   "lkop": "Good to know",
+   "lijst": [
+    [
+     "First meeting",
+     "30 minutes free"
+    ],
+    [
+     "Reply",
+     "within 1 working day"
+    ],
+    [
+     "Costs",
+     "on paper upfront"
+    ],
+    [
+     "Appointments",
+     "evenings too"
+    ]
+   ],
+   "skop": "Put your question to us",
+   "slot": "Tell us briefly what’s going on. Your message is treated as confidential and you hear from us within one working day."
+  }
+ },
+ {
+  "key": "notaris",
+  "vorm": "c",
+  "font": "fraunces",
+  "kleur": "#1f4d4a",
+  "donker": "#142f2d",
+  "licht": "#f2f5f3",
+  "opkleur": "#fff",
+  "fotos": [
+   "notaris-1",
+   "notaris-2",
+   "notaris-4",
+   "notaris-3",
+   "notaris-5"
+  ],
+  "nl": {
+   "slug": "notariskantoor",
+   "naam": "Jouw Notariskantoor",
+   "menu": "Diensten",
+   "kop": "Goed geregeld, rustig uitgelegd",
+   "sub": "Huis kopen, samenwonen, testament of bv. Wij leggen uit wat je tekent en wat het kost.",
+   "knop": "Maak een afspraak",
+   "dkop": "Waarvoor kun je terecht?",
+   "diensten": [
+    [
+     "Huis en hypotheek",
+     "Leveringsakte en hypotheekakte in één afspraak."
+    ],
+    [
+     "Testament en samenleven",
+     "Vastleggen wat voor jullie belangrijk is."
+    ],
+    [
+     "Ondernemen",
+     "Een bv oprichten of aandelen overdragen."
+    ]
+   ],
+   "okop": "Eerst begrijpen, dan tekenen",
+   "over": "Voor we een akte maken, bespreken we wat je wilt bereiken. Je krijgt het concept vooraf thuis, met uitleg in gewone taal.",
+   "lkop": "Goed om te weten",
+   "lijst": [
+    [
+     "Afspraak",
+     "binnen 1 week"
+    ],
+    [
+     "Concept",
+     "vooraf per mail"
+    ],
+    [
+     "Prijs",
+     "vast bedrag per akte"
+    ],
+    [
+     "Avondafspraak",
+     "elke donderdag"
+    ]
+   ],
+   "skop": "Stel je vraag",
+   "slot": "Vertel waar het om gaat. Je hoort welke stukken je nodig hebt, wat het kost en wanneer je terechtkunt."
+  },
+  "en": {
+   "slug": "notary-office",
+   "naam": "Your Notary Office",
+   "menu": "Services",
+   "kop": "Well arranged, calmly explained",
+   "sub": "Buying a home, living together, a will or a company. We explain what you sign and what it costs.",
+   "knop": "Make an appointment",
+   "dkop": "What can you come to us for?",
+   "diensten": [
+    [
+     "Home and mortgage",
+     "Transfer and mortgage deeds in one appointment."
+    ],
+    [
+     "Wills and partners",
+     "Putting on paper what matters to you both."
+    ],
+    [
+     "Business",
+     "Set up a company or transfer shares."
+    ]
+   ],
+   "okop": "Understand first, then sign",
+   "over": "Before we draft a deed, we discuss what you want to achieve. You get the draft at home beforehand, explained in plain language.",
+   "lkop": "Good to know",
+   "lijst": [
+    [
+     "Appointment",
+     "within 1 week"
+    ],
+    [
+     "Draft",
+     "by email beforehand"
+    ],
+    [
+     "Price",
+     "fixed per deed"
+    ],
+    [
+     "Evening slot",
+     "every Thursday"
+    ]
+   ],
+   "skop": "Ask your question",
+   "slot": "Tell us what it’s about. You hear which papers you need, what it costs and when you can come in."
+  }
+ },
+ {
+  "key": "administratie",
+  "vorm": "b",
+  "font": "inter",
+  "kleur": "#2757c9",
+  "donker": "#101b38",
+  "licht": "#f2f5fb",
+  "opkleur": "#fff",
+  "fotos": [
+   "administratie-1",
+   "administratie-2",
+   "administratie-3",
+   "administratie-4",
+   "administratie-5"
+  ],
+  "nl": {
+   "slug": "administratiekantoor",
+   "naam": "Jouw Administratiekantoor",
+   "menu": "Diensten",
+   "kop": "Je cijfers op orde, je avonden vrij",
+   "sub": "Boekhouding, btw en jaarrekening voor ondernemers. Vast bedrag per maand, vaste contactpersoon.",
+   "knop": "Plan een kennismaking",
+   "dkop": "Wat we van je overnemen",
+   "diensten": [
+    [
+     "Boekhouding",
+     "Bonnen en facturen verwerkt, elke maand bijgewerkt."
+    ],
+    [
+     "Btw en salaris",
+     "Aangiften op tijd, loonstroken zonder gedoe."
+    ],
+    [
+     "Jaarrekening",
+     "Met uitleg wat de cijfers over je bedrijf zeggen."
+    ]
+   ],
+   "okop": "Iemand die meekijkt",
+   "over": "Je hebt één vaste contactpersoon die je bedrijf kent. Die trekt aan de bel als er iets opvalt, niet pas als het jaar voorbij is.",
+   "lkop": "Goed om te weten",
+   "lijst": [
+    [
+     "Zzp",
+     "vanaf € 65 per maand"
+    ],
+    [
+     "Mkb",
+     "vanaf € 175 per maand"
+    ],
+    [
+     "Reactie",
+     "binnen 1 werkdag"
+    ],
+    [
+     "Overstappen",
+     "regelen wij"
+    ]
+   ],
+   "skop": "Tijd voor een ander kantoor?",
+   "slot": "Vertel wat voor bedrijf je hebt en hoeveel facturen je per maand maakt. Je krijgt een vast bedrag per maand terug."
+  },
+  "en": {
+   "slug": "accounting-firm",
+   "naam": "Your Accounting Firm",
+   "menu": "Services",
+   "kop": "Your books in order, your evenings free",
+   "sub": "Bookkeeping, tax and annual accounts for business owners. Fixed monthly fee, one contact person.",
+   "knop": "Plan an introduction",
+   "dkop": "What we take off your hands",
+   "diensten": [
+    [
+     "Bookkeeping",
+     "Receipts and invoices processed, updated every month."
+    ],
+    [
+     "Tax and payroll",
+     "Returns on time, payslips without the hassle."
+    ],
+    [
+     "Annual accounts",
+     "Including what the numbers say about your business."
+    ]
+   ],
+   "okop": "Someone who looks along",
+   "over": "You have one contact person who knows your business. They speak up when something stands out, not when the year is already over.",
+   "lkop": "Good to know",
+   "lijst": [
+    [
+     "Freelancers",
+     "from $75 a month"
+    ],
+    [
+     "Companies",
+     "from $195 a month"
+    ],
+    [
+     "Reply",
+     "within 1 working day"
+    ],
+    [
+     "Switching",
+     "we arrange it"
+    ]
+   ],
+   "skop": "Time for a new accountant?",
+   "slot": "Tell us what kind of business you run and how many invoices you send. You get a fixed monthly price back."
+  }
+ },
+ {
+  "key": "fysio",
+  "vorm": "c",
+  "font": "manrope",
+  "kleur": "#1c8b8a",
+  "donker": "#0f3c44",
+  "licht": "#eef6f6",
+  "opkleur": "#fff",
+  "fotos": [
+   "fysio-1",
+   "fysio-2",
+   "fysio-5",
+   "fysio-3",
+   "fysio-4"
+  ],
+  "nl": {
+   "slug": "fysiotherapie",
+   "naam": "Jouw Fysiopraktijk",
+   "menu": "Behandelingen",
+   "kop": "Weer bewegen zonder erbij na te denken",
+   "sub": "Behandeling, training en advies in een rustige praktijk. Afspraak binnen een week, zonder verwijzing.",
+   "knop": "Maak een afspraak",
+   "dkop": "Waarmee we je helpen",
+   "diensten": [
+    [
+     "Oefentherapie",
+     "Oefeningen die je thuis ook echt volhoudt."
+    ],
+    [
+     "Intake en plan",
+     "Een duidelijk doel en het aantal behandelingen."
+    ],
+    [
+     "Medisch trainen",
+     "Sterker worden onder begeleiding, op je eigen niveau."
+    ]
+   ],
+   "okop": "We behandelen de oorzaak",
+   "over": "Pijn in je knie begint soms bij je heup. Daarom kijken we hoe je loopt, zit en werkt, en maken we een plan dat in je week past.",
+   "lkop": "Goed om te weten",
+   "lijst": [
+    [
+     "Verwijzing",
+     "niet nodig"
+    ],
+    [
+     "Eerste afspraak",
+     "binnen 1 week"
+    ],
+    [
+     "Behandeling",
+     "30 minuten"
+    ],
+    [
+     "Avond",
+     "maandag en woensdag"
+    ]
+   ],
+   "skop": "Maak een afspraak",
+   "slot": "Vertel waar je last van hebt en sinds wanneer. Je krijgt een voorstel voor een dag en tijd."
+  },
+  "en": {
+   "slug": "physiotherapy",
+   "naam": "Your Physio Practice",
+   "menu": "Treatments",
+   "kop": "Move again without thinking about it",
+   "sub": "Treatment, training and advice in a calm practice. Appointment within a week, no referral needed.",
+   "knop": "Book an appointment",
+   "dkop": "How we help you",
+   "diensten": [
+    [
+     "Exercise therapy",
+     "Exercises you’ll actually keep up at home."
+    ],
+    [
+     "Intake and plan",
+     "A clear goal and the number of sessions."
+    ],
+    [
+     "Guided training",
+     "Get stronger with support, at your own level."
+    ]
+   ],
+   "okop": "We treat the cause",
+   "over": "Knee pain sometimes starts in your hip. So we look at how you walk, sit and work, and make a plan that fits your week.",
+   "lkop": "Good to know",
+   "lijst": [
+    [
+     "Referral",
+     "not needed"
+    ],
+    [
+     "First appointment",
+     "within 1 week"
+    ],
+    [
+     "Session",
+     "30 minutes"
+    ],
+    [
+     "Evenings",
+     "Monday and Wednesday"
+    ]
+   ],
+   "skop": "Book an appointment",
+   "slot": "Tell us what’s bothering you and since when. You get a proposed day and time."
+  }
+ },
+ {
+  "key": "schoon",
+  "vorm": "c",
+  "font": "inter",
+  "kleur": "#1577c2",
+  "donker": "#0d2f4c",
+  "licht": "#eff6fb",
+  "opkleur": "#fff",
+  "fotos": [
+   "schoon-5",
+   "schoon-3",
+   "schoon-1",
+   "schoon-2",
+   "schoon-4"
+  ],
+  "nl": {
+   "slug": "schoonmaakbedrijf",
+   "naam": "Jouw Schoonmaakbedrijf",
+   "menu": "Diensten",
+   "kop": "Een schoon pand, elke ochtend weer",
+   "sub": "Kantoren, praktijken en winkels, met een vast team en een vaste contactpersoon.",
+   "knop": "Vraag een offerte",
+   "dkop": "Wat we schoonmaken",
+   "diensten": [
+    [
+     "Praktijken",
+     "Hygiënisch schoon, met een vast protocol per ruimte."
+    ],
+    [
+     "Winkels en salons",
+     "Klaar voordat de eerste klant binnenkomt."
+    ],
+    [
+     "Kantoren",
+     "Werkplekken, keuken en vergaderruimtes."
+    ]
+   ],
+   "okop": "Dezelfde mensen, elke keer",
+   "over": "Je krijgt een vast team dat je pand kent. Is er iets, dan stuur je een bericht en is het de volgende ronde opgelost.",
+   "lkop": "Goed om te weten",
+   "lijst": [
+    [
+     "Rondgang",
+     "gratis"
+    ],
+    [
+     "Offerte",
+     "binnen 2 werkdagen"
+    ],
+    [
+     "Contract",
+     "maandelijks opzegbaar"
+    ],
+    [
+     "Materiaal",
+     "nemen wij mee"
+    ]
+   ],
+   "skop": "Vraag je offerte aan",
+   "slot": "Hoe groot is het pand, hoe vaak moet er iemand komen en op welke tijden? Je krijgt binnen twee werkdagen een prijs."
+  },
+  "en": {
+   "slug": "cleaning-company",
+   "naam": "Your Cleaning Company",
+   "menu": "Services",
+   "kop": "A clean building, every single morning",
+   "sub": "Offices, practices and shops, with a dedicated team and one contact person.",
+   "knop": "Get a quote",
+   "dkop": "What we clean",
+   "diensten": [
+    [
+     "Practices",
+     "Hygienically clean, with a set routine per room."
+    ],
+    [
+     "Shops and salons",
+     "Done before the first customer walks in."
+    ],
+    [
+     "Offices",
+     "Desks, kitchen and meeting rooms."
+    ]
+   ],
+   "okop": "The same people, every time",
+   "over": "You get a dedicated team that knows your building. If something’s off, send a message and it’s fixed the next round.",
+   "lkop": "Good to know",
+   "lijst": [
+    [
+     "Walk-through",
+     "free"
+    ],
+    [
+     "Quote",
+     "within 2 working days"
+    ],
+    [
+     "Contract",
+     "cancel monthly"
+    ],
+    [
+     "Supplies",
+     "we bring them"
+    ]
+   ],
+   "skop": "Request your quote",
+   "slot": "How big is the building, how often should we come and at what times? You get a price within two working days."
+  }
+ },
+ {
+  "key": "transport",
+  "vorm": "a",
+  "font": "archivo",
+  "kleur": "#ffb020",
+  "donker": "#0f1710",
+  "licht": "#f3f4f1",
+  "opkleur": "#0f1710",
+  "fotos": [
+   "transport-1",
+   "installateur-3",
+   "transport-3",
+   "transport-2",
+   "installateur-4"
+  ],
+  "nl": {
+   "slug": "transportbedrijf",
+   "naam": "Jouw Transportbedrijf",
+   "menu": "Diensten",
+   "kop": "Vandaag geladen, morgen geleverd",
+   "sub": "Koeriersdiensten en vaste ritten door heel Nederland. Je volgt je zending van deur tot deur.",
+   "knop": "Vraag een ritprijs",
+   "dkop": "Zo rijden we voor je",
+   "diensten": [
+    [
+     "Vaste ritten",
+     "Elke dag dezelfde route, dezelfde chauffeur."
+    ],
+    [
+     "Spoed",
+     "Binnen een uur bij je voor de deur."
+    ],
+    [
+     "Avond en weekend",
+     "Leveren wanneer je klant thuis is."
+    ]
+   ],
+   "okop": "Je zending, onze zorg",
+   "over": "Je krijgt één aanspreekpunt en een melding als de rit geladen is, onderweg is en is afgeleverd. Met handtekening en foto.",
+   "lkop": "Goed om te weten",
+   "lijst": [
+    [
+     "Ritprijs",
+     "binnen 1 uur"
+    ],
+    [
+     "Gebied",
+     "heel Nederland en België"
+    ],
+    [
+     "Volgen",
+     "live per rit"
+    ],
+    [
+     "Afleverbewijs",
+     "direct in je mail"
+    ]
+   ],
+   "skop": "Vraag een ritprijs aan",
+   "slot": "Van waar naar waar, hoe groot is de lading en wanneer moet het er zijn? Je krijgt binnen een uur een prijs."
+  },
+  "en": {
+   "slug": "transport-company",
+   "naam": "Your Transport Company",
+   "menu": "Services",
+   "kop": "Loaded today, delivered tomorrow",
+   "sub": "Courier services and fixed routes across the country. Follow your shipment from door to door.",
+   "knop": "Get a price",
+   "dkop": "How we drive for you",
+   "diensten": [
+    [
+     "Fixed routes",
+     "Same route every day, same driver."
+    ],
+    [
+     "Express",
+     "At your door within the hour."
+    ],
+    [
+     "Evenings and weekends",
+     "Delivery when your customer is home."
+    ]
+   ],
+   "okop": "Your shipment, our care",
+   "over": "You get one contact and a message when the load is on board, on the road and delivered. With signature and photo.",
+   "lkop": "Good to know",
+   "lijst": [
+    [
+     "Price",
+     "within 1 hour"
+    ],
+    [
+     "Area",
+     "nationwide"
+    ],
+    [
+     "Tracking",
+     "live per trip"
+    ],
+    [
+     "Proof of delivery",
+     "straight to your inbox"
+    ]
+   ],
+   "skop": "Request a price",
+   "slot": "From where to where, how big is the load and when should it be there? You get a price within the hour."
+  }
+ },
+ {
+  "key": "webshop",
+  "vorm": "w",
+  "font": "inter",
+  "kleur": "#17773a",
+  "donker": "#123420",
+  "licht": "#f4f5f3",
+  "opkleur": "#fff",
+  "fotos": [
+   "/media/branche/webshop-kop.webp",
+   "/media/branche/webshop-lamp.webp",
+   "/media/branche/webshop-klok.webp",
+   "/media/branche/webshop-tas.webp",
+   "/media/branche/webshop-mok.webp",
+   "/media/branche/webshop-boeken.webp"
+  ],
+  "nl": {
+   "slug": "webshop",
+   "naam": "Jouw Webshop",
+   "menu": "Collectie",
+   "kop": "Mooie dingen voor een fijn huis",
+   "sub": "Een kleine collectie die we zelf uitzoeken. Voor 17:00 besteld, morgen in huis.",
+   "knop": "Bekijk de collectie",
+   "dkop": "Nieuw binnen",
+   "diensten": [
+    [
+     "Tafellamp",
+     "€ 79,00"
+    ],
+    [
+     "Wandklok",
+     "€ 49,00"
+    ],
+    [
+     "Draagtas",
+     "€ 24,50"
+    ],
+    [
+     "Mok met schotel",
+     "€ 18,00"
+    ]
+   ],
+   "okop": "Zelf uitgezocht",
+   "over": "We verkopen alleen wat we thuis ook zouden neerzetten. Bij elk product lees je waar het van gemaakt is en hoe je het mooi houdt.",
+   "lkop": "Goed om te weten",
+   "lijst": [
+    [
+     "Verzending",
+     "gratis vanaf € 50"
+    ],
+    [
+     "Bezorging",
+     "morgen in huis"
+    ],
+    [
+     "Retour",
+     "30 dagen"
+    ],
+    [
+     "Betalen",
+     "iDEAL of achteraf"
+    ]
+   ],
+   "skop": "Een vraag over een product?",
+   "slot": "Stuur een bericht. We helpen je kiezen en laten weten wanneer iets weer op voorraad is."
+  },
+  "en": {
+   "slug": "online-store",
+   "naam": "Your Online Store",
+   "menu": "Collection",
+   "kop": "Beautiful things for a happy home",
+   "sub": "A small collection we pick ourselves. Order before 5 pm, delivered tomorrow.",
+   "knop": "Shop the collection",
+   "dkop": "New in",
+   "diensten": [
+    [
+     "Table lamp",
+     "$89.00"
+    ],
+    [
+     "Wall clock",
+     "$55.00"
+    ],
+    [
+     "Tote bag",
+     "$27.50"
+    ],
+    [
+     "Mug with saucer",
+     "$19.00"
+    ]
+   ],
+   "okop": "Hand-picked",
+   "over": "We only sell what we’d put in our own home. With every product you read what it’s made of and how to keep it looking good.",
+   "lkop": "Good to know",
+   "lijst": [
+    [
+     "Shipping",
+     "free from $50"
+    ],
+    [
+     "Delivery",
+     "tomorrow"
+    ],
+    [
+     "Returns",
+     "30 days"
+    ],
+    [
+     "Payment",
+     "card or pay later"
+    ]
+   ],
+   "skop": "A question about a product?",
+   "slot": "Send a message. We help you choose and let you know when something is back in stock."
+  }
+ }
+]

@@ -418,13 +418,29 @@
     var vorige = hist.length ? hist[hist.length - 1].v : "", ts = themas(t);
     if (!ts.length && t.length < 60) ts = themas(vorige); // korte vervolgvraag: onderwerp van de vorige vraag
     if (!ts.length) ts = [paginaThema];
-    if (alg && ts.length === 1 && (ts[0] === "privacy" || ts[0] === "wie" || ts[0] === "werk" || ts[0] === "opzeggen")) ts.push(paginaThema);
-    var d = KEN.basis; ts.forEach(function (x) { if (KEN[x] && d.length + KEN[x].length < 2150) d += "\n" + KEN[x]; });
     var vr = "\n\n" + (en ? "Visitor's question: " : "Vraag van de bezoeker: ") + t + (alg && !en ? "\n(De bezoeker gebruikt je en jij. Antwoord met je, jij en jouw, niet met u.)" : "");
     var h = hist.slice(-2).map(function (x) { return (en ? "Visitor: " : "Bezoeker: ") + x.v.slice(0, 140) + (en ? "\nAssistant: " : "\nAssistent: ") + x.a.slice(0, 220); }).join("\n");
     if (h) h = "\n\n" + (en ? "Earlier messages:\n" : "Eerdere berichten:\n") + h;
-    var ruimte = 2780 - vr.length; if (d.length + h.length > ruimte) h = h.slice(0, Math.max(0, ruimte - d.length));
+    // eerst de kennis bij de vraag, dan die van de pagina zelf als er nog plek is, dan het vorige bericht
+    if (ts.indexOf(paginaThema) < 0) ts.push(paginaThema);
+    var ruimte = 2780 - vr.length, d = KEN.basis;
+    ts.forEach(function (x) { if (KEN[x] && d.length + KEN[x].length < ruimte - Math.min(h.length, 260)) d += "\n" + KEN[x]; });
+    if (d.length + h.length > ruimte) h = h.slice(0, Math.max(0, ruimte - d.length));
     return (d.slice(0, ruimte) + h + vr);
+  }
+  // de AI antwoordt meestal in 1 à 2 s, maar soms pas na 20 s: na 5 s vragen we het nog een keer en telt het eerste antwoord
+  function haal(body) {
+    return new Promise(function (ja, nee) {
+      var open = 0, klaar = false, een = function () {
+        open++;
+        fetch(API, { method: "POST", credentials: "omit", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).then(function (r) { return r.json(); })
+          .then(function (r) { if (r && (r.ok || r.fout === "limiet" || r.fout === "onderwerp")) { klaar = true; clearTimeout(t2); ja(r); } else throw new Error("fout"); })
+          .catch(function (er) { if (!--open && !klaar) { klaar = true; clearTimeout(t2); nee(er); } });
+      };
+      var t2 = setTimeout(function () { if (!klaar) een(); }, 5000);
+      setTimeout(function () { if (!klaar) { klaar = true; nee(new Error("timeout")); } }, 30000);
+      een();
+    });
   }
   function vraag(t) {
     t = String(t || "").trim().slice(0, 400);
@@ -444,9 +460,8 @@
     bezig = true; sendBtn.disabled = true;
     var d = dots(), body = { modus: "chat", invoer: invoer(t), pagina: pad, bron: ("chat-" + utm).slice(0, 60), test: test ? 1 : 0, branche: "chat-popup" };
     if (en) body.taal = "en";
-    var ctl = window.AbortController ? new AbortController() : null, tm = setTimeout(function () { if (ctl) ctl.abort(); }, 30000);
-    fetch(API, { method: "POST", credentials: "omit", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: ctl ? ctl.signal : undefined })
-      .then(function (r) { return r.json(); })
+    var tm = setTimeout(function () { if (d.parentNode) { d.className = "atc-b bot"; d.textContent = w("Een moment, ik zoek het op.", "Een moment, ik zoek het op.", "One moment, I'm looking it up."); } }, 6000);
+    haal(body)
       .then(function (r) {
         if (d.parentNode) d.remove();
         if (!m) { if (r && r.ok && r.tekst) onthoud(t, schoon(r.tekst, t).tekst); return; } // intussen gesloten: antwoord staat klaar bij heropenen
@@ -457,7 +472,7 @@
       })
       .catch(function (er) {
         if (d.parentNode) d.remove();
-        meet("chat-mislukt", er && er.name === "AbortError" ? "timeout" : "netwerk");
+        meet("chat-mislukt", er && er.message === "timeout" ? "timeout" : "netwerk");
         if (m) { zeg("bot", w("Het lukt me nu even niet om te antwoorden.", "Het lukt me nu even niet om te antwoorden.", "I can't answer right now.")); mailDave(t); }
       })
       .then(function () { clearTimeout(tm); bezig = false; if (sendBtn) sendBtn.disabled = false; });

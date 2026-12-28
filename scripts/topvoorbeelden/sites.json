@@ -428,16 +428,16 @@
     ],
     "hoog": [
      [
-      0.2,
-      0.62
+      0.242,
+      0.628
      ],
      [
       0.5,
-      0.62
+      0.628
      ],
      [
-      0.8,
-      0.62
+      0.758,
+      0.628
      ]
     ]
    },
@@ -460,8 +460,14 @@
       "en": "A lacquered steel hat with the light underneath. Your table is lit and the rest of the room stays calm."
      },
      "m": [
-      {"nl": "42 cm", "en": "16.5 in"},
-      {"nl": "43 cm", "en": "16.9 in"},
+      {
+       "nl": "42 cm",
+       "en": "16.5 in"
+      },
+      {
+       "nl": "43 cm",
+       "en": "16.9 in"
+      },
       "E14",
       {
        "nl": "2 meter, met stof bekleed",
@@ -487,8 +493,14 @@
       "en": "Mouth-blown milk glass on a wooden foot. It glows softly in every direction, so one is enough."
      },
      "m": [
-      {"nl": "38 cm", "en": "15 in"},
-      {"nl": "29 cm", "en": "11.4 in"},
+      {
+       "nl": "38 cm",
+       "en": "15 in"
+      },
+      {
+       "nl": "29 cm",
+       "en": "11.4 in"
+      },
       "E27",
       {
        "nl": "2 meter, met stof bekleed",
@@ -514,8 +526,14 @@
       "en": "The shade turns, so the light falls on your paper and not on your screen."
      },
      "m": [
-      {"nl": "45 cm", "en": "17.7 in"},
-      {"nl": "38 cm", "en": "15 in"},
+      {
+       "nl": "45 cm",
+       "en": "17.7 in"
+      },
+      {
+       "nl": "38 cm",
+       "en": "15 in"
+      },
       "E14",
       {
        "nl": "2 meter, met stof bekleed",
@@ -541,8 +559,14 @@
       "en": "You build it yourself and choose the order. Changed your mind tomorrow? Just restack."
      },
      "m": [
-      {"nl": "45 cm", "en": "17.7 in"},
-      {"nl": "20 cm", "en": "7.9 in"},
+      {
+       "nl": "45 cm",
+       "en": "17.7 in"
+      },
+      {
+       "nl": "20 cm",
+       "en": "7.9 in"
+      },
       "E14",
       {
        "nl": "2 meter, met stof bekleed",
@@ -571,8 +595,14 @@
       "en": "A small globe in front of a large disc. The light bounces back in the color of the lacquer."
      },
      "m": [
-      {"nl": "48 cm", "en": "18.9 in"},
-      {"nl": "42 cm", "en": "16.5 in"},
+      {
+       "nl": "48 cm",
+       "en": "18.9 in"
+      },
+      {
+       "nl": "42 cm",
+       "en": "16.5 in"
+      },
       "G9",
       {
        "nl": "2 meter, met stof bekleed",
@@ -598,8 +628,14 @@
       "en": "The shade is pleated by hand. Cream by day, honey once you switch it on."
      },
      "m": [
-      {"nl": "37 cm", "en": "14.6 in"},
-      {"nl": "41 cm", "en": "16.1 in"},
+      {
+       "nl": "37 cm",
+       "en": "14.6 in"
+      },
+      {
+       "nl": "41 cm",
+       "en": "16.1 in"
+      },
       "E27",
       {
        "nl": "2 meter, met stof bekleed",

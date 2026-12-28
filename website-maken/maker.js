@@ -19,6 +19,23 @@ const B = {
   webshop: {w: "Webshop", kop: () => `Snel in huis, <em>zorgvuldig gekozen</em>`, intro: "Een assortiment waar we achter staan, snelle verzending en service als er iets is.", cta: "Bekijk de collectie", d: ["Collectie", "Verzending", "Retour", "Service"], t: {}, u: [["Snel", "vandaag besteld, snel in huis"], ["Service", "persoonlijk geholpen"], ["Retour", "zonder gedoe"]], blok: "Populair", items: ["Nieuw binnen", "Bestsellers", "Cadeau-ideeën"]},
   anders: {w: "Bedrijf", kop: (p, n, d) => d ? `${esc(n)}: <em>${esc(d)}${p ? " in " + p : ""}</em>` : `Welkom bij ${esc(n)}${p ? ` <em>in ${p}</em>` : ""}`, intro: "", cta: "Neem contact op", d: ["Advies", "Uitvoering", "Onderhoud", "Service"], t: {}, u: [["Persoonlijk", "vast aanspreekpunt"], ["Betrokken", "korte lijnen"], ["Regio", "en omgeving"]], blok: "Ons werk", items: ["Project één", "Project twee", "Project drie"]}
 };
+// Engelse versie (/en/demo/): zelfde sjabloon, eigen teksten. Kies met c.taal = "en".
+const B_EN = {
+  makelaar: {w: "Real estate", kop: p => `Selling your home in ${p}? <em>We know the area</em>`, intro: "Honest advice, a sharp asking price and short lines, from the first viewing to the keys.", cta: "Free valuation", d: ["Selling", "Buying", "Rentals", "Valuations"], t: {}, u: [["Local", "we know the area"], ["Personal", "one point of contact"], ["Fast", "reply within one working day"]], blok: "New on the market", items: ["Family home", "Apartment", "Detached house"]},
+  hovenier: {w: "Landscaping", kop: p => `A garden to live in, <em>built in ${p}</em>`, intro: "Design, build and maintenance from one team.", cta: "Plan a garden visit", d: ["Garden design", "Landscaping", "Maintenance", "Paving"], t: {}, u: [["One team", "design, build, maintenance"], ["Craftsmanship", "our own gardeners"], ["Region", "and surroundings"]], blok: "Gardens we made", items: ["Family garden with terrace", "Modern city garden", "Year-round maintenance"]},
+  aannemer: {w: "Contractor", kop: p => `Building or remodeling in ${p}? <em>One point of contact</em>`, intro: "Extensions, renovations and new builds: built with skill and delivered clean.", cta: "Request a quote", d: ["Extensions", "Renovation", "New builds", "Maintenance"], t: {}, u: [["One contact", "from plan to handover"], ["Our own crew", "no loose teams"], ["Region", "and surroundings"]], blok: "Recent projects", items: ["Extension with skylight", "Full renovation", "Detached new build"]},
+  schilder: {w: "Painter", kop: p => `Clean paintwork in ${p}, <em>inside and out</em>`, intro: "Durable paint, a neat finish and a schedule you can count on.", cta: "Request a quote", d: ["Exterior painting", "Interior painting", "Wood repair", "Wallpapering"], t: {}, u: [["Neat", "delivered clean"], ["On schedule", "a deal is a deal"], ["Region", "and surroundings"]], blok: "Recent work", items: ["Frames and doors", "Living room and hall", "Wood repaired"]},
+  installateur: {w: "HVAC and plumbing", kop: p => `Installation work in ${p}, <em>done right</em>`, intro: "Heating, electrical, plumbing and renewable energy: advice, installation and service.", cta: "Book an appointment", d: ["Heating", "Electrical", "Plumbing", "Renewable energy"], t: {}, u: [["Certified", "installed with skill"], ["Service", "maintenance too"], ["Region", "and surroundings"]], blok: "Recent work", items: ["Heat pump", "Electrical panel", "New bathroom"]},
+  groothandel: {w: "Wholesale", kop: () => `Everything for the trade, <em>delivered fast</em>`, intro: "A wide range, expert advice and delivery you can build on.", cta: "Get in touch", d: ["Range", "Advice", "Delivery", "Service"], t: {}, u: [["Range", "wide and in stock"], ["Delivery", "fast and reliable"], ["Advice", "from specialists"]], blok: "Featured", items: ["Range", "Tailored advice", "Logistics"]},
+  salon: {w: "Salon", kop: p => `Time for yourself, <em>in ${p}</em>`, intro: "Personal advice, a treatment you enjoy and online booking whenever it suits you.", cta: "Book an appointment", d: ["Cuts", "Color", "Treatments", "Products"], t: {}, u: [["Personal", "advice that fits you"], ["Online", "book any time"], ["Central", "easy to reach"]], blok: "Our salon", items: ["Color advice", "Treatment room", "Our products"]},
+  garage: {w: "Auto repair", kop: p => `Car service and repair in ${p}, <em>fairly priced</em>`, intro: "All makes, clear agreements and your car back on the road quickly.", cta: "Book your service", d: ["Inspection", "Service", "Tires", "Used cars"], t: {}, u: [["All makes", "one address"], ["Clear", "price up front"], ["Region", "and surroundings"]], blok: "Used cars", items: ["Compact hatchback", "Roomy estate", "Efficient hybrid"]},
+  horeca: {w: "Restaurant", kop: p => `Welcome in ${p}, <em>take a seat</em>`, intro: "Good food, a warm welcome and a place you like to come back to.", cta: "Book a table", d: ["Lunch", "Dinner", "Drinks", "Groups"], t: {}, u: [["Fresh", "with the seasons"], ["Hospitable", "for everyone"], ["Central", "easy to reach"]], blok: "At our place", items: ["The terrace", "The kitchen", "Groups"]},
+  winkel: {w: "Shop", kop: p => `Your shop in ${p}, <em>with real advice</em>`, intro: "A carefully chosen range and honest advice, in store and online.", cta: "See the range", d: ["Range", "Advice", "Service", "Ordering"], t: {}, u: [["Advice", "from people who know"], ["Service", "after your purchase too"], ["Local", "around the corner"]], blok: "Featured", items: ["New in", "Favorites", "Gift ideas"]},
+  zakelijk: {w: "Business services", kop: p => `Your partner in ${p}, <em>clear and involved</em>`, intro: "Expert advice and personal guidance for businesses and organizations.", cta: "Plan a first meeting", d: ["Advice", "Guidance", "Execution", "Support"], t: {}, u: [["Personal", "one point of contact"], ["Expert", "experienced team"], ["Clear", "plain agreements"]], blok: "How we work", items: ["First meeting", "Plan", "Execution"]},
+  zorg: {w: "Health care", kop: p => `Care close by in ${p}, <em>with attention</em>`, intro: "Personal care and guidance, with time for people.", cta: "Get in touch", d: ["Treatment", "Guidance", "Advice", "Information"], t: {}, u: [["Personal", "time for you"], ["Expert", "registered"], ["Close by", "easy to reach"]], blok: "Our practice", items: ["Our team", "The practice", "How we work"]},
+  webshop: {w: "Online store", kop: () => `At your door fast, <em>chosen with care</em>`, intro: "A range we stand behind, fast shipping and service when something is up.", cta: "See the collection", d: ["Collection", "Shipping", "Returns", "Service"], t: {}, u: [["Fast", "ordered today, soon at your door"], ["Service", "personal help"], ["Returns", "without hassle"]], blok: "Popular", items: ["New in", "Bestsellers", "Gift ideas"]},
+  anders: {w: "Business", kop: (p, n, d) => d ? `${esc(n)}: <em>${esc(d)}${p ? " in " + p : ""}</em>` : `Welcome to ${esc(n)}${p ? ` <em>in ${p}</em>` : ""}`, intro: "", cta: "Get in touch", d: ["Advice", "Execution", "Maintenance", "Service"], t: {}, u: [["Personal", "one point of contact"], ["Involved", "short lines"], ["Region", "and surroundings"]], blok: "Our work", items: ["Project one", "Project two", "Project three"]}
+};
 const S = {
   klassiek: {k: "#13294b", a: "#c8102e", z: "#f4f1ec", ht: "#fff"},
   licht: {k: "#2d6a4f", a: "#d98e2b", z: "#f5f8f3", ht: "#14231a"},
@@ -45,7 +62,8 @@ function knopBij(merk, k) {
   return "";
 }
 function site(c) {
-  const b = B[c.branche] || B.anders, sc = c.scan || {};
+  const en = c.taal === "en", T = (nl, eng) => en ? eng : nl, BT = en ? B_EN : B;
+  const b = BT[c.branche] || BT.anders, sc = c.scan || {};
   const st = S[c.stijl] || S.klassiek;
   // Merkkleur uit de scan (logo of site) gaat voor; de stijl bepaalt dan alleen de opbouw
   const merk = hex2(c.kleur), acc = hex2(sc.accent);
@@ -62,16 +80,16 @@ function site(c) {
   const heroTxt = licht ? "#14231a" : "#fff";
   const logoLicht = !!c.logoLicht; // wit/licht logo: kopbalk in merkkleur
 
-  const naamRaw = c.naam || "Jouw bedrijf", naam = esc(naamRaw), plaats = esc(c.plaats || "");
+  const naamRaw = c.naam || T("Jouw bedrijf", "Your business"), naam = esc(naamRaw), plaats = esc(c.plaats || "");
   // Diensten: uit de scan met eigen teksten, anders uit het veld (zonder verzonnen standaardzin)
   const rijk = (sc.dienstenRijk || []).filter(d => d && d.naam);
   const veld = c.diensten.split(",").map(x => x.trim()).filter(Boolean);
   const dl = (rijk.length && c.dienstenOngewijzigd ? rijk : veld.map(n => ({naam: n, tekst: (rijk.find(r => r.naam.toLowerCase() === n.toLowerCase()) || {}).tekst || b.t[n] || ""}))).slice(0, 6);
   const dien = dl.map(d => `<div class="d"><h3>${esc(d.naam)}</h3>${d.tekst ? `<p>${esc(d.tekst)}</p>` : ""}</div>`).join("");
-  const kop = sc.kop && c.kopUitScan ? esc(sc.kop) : b.kop(plaats || "uw regio", naamRaw, dl[0] && dl[0].naam);
+  const kop = sc.kop && c.kopUitScan ? esc(sc.kop) : b.kop(plaats || T("uw regio", "your area"), naamRaw, dl[0] && dl[0].naam);
   const intro = c.trots || sc.intro || b.intro;
   const cta = sc.cta || b.cta;
-  let usps = (sc.usps && sc.usps.length === 3 ? sc.usps.map(u => [u.t, u.s]) : b.u.map(([t, s]) => t === "Regio" ? [c.plaats || "Regio", s] : [t, s]));
+  let usps = (sc.usps && sc.usps.length === 3 ? sc.usps.map(u => [u.t, u.s]) : b.u.map(([t, s]) => t === "Regio" || t === "Region" ? [c.plaats || t, s] : [t, s]));
   const fotos = (sc.fotos || []).slice(1, 4);
   const bs = sc.bijschrift || {};
   const items = fotos.length >= 3
@@ -99,8 +117,8 @@ function site(c) {
 @media(max-width:900px){.wl,.tl{grid-template-columns:1fr 1fr}.rl{grid-template-columns:1fr}}@media(max-width:640px){.wl,.tl{grid-template-columns:1fr}.wf{height:200px}.ab .i{height:190px}}`;
   const ct = sc.contact || {};
   const adres = !(ct.straat || ct.postcode) ? "" : [ct.straat,[ct.postcode, ct.plaats || c.plaats].filter(Boolean).join(" ")].filter(Boolean).map(esc).join("<br>");
-  const contactHtml = (ct.telefoon || ct.email || adres) ? `<section class="sec" id="contact"><div class="w cg"><div><h2>Contact</h2><p class="lead">${esc(cta)}? We horen graag van u.</p></div><div class="cb">${adres ? `<p><b>Adres</b><br>${adres}</p>` : ""}${ct.telefoon ? `<p><b>Telefoon</b><br>${esc(ct.telefoon)}</p>` : ""}${ct.email ? `<p><b>E-mail</b><br>${esc(ct.email)}</p>` : ""}${ct.open ? `<p><b>Openingstijden</b><br>${esc(ct.open)}</p>` : ""}</div></div></section>` : "";
-  const over = sc.over ? `<section class="sec${rv.length ? "" : " z"}"><div class="w og"><div><h2>Over ${naam}</h2><p class="lead">${esc(sc.over)}</p></div>${(sc.fotos || [])[4] ? `<div class="of" style="background-image:url('${cssUrl(sc.fotos[4])}')"></div>` : ""}</div></section>` : "";
+  const contactHtml = (ct.telefoon || ct.email || adres) ? `<section class="sec" id="contact"><div class="w cg"><div><h2>Contact</h2><p class="lead">${T(esc(cta) + "? We horen graag van u.", "Questions or plans? We would love to hear from you.")}</p></div><div class="cb">${adres ? `<p><b>${T("Adres", "Address")}</b><br>${adres}</p>` : ""}${ct.telefoon ? `<p><b>${T("Telefoon", "Phone")}</b><br>${esc(ct.telefoon)}</p>` : ""}${ct.email ? `<p><b>${T("E-mail", "Email")}</b><br>${esc(ct.email)}</p>` : ""}${ct.open ? `<p><b>${T("Openingstijden", "Opening hours")}</b><br>${esc(ct.open)}</p>` : ""}</div></div></section>` : "";
+  const over = sc.over ? `<section class="sec${rv.length ? "" : " z"}"><div class="w og"><div><h2>${T("Over", "About")} ${naam}</h2><p class="lead">${esc(sc.over)}</p></div>${(sc.fotos || [])[4] ? `<div class="of" style="background-image:url('${cssUrl(sc.fotos[4])}')"></div>` : ""}</div></section>` : "";
   const soc = Object.keys(sc.social || {}).map(s => `<span>${esc(s.charAt(0).toUpperCase() + s.slice(1))}</span>`).join("");
   // Menu van de eigen site alleen gebruiken als het er netjes uitziet: geen namen (reviews), geen kleine letters, minstens 3 echte items
   const geenMenu = t => { const w = String(t).trim().split(/\s+/); return /^(home|contact|welkom|menu|diensten|over ons|nieuws|blog|reviews?|ervaringen)$/i.test(t.trim()) || /^[a-zà-ÿ]/.test(t.trim()) || (w.length >= 2 && w.length <= 4 && w.every(x => /^[A-Za-zÀ-ÿ'’-]+$/.test(x)) && !/werk|onderhoud|advies|aanleg|ontwerp|installat|verkoop|aankoop|taxat|verhuur|behandel|tuin|keuken|badkamer|reparat|service|zorg|les|huur|kopen|lunch|diner|taart|brood|kleur|knip/i.test(t) && w.slice(1).every(x => /^[A-Z]/.test(x) || /^(van|de|der|den|ter|ten)$/i.test(x))); };
@@ -114,11 +132,11 @@ function site(c) {
   const kopFam = fk ? `"${fk}",Arch,sans-serif` : "Arch,sans-serif", tekstFam = ft ? `"${ft}",Inter,sans-serif` : "Inter,sans-serif";
   const kopGewicht = fk ? 800 : 400;
   // Reviewscore die de site zelf publiceert, als eerste sterk punt
-  const rt = sc.rating && sc.rating.score ? [`${String(sc.rating.score).replace(".", ",")} / ${sc.rating.max || 5}`, sc.rating.aantal ? `uit ${sc.rating.aantal} beoordelingen` : "klantbeoordeling"] : null;
+  const rt = sc.rating && sc.rating.score ? [`${T(String(sc.rating.score).replace(".", ","), String(sc.rating.score))} / ${sc.rating.max || 5}`, sc.rating.aantal ? T(`uit ${sc.rating.aantal} beoordelingen`, `from ${sc.rating.aantal} reviews`) : T("klantbeoordeling", "customer rating")] : null;
   if (rt) { usps.unshift(rt); usps.splice(3); }
   const logoHtml =c.logo ? `<img src="${esc(c.logo)}" alt="${naam}" referrerpolicy="no-referrer">` : `<b>${naam}</b><span>${esc(b.w)}</span>`;
 
-  return `<!doctype html><html lang="nl"><head><meta charset="utf-8">${fontLinks}<style>
+  return `<!doctype html><html lang="${T("nl", "en")}"><head><meta charset="utf-8">${fontLinks}<style>
 @font-face{font-family:Arch;src:url(/fonts/archivo-black.woff2)}@font-face{font-family:Inter;src:url(/fonts/inter-400.woff2);font-weight:400}@font-face{font-family:Inter;src:url(/fonts/inter-600.woff2);font-weight:600 800}
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:${tekstFam};color:#1a2230;background:#fff;line-height:1.55}.w{max-width:1040px;margin:0 auto;padding:0 28px}h1,h2,h3{font-family:${kopFam};font-weight:${kopGewicht};line-height:1.12}
 .n{background:${logoLicht ? k : "#fff"};${logoLicht ? "" : "border-bottom:1px solid #eee"}}.n .w{display:flex;justify-content:space-between;align-items:center;height:78px;gap:20px}.l{flex:0 0 auto}.l img{height:48px;width:auto;max-width:230px;display:block;object-fit:contain;object-position:left center}.l b{font-family:${kopFam};font-size:21px;color:${logoLicht ? "#fff" : k};font-weight:400;display:block;line-height:1}.l span{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:${a};font-weight:800}
@@ -136,14 +154,14 @@ footer{background:#0f141b;color:#c7ccd3;font-size:13.5px}footer .w{display:flex;
 ${rijkCss()}
 @media(max-width:640px){.w{padding:0 18px}nav{display:none}.n .w{height:64px}.n .btn{padding:8px 11px;font-size:12px;line-height:1.25;max-width:48%;text-align:center}.l img{height:38px;max-width:52vw}.l b{font-size:17px}.hero .w{display:block;padding:44px 18px 50px}.hero h1{font-size:31px}.hero p{font-size:16px}.hf{display:none}.st .w{grid-template-columns:1fr;gap:12px;padding:22px 18px}.ds,.hs,.og,.cg,.cb{grid-template-columns:1fr}.sec{padding:40px 0}.sec h2{font-size:24px}.w.cta{flex-direction:column;align-items:flex-start;gap:16px;padding:24px 22px;margin:0 18px 40px}footer .w{flex-direction:column;gap:8px}}
 </style></head><body><header class="n"><div class="w"><div class="l">${logoHtml}</div><nav>${menu.map(x => `<a>${esc(x)}</a>`).join("")}<a>Contact</a></nav><a class="btn">${esc(cta)}</a></div></header>
-<section class="hero"><div class="w"><div><span class="k">${esc(b.w === "Bedrijf" ? naamRaw : b.w)}${plaats ? " in " + plaats : ""}</span><h1>${kop}</h1>${intro ? `<p>${esc(intro)}</p>` : ""}<a class="btn">${esc(cta)}</a></div><div class="hf"></div></div></section>
+<section class="hero"><div class="w"><div><span class="k">${esc(b === BT.anders ? naamRaw : b.w)}${plaats ? " in " + plaats : ""}</span><h1>${kop}</h1>${intro ? `<p>${esc(intro)}</p>` : ""}<a class="btn">${esc(cta)}</a></div><div class="hf"></div></div></section>
 <section class="st z"><div class="w">${usps.map(([t, s]) => `<div><b>${esc(t)}</b><span>${esc(s)}</span></div>`).join("")}</div></section>
-${dl.length ? `<section class="sec"><div class="w"><h2>${b.w === "Groothandel" ? "Wat we leveren" : "Wat we voor u doen"}</h2><div class="ds">${dien}</div></div></section>` : ""}
+${dl.length ? `<section class="sec"><div class="w"><h2>${b === BT.groothandel ? T("Wat we leveren", "What we supply") : T("Wat we voor u doen", "What we do for you")}</h2><div class="ds">${dien}</div></div></section>` : ""}
 ${aanbod.length ? "" : over}
-<section class="sec${over || aanbod.length ? "" : " z"}"><div class="w"><h2>${esc(aanbod.length ? "Uit ons aanbod" : fotos.length >= 3 ? ({makelaar: "Uit ons aanbod", groothandel: "Bij " + naamRaw, horeca: "Bij ons", winkel: "Uit de winkel", salon: "In de salon", zorg: "Onze praktijk"}[c.branche] || "Uit ons werk") : b.blok)}</h2><div class="hs">${itemsHtml}</div></div></section>
+<section class="sec${over || aanbod.length ? "" : " z"}"><div class="w"><h2>${esc(aanbod.length ? T("Uit ons aanbod", "Our listings") : fotos.length >= 3 ? ((en ? {makelaar: "Our listings", groothandel: "At " + naamRaw, horeca: "At our place", winkel: "From the shop", salon: "In the salon", zorg: "Our practice"} : {makelaar: "Uit ons aanbod", groothandel: "Bij " + naamRaw, horeca: "Bij ons", winkel: "Uit de winkel", salon: "In de salon", zorg: "Onze praktijk"})[c.branche] || T("Uit ons werk", "Our work")) : b.blok)}</h2><div class="hs">${itemsHtml}</div></div></section>
 ${aanbod.length ? over : ""}${wwHtml}${rvHtml}${tmHtml}${fqHtml}
 ${contactHtml}
-<section class="sec"><div class="w cta"><div><h2>Klaar voor de volgende stap?</h2><p>${ct.telefoon ? "Bel " + esc(ct.telefoon) + " of stuur een bericht." : "Stuur een bericht, we reageren snel."}</p></div><a class="btn" style="background:#fff;color:${k}">${esc(cta)}</a></div></section>
+<section class="sec"><div class="w cta"><div><h2>${T("Klaar voor de volgende stap?", "Ready for the next step?")}</h2><p>${ct.telefoon ? T("Bel ", "Call ") + esc(ct.telefoon) + T(" of stuur een bericht.", " or send a message.") : T("Stuur een bericht, we reageren snel.", "Send a message, we reply quickly.")}</p></div><a class="btn" style="background:#fff;color:${k}">${esc(cta)}</a></div></section>
 <footer><div class="w"><div>© ${naam}${plaats ? " · " + plaats : ""}</div><div>${soc}</div></div></footer></body></html>`;
 }
 

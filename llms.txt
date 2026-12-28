@@ -81,7 +81,7 @@ Kernfeiten:
 
 ## Zelf proberen
 - [Gratis AI-tool proberen](https://toolmatch.nl/gratis-ai-tool-proberen/): offerte, klantmail of tekst maken zonder account
-- [Demo met je eigen website](https://toolmatch.nl/demo/)
+- [Voorbeeld op basis van je eigen website](https://toolmatch.nl/demo/): vul je websiteadres in en zie binnen 2 minuten je nieuwe site, zonder account of e-mail
 - [Voorbeeldbibliotheek](https://toolmatch.nl/voorbeeldbibliotheek/): uitvoer van onze tools, van notitie naar offerte, klantmail of woningtekst
 - [Na je demo](https://toolmatch.nl/na-de-demo/): wat je zelf aanlevert, wat wij doen en de planning
 
@@ -92,6 +92,7 @@ Kernfeiten:
 - [After your demo](https://toolmatch.nl/en/after-the-demo/): what you provide, what we do and the timing
 - [What does a custom AI tool cost](https://toolmatch.nl/en/ai-tool-pricing/)
 - [Try a free AI tool](https://toolmatch.nl/en/try-ai-free/)
+- [Free example based on your own website](https://toolmatch.nl/en/demo/): enter your website and see your new site within 2 minutes, no account or email needed
 - [Business website built with AI](https://toolmatch.nl/en/website-builder/)
 - [AI assistant for your website](https://toolmatch.nl/en/assistant/): ready-made, from $49 per month
 - [AI phone assistant](https://toolmatch.nl/en/phone-assistant/): answers the phone, answers questions and takes appointments, orders and callback requests, from $99.95 per month

@@ -4,8 +4,16 @@
   var vn=document.querySelector("[data-vn]"),greep=vn&&vn.querySelector("input");
   function smal(){vn.classList.toggle("smal",greep.value/100*vn.offsetWidth<92)}
   if(vn){greep.addEventListener("input",smal);addEventListener("resize",smal);smal()}
+  // "Bekijk hoe jouw site wordt" zet de cursor meteen in het invulveld bovenaan
+  var veld=document.getElementById("hw-u");
+  document.querySelectorAll('a[href="#voorbeeld"]').forEach(function(a){a.addEventListener("click",function(){setTimeout(function(){veld.focus({preventScroll:true})},500)})});
   if(matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window)){document.querySelectorAll(".st-3").forEach(function(e){e.classList.add("aan")});return}
   var zie=function(el,deel,doe){if(!el)return;var io=new IntersectionObserver(function(x){if(x[0].isIntersecting){io.disconnect();doe(el)}},{threshold:deel});io.observe(el)};
+
+  // voorbeeldadressen typen zichzelf in het lege invulveld
+  if(veld){var en=document.documentElement.lang==="en",adr=en?["yourbakery.com","yourclinic.com","yourhvac.com","yourbusiness.com"]:["jouwbakkerij.nl","jouwpraktijk.nl","jouwinstallateur.nl","jouwbedrijf.nl"],nr=0,pos=0,klok;
+    var typ=function(){if(document.activeElement===veld||veld.value){veld.placeholder=adr[adr.length-1];return}pos++;veld.placeholder=adr[nr].slice(0,pos);if(pos<adr[nr].length)klok=setTimeout(typ,70);else if(nr<adr.length-1)klok=setTimeout(function(){nr++;pos=0;typ()},1900)};
+    klok=setTimeout(typ,1600);veld.addEventListener("focus",function(){clearTimeout(klok);veld.placeholder=adr[adr.length-1]})}
 
   var rollen=document.querySelectorAll(".mac-rol"),bezig=false;
   function mee(){bezig=false;

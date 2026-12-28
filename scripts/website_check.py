@@ -114,9 +114,9 @@ def bouw(p):
     nl = p['lang'] == 'nl'
     url, alt = 'https://toolmatch.nl' + p['pad'], 'https://toolmatch.nl' + p['alt']
     h = kp.head(dict(p, datum=ISO), p['lang'], url, alt).replace('"datePublished": "2026-12-20"', '"datePublished": "%s"' % ISO)
-    app = {"@type": "WebApplication", "name": "ToolMatch " + ('websitecheck' if nl else 'website grader'), "url": url, "applicationCategory": "BusinessApplication", "operatingSystem": "Web",
-           "browserRequirements": "JavaScript", "isAccessibleForFree": True, "inLanguage": p['lang'], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR" if nl else "USD"},
-           "publisher": {"@type": "Organization", "name": "ToolMatch", "url": "https://toolmatch.nl/"}}
+    app = {"@type": "Service", "name": "ToolMatch " + ('websitecheck' if nl else 'website grader'), "serviceType": 'Website check' if nl else 'Website grader', "url": url,
+           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR" if nl else "USD"},
+           "provider": {"@type": "Organization", "name": "ToolMatch", "url": "https://toolmatch.nl/"}}
     assert h.count('"@graph": [') == 1
     h = h.replace('"@graph": [', '"@graph": [' + json.dumps(app, ensure_ascii=False) + ', ').replace('</head>', CSS + '\n</head>')
     tpl = 'offertes-automatiseren-met-ai/index.html' if nl else 'en/automate-quotes-with-ai/index.html'

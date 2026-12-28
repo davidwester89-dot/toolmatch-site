@@ -1,72 +1,128 @@
-/* Chat-popup op voorbeeldpagina's (/voorbeeld/<slug>/), 11-12-2026.
-   Na 5 s een rustige uitnodiging met Daves ronde foto. Antwoorden komen van een AI-assistent namens Dave
-   (zo benoemd in kop en eerste regel). Kan vragen beantwoorden, laten bestellen of een belafspraak laten inplannen
-   (meten.aitoolmatch.nl/bel: vrije momenten + vastleggen; komt als "Belafspraak" in Daves agenda "Matchcheck planning").
-   AI: atm-demo modus "chat" met kennis over ToolMatch als bedrijfsinformatie. Aanvragen: klikteller /aanvraag (D1 aanvraag).
-   Meting: ktKlik-labels chat-* (komen via meet.js ook als stap bij de lead). Wordt geladen door bestel.js. */
+/* Assistent "Dave" op toolmatch.nl: voorbeeldpagina's (/voorbeeld/<slug>/, sinds 11-12-2026) en gewone pagina's (12-12), NL en EN (28-12).
+   28-12 (Dave): geen vaste vragen meer ("Wat kost dit?" is vaag), maar één open veld. De bezoeker typt, krijgt meteen antwoord en pas daarna
+   één knop die bij de vraag hoort. Na sluiten blijft een kleine knop staan. Voorbeeldpagina's in de u-vorm (Dave 11-12), gewone pagina's met je.
+   AI: Worker atm-demo, modus "chat". De kennis staat hieronder per onderwerp (KEN); alleen wat bij de vraag past gaat mee, want de invoer is
+   begrensd op 2.800 tekens. Prijs of aanbod gewijzigd: hier NL én EN aanpassen.
+   Aanvragen: klikteller /aanvraag (D1 aanvraag). Belafspraak (alleen voorbeeldpagina's): meten.aitoolmatch.nl/bel.
+   Meting: ktKlik-labels chat-* ; chat-vraag krijgt alleen het onderwerp mee, nooit de tekst. Wordt geladen door bestel.js en app.js. */
 (function () {
   if (window.__atmChat) return; window.__atmChat = 1;
-  var slug = (location.pathname.match(/^\/voorbeeld\/([a-z0-9-]+)\/?$/) || [])[1];
-  // 12-12 (Dave): ook op de gewone pagina's (bezoekers via Google/AI-zoekmachines), zonder belafspraak. Geladen door app.js.
-  var alg = !slug;
-  if (alg && (/^\/(en|voorbeeld|betalen|betaald|website-maken|mijn-site|afmelden|koppelingen|correcties|demo|algemene-voorwaarden|privacy)(\/|\.|$)/.test(location.pathname))) return;
-  if (alg) slug = "pagina-" + (location.pathname.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-").toLowerCase() || "home");
+  var pad = location.pathname, slug = (pad.match(/^\/voorbeeld\/([a-z0-9-]+)\/?$/) || [])[1];
+  // gewone pagina's: niet waar iemand bezig is met maken, bestellen, betalen of inloggen
+  var alg = !slug, en = alg && /^\/en(\/|$)/.test(pad);
+  if (alg && /^\/(en\/)?(voorbeeld|betalen|betaald|paid|website-maken|mijn-site|my-site|afmelden|koppelingen|correcties|demo|algemene-voorwaarden|terms|verwerkersovereenkomst|data-processing-agreement|privacy|assist[ae]nt\/porta)/.test(pad)) return;
+  if (alg) slug = "pagina-" + (pad.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-").toLowerCase() || "home");
+  var w = function (u, je, eng) { return en ? eng : alg ? je : u; }; // tekst per aanspreekvorm en taal
   var API = "https://tool.aitoolmatch.nl/", KT = "https://meten.aitoolmatch.nl/";
   var FOTO = "/brand/mail-portret.png";
   var as = document.getElementById("assistent"), demo = document.querySelector(".demo");
-  var naam = (as && as.getAttribute("data-naam")) || ((demo && demo.textContent.match(/homepage voor (.+?), gemaakt door/)) || [])[1] || "";
+  var naam = (as && !alg && as.getAttribute("data-naam")) || ((demo && demo.textContent.match(/homepage voor (.+?), gemaakt door/)) || [])[1] || "";
   var site = !alg && !!demo; // websitevoorbeeld (anders: voorbeeld van een tool)
   var h1 = document.querySelector("h1"), kop = h1 ? h1.textContent.trim().slice(0, 120) : "";
   var q = new URLSearchParams(location.search), utm = q.get("utm_source") || "";
-  var ss = window.sessionStorage, KEY = alg ? "atmchat-alg" : "atmchat-" + slug;
+  var ss = window.sessionStorage, KEY = alg ? "atmchat-alg" : "atmchat-" + slug, KEYH = KEY + (en ? "-en" : "") + "-h";
   var get = function (k) { try { return ss.getItem(k); } catch (e) { return null; } }, put = function (k, v) { try { ss.setItem(k, v); } catch (e) {} };
   var test = utm === "intern" || (function () { try { return localStorage.getItem("atmtest") === "1"; } catch (e) { return false; } })();
   var e = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   // meten: ktKlik (app.js) schrijft klik + stap; websitevoorbeelden hebben geen app.js, dan klik direct + stap via meet.js
   var meet = function (l, x) {
     try {
-      if (window.ktKlik) return ktKlik(l, "aitoolmatch.nl" + location.pathname + "chat", x || "");
-      fetch(KT, { method: "POST", keepalive: true, credentials: "omit", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ s: "atm", p: location.pathname, l: l, t: "aitoolmatch.nl" + location.pathname + "chat", b: utm ? "utm-" + utm.toLowerCase().slice(0, 30) : "voorbeeld", d: innerWidth < 768 ? "mobiel" : "desktop", k: x || "", e: test ? 1 : undefined }) }).catch(function () {});
+      if (window.ktKlik) return ktKlik(l, "aitoolmatch.nl" + pad + "chat", x || "");
+      fetch(KT, { method: "POST", keepalive: true, credentials: "omit", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ s: "atm", p: pad, l: l, t: "aitoolmatch.nl" + pad + "chat", b: utm ? "utm-" + utm.toLowerCase().slice(0, 30) : "voorbeeld", d: innerWidth < 768 ? "mobiel" : "desktop", k: x || "", e: test ? 1 : undefined }) }).catch(function () {});
       if (window.ktStap) ktStap(l, x);
     } catch (er) {}
   };
-  var wieNaam = naam || (alg ? "uw bedrijf" : "jullie bedrijf");
+  var SOORT = alg ? "pagina" : site ? "website" : "aitool";
 
-  // bestellink zoals de bestelbalk (websitemaker, zelfde tabblad)
-  var bestelLink = (function () {
-    var br = (as && as.getAttribute("data-b")) || "", ws = "";
-    var imgs = document.querySelectorAll("img[src^='https://']");
-    for (var i = 0; i < imgs.length; i++) { try { var h = new URL(imgs[i].src).hostname.replace(/^www\./, ""); if (!/toolmatch\.nl$|googleusercontent|gstatic|cloudfront|wp\.com$|unsplash|imgix|cdn\./.test(h)) { ws = h; break; } } catch (er) {} }
-    return "/website-maken/?voorbeeld=" + encodeURIComponent(slug) + (naam ? "&naam=" + encodeURIComponent(naam) : "") + (br ? "&b=" + encodeURIComponent(br) : "") + (ws ? "&site=" + encodeURIComponent(ws) : "") +
-      "&bestel=1" + (window.__atmOud ? "&oud=1" : "") + "&utm_source=" + encodeURIComponent(utm ? "chat-" + utm.slice(0, 30) : "chat");
-  })();
+  // ---------- onderwerpen: bepalen welke kennis meegaat en welke knop onder het antwoord komt
+  var THEMA = [
+    ["aanpas", /aanpass|aan te passen|\bpas(t|sen)?\b.*\baan\b|wijzig|bewerk|zelf .*(verander|bijhoud|beheer|toevoeg)|\bedit|\bupdate|make changes|change (the |my |a |some )?(text|photo|copy|site|website|opening|price)/i],
+    ["opzeggen", /opzeg|vastzit|zit ik .*vast|vast aan|contract|looptijd|stoppen|stop ik|overnemen|cancel|notice|tied|commit|\bleave\b/i],
+    ["telefoon", /telefoon(?!nummer op)|gemiste|belminut|voicemail|receptionist|doorschakel|\bphone|\bcalls?\b/i],
+    ["assistent", /chatbot|\bbot\b|assistent|\bchat|assistant/i],
+    ["social", /social|instagram|facebook|linkedin|tiktok/i],
+    ["leads", /\bleads?\b|klanten (vinden|werven|zoeken)|acquisitie|find (new )?(customers|clients)/i],
+    ["scan", /ai-?\s?scan|assessment/i],
+    ["tool", /\btools?\b|offertes?|koppel|software|automatis|\bcrm\b|boekhoud|exact|moneybird|portaal|rekentool|calculator|op maat|\bquot(e|es|ing)\b|integrat|automat|portal|\bcustom\b|\bconnect|quickbooks|xero\b/i],
+    ["site", /website|\bsites?\b|webshop|webwinkel|domein|hosting|\blogo|foto|teksten|google|gevonden|\bseo\b|wordpress|wix|online|\blive\b|e-?mail (houden|behouden)|onderhoud|domain|photos?|web ?shop|online store|maintenance|\bcopy\b|homepage|pagina|aanlever|hoe werkt|how does it work/i],
+    ["privacy", /privacy|\bavg\b|gdpr|gegevens|\bdata\b|veilig|\bsafe|secure/i],
+    ["werk", /voorbeelden|al gemaakt|gemaakt voor|andere klanten|referent|portfolio|examples|your work|made for|other clients/i],
+    ["wie", /wie (ben|is|zijn|zit|maakt)|waar (zit|zijn|ben|kom)|\bkvk\b|ervaring|review|beoordeling|\bwho\b|where are|based|experience/i]
+  ];
+  var PRIJS = /kost|prijs|prijzen|tarief|duur|betaal|euro|€|\$|\bbtw\b|korting|goedko|per jaar|per maand|gratis|\bcosts?\b|price|pricing|\bpay\b|cheap|expensive|\bfree\b|\bvat\b|discount/i;
+  var BESTEL = /\b(bestel|bestellen|afnemen|aanschaffen|kopen|aanmelden|aanvragen|order|buy|sign up)\b/i;
+  var paginaThema = !alg ? (site ? "site" : "tool") :
+    /telefoon|antwoordservice|voicemail|phone|answering|receptionist|call-forwarding/.test(pad) ? "telefoon" :
+    /assist[ae]nt|chatbot|klantenservice|customer-service|muse/.test(pad) ? "assistent" :
+    /social|contentkalender|content-calendar/.test(pad) ? "social" : /lead/.test(pad) ? "leads" : /ai-scan|assessment/.test(pad) ? "scan" :
+    /ai-|offerte|quote|estimate|portaal|portal|calculator/.test(pad) ? "tool" : "site";
+  function themas(t) { return THEMA.filter(function (x) { return x[1].test(t); }).map(function (x) { return x[0]; }); }
 
-  // kennis voor de AI (bedrijfsinformatie in de invoer van modus chat; kort houden, max. ~1.700 tekens)
-  var ALG = "ToolMatch (toolmatch.nl, uit Nederland) maakt websites en tools op maat voor het mkb. De maker heet Dave.\n" +
-    "Rol: u bent de AI-assistent namens Dave, in een chat " + (alg ? "op toolmatch.nl, met een bezoeker die rondkijkt" : "op een voorbeeldpagina voor " + wieNaam) + ". Antwoord concreet met de feiten hieronder, ook met prijzen. Staat het antwoord hier niet, zeg dan dat Dave er zelf op terugkomt via de knop Vraag het Dave in deze chat (hij antwoordt per mail). U-vorm, rustig, zonder druk.\n";
-  var CTX = site ?
-    ALG + "Pagina: een nieuwe homepage voor " + wieNaam + ", gemaakt met teksten en foto's van hun huidige site.\n" +
-    (window.__atmOud ? "STARTAANBOD 2027 (geldt voor deze site, noem dit eerst bij prijsvragen): de eerste drie maanden gratis vanaf de livegang. Twee weken voor het einde vragen we of de klant doorgaat; alleen na zijn ja betaalt hij daarna Website Compleet €49 per maand of Website + AI €79 per maand, maandelijks opzegbaar. Zonder ja stopt het zonder kosten. Stoppen kan ook tijdens de gratis maanden. Aanmelden: knop Ja, zet hem live onderaan.\n" :
-      "AANBOD (noem dit eerst bij prijsvragen): deze site live voor Website Compleet €49 per maand of Website + AI €79 per maand, vanaf de bestelling, maandelijks opzegbaar. Per jaar (€490 of €790) krijgt de klant er drie maanden gratis bij: de eerste periode duurt 15 maanden en hij betaalt bij de bestelling. Per maand zijn er geen gratis maanden. Aanmelden: knop Ja, zet hem live onderaan.\n") +
-    "Prijzen excl. btw: een website kost €49 per maand, dat is de laagste prijs. Kreeg de klant eerder een mail van ons met een andere prijs, dan geldt die: laat hem mailen naar info@toolmatch.nl. Website Compleet (wij maken het af: site live op eigen domein, eigen logo, kleuren en foto's, werkend contactformulier, aangemeld bij Google): €49 per maand of €490 per jaar, " + (window.__atmOud ? "geen kosten vooraf" : "zonder opstartkosten (per maand vanaf de bestelling; per jaar betaalt de klant bij de bestelling en krijgt hij 3 maanden gratis, eerste periode 15 maanden)") + ": wij schrijven alle teksten en zetten foto's en projecten erin, hosting en onderhoud inbegrepen, tekst en foto's past de klant na de livegang zelf aan op toolmatch.nl/mijn-site/ (inloggen met een link in de mail, direct online; iets groters mailt hij) (de klant kan zijn oude webhosting opzeggen, dat scheelt vaak €10 tot €30 per maand; domein en mail houdt hij gewoon bij zijn huidige partij, wij zetten alleen de DNS om), 2 correctierondes, live in 5 werkdagen. Website en AI in één pakket (voordeliger dan los): Website + AI €79 per maand of €790 per jaar (Website Compleet met AI-assistent die vragen van bezoekers beantwoordt en een offerte- of waardebepalingstool), Website + AI + telefoon €149 per maand of €1.490 per jaar (ook de AI-telefoonassistent, 300 belminuten per maand). Ook die pakketten: niets vooraf. Koppelingen op aanvraag.\n" +
-    "Alleen een AI-assistent op de huidige site, zonder nieuwe website: vanaf €49 per maand of €490 per jaar (eerste maand gratis), direct zelf proberen op toolmatch.nl/assistent/.\n" +
-    "Opzeggen: alle websitepakketten per maand zijn maandelijks opzegbaar. Per jaar loopt een pakket 12 maanden en verlengt daarna per jaar; opzeggen tot 1 maand voor het einde. Overnemen bij opzegging: eenmalig €490, kopie zonder hosting en assistent.\n" +
-    "Zekerheid: u ziet het voorbeeld voordat u bestelt en de prijs staat vast.\n" +
-    "Bestellen: knop Ik wil bestellen in deze chat, afronden op de bestelpagina in hetzelfde tabblad. Contact: info@toolmatch.nl."
-    :
-    ALG + (alg ? "Pagina: " + kop + ". Ook nieuwe websites: Website Compleet €49 per maand, hosting inbegrepen, tekst en foto's past de klant zelf aan (uitproberen: toolmatch.nl/mijn-site/#proef); Website + AI €79 per maand; Website + AI + telefoon €149 per maand. Per maand betaalt de klant vanaf de bestelling, zonder opstartkosten en maandelijks opzegbaar. Bij een jaar (€490, €790 of €1.490) krijgt hij 3 maanden gratis: de eerste periode duurt 15 maanden. Een website is per maand opzegbaar en gaat dan offline; overnemen kan voor eenmalig €490 (kopie zonder hosting, assistent en contactformulier); domein en mail blijven van de klant. AI-assistent op eigen site: vanaf €49 p/m (toolmatch.nl/assistent/).\n" : "Pagina: " + kop + ", een voorbeeld van een tool op maat voor " + wieNaam + ".\n") +
-    "Pakketten excl. btw: Start €99 per maand (of €990 per jaar): één tool voor één taak, zoals op deze pagina, live in 5 werkdagen. Pro €249 per maand (of €2.490 per jaar): chatbot op de eigen site of koppeling met één eigen systeem (zoals dossier-, boekhoud- of agendapakket), live in 10 werkdagen. Ultra vanaf €590 per maand: meerdere taken, gebruikers, dashboard, 3 tot 6 weken. Of een specifiek systeem te koppelen is, bekijkt Dave bij de demo.\n" +
-    "Werkwijze: binnen 48 uur een gratis werkende demo met eigen voorbeelden, zonder verplichting. Daarna een vaste prijs. Geen kosten vooraf: alleen een maandbedrag vanaf de livegang, minimaal 12 maanden. Twee correctierondes inbegrepen.\n" +
-    "Privacy: AI-account op naam van de klant, gegevens in de EU, verwerkersovereenkomst. De tool maakt concepten; een mens leest altijd mee.\n" +
-    "Bestellen: knop Ik wil bestellen in deze chat (pakket kiezen, demo aanvragen). Contact: info@toolmatch.nl.";
-  var GARANTIE = "Een geld-terug-garantie hebben we niet; we staan achter wat we maken. " + (site ?
-    (window.__atmOud ? "U loopt wel geen risico vooraf: u ziet het voorbeeld al voordat u bestelt, de eerste drie maanden zijn gratis en daarna gaat het alleen door als u zelf ja zegt." : "U loopt weinig risico: u ziet het voorbeeld al voordat u bestelt en per maand is alles maandelijks opzegbaar.") :
-    "U loopt wel geen risico vooraf: eerst een gratis demo met uw eigen voorbeelden, zonder verplichting. U betaalt pas na akkoord, de prijs staat vast en twee correctierondes zijn inbegrepen.");
+  // ---------- kennis (feiten van de site; "de klant" = de bezoeker)
+  var STARTOUD = "STARTAANBOD 2027 (geldt voor dit bedrijf, noem dit bij prijsvragen): de eerste drie maanden gratis vanaf de livegang. Twee weken voor het einde vragen we of de klant doorgaat. Alleen na zijn ja betaalt hij daarna €49 per maand, of €79 met AI-assistent, maandelijks opzegbaar. Zonder ja stopt het zonder kosten. Stoppen kan ook tijdens de gratis maanden.";
+  var NIEUW = "Aanbod voor deze site: €49 per maand vanaf de bestelling, zonder opstartkosten, maandelijks opzegbaar. Betaalt de klant per jaar (€490), dan krijgt hij 3 maanden gratis en duurt de eerste periode 15 maanden. Alleen als de klant zelf zegt dat hij een mail met een andere prijs kreeg: die prijs geldt, laat hem dat mailen naar info@toolmatch.nl.";
+  var KEN = en ? {
+    basis: "ToolMatch (toolmatch.nl) is run by Dave, from the Netherlands. Dave builds websites and AI tools for businesses and sole traders worldwide and answers email himself, within 1 working day.\n" +
+      "You are the AI assistant on toolmatch.nl. The visitor is on the page: " + kop + ". Answer only what is asked, in 1 to 3 short sentences, starting with the answer itself. Do not list other plans or prices. If the answer is not in this text, reply only: I'm not sure about that.\n" +
+      "Prices excl. VAT: website $49 per month, with AI assistant $79, with AI and phone assistant $149. AI assistant on an existing website from $49 per month. Phone assistant alone $99.95 per month. Custom tool from $99 per month. Social media $79 per month. B2B leads $149 per month. AI assessment $149 once. EU customers pay the same amounts in euros.",
+    site: "Website: we write all the copy and use the customer's own logo, photos and projects. Hosting, maintenance, a contact form and submission to Google are included. No setup fee. The customer sees an example for free first; if it isn't right, they pay nothing. Two rounds of changes. Live within 5 working days after we have the logo, photos and information. We put it on the customer's own domain; domain and email stay theirs and email keeps working. The customer only supplies a logo, photos and a few lines about the work; if they already have a site, the web address is enough. Once live, the customer changes text and photos themselves. Compared with building it yourself (Wix, WordPress): we make it and keep it up to date, so it costs no evenings. Copy and photos from an existing site are moved over, also from WordPress; the new site does not run on WordPress. A Google position cannot be promised. Paying per year is optional: $490, the first time with 3 months free (15 months in total).",
+    aanpas: "Changing the website: the customer changes text and photos themselves at toolmatch.nl/en/my-site/. They sign in with a link sent by email, click a text or photo and change it, or type what should be different. It is online right away and can be undone with one click. Included in the $49 per month. New projects, extra pages or sections are added by us: they send an email, usually done within 1 working day.",
+    opzeggen: "Cancelling: website, AI assistant and phone assistant can be cancelled any month. Paid yearly, the plan runs for the year. A cancelled website stays online until the end of the paid period, then goes offline. Domain, email and the customer's own copy and photos stay theirs. They can keep the website for a one-time $490: a copy for their own hosting, without the assistant and contact form. Only a custom tool runs for at least 12 months.",
+    tool: "Custom tool: Start $99 per month, one tool for one task such as quotes, customer emails or copy, live in 5 working days. Pro $249 per month: connected to one of the customer's own systems, live in 10 working days. Ultra from $590 per month: several tasks, 3 to 6 weeks. First a free working demo with the customer's own example, within 48 hours. Nothing upfront: the monthly fee starts when the tool is live, minimum 12 months. AI usage runs through an account in the customer's name, usually $1 to $30 per month. The tool writes drafts, the customer checks them. Whether a specific package can be connected, Dave checks for the demo.",
+    assistent: "AI assistant for a website: answers visitors' questions using only what is on the customer's own site and never makes up prices. With a website from ToolMatch it is $30 per month extra ($79 in total), also when added later. On any other website: Basic $49 per month (500 conversations), Plus $89 (1,500), Premium $129 (4,000). Per year $490, $890 or $1,290 with the first month free. The customer enters a web address, tries it for free without an account and puts it live with one line of code, also on WordPress, Shopify and Wix. AI usage is included. Cancel any month.",
+    telefoon: "Phone assistant: answers when the customer can't, handles common questions and takes appointment requests, orders and callback requests. A summary by email after every call. It says it is a digital assistant. $99.95 per month or $999.50 per year with 300 call minutes, extra minutes $0.25. The customer keeps their own number and forwards calls. Live in 5 working days, cancel any month. Together with a website and AI assistant it is $149 per month in total.",
+    social: "Social media: 8 posts per month for Instagram and Facebook with text, image and a calendar, $79 per month, cancel any month. The customer approves and publishes them. First two posts for free. We don't publish, reply to comments or run ads.",
+    leads: "Leads: every month 50 B2B companies that match the customer's requirements, checked one by one, each with an opening message, $149 per month, cancel any month. They are cold leads; the customer makes contact. First five leads for free.",
+    scan: "AI assessment: a questionnaire and a short report with three tasks AI can speed up, what it saves and what it costs. $149 once, report within 3 working days after payment. If the customer then takes a tool from us, the $149 is deducted.",
+    privacy: "Privacy: website and AI assistant data is stored in the EU and a data processing agreement is included. We don't store what is typed in this chat, unless the visitor sends a form.",
+    werk: "Our work: vanlangenart.nl (two painters, with a gallery and paintings for sale), goodfellassimracing.nl (community, calculators and shop) and simracingmatch.com (our own international site).",
+    wie: "About us: ToolMatch is Dave, based in the Netherlands, working online for customers worldwide. Dave runs more than ten websites himself. ToolMatch is a trade name of Matchcheck, registered in the Netherlands, KvK 42213411. There are no customer reviews on the site yet. Payment via Mollie."
+  } : {
+    basis: "ToolMatch (toolmatch.nl) is van Dave, uit Nederland. Dave maakt websites en AI-tools voor bedrijven en zzp'ers en beantwoordt zelf de mail, binnen 1 werkdag.\n" +
+      "U bent de AI-assistent van ToolMatch. De bezoeker bekijkt " + (site ? "een voorbeeld van een nieuwe homepage voor " + (naam || "zijn bedrijf") + ", gemaakt met teksten en foto's van de huidige site" : alg ? "de pagina: " + kop : "een voorbeeld van een tool op maat voor " + (naam || "zijn bedrijf") + ": " + kop) + ".\n" +
+      "Beantwoord alleen wat gevraagd is, in 1 tot 3 korte zinnen, en begin met het antwoord zelf. Som geen andere pakketten of prijzen op. Staat het antwoord niet in deze tekst, antwoord dan alleen: Dat weet ik niet zeker.\n" +
+      "Prijzen excl. btw: website €49 per maand, met AI-assistent €79, met AI- en telefoonassistent €149. AI-assistent op een bestaande website vanaf €49 per maand. Losse telefoonassistent €99,95 per maand. Tool op maat vanaf €99 per maand. Social media €79 per maand. B2B-leads €149 per maand. AI-scan €149 eenmalig." +
+      (site ? "\n" + (window.__atmOud ? STARTOUD : NIEUW) : ""),
+    site: "Website: wij schrijven alle teksten en gebruiken het logo, de foto's en de projecten van de klant. Hosting, onderhoud, een contactformulier en aanmelding bij Google zitten erin. Geen opstartkosten. De klant ziet eerst gratis een voorbeeld; past het niet, dan betaalt hij niets. Twee correctierondes. Live binnen 5 werkdagen nadat we logo, foto's en informatie hebben. De site komt op het eigen domein van de klant; domein en mail blijven van hem en de mail blijft gewoon werken. De oude hosting kan hij opzeggen, dat scheelt vaak €10 tot €30 per maand. De klant levert alleen zijn logo, foto's en een paar zinnen over zijn werk aan; heeft hij al een site, dan is het webadres genoeg. Na de livegang past de klant tekst en foto's zelf aan. Verschil met zelf bouwen (Wix, WordPress): wij maken hem en houden hem bij, dat scheelt avonden werk. Een webdesigner vraagt meestal €500 tot €2.000 eenmalig, plus hosting en onderhoud. Teksten en foto's van een bestaande site zetten we over, ook uit WordPress; de nieuwe site draait niet op WordPress. Een plek in Google beloven we niet." +
+      (site ? "" : " Per jaar €490, de eerste keer met 3 maanden gratis (dus 15 maanden)."),
+    aanpas: "Site aanpassen: de klant verandert tekst en foto's zelf op toolmatch.nl/mijn-site/. Hij logt in met een link in zijn mail, klikt op een tekst of foto en past die aan, of typt wat er anders moet. Het staat meteen online en is met één klik terug te zetten. Dit zit in de €49 per maand. Een nieuw project, extra pagina of blok zetten wij erin: een mail is genoeg, meestal binnen 1 werkdag klaar.",
+    opzeggen: "Opzeggen: website, AI-assistent en telefoonassistent zijn elke maand opzegbaar. Betaalt de klant per jaar, dan loopt het dat jaar. Een opgezegde website blijft online tot het einde van de betaalde periode en gaat daarna offline. Domein, mail en eigen teksten en foto's blijven van de klant. De website houden kan voor eenmalig €490: een kopie voor eigen hosting, zonder werkende assistent en contactformulier. Alleen een tool op maat loopt minimaal 12 maanden.",
+    tool: "Tool op maat: Start €99 per maand, één tool voor één taak zoals offertes, klantmails of teksten, live in 5 werkdagen. Pro €249 per maand: gekoppeld aan één eigen systeem van de klant, live in 10 werkdagen. Ultra vanaf €590 per maand: meerdere taken, 3 tot 6 weken. Eerst binnen 48 uur een gratis werkende demo met een eigen voorbeeld van de klant. Geen kosten vooraf: het maandbedrag start als de tool live staat, minimaal 12 maanden. Het AI-gebruik loopt via een account op naam van de klant, meestal €1 tot €30 per maand. De tool maakt concepten, de klant controleert ze. Of een bepaald pakket te koppelen is, bekijkt Dave bij de demo.",
+    assistent: "AI-assistent voor een website: beantwoordt vragen van bezoekers met alleen wat op de eigen site van de klant staat en verzint geen prijzen. Bij een website van ToolMatch kost hij €30 per maand extra (samen €79), ook als de klant hem er later bij neemt. Op een andere website: Basis €49 per maand (500 gesprekken), Plus €89 (1.500), Premium €129 (4.000). Per jaar €490, €890 of €1.290, met de eerste maand gratis. De klant vult zijn webadres in, probeert hem gratis zonder account en zet hem live met één regel code, ook op WordPress, Shopify en Wix. Het AI-gebruik zit in de prijs. Elke maand opzegbaar.",
+    telefoon: "Telefoonassistent: neemt op als de klant niet kan, beantwoordt vaste vragen en noteert afspraken, bestellingen en terugbelverzoeken. Na elk gesprek een samenvatting per mail. Hij zegt dat hij een digitale assistent is. €99,95 per maand of €999,50 per jaar met 300 belminuten, extra minuut €0,25. De klant houdt zijn eigen nummer en schakelt door. Live in 5 werkdagen, elke maand opzegbaar. Samen met een website en AI-assistent is het totaal €149 per maand.",
+    social: "Social media: 8 berichten per maand voor Instagram en Facebook met tekst, beeld en een kalender, €79 per maand, elke maand opzegbaar. De klant keurt ze goed en plaatst ze zelf. Eerst twee berichten gratis. Wij plaatsen niet, beantwoorden geen reacties en doen geen advertenties.",
+    leads: "Leads: elke maand 50 zakelijke bedrijven die aan de eisen van de klant voldoen, één voor één gecontroleerd, met een openingsbericht, €149 per maand, elke maand opzegbaar. Het zijn koude leads; de klant neemt zelf contact op. Eerst vijf leads gratis.",
+    scan: "AI-scan: een vragenlijst en een kort rapport met drie taken die slimmer kunnen, wat dat oplevert en wat het kost. €149 eenmalig, rapport binnen 3 werkdagen na betaling. Neemt de klant daarna een tool bij ons, dan gaat de €149 eraf.",
+    privacy: "Privacy: gegevens van website en AI-assistent staan in de EU en een verwerkersovereenkomst zit erbij." + (alg ? " Wat in deze chat wordt getypt, bewaren we niet, behalve als de bezoeker een formulier verstuurt." : " Vragen in deze chat bewaren we maximaal 90 dagen."),
+    werk: "Ons werk: vanlangenart.nl (twee schilders, met galerie en schilderijen te koop), goodfellassimracing.nl (community, rekentools en shop) en simracingmatch.com (onze eigen internationale site).",
+    wie: "Over ons: ToolMatch is Dave, uit Nederland. We werken online voor bedrijven in heel Nederland en België. Dave houdt zelf ruim tien eigen websites in de lucht. ToolMatch is een handelsnaam van Matchcheck, KvK 42213411. Er staan nog geen klantbeoordelingen op de site. Betalen gaat met iDEAL via Mollie."
+  };
+  // geld terug: vast antwoord, want hier mag de AI niets beloven
+  var GARANTIE = w("Een geld-terug-garantie hebben we niet. " + (site ? (window.__atmOud ? "U ziet het voorbeeld voordat u bestelt, de eerste drie maanden zijn gratis en daarna gaat het alleen door als u ja zegt." : "U ziet het voorbeeld voordat u bestelt en u kunt elke maand opzeggen.") : "U krijgt wel eerst een gratis demo met uw eigen voorbeeld. U betaalt pas als de tool live staat."),
+    "Een geld-terug-garantie hebben we niet. Je ziet wel eerst gratis een voorbeeld of demo en betaalt pas als je tevreden bent. Een website kun je daarna elke maand opzeggen.",
+    "We don't offer a money-back guarantee. You do see a free example or demo first and only pay once you're happy. After that you can cancel a website any month.");
 
-  var OPEN = alg ? "Benieuwd wat een tool voor uw bedrijf kan doen? Stel gerust een vraag, ik help u verder." : "Wat vindt u van het voorbeeld voor " + wieNaam + "? Stel gerust een vraag, ik help u verder.";
-  var VERDER = site ?
-    "Zo gaat het verder: u rondt af op de bestelpagina, in dit tabblad. Daarna maken wij de site af en komt de site live op uw eigen domein, met uw logo, foto's en een werkend contactformulier. Iets anders in gedachten? Vraag het gerust." :
-    "Zo gaat het verder: u kiest een pakket en vraagt de demo aan. Binnen 48 uur heeft u een werkende demo met uw eigen voorbeelden, gratis en zonder verplichting. Bevalt hij, dan krijgt u één vaste prijs en betaalt u pas bij akkoord.";
+  // ---------- één knop onder het antwoord, passend bij de vraag
+  var KNOP = en ? {
+    bestelsite: { t: "Get your website", f: "site" }, site: { t: "See a free example of your site", h: "/en/#voorbeeld" }, aanpas: { t: "Try changing a site yourself", h: "/en/my-site/#demo" }, tool: { t: "Request a free demo", f: "tool" },
+    assistent: { t: "Try it free on your own site", h: "/en/assistant/#probeer" }, telefoon: { t: "How the phone assistant works", h: "/en/phone-assistant/" },
+    social: { t: "See sample posts", h: "/en/social-media-packages/" }, leads: { t: "See a sample lead", h: "/en/lead-generation-for-small-business/" }, scan: { t: "See the sample report", h: "/en/ai-readiness-assessment/" }, werk: { t: "See a website we built", h: "/en/work/van-langen-art/" }
+  } : alg ? {
+    bestelsite: { t: "Vraag je website aan", f: "site" }, site: { t: "Bekijk gratis een voorbeeld van je site", h: "/#voorbeeld" }, aanpas: { t: "Probeer zelf een site aan te passen", h: "/mijn-site/#proef" }, tool: { t: "Vraag een gratis demo aan", f: "tool" },
+    assistent: { t: "Probeer hem gratis op je eigen site", h: "/assistent/#probeer" }, telefoon: { t: "Zo werkt de telefoonassistent", h: "/telefoonassistent/" },
+    social: { t: "Bekijk voorbeeldberichten", h: "/social-media-uitbesteden/" }, leads: { t: "Bekijk een voorbeeld van een lead", h: "/leadgeneratie/" }, scan: { t: "Bekijk het voorbeeldrapport", h: "/ai-scan/" }, werk: { t: "Bekijk een site die wij maakten", h: "/werk/van-langen-art/" }
+  } : site ? { bestelsite: { t: "Ja, zet hem live", f: "ja" } } : { bestelsite: { t: "Vraag een gratis demo aan", f: "tool" }, tool: { t: "Vraag een gratis demo aan", f: "tool" } };
+  function knopVoor(t) {
+    var ts = themas(t), k = ts.filter(function (x) { return KNOP[x]; }), th = k.indexOf("site") > -1 && /website|\bsites?\b/i.test(t) ? "site" : k[0];
+    if (!th && (PRIJS.test(t) || BESTEL.test(t)) && ts.indexOf("opzeggen") < 0) th = paginaThema;
+    if (ts.indexOf("opzeggen") > -1 && !PRIJS.test(t)) return null;
+    if (ts.indexOf("aanpas") > -1 && KNOP.aanpas) th = "aanpas";
+    if (!th) return null;
+    if ((th === "site" || !alg) && (PRIJS.test(t) || BESTEL.test(t))) th = "bestelsite";
+    var b = KNOP[th];
+    if (!b || (b.h && b.h.indexOf("#") < 0 && b.h === pad)) return null;
+    b.n = th; return b;
+  }
 
   var css = document.createElement("style");
   css.textContent = [
@@ -77,32 +133,27 @@
     ".atc-who b{display:block;font-weight:600;font-size:15px;letter-spacing:-.01em}",
     ".atc-tag{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:#55605a}",
     ".atc-tag i{width:16px;height:14px;border-radius:4px;background:#e6f7ea;color:#1d7a3a;font:600 9.5px/14px Inter,sans-serif;text-align:center;font-style:normal}",
-    ".atc-t{position:relative;width:340px;background:rgba(255,255,255,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(0,0,0,.06);border-radius:22px;padding:16px 16px 14px;box-shadow:0 18px 50px rgba(10,20,14,.16),0 2px 8px rgba(10,20,14,.06);opacity:0;transform:translateY(14px) scale(.98);transition:opacity .45s ease,transform .45s cubic-bezier(.2,.8,.2,1);cursor:pointer}",
+    ".atc-t{position:relative;width:372px;background:rgba(255,255,255,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(0,0,0,.06);border-radius:22px;padding:16px 16px 14px;box-shadow:0 18px 50px rgba(10,20,14,.16),0 2px 8px rgba(10,20,14,.06);opacity:0;transform:translateY(14px) scale(.98);transition:opacity .45s ease,transform .45s cubic-bezier(.2,.8,.2,1);}",
     ".atc-t.op{opacity:1;transform:none}",
-    ".atc-t p{margin:12px 0;font-size:15px}",
+    ".atc-t p{margin:12px 0 10px;font-size:15.5px}.atc-t p b{font-weight:600}",
     ".atc-x{position:absolute;top:10px;right:10px;width:30px;height:30px;border:0;border-radius:50%;background:transparent;color:#7a837e;font-size:19px;line-height:30px;cursor:pointer;padding:0}",
     ".atc-x:hover{background:#f0f2f0}",
-    ".atc-chips{display:flex;flex-wrap:wrap;gap:8px}",
-    ".atc-chips button{border:1px solid #dfe5e0;background:#fff;color:#141614;border-radius:999px;padding:7px 13px;font:500 14px/1.2 Inter,sans-serif;cursor:pointer;transition:border-color .2s,background .2s}",
-    ".atc-chips button:hover{border-color:#1d7a3a;background:#f3fbf5}",
     ".atc-p{width:380px;height:600px;max-height:calc(100vh - 48px);display:flex;flex-direction:column;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 24px 70px rgba(10,20,14,.2),0 2px 10px rgba(10,20,14,.06);border:1px solid rgba(0,0,0,.06);animation:atcin .35s cubic-bezier(.2,.8,.2,1)}",
     "@keyframes atcin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}",
     ".atc-h{padding:16px 18px;border-bottom:1px solid #eef1ee;display:flex;align-items:center;gap:12px;position:relative}",
     ".atc-h .atc-x{top:50%;margin-top:-15px;right:12px}",
-    ".atc-m{position:relative;flex:1;overflow:auto;padding:18px 16px 8px;background:#f7f8f6;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}",
+    ".atc-m{position:relative;overscroll-behavior:contain;flex:1;overflow:auto;padding:18px 16px 8px;background:#f7f8f6;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}",
     ".atc-b{max-width:86%;padding:10px 14px;border-radius:18px;font-size:14.5px;white-space:pre-line;word-wrap:break-word}",
     ".atc-b.bot{background:#fff;border:1px solid #e9ece9;border-top-left-radius:6px;align-self:flex-start}",
     ".atc-b.ik{background:#141614;color:#fff;border-top-right-radius:6px;align-self:flex-end}",
     ".atc-sys{align-self:center;font-size:12.5px;color:#6b746f;background:#eef1ee;border-radius:999px;padding:4px 12px;text-align:center}",
     ".atc-kaart{align-self:flex-start;width:88%;background:#fff;border:1px solid #e9ece9;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px;font-size:14.5px}",
-    ".atc-pak{display:flex;justify-content:space-between;align-items:baseline;border:1px solid #e3e8e4;border-radius:12px;padding:10px 12px;background:#fff;text-align:left;font:inherit;color:inherit;width:100%}",
-    "button.atc-pak{cursor:pointer}",
-    ".atc-pak.on{border-color:#1d7a3a;background:#f3fbf5}",
-    ".atc-pak>span{white-space:nowrap;margin-left:10px;font-size:13.5px}.atc-pak b{font-weight:600}.atc-pak small{display:block;font-size:13px;color:#55605a}.atc-pak em{font-style:normal;font-size:11.5px;color:#1d7a3a;font-weight:600;margin-left:6px}",
-    ".atc-go{display:block;width:100%;text-align:center;background:#141614;color:#fff;text-decoration:none;border:0;border-radius:12px;padding:11px;font:600 15px Inter,sans-serif;margin-top:4px;cursor:pointer}",
+    ".atc-go{display:block;width:100%;text-align:center;background:#141614;color:#fff;text-decoration:none;border:0;border-radius:12px;padding:11px;font:600 15px/1.35 Inter,sans-serif;margin:0;cursor:pointer}.atc-go:hover{color:#fff;text-decoration:none}.atc-licht:hover{color:#141614}",
     ".atc-go:disabled{opacity:.6}",
     ".atc-go.atc-licht{background:#fff;color:#141614;border:1px solid #dfe5e0}",
     ".atc-fm input{width:100%;border:1px solid #dfe5e0;border-radius:10px;padding:9px 11px;font:16px Inter,sans-serif;margin:0 0 7px;color:#141614;background:#fff}",
+    ".atc-fm textarea{display:block;width:100%;min-height:76px;border:1px solid #dfe5e0;border-radius:10px;padding:9px 11px;font:16px/1.4 Inter,sans-serif;margin:0 0 7px;color:#141614;background:#fff;resize:vertical}.atc-fm textarea:focus{outline:0;border-color:#1d7a3a}",
+    ".atc-stap{align-self:flex-start;max-width:88%}.atc-stap .atc-go{padding:11px 20px}",
     ".atc-fm input:focus{outline:0;border-color:#1d7a3a}",
     ".atc-fm .atc-fout{color:#b3261e;font-size:13px;margin:0 0 6px}",
     ".atc-klein{font-size:12.5px;color:#6b746f}",
@@ -117,67 +168,94 @@
     ".atc-gekozen{font-weight:600;font-size:14px;margin:4px 0 8px}",
     ".atc-klein a{color:inherit}",
     ".atc-f{padding:10px 12px 12px;border-top:1px solid #eef1ee;background:#fff}",
-    ".atc-f .atc-chips{margin-bottom:10px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.atc-f .atc-chips button{white-space:nowrap;flex:none}",
-    ".atc-in{display:flex;align-items:center;gap:8px;background:#f3f5f3;border-radius:999px;padding:5px 5px 5px 16px}",
-    ".atc-in input{flex:1;border:0;background:transparent;font:16px Inter,sans-serif;outline:0;min-width:0;color:#141614}",
-    ".atc-in button{width:36px;height:36px;border-radius:50%;border:0;background:#141614;color:#fff;font-size:17px;cursor:pointer;flex:none}",
+    ".atc-in{display:flex;align-items:flex-end;gap:8px;margin:0;background:#fff;border:1.5px solid #c9cfcb;border-radius:24px;padding:4px 4px 4px 16px;transition:border-color .2s}.atc-in:focus-within{border-color:#1d7a3a}",
+    ".atc-in textarea{flex:1;display:block;height:38px;max-height:112px;margin:0;border:0;border-radius:0;background:transparent;font:16px/22px Inter,system-ui,sans-serif;padding:8px 0;outline:0;resize:none;min-width:0;min-height:0;color:#141614;box-shadow:none;overflow:auto;scrollbar-width:none}.atc-in textarea::placeholder{color:#6b746f;opacity:1}",
+    ".atc-in button{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:0;background:#141614;color:#fff;cursor:pointer;flex:none;padding:0}.atc-in button svg{width:18px;height:18px;display:block}",
     ".atc-in button:disabled{opacity:.4}",
+    ".atc-knop{display:flex;align-items:center;gap:10px;margin:0 0 0 auto;padding:5px 18px 5px 5px;border:1px solid rgba(0,0,0,.08);border-radius:99px;background:#fff;color:#141614;font:600 15px/1.2 Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 30px rgba(10,20,14,.16),0 1px 4px rgba(10,20,14,.08);animation:atcin .35s cubic-bezier(.2,.8,.2,1)}.atc-knop:hover{border-color:#1d7a3a}",
     ".atc-dot{display:inline-flex;gap:4px;padding:14px 16px}.atc-dot i{width:6px;height:6px;border-radius:50%;background:#aab3ad;animation:atcd 1.2s infinite}.atc-dot i:nth-child(2){animation-delay:.15s}.atc-dot i:nth-child(3){animation-delay:.3s}",
     "@keyframes atcd{0%,60%,100%{opacity:.3}30%{opacity:1}}",
     "@media (max-width:640px){",
-    ".atc{right:12px;left:12px;bottom:12px}",
-    ".atc-t{width:auto;padding:14px 14px 12px}.atc-t p{margin:10px 0;font-size:14.5px}.atc-t .atc-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.atc-t .atc-chips button{white-space:nowrap;flex:none}",
-    ".atc.vol{left:0;right:0;bottom:0!important;top:0}",
+    ".atc{right:12px;left:12px;bottom:12px}.atc.klein{left:auto}.atc-knop{position:relative;padding:4px}.atc-knop .atc-av{width:50px;height:50px}.atc-knop span{position:absolute;right:-1px;top:-1px;width:20px;height:20px;border-radius:50%;background:#5be07a;border:2px solid #fff;font-size:0}.atc-knop span:after{content:'?';display:block;font:700 12px/16px Inter,system-ui,sans-serif;color:#06210f;text-align:center}",
+    ".atc-t{width:auto;padding:14px}.atc-t p{margin:10px 0}",
+    ".atc.vol{left:0;right:0;bottom:0;top:0}",
     ".atc.vol .atc-p{width:100%;height:100%;max-height:none;border-radius:0;border:0}",
     "}",
-    "@media (prefers-reduced-motion:reduce){.atc-t,.atc-p{transition:none;animation:none}}"
-  ].join("");
+    "@media (prefers-reduced-motion:reduce){.atc-t,.atc-p,.atc-knop{transition:none;animation:none}}"
+  ].join("") + (alg ? ".atc-go,.atc-in button{background:#5be07a;color:#06210f}.atc-go:hover{background:#47d069;color:#06210f}" : "");
   document.head.appendChild(css);
 
   var root = document.createElement("div");
-  root.className = "atc"; root.setAttribute("role", "dialog"); root.setAttribute("aria-label", "Chat met de AI-assistent van Dave");
-  var WIE = '<div class="atc-who"><img class="atc-av" src="' + FOTO + '" alt="Dave van ToolMatch" width="44" height="44">' +
-    '<div><b>Dave · ToolMatch</b><span class="atc-tag"><i>AI</i>Assistent namens Dave</span></div></div>';
-  var hist = [], bezig = false, m = null, inp = null, sendBtn = null, bbVerborgen = false;
+  root.className = "atc";
+  var WIE = '<div class="atc-who"><img class="atc-av" src="' + FOTO + '" alt="' + w("Dave van ToolMatch", "Dave van ToolMatch", "Dave from ToolMatch") + '" width="44" height="44">' +
+    '<div><b>Dave · ToolMatch</b><span class="atc-tag"><i>AI</i>' + w("Assistent namens Dave", "Assistent namens Dave", "Assistant on behalf of Dave") + '</span></div></div>';
+  var SLUIT = '<button class="atc-x" type="button" aria-label="' + w("Sluiten", "Sluiten", "Close") + '">×</button>';
+  var VELD = '<form class="atc-in"><textarea rows="1" maxlength="400" placeholder="' + w("Typ uw vraag", "Typ je vraag", "Type your question") + '" aria-label="' + w("Uw vraag", "Je vraag", "Your question") + '" enterkeyhint="send"></textarea>' +
+    '<button type="submit" aria-label="' + w("Versturen", "Versturen", "Send") + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></button></form>';
+  var OPEN = w(site ? "<b>Heeft u een vraag over dit voorbeeld?</b> U krijgt meteen antwoord." : "<b>Heeft u een vraag?</b> U krijgt meteen antwoord.", "<b>Heb je een vraag?</b> Je krijgt meteen antwoord.", "<b>Got a question?</b> You get an answer straight away.");
+  var hist = (function () { try { return JSON.parse(get(KEYH) || "[]"); } catch (er) { return []; } })(), bezig = false, m = null, inp = null, sendBtn = null, bbVerborgen = false, daveLink = false;
+  var smal = function () { return innerWidth <= 640; };
 
-  // positie boven de bestelbalk
+  // positie boven de bestelbalk; op de telefoon vult het gesprek precies het zichtbare deel (ook met toetsenbord open)
   var bar = function () { return document.querySelector(".atm-bb.op"); };
   var cons = function () { var c = document.getElementById("consent"); return c && !c.hidden && c.getBoundingClientRect().height > 0 && getComputedStyle(c).display !== "none" ? c : null; };
+  var naast = function (c) { return c.getBoundingClientRect().right < innerWidth - 210; }; // kleine knop past naast de cookiemelding
   var plaats = function () {
-    if (root.classList.contains("vol") && innerWidth <= 640) { root.style.bottom = ""; return; }
-    var off = innerWidth <= 640 ? 12 : 24, b = bar(), c = cons(), h = 0;
+    var vol = root.classList.contains("vol") && smal(), vv = window.visualViewport;
+    document.documentElement.style.overflow = vol ? "hidden" : "";
+    root.style.top = vol && vv ? vv.offsetTop + "px" : ""; root.style.height = vol && vv ? vv.height + "px" : "";
+    if (vol) { root.style.bottom = vv ? "auto" : ""; return; }
+    var off = smal() ? 12 : 24, b = bar(), c = cons(), h = 0;
     if (b) h = b.offsetHeight;
-    if (c) h = Math.max(h, innerHeight - c.getBoundingClientRect().top);
+    if (c && !(root.classList.contains("klein") && naast(c))) h = Math.max(h, innerHeight - c.getBoundingClientRect().top);
     root.style.bottom = (h ? h + off : off) + "px";
   };
   setInterval(function () { if (root.parentNode) plaats(); }, 800);
   addEventListener("resize", plaats);
+  if (window.visualViewport) { visualViewport.addEventListener("resize", function () { if (root.parentNode) { plaats(); if (m) m.scrollTop = m.scrollHeight; } }); visualViewport.addEventListener("scroll", function () { if (root.parentNode) plaats(); }); }
+  function erin() { if (!root.parentNode) document.body.appendChild(root); root.style.display = ""; plaats(); }
 
+  // kleine knop: staat er altijd, ook na sluiten
+  function klein() {
+    m = inp = sendBtn = null; root.className = "atc klein"; root.removeAttribute("role"); root.removeAttribute("aria-label");
+    root.innerHTML = '<button class="atc-knop" type="button"><img class="atc-av" src="' + FOTO + '" alt="" width="44" height="44"><span>' + w("Stel een vraag", "Stel een vraag", "Ask a question") + '</span></button>';
+    erin();
+  }
+  // uitnodiging: verschijnt één keer vanzelf, met het vraagveld er al in
   function teaser() {
-    if (get(KEY) === "dicht" || root.parentNode) return;
-    root.className = "atc";
-    root.innerHTML = '<div class="atc-t" tabindex="0">' + WIE + '<button class="atc-x" type="button" aria-label="Sluiten">×</button>' +
-      '<p>' + e(OPEN) + '</p>' +
-      '<div class="atc-chips"><button type="button" data-a="prijs">Wat kost dit?</button><button type="button" data-a="verder">Hoe gaat het verder?</button><button type="button" data-a="bestel">Ik wil bestellen</button></div></div>';
-    document.body.appendChild(root); plaats();
+    if (get(KEY) === "dicht" || root.classList.contains("vol")) return;
+    root.className = "atc"; dialoog();
+    root.innerHTML = '<div class="atc-t">' + WIE + SLUIT + '<p>' + OPEN + '</p>' + VELD + '</div>';
+    erin(); veld(root.querySelector(".atc-in"));
     requestAnimationFrame(function () { requestAnimationFrame(function () { var t = root.querySelector(".atc-t"); if (t) t.classList.add("op"); }); });
-    meet("chat-toon", alg ? "pagina" : site ? "website" : "aitool");
+    put(KEY, "dicht"); // op een volgende pagina niet nog eens vanzelf
+    meet("chat-toon", SOORT);
+  }
+  function dialoog() { root.setAttribute("role", "dialog"); root.setAttribute("aria-label", w("Stel uw vraag aan de AI-assistent van ToolMatch", "Stel je vraag aan de AI-assistent van ToolMatch", "Ask the ToolMatch AI assistant")); }
+  function veld(f) { // meegroeiend veld; Enter verstuurt, Shift+Enter is een nieuwe regel
+    var t = f.querySelector("textarea");
+    t.addEventListener("input", function () { t.style.height = "38px"; if (t.scrollHeight > 40) t.style.height = Math.min(112, t.scrollHeight) + "px"; });
+    t.addEventListener("keydown", function (ev) { if (ev.key === "Enter" && !ev.shiftKey && !ev.isComposing) { ev.preventDefault(); stuur(t); } });
+    f.addEventListener("submit", function (ev) { ev.preventDefault(); stuur(t); });
+    return t;
+  }
+  function stuur(t) {
+    var v = t.value.trim();
+    if (!v) { t.focus(); return; }
+    if (!m) { paneel(true); inp.focus({ preventScroll: true }); }
+    vraag(v);
   }
 
-  function paneel() {
-    root.className = "atc vol";
-    root.innerHTML = '<div class="atc-p"><div class="atc-h">' + WIE + '<button class="atc-x" type="button" aria-label="Sluiten">×</button></div>' +
-      '<div class="atc-m" aria-live="polite"></div>' +
-      '<div class="atc-f"><div class="atc-chips"><button type="button" data-a="prijs">Wat kost dit?</button><button type="button" data-a="bestel">Ik wil bestellen</button><button type="button" data-a="mail">Vraag het Dave</button></div>' +
-      '<form class="atc-in"><input type="text" maxlength="300" placeholder="Typ uw vraag" aria-label="Uw vraag" enterkeyhint="send"><button type="submit" aria-label="Versturen">↑</button></form></div></div>';
-    if (!root.parentNode) document.body.appendChild(root);
-    m = root.querySelector(".atc-m"); inp = root.querySelector(".atc-in input"); sendBtn = root.querySelector(".atc-in button");
-    root.querySelector(".atc-in").addEventListener("submit", function (ev) { ev.preventDefault(); vraag(inp.value); });
-    zeg("sys", "U chat met een AI-assistent. Dave leest mee.");
-    zeg("bot", OPEN);
+  function paneel(metVraag) {
+    root.className = "atc vol"; dialoog(); put(KEY, "dicht");
+    root.innerHTML = '<div class="atc-p"><div class="atc-h">' + WIE + SLUIT + '</div><div class="atc-m" aria-live="polite"></div><div class="atc-f">' + VELD + '</div></div>';
+    erin();
+    m = root.querySelector(".atc-m"); inp = veld(root.querySelector(".atc-in")); sendBtn = root.querySelector(".atc-in button");
+    zeg("sys", w("U chat met een AI-assistent", "Je chat met een AI-assistent", "You are chatting with an AI assistant"));
+    if (hist.length) hist.forEach(function (h) { zeg("ik", h.v); zeg("bot", h.a); });
+    else if (!metVraag) zeg("bot", OPEN.replace(/<\/?b>/g, ""));
     var b = bar(); if (b) { b.classList.remove("op"); bbVerborgen = true; }
-    plaats(); meet("chat-open", alg ? "pagina" : site ? "website" : "aitool");
-    if (innerWidth > 640) setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (er) {} }, 350);
+    plaats(); meet("chat-open", SOORT);
   }
 
   function zeg(soort, tekst) {
@@ -187,91 +265,82 @@
   }
   function blok(html) { var el = document.createElement("div"); el.className = "atc-kaart"; el.innerHTML = html; m.appendChild(el); var v = el.previousSibling; m.scrollTop = Math.max(0, (v && v.className.indexOf("bot") > -1 ? v.offsetTop : el.offsetTop) - 12); return el; }
   function dots() { var el = document.createElement("div"); el.className = "atc-b bot atc-dot"; el.innerHTML = "<i></i><i></i><i></i>"; m.appendChild(el); m.scrollTop = m.scrollHeight; return el; }
+  function ruimOp() { [].forEach.call(m.querySelectorAll(".atc-stap,.atc-m>.atc-bel-klein"), function (x) { x.remove(); }); } // hooguit één knop tegelijk in beeld
+  function onthoud(v, a) { hist.push({ v: v, a: a }); put(KEYH, JSON.stringify(hist.slice(-6))); }
+  function gesprek(n) { return hist.map(function (h) { return "Bezoeker: " + h.v + "\nAssistent: " + h.a; }).join("\n").slice(-n); }
 
-  function sluit() {
-    put(KEY, "dicht"); meet("chat-dicht", root.classList.contains("vol") ? "na-open" : "uitnodiging");
-    root.remove();
-    if (bbVerborgen) { var b = document.querySelector(".atm-bb"); if (b && get("atm-bb-dicht") !== "1") b.classList.add("op"); }
+  function terug() { // gesprek dicht, bestelbalk weer zichtbaar
+    klein();
+    if (bbVerborgen) { bbVerborgen = false; var b = document.querySelector(".atm-bb"); if (b && get("atm-bb-dicht") !== "1") b.classList.add("op"); plaats(); }
   }
+  function sluit() { put(KEY, "dicht"); meet("chat-dicht", root.classList.contains("vol") ? "na-open" : "uitnodiging"); terug(); }
 
-  // vaste antwoorden (betrouwbaar, geen AI nodig)
-  function prijs() {
-    // verbetervraag 19-12: op voorbeeldpagina's hetzelfde aanbod als de balk en de mail (Startaanbod 2027), niet de losse webshopprijzen
-    if (site && document.querySelector(".atm-bb a.k")) return blok((window.__atmOud ? '<div><b>Start 2027 goed:</b> de eerste drie maanden betaalt u niets. Daarna per maand, excl. btw, maandelijks opzegbaar:</div>' : '<div>Per maand, excl. btw, maandelijks opzegbaar. Per jaar krijgt u er drie maanden gratis bij.</div>') +
-      '<div class="atc-pak on"><div><b>Website Compleet</b><small>deze site live, hosting en onderhoud erbij</small></div><span>€49 per maand</span></div>' +
-      '<div class="atc-pak"><div><b>Website + AI-assistent</b><small>beantwoordt vragen, ook \'s avonds</small></div><span>€79 per maand</span></div>' +
-      '<div class="atc-klein">Uw domein en mail houdt u. Uw oude hosting kunt u opzeggen.</div>' +
-      '<button type="button" class="atc-go" data-a="bestel">Ja, zet hem live</button>');
-    if (site) return blok('<div>Vaste prijzen, excl. btw.</div>' +
-      '<div class="atc-pak on"><div><b>Website Compleet</b><small>alle teksten en foto\'s door ons</small></div><span>€49 per maand, hosting inbegrepen</span></div>' +
-      '<div class="atc-pak"><div><b>Website + AI-assistent</b><small>beantwoordt vragen, ook \'s avonds</small></div><span>€79 per maand</span></div>' +
-      '<div class="atc-klein">Maandelijks opzegbaar. Per jaar krijgt u er drie maanden gratis bij.</div>' +
-      '<button type="button" class="atc-go" data-a="bestel">Ik wil bestellen</button>');
-    return blok('<div>Eerst een gratis demo, daarna één vaste prijs. Excl. btw.</div>' +
-      '<div class="atc-pak"><div><b>Start</b><small>één tool voor één taak</small></div><span>€99 p/m</span></div>' +
-      '<div class="atc-pak on"><div><b>Pro</b><em>Aanbevolen</em><small>chatbot of koppeling</small></div><span>€249 p/m</span></div>' +
-      '<div class="atc-pak"><div><b>Ultra</b><small>meerdere taken en koppelingen</small></div><span>vanaf €590 per maand</span></div>' +
-      '<div class="atc-klein">Per jaar betalen is voordeliger.</div>' +
-      '<button type="button" class="atc-go" data-a="bestel">Ik wil bestellen</button>');
-  }
-  // verbetervraag 19-12: "Ik wil bestellen" op een voorbeeldpagina opent het Ja-formulier van de balk (startaanbod), niet de betaalde checkout
+  // voorbeeldpagina: "bestellen" opent het Ja-formulier van de balk (zelfde aanbod als in de mail)
   function naarJa() {
     var k = document.querySelector(".atm-bb a.k"), b = document.querySelector(".atm-bb");
     if (!k || !b) return false;
-    meet("chat-bestel-ja", "website"); root.remove();
+    meet("chat-bestel-ja", "website"); klein(); bbVerborgen = false;
     b.classList.add("op"); document.body.classList.add("atm-bb-pad"); k.click(); return true;
   }
-  window.__atmVraagDave = function () { meet("chat-vraag-balk", "website"); paneel(); actie("mail"); };
-  function bestel(direct) {
-    meet("chat-bestel-kaart", site ? "website" : "aitool");
-    if (site && direct) { meet("chat-bestel-klik", "website"); location.href = bestelLink; return; }
-    if (site) {
-      zeg("bot", "Mooi! U rondt af op de bestelpagina, in dit tabblad. Daar kiest u of u per maand of per jaar betaalt.");
-      blok('<a class="atc-go" href="' + e(bestelLink) + '" data-a="naar-bestel">Bestellen</a>' );
-      return;
-    }
-    zeg("bot", "Mooi! Kies een pakket. U krijgt eerst binnen 48 uur een gratis demo met uw eigen voorbeelden; u betaalt pas na akkoord.");
-    var k = blok('<button type="button" class="atc-pak" data-p="Start"><div><b>Start</b><small>één tool voor één taak</small></div><span>€99 p/m</span></button>' +
-      '<button type="button" class="atc-pak on" data-p="Pro"><div><b>Pro</b><em>Aanbevolen</em><small>chatbot of koppeling</small></div><span>€249 p/m</span></button>' +
-      '<button type="button" class="atc-pak" data-p="Ultra"><div><b>Ultra</b><small>meerdere taken en koppelingen</small></div><span>vanaf €590 per maand</span></button>' +
-      formHtml("Vraag de demo aan"));
-    var gekozen = "Pro";
-    [].forEach.call(k.querySelectorAll(".atc-pak"), function (b) {
-      b.addEventListener("click", function () { gekozen = b.getAttribute("data-p"); [].forEach.call(k.querySelectorAll(".atc-pak"), function (x) { x.classList.toggle("on", x === b); }); });
-    });
-    koppelForm(k, function () { return { pakket: gekozen, soort: "demo" }; });
+  window.__atmVraagDave = function () { meet("chat-vraag-balk", "website"); paneel(true); mailDave(""); };
+
+  // ---------- formulieren in het gesprek
+  var INP = function (n, type, auto, ph, plicht) { return '<input name="' + n + '" type="' + type + '"' + (auto ? ' autocomplete="' + auto + '"' : "") + ' placeholder="' + ph + '" aria-label="' + ph + '"' + (plicht ? " required" : "") + ">"; };
+  var NAAM = INP("naam", "text", "name", w("Uw naam", "Je naam", "Your name"), 1), MAIL = INP("email", "email", "email", w("E-mailadres", "E-mailadres", "Email address"), 1);
+  var VAL = '<input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px" aria-hidden="true">';
+  function vak(n, ph) { return '<textarea name="' + n + '" rows="3" maxlength="600" placeholder="' + ph + '" aria-label="' + ph + '"></textarea>'; }
+  function rond(velden, knop, doel) {
+    return '<form class="atc-fm" novalidate>' + velden + VAL + '<p class="atc-fout" hidden></p><button type="submit" class="atc-go">' + knop + '</button>' +
+      '<div class="atc-klein" style="margin-top:8px">' + doel + ' <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></div></form>';
   }
-  // vraag aan Dave per mail (Dave 11-12: bellen heeft niet zijn voorkeur): naam + e-mail + vraag, Dave antwoordt per mail binnen één werkdag
-  function mailDave(v, belWens) {
-    zeg("bot", belWens ? "Dave beantwoordt uw vraag graag zelf, per mail binnen één werkdag. Wilt u toch liever bellen, zet dan uw nummer erbij." : "Dave beantwoordt uw vraag graag zelf, per mail binnen één werkdag.");
-    var k = blok('<form class="atc-fm" novalidate><input name="naam" autocomplete="name" placeholder="Uw naam" required>' +
-      '<input name="email" type="email" autocomplete="email" placeholder="E-mailadres" required>' +
-      (belWens ? '<input name="telefoon" type="tel" autocomplete="tel" placeholder="Telefoonnummer (mag leeg)">' : '') +
-      '<textarea name="vraag" rows="3" maxlength="600" placeholder="Uw vraag" style="width:100%;border:1px solid #dfe5e0;border-radius:10px;padding:9px 11px;font:16px Inter,sans-serif;margin:0 0 7px;resize:vertical"></textarea>' +
-      '<input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px" aria-hidden="true">' +
-      '<p class="atc-fout" hidden></p><button type="submit" class="atc-go">Verstuur naar Dave</button>' +
-      '<div class="atc-klein" style="margin-top:6px">We gebruiken dit alleen om uw vraag te beantwoorden. <a href="/privacy.html">Privacy</a></div></form>' +
-      (alg ? '' : '<button type="button" class="atc-bel-klein" data-a="bel">Liever bellen? Plan een belafspraak</button>'));
-    meet("chat-mail", "open");
-    var f = k.querySelector("form"), fout = f.querySelector(".atc-fout"), go = f.querySelector(".atc-go");
-    f.querySelector("[name=vraag]").value = String(v || "").slice(0, 600);
+  function lees(f) { var d = {}; [].forEach.call(f.elements, function (x) { if (x.name) d[x.name] = x.value.trim(); }); return d; }
+  var mailOk = function (s) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s || ""); };
+  var voor = function (s) { return s.split(" ")[0]; };
+  function verstuur(d, pakket, taak, goed, fout) {
+    var g = gesprek(1500);
+    fetch(KT + "aanvraag", { method: "POST", credentials: "omit", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({
+      naam: d.naam, bedrijf: d.bedrijf || naam || (d.email.split("@")[1] || slug), email: d.email, telefoon: d.telefoon || "", website: d.website, software: "",
+      branche: (as && !alg && as.getAttribute("data-b")) || (site || paginaThema === "site" ? "website" : "aitool"), pakket: pakket + " (chat)",
+      taak: (test ? "[TEST] " : "") + (en ? "[EN] " : "") + taak + " (via chat op toolmatch.nl" + pad + (utm ? ", bron " + utm.slice(0, 30) : "") + ")" + (g ? "\n\nGesprek:\n" + g : "")
+    }) }).then(function (r) { if (!r.ok) throw new Error(r.status); }).then(goed).catch(fout);
+  }
+  function koppelForm(k, soort, goedTekst) {
+    var f = k.querySelector("form"), fout = f.querySelector(".atc-fout"), go = f.querySelector(".atc-go"), knop = go.textContent;
     f.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      var d = {}; [].forEach.call(f.elements, function (x) { if (x.name) d[x.name] = x.value.trim(); });
-      if (!d.naam || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email) || d.vraag.length < 3) { fout.textContent = "Vul uw naam, e-mailadres en vraag in."; fout.hidden = false; return; }
-      fout.hidden = true; go.disabled = true; go.textContent = "Versturen...";
-      var gesprek = hist.map(function (h) { return "Bezoeker: " + h.v + "\nAssistent: " + h.a; }).join("\n").slice(-1500);
-      var body = {
-        naam: d.naam, bedrijf: naam || slug, email: d.email, telefoon: d.telefoon || "", website: d.website,
-        branche: (as && as.getAttribute("data-b")) || (site ? "website" : "aitool"), pakket: "Vraag aan Dave (chat)",
-        taak: (test ? "[TEST] " : "") + "Vraag via chat op toolmatch.nl" + location.pathname + (utm ? " (bron " + utm.slice(0, 30) + ")" : "") + ": " + d.vraag + (gesprek ? "\n\nGesprek:\n" + gesprek : ""),
-        software: ""
-      };
-      fetch(KT + "aanvraag", { method: "POST", credentials: "omit", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(body) })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); })
-        .then(function () { meet("chat-mail", "verstuurd"); k.remove(); zeg("bot", "Dank u wel, " + d.naam.split(" ")[0] + ". Dave mailt u binnen één werkdag op " + d.email + "."); })
-        .catch(function () { fout.textContent = "Versturen lukte niet. Mail uw vraag gerust naar info@toolmatch.nl."; fout.hidden = false; go.disabled = false; go.textContent = "Opnieuw proberen"; meet("chat-mislukt", "mail"); });
+      var d = lees(f), mis = !d.naam || !mailOk(d.email) || (soort === "bel" && d.telefoon.replace(/\D/g, "").length < 9) || ("vraag" in d && d.vraag.length < 3) || ("bedrijf" in d && d.bedrijf.length < 2);
+      if (mis) { fout.textContent = soort === "bel" ? "Vul uw naam, telefoonnummer en e-mailadres in." : w("Vul alle velden in, met een geldig e-mailadres.", "Vul alle velden in, met een geldig e-mailadres.", "Please fill in every field, with a valid email address."); fout.hidden = false; return; }
+      fout.hidden = true; go.disabled = true; go.textContent = w("Versturen...", "Versturen...", "Sending...");
+      var wat = { bel: ["Terugbellen", "Terugbelverzoek"], vraag: ["Vraag aan Dave", "Vraag: " + d.vraag], site: ["Website", "Wil een website: " + d.bedrijf], tool: ["Demo tool op maat", "Wil een demo: " + d.vraag] }[soort];
+      verstuur(d, wat[0], wat[1], function () {
+        meet({ bel: "chat-terugbel", vraag: "chat-mail", site: "chat-aanvraag", tool: "chat-aanvraag" }[soort], soort === "vraag" ? "verstuurd" : soort);
+        k.remove(); zeg("bot", goedTekst(d));
+      }, function () {
+        fout.innerHTML = w("Versturen lukte niet. Mail naar", "Versturen lukte niet. Mail naar", "Sending failed. Please email") + ' <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>.'; fout.hidden = false; go.disabled = false; go.textContent = knop; meet("chat-mislukt", soort);
+      });
     });
+    var n = f.querySelector("input"); if (!smal()) setTimeout(function () { try { n.focus({ preventScroll: true }); } catch (er) {} }, 60);
+  }
+  // vraag aan Dave per mail (Dave 11-12: bellen heeft niet zijn voorkeur); Dave antwoordt binnen één werkdag
+  function mailDave(v, belWens) {
+    ruimOp();
+    zeg("bot", w("Dave beantwoordt uw vraag zelf, per mail binnen één werkdag." + (belWens ? " Belt u liever? Zet dan uw nummer erbij." : ""), "Dave beantwoordt je vraag zelf, per mail binnen één werkdag." + (belWens ? " Bel je liever? Zet dan je nummer in je vraag." : ""), "Dave answers your question himself, by email within one working day." + (belWens ? " Prefer a call? Add your number to your question." : "")));
+    var k = blok(rond(NAAM + MAIL + vak("vraag", w("Uw vraag", "Je vraag", "Your question")), w("Verstuur naar Dave", "Verstuur naar Dave", "Send to Dave"), w("We gebruiken dit en dit gesprek alleen om uw vraag te beantwoorden.", "We gebruiken dit en dit gesprek alleen om je vraag te beantwoorden.", "We only use this and this chat to answer your question.")) +
+      (alg ? "" : '<button type="button" class="atc-bel-klein" data-a="bel">Liever bellen? Plan een belafspraak</button>'));
+    k.querySelector("[name=vraag]").value = String(v || "").slice(0, 600); meet("chat-mail", "open"); daveLink = true;
+    koppelForm(k, "vraag", function (d) { return w("Dank u wel, " + voor(d.naam) + ". Dave mailt u binnen één werkdag op " + d.email + ".", "Dank je, " + voor(d.naam) + ". Dave mailt je binnen één werkdag op " + d.email + ".", "Thank you, " + voor(d.naam) + ". Dave will email you at " + d.email + " within one working day."); });
+  }
+  function aanvraag(soort) {
+    if (soort === "ja") { if (naarJa()) return; return mailDave("Ik wil deze site live."); }
+    ruimOp(); meet("chat-bestel-kaart", soort);
+    var s = soort === "site";
+    zeg("bot", s ? w("", "Goed plan. Vertel kort wat voor bedrijf je hebt. Je ziet eerst gratis een voorbeeld, daarna beslis je.", "Good plan. Tell us briefly what kind of business you have. You see a free example first, then you decide.") :
+      w("Welke taak kost u te veel tijd? Binnen 48 uur heeft u een gratis demo met uw eigen voorbeeld.", "Welke taak kost je te veel tijd? Binnen 48 uur heb je een gratis demo met je eigen voorbeeld.", "Which task takes up too much of your time? You get a free demo with your own example within 48 hours."));
+    var k = blok(rond(NAAM + MAIL + (s ? INP("bedrijf", "text", "", w("", "Je webadres of je bedrijf", "Your web address or business"), 1) : vak("vraag", w("Bijvoorbeeld: offertes uitwerken na een klantbezoek", "Bijvoorbeeld: offertes uitwerken na een klantbezoek", "For example: writing quotes after a customer visit"))),
+      s ? w("", "Vraag je website aan", "Get your website") : w("Vraag een gratis demo aan", "Vraag een gratis demo aan", "Request a free demo"),
+      w("We gebruiken dit en dit gesprek alleen voor uw aanvraag.", "We gebruiken dit en dit gesprek alleen voor je aanvraag.", "We only use this and this chat for your request.")));
+    koppelForm(k, soort, function (d) { return s ? w("", "Dank je, " + voor(d.naam) + ". Dave mailt je binnen één werkdag op " + d.email + ".", "Thank you, " + voor(d.naam) + ". Dave will email you at " + d.email + " within one working day.") :
+      w("Dank u wel, " + voor(d.naam) + ". Binnen 48 uur heeft u uw demo, per mail op " + d.email + ".", "Dank je, " + voor(d.naam) + ". Binnen 48 uur heb je je demo, per mail op " + d.email + ".", "Thank you, " + voor(d.naam) + ". You'll have your demo within 48 hours, by email at " + d.email + "."); });
   }
   // belafspraak: klant kiest zelf dag + tijd (vrije momenten van meten.aitoolmatch.nl/bel), afspraak komt in Daves agenda
   var DAGN = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"], MAANDN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
@@ -292,7 +361,7 @@
   function terugbelForm() {
     zeg("bot", "Dave belt u graag zelf. Laat uw gegevens achter, dan neemt hij binnen één werkdag contact op.");
     var k = blok(formHtml("Bel mij terug", true));
-    koppelForm(k, function () { return { pakket: "terugbellen", soort: "bel" }; });
+    koppelForm(k, "bel");
   }
   function planner(j, melding) {
     var dag = j.dagen[0], tijd = "";
@@ -344,123 +413,130 @@
         .catch(function () { fout.textContent = "Vastleggen lukte niet. Probeer het zo nog eens, of mail naar info@toolmatch.nl."; fout.hidden = false; go.disabled = false; go.textContent = "Opnieuw proberen"; meet("chat-mislukt", "belafspraak"); });
     });
   }
-  function formHtml(knop, telVerplicht) {
-    return '<form class="atc-fm" novalidate><input name="naam" autocomplete="name" placeholder="Uw naam" required>' +
-      '<input name="telefoon" type="tel" autocomplete="tel" placeholder="Telefoonnummer' + (telVerplicht ? "" : " (mag leeg)") + '"' + (telVerplicht ? " required" : "") + '>' +
-      '<input name="email" type="email" autocomplete="email" placeholder="E-mailadres" required>' +
-      '<input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px" aria-hidden="true">' +
-      '<p class="atc-fout" hidden></p><button type="submit" class="atc-go">' + knop + '</button>' +
-      '<div class="atc-klein" style="margin-top:6px">We gebruiken dit alleen om contact op te nemen. <a href="/privacy.html">Privacy</a></div></form>';
-  }
-  function koppelForm(k, extra) {
-    var f = k.querySelector("form"), fout = f.querySelector(".atc-fout"), go = f.querySelector(".atc-go");
-    f.addEventListener("submit", function (ev) {
-      ev.preventDefault();
-      var d = {}; [].forEach.call(f.elements, function (x) { if (x.name) d[x.name] = x.value.trim(); });
-      var x = extra();
-      if (!d.naam || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email) || (x.soort === "bel" && d.telefoon.replace(/\D/g, "").length < 9)) {
-        fout.textContent = x.soort === "bel" ? "Vul uw naam, telefoonnummer en e-mailadres in." : "Vul uw naam en e-mailadres in."; fout.hidden = false; return;
-      }
-      fout.hidden = true; go.disabled = true; go.textContent = "Versturen...";
-      var gesprek = hist.map(function (h) { return "Bezoeker: " + h.v + "\nAssistent: " + h.a; }).join("\n").slice(-1800);
-      var body = {
-        naam: d.naam, bedrijf: naam || slug, email: d.email, telefoon: d.telefoon, website: d.website,
-        branche: (as && as.getAttribute("data-b")) || (site ? "website" : "aitool"),
-        pakket: (x.soort === "bel" ? "Terugbellen" : x.pakket) + " (chat)",
-        taak: (test ? "[TEST] " : "") + (x.soort === "bel" ? "Terugbelverzoek" : "Demo-aanvraag " + x.pakket) + " via chat op toolmatch.nl" + location.pathname + (utm ? " (bron " + utm.slice(0, 30) + ")" : "") + (gesprek ? "\n\nGesprek:\n" + gesprek : ""),
-        software: ""
-      };
-      fetch(KT + "aanvraag", { method: "POST", credentials: "omit", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(body) })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); })
-        .then(function () {
-          meet(x.soort === "bel" ? "chat-terugbel" : "chat-aanvraag", x.soort === "bel" ? "" : x.pakket.toLowerCase());
-          k.remove();
-          zeg("bot", x.soort === "bel" ?
-            "Dank u wel, " + d.naam.split(" ")[0] + ". Dave belt u binnen één werkdag." :
-            "Dank u wel, " + d.naam.split(" ")[0] + ". Uw aanvraag voor " + x.pakket + " is binnen. Binnen 48 uur heeft u uw demo, per mail op " + d.email + ".");
-        })
-        .catch(function () { fout.textContent = "Versturen lukte niet. Probeer het zo nog eens, of mail naar info@toolmatch.nl."; fout.hidden = false; go.disabled = false; go.textContent = "Opnieuw proberen"; meet("chat-mislukt", "aanvraag"); });
-    });
+  function formHtml(knop) { // belafspraak (alleen voorbeeldpagina's)
+    return rond(NAAM + INP("telefoon", "tel", "tel", "Telefoonnummer", 1) + MAIL, knop, "We gebruiken dit alleen om contact op te nemen.");
   }
 
-  var BESTEL = /\b(bestel|bestellen|afnemen|aanschaffen|kopen|aanmelden)\b/i;
-  var BEL = /\b(bel|bellen|terugbellen|telefonisch)\b/i;
+  // ---------- vraag en antwoord
+  var BEL = /\b(bel|bellen|terugbellen|telefonisch|spreken|call me|speak to|talk to)\b/i, NUMMER = /\b(wat is|hebben jullie|heb je|heeft u|what is|what's|do you have).{0,24}(telefoonnummer|06|phone number)/i;
+  function invoer(t) {
+    var vorige = hist.length ? hist[hist.length - 1].v : "", ts = themas(t);
+    if (!ts.length && t.length < 60) ts = themas(vorige); // korte vervolgvraag: onderwerp van de vorige vraag
+    if (!ts.length) ts = [paginaThema];
+    var vr = "\n\n" + (en ? "Visitor's question: " : "Vraag van de bezoeker: ") + t + (en ? "\n(Write real prices such as $49, never square brackets or fill-in fields. Answer only what is asked, without sales talk.)" : alg ? "\n(De bezoeker gebruikt je en jij. Antwoord met je, jij en jouw, niet met u.)" : "");
+    var h = hist.slice(-2).map(function (x) { return (en ? "Visitor: " : "Bezoeker: ") + x.v.slice(0, 140) + (en ? "\nAssistant: " : "\nAssistent: ") + x.a.slice(0, 220); }).join("\n");
+    if (h) h = "\n\n" + (en ? "Earlier messages:\n" : "Eerdere berichten:\n") + h;
+    // eerst de kennis bij de vraag, dan die van de pagina zelf als er nog plek is, dan het vorige bericht
+    if (ts.indexOf(paginaThema) < 0) ts.push(paginaThema);
+    var ruimte = 2780 - vr.length, d = KEN.basis;
+    ts.forEach(function (x) { if (KEN[x] && d.length + KEN[x].length < ruimte - Math.min(h.length, 260)) d += "\n" + KEN[x]; });
+    if (d.length + h.length > ruimte) h = h.slice(0, Math.max(0, ruimte - d.length));
+    return (d.slice(0, ruimte) + h + vr);
+  }
+  // de AI antwoordt meestal in 1 à 2 s, maar soms pas na 20 s: na 5 s vragen we het nog een keer en telt het eerste antwoord
+  function haal(body) {
+    return new Promise(function (ja, nee) {
+      var open = 0, klaar = false, een = function () {
+        open++;
+        fetch(API, { method: "POST", credentials: "omit", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).then(function (r) { return r.json(); })
+          .then(function (r) { if (r && (r.ok || r.fout === "limiet" || r.fout === "onderwerp")) { klaar = true; clearTimeout(t2); ja(r); } else throw new Error("fout"); })
+          .catch(function (er) { if (!--open && !klaar) { klaar = true; clearTimeout(t2); nee(er); } });
+      };
+      var t2 = setTimeout(function () { if (!klaar) een(); }, 5000);
+      setTimeout(function () { if (!klaar) { klaar = true; nee(new Error("timeout")); } }, 30000);
+      een();
+    });
+  }
   function vraag(t) {
-    t = String(t || "").trim().slice(0, 300);
+    t = String(t || "").trim().slice(0, 400);
     if (!t || bezig) return;
-    inp.value = ""; zeg("ik", t);
-    meet("chat-vraag", String(hist.length + 1));
-    if (BESTEL.test(t) && !/\?/.test(t)) { hist.push({ v: t, a: "(bestelkaart getoond)" }); return bestel(); }
-    if (BEL.test(t) && /\b(mij|me|ons)\b/i.test(t)) { if (alg) { hist.push({ v: t, a: "(vraag aan Dave getoond)" }); return mailDave(t); } hist.push({ v: t, a: "(belafspraak-planner getoond)" }); return bel(); }
-    if (/garantie|geld terug|geld-terug|niet goed,? geld/i.test(t)) { zeg("bot", GARANTIE); hist.push({ v: t, a: GARANTIE }); return; }
+    inp.value = ""; inp.style.height = "38px"; ruimOp(); zeg("ik", t);
+    var ts = themas(t);
+    meet("chat-vraag", ts[0] || (BESTEL.test(t) ? "bestellen" : PRIJS.test(t) ? "prijs" : "overig"));
+    // wie zegt dat hij wil bestellen, krijgt meteen het formulier
+    if (/^(ja|yes|ik wil|ik zou|graag|i want|i'd like)\b/i.test(t) && BESTEL.test(t) && !/\?/.test(t)) {
+      var th = ts.filter(function (x) { return KNOP[x] || x === "site"; })[0] || paginaThema;
+      onthoud(t, "(formulier getoond)");
+      if (!alg) return aanvraag(site ? "ja" : "tool");
+      return th === "site" ? aanvraag("site") : th === "tool" ? aanvraag("tool") : mailDave(t);
+    }
+    if (NUMMER.test(t) || BEL.test(t) && /\b(mij|me|ons|dave|jullie|iemand|you|someone)\b/i.test(t) && ts.indexOf("telefoon") < 0) { onthoud(t, "(formulier getoond)"); return alg ? mailDave(t, true) : bel(); }
+    if (/garantie|geld terug|geld-terug|niet goed,? geld|money.?back|refund|guarantee/i.test(t)) { onthoud(t, GARANTIE); zeg("bot", GARANTIE); return; }
     bezig = true; sendBtn.disabled = true;
-    var d = dots();
-    var h = hist.slice(-2).map(function (x) { return "Bezoeker: " + x.v.slice(0, 160) + "\nAssistent: " + x.a.slice(0, 260); }).join("\n");
-    var staart = (h ? "\n\nEerdere berichten:\n" + h : "") + "\n\nVraag van de bezoeker: " + t;
-    var invoer = (CTX.slice(0, Math.max(1200, 2750 - staart.length)) + staart).slice(0, 2780);
-    var ctl = window.AbortController ? new AbortController() : null, tm = setTimeout(function () { if (ctl) ctl.abort(); }, 30000);
-    fetch(API, { method: "POST", credentials: "omit", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ modus: "chat", invoer: invoer, pagina: location.pathname, bron: ("chat-" + utm).slice(0, 60), test: test ? 1 : 0, branche: "chat-popup" }), signal: ctl ? ctl.signal : undefined })
-      .then(function (r) { return r.json(); })
+    var d = dots(), body = { modus: "chat", invoer: invoer(t), pagina: pad, bron: ("chat-" + utm).slice(0, 60), test: test ? 1 : 0, branche: "chat-popup" };
+    if (en) body.taal = "en";
+    var tm = setTimeout(function () { if (d.parentNode) { d.className = "atc-b bot"; d.textContent = w("Een moment, ik zoek het op.", "Een moment, ik zoek het op.", "One moment, I'm looking it up."); } }, 6000);
+    haal(body)
       .then(function (r) {
-        d.remove();
-        if (r && r.ok && r.tekst) { var a = String(r.tekst).replace(/\*\*/g, "").trim(); antwoord(a); hist.push({ v: t, a: a }); return; }
-        if (r && r.fout === "limiet") { zeg("bot", "Ik kan even geen nieuwe vragen aannemen. Dave helpt u graag zelf verder."); meet("chat-mislukt", "limiet"); return mailDave(t); }
+        if (d.parentNode) d.remove();
+        if (!m) { if (r && r.ok && r.tekst) onthoud(t, schoon(r.tekst, t).tekst); return; } // intussen gesloten: antwoord staat klaar bij heropenen
+        if (r && r.ok && r.tekst) {
+          if (!/\[(?!(company )?name\]|naam)[^\]]*\]/i.test(r.tekst)) return antwoord(t, String(r.tekst));
+          d = dots();
+          return haal(body).then(function (r2) { if (d.parentNode) d.remove(); if (m) antwoord(t, String((r2 && r2.ok && r2.tekst) || r.tekst)); }); // invulvelden: nog één keer proberen
+        }
+        if (r && r.fout === "limiet") { meet("chat-mislukt", "limiet"); return mailDave(t); }
+        if (r && r.fout === "onderwerp") return antwoord(t, "");
         throw new Error("fout");
       })
       .catch(function (er) {
         if (d.parentNode) d.remove();
-        meet("chat-mislukt", er && er.name === "AbortError" ? "timeout" : "netwerk");
-        zeg("bot", "Dat lukt me nu even niet. Dave beantwoordt uw vraag graag zelf.");
-        mailDave(t);
+        meet("chat-mislukt", er && er.message === "timeout" ? "timeout" : "netwerk");
+        if (m) { zeg("bot", w("Het lukt me nu even niet om te antwoorden.", "Het lukt me nu even niet om te antwoorden.", "I can't answer right now.")); mailDave(t); }
       })
-      .then(function () { clearTimeout(tm); bezig = false; sendBtn.disabled = false; });
+      .then(function () { clearTimeout(tm); bezig = false; if (sendBtn) sendBtn.disabled = false; });
   }
 
-  // AI-antwoord tonen; zinnen die naar een knop verwijzen ("via de knop Bel mij terug") worden een echte knop onder het antwoord
-  function antwoord(a) {
-    var zinnen = a.match(/[^.!?]+[.!?]*/g) || [a], rest = [], bel = false, best = false;
-    zinnen.forEach(function (z) {
-      if (/bel mij terug|belafspraak|vraag het dave/i.test(z)) { bel = true; return; }
-      if (/knop ik wil bestellen|via de knop ik wil/i.test(z)) { best = true; return; }
-      if (/(heeft u|hebt u) (verder )?(nog )?(andere )?vragen/i.test(z)) return;
-      rest.push(z.trim());
-    });
-    var tekst = rest.join(" ").trim();
-    if (tekst.length < 40) tekst = bel ? (tekst ? tekst + " " : "") + "Dave komt hier graag zelf op terug." : a;
-    zeg("bot", tekst);
-    if (bel || best) blok((best ? '<button type="button" class="atc-go" data-a="bestel">Ik wil bestellen</button>' : "") +
-      (bel ? '<button type="button" class="atc-go' + (best ? ' atc-licht' : '') + '" data-a="mail">Stel uw vraag aan Dave</button>' : ""));
+  // antwoord opschonen; weet de AI het niet, dan een eerlijke vaste zin met de weg naar Dave
+  var WEETNIET = w("Dat weet ik niet zeker. Dave wel: stuur hem uw vraag, dan heeft u binnen één werkdag antwoord.", "Dat weet ik niet zeker. Dave wel: stuur hem je vraag, dan heb je binnen één werkdag antwoord.", "I'm not sure about that. Send Dave your question and you'll hear back within one working day.");
+  var BUITEN = w("Daar kan ik u niet mee helpen. Ik beantwoord vragen over websites en AI-tools van ToolMatch.", "Daar kan ik je niet mee helpen. Ik beantwoord vragen over websites en AI-tools van ToolMatch.", "I can't help with that. I answer questions about websites and AI tools from ToolMatch.");
+  function schoon(a, t) {
+    var onb = false, buiten = false, rest = String(a).replace(/\*\*/g, "").replace(/(\d[\d.]*(?:,\d\d)?) euro\b/g, "€$1").replace(/\s*\((de bezoeker|antwoord met|write real)[^)]*\)/gi, "").replace(/\[company name\]|\[naam bedrijf\]|\[bedrijf\]/gi, "ToolMatch").replace(/\[name\]|\[naam\]/gi, "Dave").trim().replace(/([.!?])\s+/g, "$1\u0001").split("\u0001").filter(function (z) {
+      if (/\[[^\]]*\]/.test(z)) { onb = true; return false; } // invulveld in plaats van een antwoord: nooit tonen
+      if (/weet ik (het )?niet( zeker)?|niet (met )?zeker|contact op(nemen)? (via|met)|neem .{0,20}contact op|contact us|(komt|kom) (hier|daar|er)?.{0,40}op terug|persoonlijk op terug|staat niet in|not sure about that|get back to you|contactpagina|contact page/i.test(z)) { onb = true; return false; }
+      if (/alleen vragen|only answer questions|only help with questions/i.test(z)) { buiten = true; return false; }
+      return !/(heb je|heeft u|hebt u|do you have) (verder )?(nog )?(andere |any )?(other )?(vragen|questions)|laat het (me|ons|gerust) weten|let me know if|(any|have) (further|other|more) questions|for more (details|information)/i.test(z);
+    }).join(" ").trim();
+    if (rest.length >= 40) return { tekst: rest, onbekend: false };
+    if (rest.length >= 12 && !onb) return { tekst: rest, onbekend: false };
+    return buiten && !onb && !themas(t).length && !PRIJS.test(t) ? { tekst: BUITEN, onbekend: false } : { tekst: WEETNIET, onbekend: true };
   }
-
-  function actie(a) {
-    if (a === "prijs") { zeg("ik", "Wat kost dit?"); meet("chat-chip", "prijs"); return prijs(); }
-    if (a === "verder") { zeg("ik", "Hoe gaat het verder?"); meet("chat-chip", "verder"); zeg("bot", VERDER); return; }
-    if (a === "bestel") { if (site && naarJa()) return; if (site) return bestel(true); zeg("ik", "Ik wil bestellen"); return bestel(); }
-    if (a === "bel") { if (alg) return actie("mail"); zeg("ik", "Plan een belafspraak"); meet("chat-chip", "bel"); return bel(); }
-    if (a === "mail") { zeg("ik", "Vraag het Dave"); meet("chat-chip", "mail"); var lv = hist.length ? hist[hist.length - 1].v : ""; return mailDave(lv); }
+  function antwoord(t, a) {
+    var s = schoon(a, t), b = s.onbekend ? null : knopVoor(t);
+    onthoud(t, s.tekst); zeg("bot", s.tekst);
+    var html = "";
+    if (s.onbekend) { html = '<button type="button" class="atc-go" data-a="mail">' + w("Stuur uw vraag naar Dave", "Stuur je vraag naar Dave", "Send your question to Dave") + "</button>"; meet("chat-weetniet", themas(t)[0] || "overig"); }
+    else if (b) html = b.h ? '<a class="atc-go" href="' + b.h + '" data-n="' + b.n + '">' + b.t + "</a>" : '<button type="button" class="atc-go" data-f="' + b.f + '" data-n="' + b.n + '">' + b.t + "</button>";
+    if (html) { var k = document.createElement("div"); k.className = "atc-stap"; k.innerHTML = html; m.appendChild(k); }
+    if (!s.onbekend && !daveLink) { daveLink = true; var l = document.createElement("button"); l.type = "button"; l.className = "atc-bel-klein"; l.setAttribute("data-a", "mail"); l.textContent = w("Liever antwoord van Dave zelf?", "Liever antwoord van Dave zelf?", "Rather hear from Dave himself?"); m.appendChild(l); }
+    m.scrollTop = m.scrollHeight;
   }
 
   root.addEventListener("click", function (ev) {
-    var t = ev.target;
-    if (t.closest(".atc-x")) { ev.stopPropagation(); return sluit(); }
-    if (t.closest("[data-a='naar-bestel']")) { meet("chat-bestel-klik", "website"); return; }
-    var ch = t.closest("button[data-a]");
-    if (root.querySelector(".atc-t")) { paneel(); if (ch) actie(ch.getAttribute("data-a")); return; }
-    if (ch) actie(ch.getAttribute("data-a"));
+    var t = ev.target, x;
+    if (t.closest(".atc-x")) return sluit();
+    if (t.closest(".atc-knop") || (smal() && t.closest(".atc-t"))) { paneel(); inp.focus({ preventScroll: true }); return; }
+    if ((x = t.closest("a[data-n]"))) { meet("chat-stap", x.getAttribute("data-n")); if (x.pathname === pad) terug(); return; }
+    if ((x = t.closest("button[data-f]"))) { meet("chat-stap", x.getAttribute("data-n")); return aanvraag(x.getAttribute("data-f")); }
+    if ((x = t.closest("button[data-a]"))) {
+      if (x.getAttribute("data-a") === "bel") { meet("chat-chip", "bel"); return bel(); }
+      meet("chat-chip", "mail"); mailDave(hist.length ? hist[hist.length - 1].v : "");
+    }
   });
-  root.addEventListener("keydown", function (ev) {
-    if (ev.key === "Escape") return sluit();
-    if ((ev.key === "Enter" || ev.key === " ") && ev.target.classList && ev.target.classList.contains("atc-t")) { ev.preventDefault(); paneel(); }
-  });
+  root.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !root.classList.contains("klein")) sluit(); });
 
   window.__atmChatToon = teaser; // testhaak
-  if (get(KEY) === "dicht") return;
-  // 5 s na laden; staat de cookiemelding nog open, dan wachten tot die weg is (max. 15 s, daarna erboven)
+  // kleine knop meteen; de uitnodiging één keer: 5 s na laden (gewone pagina's 12 s), na de cookiemelding en nooit terwijl iemand een formulier invult
   var start = Date.now();
+  var typt = function () { var a = document.activeElement; return !!a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && !root.contains(a); };
+  // homepage: het veld voor je websiteadres gaat voor; pas uitnodigen als dat uit beeld is
+  var hoofdveld = function () { var f = alg && document.querySelector("form#voorbeeld,form#example,form.hd"), r = f && f.getBoundingClientRect(); return !!r && r.height > 0 && r.bottom > 60 && r.top < innerHeight; };
   var wacht = function () {
-    var w = Date.now() - start;
-    if ((w >= (alg ? 12000 : 5000) && !cons()) || w >= (alg ? 25000 : 15000)) return teaser();
+    var t = Date.now() - start, c = cons(), vrij = !c || t >= (alg ? 25000 : 15000);
+    if (!root.parentNode && (!c || naast(c) || t >= 8000)) klein();
+    if (root.parentNode && get(KEY) === "dicht") return;
+    if (root.parentNode && vrij && t >= (alg ? 12000 : 5000) && !typt() && !hoofdveld()) return teaser();
     setTimeout(wacht, 500);
   };
-  setTimeout(wacht, alg ? 12000 : 5000);
+  setTimeout(wacht, 1000);
 })();

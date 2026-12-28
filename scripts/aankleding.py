@@ -155,6 +155,8 @@ TEKST = {   # slotblok voor pagina's die er nog geen hadden
 WOORD = {"nl": dict(site="Zo kan jouw website eruitzien", open="Open de voorbeeldsite", basis="/website-voorbeeld/"),
          "en": dict(site="This could be your website", open="Open the example site", basis="/en/website-example/")}
 
+VAST = {"zelf-aanpassen": "tel:aanpassen"}      # blok met dit id krijgt altijd dit beeld, los van de rij in PAGINAS
+
 # ---- html lezen ----------------------------------------------------------------------------------------------------
 LEEG = {"img", "input", "br", "hr", "source", "meta", "link", "path", "rect", "circle", "line", "polyline", "polygon", "ellipse", "col", "wbr", "use"}
 def stukken(b):
@@ -209,7 +211,7 @@ def aankleden(b, c, taal):
     zet(E[i - 1][3], f'{knop}</div><div class="kop-b">{beeld(c["kop"], taal, True, titel)}</div></div></div>')
     # tekst met beeld ernaast
     if c["duo"]:
-        vakken = []
+        vakken, vast = [], []
         j = i
         while j < len(E):
             if E[j][0] == "h2":
@@ -217,12 +219,16 @@ def aankleden(b, c, taal):
                 while k < len(E) and (E[k][0] in ("p", "ul") or "pcta" in klas(E[k])) and "byline" not in klas(E[k]): k += 1
                 n = len(plat(b[E[j][2]:E[k - 1][3]]))
                 volgt = E[k][0] if k < len(E) else ""
-                if k > j + 1 and 170 < n < 1500 and not (n < 260 and volgt in ("div", "ol", "table", "section")): vakken.append((j, k - 1))
+                if k > j + 1 and 170 < n < 1500 and not (n < 260 and volgt in ("div", "ol", "table", "section")): 
+                    anker = (re.search(r'id="([^"]+)"', E[j][1]) or [0, ""])[1]
+                    if anker in VAST: vast.append((j, k - 1, VAST[anker]))
+                    else: vakken.append((j, k - 1))
                 j = k
             else: j += 1
         beelden = list(c["duo"])[:len(vakken)]
         kies = [vakken[round(x * (len(vakken) - 1) / max(1, len(beelden) - 1))] for x in range(len(beelden))] if len(beelden) > 1 else vakken[:1]
-        for nr, ((j, k), wat) in enumerate(zip(kies, beelden)):
+        rij = sorted([(j, k, wat) for (j, k), wat in zip(kies, beelden)] + vast)
+        for nr, (j, k, wat) in enumerate(rij):
             kop2 = plat(b[E[j][2]:E[j][3]])
             toestel = ":" in wat
             zet(E[j][2], f'<div class="duo{" om" if nr % 2 else ""}"><div class="duo-t">')

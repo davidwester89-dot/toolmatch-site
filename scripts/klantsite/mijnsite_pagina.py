@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from maak_bewerkbaar import map_om
 
-V = "1"
+V = "2"
 W = Path(__file__).resolve().parents[2]
 for bron, doel, titel, noscript, anders in (
         ("assistent/portaal", "mijn-site", "Mijn site: pas je website zelf aan | ToolMatch", "Zet JavaScript aan om je site aan te passen.", "/en/my-site/"),

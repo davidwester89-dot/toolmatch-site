@@ -204,7 +204,7 @@ PAGINAS.append(dict(
  voordelen=[('euro', 'No setup fee', '$49 a month, hosting and maintenance included.'),
             ('clock', 'Live in 5 working days', 'We write with you, you send the photos.'),
             ('check', 'Cancel any month', 'Pay for a year and get 3 months free.')],
- topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/website-builder/">Make a free example site</a>',
+ topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a><a class="btn ghost" href="/en/website-builder/">Make a free example site</a>',
  inhoud='''<h2>What does a business website cost?</h2>
 <p>A web agency often charges $1,000 to $5,000 up front for a business website, plus hosting, updates and small changes every month. With us it is one amount:</p>
 <div class="tabel"><table><thead><tr><th>Plan</th><th>Per month</th><th>What you get</th></tr></thead><tbody>
@@ -224,7 +224,7 @@ PAGINAS.append(dict(
       ('Who writes the copy?', 'We do. You tell us briefly what you do, or we use your current site. You approve everything before it goes live.'),
       ('Am I locked in?', 'No, you can cancel any month. Pay for a year and you get 3 months free. The first period then runs for 15 months, and after that for a year at a time.')],
  endkop='Done with your old website?', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.',
- endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
+ endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
  meer=meer(MEER_EN, '/en/website-for-small-business/')))
 
 PAGINAS.append(dict(
@@ -251,7 +251,7 @@ PAGINAS.append(dict(
       ('Do I keep my domain and email?', 'Yes. Your domain name and email addresses stay yours and keep working.'),
       ('How fast are changes made?', 'Small changes are usually done within 1 working day of your email.')],
  endkop='Never worry about your website again', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.',
- endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
+ endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a><a class="btn ghost" href="/en/pricing/">See all prices</a>',
  meer=meer(MEER_EN, '/en/website-maintenance/')))
 
 PAGINAS.append(dict(
@@ -578,7 +578,7 @@ PAGINAS.append(dict(
  voordelen=[('euro', '$49 a month', 'No setup fee, hosting included.'),
             ('clock', 'Live in 5 working days', 'We write, you approve.'),
             ('check', 'Cancel any month', 'Pay for a year and get 3 months free.')],
- topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/website-builder/">Make a free example site</a>',
+ topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a><a class="btn ghost" href="/en/website-builder/">Make a free example site</a>',
  inhoud='''<h2>What does a freelancer website cost?</h2>
 <p>An agency often charges $750 to $2,500 for a small business site, plus hosting and maintenance. A site builder is cheaper, but you do everything yourself, including the copy. We sit in between: $49 a month for a complete site we build and maintain, or $490 a year. Prices excl. sales tax/VAT; EU customers pay in euros.</p>
 <h2>What a freelancer website needs</h2>
@@ -589,7 +589,7 @@ PAGINAS.append(dict(
       ('Do I have to write the copy?', 'No. We write it from a short call. You review and approve.'),
       ('Can I use my own domain?', 'Yes. If you do not have one yet, we help you choose and register it.')],
  endkop='A website that works, without the hassle', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.',
- endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/website-for-small-business/">More about websites</a>',
+ endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a><a class="btn ghost" href="/en/website-for-small-business/">More about websites</a>',
  meer=meer(MEER_EN, '/en/website-for-freelancers/')))
 
 PAGINAS.append(dict(
@@ -602,7 +602,7 @@ PAGINAS.append(dict(
  voordelen=[('check', 'Your content comes along', 'Your copy and photos, refreshed.'),
             ('clock', 'Live in 5 working days', 'On your own domain, email keeps working.'),
             ('euro', 'No setup fee', '$49 a month, hosting and maintenance included.')],
- topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/website-builder/">See a free preview</a>',
+ topknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a><a class="btn ghost" href="/en/website-builder/">See a free preview</a>',
  inhoud='''<h2>Signs it is time for a redesign</h2>
 <ul><li>It is hard to read on a phone.</li><li>It loads slowly.</li><li>Your services, prices or photos are out of date.</li><li>Every change costs an invoice.</li><li>You are not found for your trade and town.</li></ul>
 <h2>What does a redesign cost?</h2>
@@ -613,7 +613,7 @@ PAGINAS.append(dict(
       ('Will I lose my Google rankings?', 'Not if old pages redirect to the new ones. We take care of that.'),
       ('Will my email keep working?', 'Yes. We only change where your website lives. Your email and domain stay as they are.')],
  endkop='Time for a site that works again', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.',
- endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a year</a><a class="btn ghost" href="/en/website-maintenance/">About maintenance</a>',
+ endknoppen='<a class="btn" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a><a class="btn ghost" href="/en/website-maintenance/">About maintenance</a>',
  meer=meer(MEER_EN, '/en/website-redesign/')))
 
 PAGINAS.append(dict(
@@ -760,7 +760,7 @@ _c.update(
 <h2>Plumber, HVAC and roofing websites</h2>
 <p>Homeowners with a leak or a broken boiler search on their phone and call the first business that looks reliable. Your site loads fast, puts your number at the top and can add an <a href="/en/answering-service-for-small-business/">after-hours answering service</a> so no emergency call goes to voicemail. See also <a href="/en/ai-for-hvac-and-plumbing/">AI for HVAC and plumbing</a> and <a href="/en/ai-for-contractors/">AI for contractors</a>.</p>
 <h2>What does contractor website design cost?</h2>
-<p>Agencies that specialise in contractor websites often charge $2,000 to $10,000 up front, or a monthly fee with a long contract. Ours is $49 a month for the website, $79 with an AI assistant and quote tool, and $149 with a phone assistant. Prices excl. sales tax/VAT; EU customers pay in euros. ''' + _W + '''</p>
+<p>Agencies that specialize in contractor websites often charge $2,000 to $10,000 up front, or a monthly fee with a long contract. Ours is $49 a month for the website, $79 with an AI assistant and quote tool, and $149 with a phone assistant. Prices excl. sales tax/VAT; EU customers pay in euros. ''' + _W + '''</p>
 <h2>Website builder or done for you?</h2>
 <p>A website builder for contractors is cheaper on paper, but you write every page yourself. We do it for you, and keep it up to date when you send an email.</p>''',
  faq=[('What does contractor website design cost?', '$49 per month excl. tax including copy, hosting and maintenance, with no setup fee. Pay for a year and you get 3 months free: $490 for the first 15 months.'),

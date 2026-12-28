@@ -211,7 +211,7 @@ EN = dict(
       ('Is this voicemail greeting generator free?', 'Yes. You can write and copy as many scripts as you like without an account. You record the greeting yourself, which sounds more personal than a computer voice.'),
       ('Can someone answer instead of my voicemail?', 'Yes. Forward unanswered calls to a colleague, an answering service or a phone assistant. Our AI phone assistant costs $99.95 per month excl. tax with 300 call minutes.')],
  endkop='Give callers an answer instead of a beep', endtekst='Hear for free how an assistant sounds with your business name. Then decide.',
- endknoppen='<a class="btn" href="/en/phone-assistant/">Hear your own assistant</a><a class="btn ghost" href="/en/start-2027/">Start 2027: 3 months free with a year</a>',
+ endknoppen='<a class="btn" href="/en/phone-assistant/">Hear your own assistant</a><a class="btn ghost" href="/en/start-2027/">Start 2027: 3 months free with a yearly plan</a>',
  meer=[('/en/phone-assistant/', 'Phone assistant'), ('/en/call-forwarding/', 'Call forwarding'), ('/en/virtual-receptionist/', 'Virtual receptionist'),
        ('/en/answering-service-for-small-business/', 'Answering service'), ('/en/ai-for-hvac-and-plumbing/', 'HVAC and plumbing'), ('/en/ai-for-contractors/', 'Contractors'),
        ('/en/ai-for-hair-salons/', 'Hair salons'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/start-2027/', 'Start 2027: 3 months free'), ('/en/pricing/', 'Pricing')])

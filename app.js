@@ -364,7 +364,7 @@ try {
     var t = document.createElement("span");
     var kort = window.innerWidth < 700;
     t.innerHTML = en
-      ? (kort ? '<b>Start 2027 right:</b> 3 months free with a year. ' : '<b>Start 2027 right:</b> pay for your website by the year and get 3 months free. ')
+      ? (kort ? '<b>Start 2027 right:</b> 3 months free with a yearly plan. ' : '<b>Start 2027 right:</b> pay for your website by the year and get 3 months free. ')
       : (kort ? '<b>Start 2027 goed:</b> 3 maanden gratis bij een jaar. ' : '<b>Start 2027 goed:</b> kies je website voor een jaar en krijg 3 maanden gratis. ');
     var a = document.createElement("a");
     a.href = en ? "/en/start-2027/" : (p.indexOf("/website-maken/") === 0 ? "#live" : "/website-maken/?start=1");

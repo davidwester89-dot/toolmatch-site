@@ -421,7 +421,8 @@
   var BEL = /\b(bel|bellen|terugbellen|telefonisch|spreken|call me|speak to|talk to)\b/i, NUMMER = /\b(wat is|hebben jullie|heb je|heeft u|what is|what's|do you have).{0,24}(telefoonnummer|06|phone number)/i;
   function invoer(t) {
     var vorige = hist.length ? hist[hist.length - 1].v : "", ts = themas(t);
-    if (!ts.length && t.length < 60) ts = themas(vorige); // korte vervolgvraag: onderwerp van de vorige vraag
+    // vervolgvraag: ook het onderwerp van de vorige vraag, bijvoorbeeld "En als jullie ook mijn website maken?"
+    if (t.length < 60 && (!ts.length || /^(en|maar|dan|and|but|then|what if|wat als|als)\b/i.test(t))) ts = ts.concat(themas(vorige).filter(function (x) { return ts.indexOf(x) < 0; }));
     if (!ts.length) ts = [paginaThema];
     var vr = "\n\n" + (en ? "Visitor's question: " : "Vraag van de bezoeker: ") + t + (en ? "\n(Write real prices such as $49, never square brackets or fill-in fields. Answer only what is asked, without sales talk.)" : alg ? "\n(De bezoeker gebruikt je en jij. Antwoord met je, jij en jouw, niet met u.)" : "");
     var h = hist.slice(-2).map(function (x) { return (en ? "Visitor: " : "Bezoeker: ") + x.v.slice(0, 140) + (en ? "\nAssistant: " : "\nAssistent: ") + x.a.slice(0, 220); }).join("\n");

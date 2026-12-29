@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nagloed: voorbeeldwebsite voor een restaurant | ToolMatch</title>
+<meta name="description" content="Voorbeeldwebsite voor een restaurant: bekijk de kaart, kies je eigen tafel op de plattegrond en reserveer.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#eeb999">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/website-voorbeeld/f/leaguegothic.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/website-voorbeeld/f/spectral.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/website-voorbeeld/nagloed/site.css?v=90be9681">
+<link rel="stylesheet" href="/website-voorbeeld/balk.css?v=1">
+</head>
+<body>
+<header class="kop"><a class="merk" href="#top">Nagloed</a><nav aria-label="Hoofdmenu"><a href="#kaart">De kaart</a><a href="#avond">De avond</a><a href="#tafel">Reserveren</a></nav></header>
+<main id="top">
+<section class="open">
+<h1 aria-label="Nagloed"><span aria-hidden="true">Nagloed</span></h1>
+<img class="kok" src="/website-voorbeeld/nagloed/b/kok-1500.webp" srcset="/website-voorbeeld/nagloed/b/kok-800.webp 800w,/website-voorbeeld/nagloed/b/kok-1500.webp 1500w" sizes="(max-width:800px) 130vw, 78vw" width="1500" height="1185" alt="Kok laat groente vlammen in een pan" fetchpriority="high">
+<canvas class="vonken" aria-hidden="true"></canvas>
+<div class="zin"><p>Restaurant met één vuur. Alles op je bord is er vanavond langs geweest.</p><a class="knop" href="#tafel">Kies je tafel</a></div>
+</section>
+
+<section class="kaart" id="kaart">
+<h2>Wat er vanavond brandt</h2>
+<div class="gangen">
+<div class="gang"><h3>Klein</h3><ul>
+<li><b>Brood uit de as</b><span>gerookte boter, grof zout</span><i>7</i></li>
+<li><b>Prei, zwart geblakerd</b><span>hazelnoot, zure room</span><i>12</i></li>
+<li><b>Oester op kolen</b><span>beenmerg, citroen</span><i>5</i></li></ul></div>
+<div class="gang"><h3>Van het vuur</h3><ul>
+<li><b>Platbrood met schapenkaas</b><span>tomaat, oregano, olie</span><i>17</i></li>
+<li><b>Paprika uit de vlam</b><span>courgette, chermoula</span><i>19</i></li>
+<li><b>Lamsnek, acht uur</b><span>jus van het bot, tuinboon</span><i>28</i></li>
+<li><b>Zeebaars aan het haakje</b><span>venkel, bruine boter</span><i>31</i></li></ul></div>
+<div class="gang"><h3>Daarna</h3><ul>
+<li><b>Ananas aan het spit</b><span>rum, zwarte peper</span><i>11</i></li>
+<li><b>Gebrand melkijs</b><span>as van stro, honing</span><i>10</i></li></ul></div>
+</div>
+<div class="platen"><figure><img src="/media/branche/horeca-2-1600.webp" srcset="/media/branche/horeca-2-800.webp 800w,/media/branche/horeca-2-1600.webp 1600w" sizes="(max-width:800px) 90vw,46vw" width="1600" height="900" loading="lazy" decoding="async" alt="Koks leggen de laatste kruiden op een bord"></figure><figure><img src="/media/branche/horeca-3-1600.webp" srcset="/media/branche/horeca-3-800.webp 800w,/media/branche/horeca-3-1600.webp 1600w" sizes="(max-width:800px) 90vw,46vw" width="1600" height="900" loading="lazy" decoding="async" alt="Platbrood gaat de houtoven in"></figure></div>
+</section>
+
+<section class="avond" id="avond">
+<h2>Zo brandt een avond</h2>
+<ol><li><time datetime="15:00">15:00</time><p>We steken het vuur aan. Eikenhout, twee jaar gedroogd.</p></li><li><time datetime="17:30">17:30</time><p>De eerste tafels. Er liggen vlammen, dus nu komt het snelle werk.</p></li><li><time datetime="20:00">20:00</time><p>Gloeiende kolen. Het beste moment voor vlees en vis.</p></li><li><time datetime="22:30">22:30</time><p>Nagloed. Het ijs komt uit de as en niemand kijkt op de klok.</p></li></ol>
+</section>
+
+<section class="tafel" id="tafel">
+<div class="keuze"><h2>Kies je tafel</h2>
+<fieldset><legend>Wanneer kom je?</legend><div class="dagen"></div></fieldset>
+<div class="naast"><fieldset><legend>Met hoeveel?</legend><div class="tel"><button type="button" data-d="-1" aria-label="Eén minder">–</button><output aria-live="polite">2</output><button type="button" data-d="1" aria-label="Eén meer">+</button></div></fieldset>
+<fieldset><legend>Hoe laat?</legend><div class="tijden"></div></fieldset></div>
+<p class="stand" aria-live="polite"></p>
+<form novalidate hidden><label>Je naam<input name="naam" autocomplete="name"></label><label>Je e-mailadres<input name="mail" type="email" autocomplete="email"></label><p class="fout" role="alert" hidden></p><button class="knop" type="submit"></button></form>
+</div>
+<div class="zaal"><div class="plan"><img class="basis" src="/website-voorbeeld/nagloed/b/basis.webp" width="1000" height="1200" loading="lazy" decoding="async" alt="Plattegrond van het restaurant, van boven gezien"><img class="licht vuur" src="/website-voorbeeld/nagloed/b/vuur.webp" width="1000" height="1200" loading="lazy" decoding="async" alt=""></div></div>
+<div class="bon" hidden tabindex="-1"><p class="bon-kop">Zo staat de reservering bij het restaurant in de agenda</p><div class="strook"></div><button class="link" type="button">Kies een andere tafel</button></div>
+</section>
+
+<section class="uit"><img src="/media/branche/horeca-5-1600.webp" srcset="/media/branche/horeca-5-800.webp 800w,/media/branche/horeca-5-1600.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" decoding="async" alt="Gastvrouw steekt een kaars aan op tafel"><div><h2>We steken je kaars vast aan</h2><p>Open van woensdag tot en met zondag, vanaf 17:30.</p><a class="knop" href="#tafel">Reserveer een tafel</a></div></section>
+</main>
+<aside class="tmbalk"><p>Voorbeeldsite van ToolMatch.<span> Zo'n site maken we ook voor jou.</span></p><a href="/website-maken/?utm_source=voorbeeldsite-nagloed">Maak je eigen site</a></aside>
+<script type="application/json" id="t">{"tafels":{"1":{"p":[0.1393,0.3012],"v":"r4","s":4},"2":{"p":[0.3895,0.3303],"v":"rond","s":4},"3":{"p":[0.6222,0.3303],"v":"rond","s":4},"4":{"p":[0.116,0.5145],"v":"v2","s":2},"5":{"p":[0.116,0.6697],"v":"v2","s":2},"6":{"p":[0.116,0.8248],"v":"v2","s":2},"7":{"p":[0.3836,0.5533],"v":"r4","s":4},"8":{"p":[0.6338,0.5727],"v":"r4","s":4},"9":{"p":[0.4127,0.7909],"v":"lang","s":8},"10":{"p":[0.82,0.8103],"v":"rond6","s":6}},"tafel":"Tafel","plekken":"plekken","bezet":"bezet","maat":"past niet bij je gezelschap","vrij":"vrij","kies":"Er zijn % tafels vrij op %d. Tik er een aan op de plattegrond.","vol":"Op dit tijdstip is er geen tafel vrij voor jullie. Probeer een ander tijdstip.","knop":"Reserveer tafel %t voor %n","gast":"gast","gasten":"gasten","f1":"Vul je naam in.","f2":"Dit e-mailadres klopt niet. Kijk het even na.","wat":{"1":"vierpersoons, in de hoek bij de open keuken","2":"rond, pal voor het vuur","3":"rond, met zicht op de koks","4":"voor twee, aan de muur en dicht bij de warmte","5":"voor twee, halverwege de zaal","6":"voor twee, de rustigste plek","7":"vierpersoons, midden in de zaal","8":"vierpersoons, naast de bar","9":"de lange tafel, voor een groot gezelschap","10":"grote ronde tafel in de hoek"},"beeld":"/website-voorbeeld/nagloed/b/"}</script>
+<script src="/website-voorbeeld/nagloed/app.js?v=90be9681" defer></script>
+<script src="/meet.js" defer></script>
+</body></html>

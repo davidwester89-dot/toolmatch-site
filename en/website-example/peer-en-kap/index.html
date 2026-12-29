@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Peer &amp; Kap: example online shop for lamps | ToolMatch</title>
+<meta name="description" content="Example of an online shop: switch the lamps on, pick a color, fill your bag and check out.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#e9e4fb">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/website-voorbeeld/f/caprasimo.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/website-voorbeeld/f/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/website-voorbeeld/peer-en-kap/site.css?v=bc11cbb0">
+<link rel="stylesheet" href="/website-voorbeeld/balk.css?v=1">
+</head>
+<body>
+<header class="kop"><a class="merk" href="#top">Peer &amp; Kap</a><nav aria-label="Main menu"><a href="#lampen">Lamps</a><a href="#dimmen">Dimming</a><a href="#bezorgen">Delivery</a></nav>
+<button class="schakel" type="button" role="switch" aria-checked="false"><i></i><span>Lights off</span></button><button class="tas" type="button">Bag <b>0</b></button></header>
+<main id="top">
+<section class="plank">
+<picture class="basis"><source media="(max-width:760px)" srcset="/website-voorbeeld/peer-en-kap/b/hoog-basis.webp"><img src="/website-voorbeeld/peer-en-kap/b/breed-basis.webp" width="1600" height="800" alt="Lamps on a long shelf at dusk" fetchpriority="high"></picture>
+<div class="lichten" aria-hidden="true"></div><div class="knoppen"></div>
+<div class="kreet"><h1>Go on, switch<br>them on</h1><p><span class="telt" aria-live="polite"></span><button type="button" class="alles"></button></p></div>
+</section>
+
+<section class="lampen" id="lampen">
+<div class="lampen-kop"><h2>Six lamps, each in three colors</h2><div class="filter" role="group" aria-label="Filter"></div></div>
+<div class="rek"></div>
+</section>
+
+<section class="dim" id="dimmen">
+<div class="dim-beeld"><img class="uit" src="/website-voorbeeld/peer-en-kap/b/maan-rood-uit.webp" width="760" height="912" loading="lazy" decoding="async" alt="Moon lamp in red"><img class="aan" src="/website-voorbeeld/peer-en-kap/b/maan-rood-aan.webp" width="760" height="912" loading="lazy" decoding="async" alt=""></div>
+<div class="dim-tekst"><h2>From reading light to night light</h2><p>Moon dims all the way down. Try the slider, this is how it looks in your room.</p><label class="dimmer"><span class="v">Brightness</span><input type="range" min="0" max="100" value="65"></label><button class="knop" type="button" data-open="maan">See Moon</button></div>
+</section>
+
+<section class="bezorg" id="bezorgen"><h2>Packed with care</h2><dl><div><dt>With you tomorrow</dt><dd>Order before 4 pm and it's on your shelf the next day.</dd></div><div><dt>Try it at home</dt><dd>You have 30 days to see if it suits your sofa.</dd></div><div><dt>Always repairable</dt><dd>We also sell the shade, cord and socket separately.</dd></div></dl></section>
+</main>
+<dialog class="blad" aria-label="Lamp"></dialog>
+<dialog class="mand" aria-label="Your bag"></dialog>
+<aside class="tmbalk"><p>Example site by ToolMatch.<span> We can make one like this for you.</span></p><a href="/en/website-builder/?utm_source=voorbeeldsite-peer-en-kap">Make your own site</a></aside>
+<script type="application/json" id="t">{"plek":{"breed":[[0.102,0.651],[0.261,0.651],[0.42,0.651],[0.58,0.651],[0.739,0.651],[0.898,0.651]],"hoog":[[0.242,0.628],[0.5,0.628],[0.758,0.628]]},"lampen":{"padde":{"n":"Padde","p":119,"v":"kast","k":["rood","geel","groen"],"o":"Shines down, never in your eyes.","l":"A lacquered steel hat with the light underneath. Your table is lit and the rest of the room stays calm.","m":["16.5 in","16.9 in","E14","6.5 ft, fabric covered"]},"bolle":{"n":"Bolle","p":89,"v":"nacht","k":["blauw","rood","groen"],"o":"A moon for your bedside table.","l":"Mouth-blown milk glass on a wooden foot. It glows softly in every direction, so one is enough.","m":["15 in","11.4 in","E27","6.5 ft, fabric covered"]},"boog":{"n":"Buk","p":129,"v":"bureau","k":["geel","rood","zwart"],"o":"Bends over your work.","l":"The shade turns, so the light falls on your paper and not on your screen.","m":["17.7 in","15 in","E14","6.5 ft, fabric covered"]},"totem":{"n":"Stapel","p":99,"v":"kast","k":["groen","blauw","roze"],"o":"Five shapes, stack them yourself.","l":"You build it yourself and choose the order. Changed your mind tomorrow? Just restack.","m":["17.7 in","7.9 in","E14","6.5 ft, fabric covered"]},"maan":{"n":"Moon","p":149,"v":"kast","k":["rood","geel","blauw"],"o":"The disc colors the light.","l":"A small globe in front of a large disc. The light bounces back in the color of the lacquer.","m":["18.9 in","16.5 in","G9","6.5 ft, fabric covered"]},"plooi":{"n":"Plooi","p":79,"v":"nacht","k":["lila","rood","groen"],"o":"Grandma's lamp, but for today.","l":"The shade is pleated by hand. Cream by day, honey once you switch it on.","m":["14.6 in","16.1 in","E27","6.5 ft, fabric covered"]}},"kleur":{"rood":"Red","geel":"Yellow","groen":"Green","blauw":"Blue","zwart":"Black","roze":"Pink","lila":"Lilac"},"hex":{"rood":"#e2391f","geel":"#f5b915","groen":"#1c6b4c","blauw":"#2f4fe0","zwart":"#1a1b1f","roze":"#f08fb0","lila":"#9b7be8"},"filter":{"alles":"All","nacht":"Bedside","bureau":"Desk","kast":"Shelf and windowsill"},"maten":["Height","Width","Socket","Cord"],"telt":"% of # on","alles":"All on","uit":"All off","kleurkies":"Color","bekijk":"See","knip":"Switch the light:","intas":"Add to bag","ligt":"In your bag","lichtaan":"Lights on","lichtuit":"Lights off","sluit":"Close","min":"One fewer","plus":"One more","jetas":"Your bag","leeg":"It's still empty. Switch on a few lamps first.","kijk":"See the lamps","verzend":"Delivery","gratis":"Free","nog":"Spend % more for free delivery.","totaal":"Total","naam":"Your name","mail":"Your email","bestel":"Order your lamps","f1":"Fill in your name.","f2":"That email address isn't right. Please check it.","zo":"This is how the order reaches the shop","nieuw":"New order","verder":"Keep browsing","beeld":"/website-voorbeeld/peer-en-kap/b/"}</script>
+<script src="/website-voorbeeld/peer-en-kap/app.js?v=bc11cbb0" defer></script>
+<script src="/meet.js" defer></script>
+</body></html>

@@ -25,6 +25,8 @@ Kernfeiten:
 - [Website laten maken](https://toolmatch.nl/website-laten-maken/): complete website voor €49 per maand met teksten, hosting en onderhoud, plus kosten vergeleken met een webdesigner
 - [Website laten maken zzp](https://toolmatch.nl/website-laten-maken-zzp/): website voor zzp'ers
 - [Website onderhoud](https://toolmatch.nl/website-onderhoud/): hosting, updates en back-ups voor €49 per maand, tekst en foto’s pas je zelf aan
+- [Website voorbeelden](https://toolmatch.nl/website-voorbeelden/): 18 voorbeeldsites om uit te proberen, waaronder een restaurant met tafelkeuze, een bed and breakfast met kamerboeking, een webshop en een installateur met 3D-huis
+- [Website examples](https://toolmatch.nl/en/website-examples/): the same 18 example sites in English
 - [Website vernieuwen](https://toolmatch.nl/website-vernieuwen/): bestaande site vernieuwen voor een vast bedrag per maand
 - [Gratis website check](https://toolmatch.nl/website-check/): controleert gratis een homepage op telefoon, snelheid, veiligheid en Google, zonder e-mailadres
 - [Free website grader](https://toolmatch.nl/en/website-grader/): the same free homepage check in English

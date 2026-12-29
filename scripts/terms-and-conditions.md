@@ -1,6 +1,6 @@
 # Terms and conditions ToolMatch
 
-Version 24, 29 December 2026. Matchcheck (sole proprietorship), KvK 42213411, the Netherlands.
+Version 25, 29 December 2026. Matchcheck (sole proprietorship), KvK 42213411, the Netherlands.
 
 ---
 
@@ -261,7 +261,7 @@ Cancellation can be done by email. Amounts paid are not refunded if the client c
 
 15.12 **Taking over the website after cancellation.** A client with a website subscription (Website Self-Serve or a package from article 15.7, also via article 15.9 or 15.10) can take over the website when cancelling. The client always receives its own texts and photos free of charge (article 14.5). For a separate copy of the whole website, with ToolMatch's design, the following applies:
 - The client requests the takeover by email, no later than 30 days after the website has gone offline. All earlier invoices have been paid by then.
-- The takeover costs a one-time €490 excluding VAT (for a subscription in dollars: $490). ToolMatch delivers the copy within 14 days after receiving the payment.
+- The takeover is available on request. ToolMatch states the price by email beforehand, and the customer then decides whether to take over the website. ToolMatch delivers the copy within 14 days after receiving the payment.
 - The copy consists of the pages, texts, images and design as they were online on the last day, as files that the client can place with an ordinary web hosting provider.
 - Not included are hosting, maintenance, the transfer, sending forms, the AI assistant, the quote or valuation tool and the phone assistant. Those parts stop at the end of the subscription.
 - After payment the client may use and adapt the copy for its own business indefinitely, and may have this done by someone else. In deviation from article 13.2, the client may transfer the copy together with its business. The client may not resell the copy to others as a website or design. Fonts, photos and software of third parties remain subject to the terms of those third parties.

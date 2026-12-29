@@ -1,6 +1,6 @@
 # Algemene voorwaarden ToolMatch
 
-Versie 24, 29 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
+Versie 25, 29 december 2026. Matchcheck (eenmanszaak), KvK 42213411, Nederland.
 
 ---
 
@@ -261,7 +261,7 @@ Opzeggen kan per e-mail. Betaalde bedragen worden bij opzegging door de klant ni
 
 15.12 **Website overnemen na opzegging.** Een klant met een website-abonnement (Website Zelf of een pakket uit artikel 15.7, ook via artikel 15.9 of 15.10) kan de website bij opzegging overnemen. Zijn eigen teksten en foto’s krijgt hij altijd kosteloos (artikel 14.5). Voor een losse kopie van de hele website, met het ontwerp van ToolMatch, geldt:
 - De klant vraagt de overname per e-mail aan, uiterlijk 30 dagen nadat de website offline is gegaan. Alle eerdere facturen zijn dan betaald.
-- De overname kost eenmalig €490 exclusief btw (bij een abonnement in dollars: $490). ToolMatch levert de kopie binnen 14 dagen na ontvangst van de betaling.
+- De overname is op aanvraag. ToolMatch noemt vooraf per e-mail de prijs en de klant beslist daarna of hij de website overneemt. ToolMatch levert de kopie binnen 14 dagen na ontvangst van de betaling.
 - De kopie bestaat uit de pagina’s, teksten, beelden en vormgeving zoals die op de laatste dag online stonden, als bestanden die de klant bij een gewone webhostingpartij kan plaatsen.
 - Niet inbegrepen zijn hosting, onderhoud, het overzetten, het versturen van formulieren, de AI-assistent, de offerte- of waardebepalingstool en de telefoonassistent. Die onderdelen stoppen aan het einde van het abonnement.
 - Na betaling mag de klant de kopie voor onbepaalde tijd gebruiken en aanpassen voor zijn eigen bedrijf, en dat ook door een ander laten doen. In afwijking van artikel 13.2 mag hij de kopie met zijn bedrijf overdragen. Hij mag de kopie niet als website of ontwerp aan anderen doorverkopen. Op lettertypen, foto’s en software van derden blijven de voorwaarden van die derden van toepassing.

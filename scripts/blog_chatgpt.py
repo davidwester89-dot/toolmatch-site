@@ -64,7 +64,7 @@ NL = dict(
 <h2>Waarom kan ToolMatch dit goed?</h2>
 <p>Omdat we het eerst op onze eigen websites doen. We hebben er ruim tien, en we meten elke week wat AI ermee doet. Dit telde Google in drie maanden, tot en met 26 december 2026:</p>
 <div class="tabel"><table><thead><tr><th>Eigen website</th><th>Getoond in AI-antwoorden van Google</th><th>Kliks naar de site</th></tr></thead><tbody>
-<tr><td><a href="/werk/goodfellas/">Goodfellas Simracing</a></td><td>14.500 keer</td><td>220</td></tr>
+<tr><td>Goodfellas Simracing</td><td>14.500 keer</td><td>220</td></tr>
 <tr><td>WarmtepompenMatch</td><td>2.800 keer</td><td>84</td></tr>
 </tbody></table></div>
 <p>De pagina’s die het vaakst terugkomen, beantwoorden één duidelijke vraag. Bij Goodfellas is dat hoe je je beeldscherm instelt voor een racespel. Bij WarmtepompenMatch zijn het vergelijkingen tussen twee merken.</p>
@@ -88,7 +88,7 @@ NL = dict(
  endkop='Klaar voor klanten die het aan AI vragen', endtekst='Begin met een website die goed te lezen is. Bekijk eerst gratis hoe die van jou eruit kan zien.',
  endknoppen='<a class="btn" href="#voorbeeld">Bekijk gratis je nieuwe website</a>',
  meer=[('/website-laten-maken/', 'Website laten maken'), ('/website-check/', 'Gratis website check'), ('/google-bedrijfsprofiel/', 'Google Bedrijfsprofiel aanmaken'), ('/website-vernieuwen/', 'Website vernieuwen'),
-       ('/werk/goodfellas/', 'Goodfellas Simracing'), ('/assistent/', 'AI-assistent voor je website'), ('/prijzen/', 'Prijzen')])
+       ('/assistent/', 'AI-assistent voor je website'), ('/prijzen/', 'Prijzen')])
 
 EN = dict(
  lang='en', pad='/en/ai-search-optimization/', alt='/vindbaar-in-chatgpt/', auteur='Joris Veenstra', zonderform=True, datum=ISO, voordelen=[],
@@ -123,7 +123,7 @@ EN = dict(
 <h2>Why is ToolMatch good at this?</h2>
 <p>Because we do it on our own websites first. We run more than ten, and we check every week what AI does with them. This is what Google counted in three months, through December 26, 2026:</p>
 <div class="tabel"><table><thead><tr><th>Our own website</th><th>Shown in Google’s AI answers</th><th>Clicks to the site</th></tr></thead><tbody>
-<tr><td><a href="/en/work/goodfellas/">Goodfellas Sim Racing</a></td><td>14,500 times</td><td>220</td></tr>
+<tr><td>Goodfellas Sim Racing</td><td>14,500 times</td><td>220</td></tr>
 <tr><td>WarmtepompenMatch (heat pumps, in Dutch)</td><td>2,800 times</td><td>84</td></tr>
 </tbody></table></div>
 <p>The pages that come back most often answer one clear question. For Goodfellas, that’s how to set up your screen for a racing game. For WarmtepompenMatch, it’s comparisons between two brands.</p>
@@ -147,7 +147,7 @@ EN = dict(
  endkop='Ready for customers who ask AI', endtekst='Start with a website that’s easy to read. First see for free what yours could look like.',
  endknoppen='<a class="btn" href="#voorbeeld">See your new website for free</a>',
  meer=[('/en/website-for-small-business/', 'Website for your business'), ('/en/website-grader/', 'Free website grader'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/website-redesign/', 'Website redesign'),
-       ('/en/work/goodfellas/', 'Goodfellas Sim Racing'), ('/en/assistant/', 'AI assistant for your website'), ('/en/pricing/', 'Pricing')])
+       ('/en/assistant/', 'AI assistant for your website'), ('/en/pricing/', 'Pricing')])
 
 if __name__ == '__main__':
     for p in (NL, EN):

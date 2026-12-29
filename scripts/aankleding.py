@@ -287,7 +287,7 @@ def kaarten(b, taal):
             src = f"/media/branche/{f}-800.webp" if f else None
         if src: uit.append((m.end(), 0, f'{A}<img src="{src.replace("{t}", taal)}" width="800" height="450" alt="" loading="lazy" decoding="async">{Z}'))
     return uit
-KAART = {"werk/van-langen-art": "/media/werk/van-langen-art-home-640.webp", "werk/goodfellas": "/media/werk/goodfellas-home-640.webp", "werk/simracingmatch": "/media/werk/simracingmatch-home-640.webp",
+KAART = {"werk/van-langen-art": "/media/werk/van-langen-art-home-640.webp", "werk/simracingmatch": "/media/werk/simracingmatch-home-640.webp",
          "website-laten-maken": "/media/voorbeeldsite/hovenier-{t}.webp", "website-abonnement": "/media/voorbeeldsite/bakker-{t}.webp", "website-maken": "/media/voorbeeldsite/kapper-{t}.webp", "website-vernieuwen": "/media/voorbeeldsite/installateur-{t}.webp", "website-onderhoud": "/media/voorbeeldsite/auto-{t}.webp",
          "website-laten-maken-zzp": "/media/voorbeeldsite/aannemer-{t}.webp", "start-2027": "/media/voorbeeldsite/makelaar-{t}.webp", "website-check": "/media/scherm/check-{t}.webp", "assistent": "/media/scherm/assistent-{t}.webp",
          "klantportaal-laten-maken": "/media/scherm/portaal-{t}.webp", "offerte-voorbeeld": "/media/scherm/offerte-{t}.webp", "ai-agent-laten-maken": "/media/scherm/postvak-{t}.webp", "leadgeneratie": "/media/scherm/leads-{t}.webp", "dashboard-laten-maken": "/media/scherm/dashboard-{t}.webp", "merkstrategie": "/media/scherm/merk-{t}.webp",

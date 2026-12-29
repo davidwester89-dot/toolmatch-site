@@ -7,8 +7,8 @@ Het script mag je zo vaak draaien als je wilt. voorbeeld/ (voorbeelden voor ande
 import glob, re, sys
 from pathlib import Path
 
-APPLE_V, HOME_V, PAGINA_V = "3", "7", "7"    # apple.css, home.css, pagina.css
-APP_V, PRIJS_V = "20270101", "3"
+APPLE_V, HOME_V, PAGINA_V = "4", "7", "7"    # apple.css, home.css, pagina.css
+APP_V, PRIJS_V = "20270102", "4"
 sys.path.insert(0, str(Path(__file__).parent))
 from apparaten import iphone
 

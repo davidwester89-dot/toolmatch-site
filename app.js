@@ -179,7 +179,7 @@ if ("IntersectionObserver" in window) {
 })();
 
 // Knoppen vullen het formulier alvast in
-const zet = (id, v) => { const el = document.getElementById(id); if (el && v) el.value = v; };
+const zet = (id, v) => { const el = document.getElementById(id); if (el && v && (!el.options || [...el.options].some(o => o.value === v))) el.value = v; };
 document.querySelectorAll("[data-branche]").forEach(a => a.addEventListener("click", () => zet("branche", a.dataset.branche)));
 document.querySelectorAll("[data-pakket]").forEach(a => a.addEventListener("click", () => zet("pakket", a.dataset.pakket)));
 // Vanaf een branchepagina: /#aanvragen?b=Makelaar vult de branche alvast in

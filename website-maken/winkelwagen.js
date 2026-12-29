@@ -89,8 +89,8 @@ const teken = () => {
     + `<div class="ib"><span>Nu te betalen${sa() ? "" : ", incl. 21% btw"}</span><span>${sa() ? "€0" : eur(Math.round((d.eenmalig + d.terugkerend) * 121) / 100)}</span></div>`
     + `<div class="lt"><span>${sa() ? `De eerste 3 maanden na livegang zijn gratis. Ga je daarna door, dan is het ${eur(d.terugkerend)} per maand excl. btw, maandelijks opzegbaar.` : vrij() ? `De eerste keer ${12 + VRIJ} maanden, daarna per jaar verlengd. Opzeggen tot 1 maand voor het einde.` : "Per maand, maandelijks opzegbaar."}${d.regels.some(x => x.periode === "op maat") ? " Koppelingen: prijs op maat, pas na je akkoord." : ""}</span></div>`;
 };
-// Link vanaf een branchepagina: /website-maken/?pakket=ai
-{ const u = new URLSearchParams(location.search), q = u.get("pakket"); if (PAKKETTEN.includes(q)) st.pakket = q; else if (u.has("start")) st.per = "jaar"; }
+// Link vanaf een branchepagina: /website-maken/?pakket=ai, met &per=jaar als daar een jaar gekozen is
+{ const u = new URLSearchParams(location.search), q = u.get("pakket"); if (PAKKETTEN.includes(q)) st.pakket = q; if (u.get("per") === "jaar" || (u.has("start") && !PAKKETTEN.includes(q))) st.per = "jaar"; }
 const zetPer = p => { if (p !== "jaar" && p !== "maand") return; st.per = p; teken(); };
 // Wagen zelf
 doos.addEventListener("change", e => {

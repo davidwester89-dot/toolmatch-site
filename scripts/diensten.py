@@ -23,6 +23,10 @@ f.addEventListener("input",function(){if(g)return;g=1;if(window.ktStap)window.kt
 def formulier(p, t):
     fm = p['form']
     veld = lambda n, k, l, ph: f'<div class="f"><label for="{n}">{l} *</label><input id="{n}" name="{n}" data-kop="{k}" required maxlength="150" placeholder="{ph}"></div>'
+    # website per maand of per jaar: de bezoeker kiest het zelf (Dave 29-12-2026)
+    betaal = f'<input type="hidden" id="pakket" name="pakket" value="{p["pakket"]}">'
+    if p.get('betaal'):
+        betaal = f'<div class="f"><label for="pakket">{t("Hoe wil je betalen?", "How would you like to pay?")}</label><select id="pakket" name="pakket">' + ''.join(f'<option value="{w}">{l}</option>' for w, l in p['betaal']) + '</select></div>'
     return f'''<form class="formbox lpform" id="form" novalidate data-dank="{fm['dank']}">
   <p class="lpkop" id="{t('aanvragen', 'request')}">{fm['kop']}</p>
   <p>{fm['uitleg']}</p>
@@ -31,7 +35,7 @@ def formulier(p, t):
   <div class="f"><label for="email">{t('E-mail', 'Email')} *</label><input id="email" name="email" type="email" required maxlength="150" autocomplete="email"></div>
   {veld(*fm['veld'])}</div>
   <div class="f"><label for="taak">{fm['vraag']} *</label><textarea id="taak" name="taak" data-kop="{fm['vraagkop']}" rows="3" required maxlength="800" placeholder="{fm['vb']}"></textarea></div>
-  <input type="hidden" id="branche" name="branche" value="Anders"><input type="hidden" id="pakket" name="pakket" value="{p['pakket']}">
+  <input type="hidden" id="branche" name="branche" value="Anders">{betaal}
   <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
   <div class="f chk"><input id="ok" type="checkbox" required><label for="ok" style="margin:0">{t('Akkoord met de <a href="/privacy.html">privacyverklaring</a>', 'I agree to the <a href="/privacy.html">privacy statement</a>')}</label></div>
   <button class="btn" type="submit">{p['knop']}</button>

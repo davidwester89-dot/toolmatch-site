@@ -14,7 +14,8 @@ NL = dict(
  desc='Een website abonnement voor €49 per maand: ontwerp, teksten, hosting en onderhoud. Geen opstartkosten en elke maand opzegbaar. Vergelijk huren en kopen.',
  crumb='Website abonnement', h1='Website abonnement: huur je website voor een vast bedrag per maand',
  answer='Met een website abonnement betaal je per maand voor je website, in plaats van in één keer. Bij ToolMatch is dat €49. Wij maken de site, schrijven de teksten en regelen hosting en onderhoud. Je hebt geen opstartkosten en kunt elke maand opzeggen.',
- knop='Vraag je website aan', knopkort='Vraag je website aan', knop2=('/demo/', 'Bekijk gratis een voorbeeld'), pakket='Website', prijs='49', per=True, stap='abonnement',
+ knop='Vraag je website aan', knopkort='Vraag je website aan', knop2=('/demo/', 'Bekijk gratis een voorbeeld'), pakket='Website',
+ betaal=[('Website', '€49 per maand'), ('Website per jaar', '€490 per jaar, 3 maanden gratis')], prijs='49', per=True, stap='abonnement',
  feit=[('€49', 'per maand, excl. btw'), ('€0', 'opstartkosten'), ('Per maand', 'opzegbaar')],
  inhoud='''<h2>Wat zit er in het abonnement?</h2>
 <ul><li><strong>Je website.</strong> Met je eigen logo, foto’s en projecten, op je eigen domeinnaam.</li><li><strong>De teksten.</strong> Wij schrijven ze, jij leest mee.</li><li><strong>Hosting en onderhoud.</strong> Updates, back-ups en een beveiligde verbinding.</li><li><strong>Een contactformulier.</strong> Aanvragen komen in je mail.</li><li><strong>Aanmelding bij Google.</strong> Met je vak en werkgebied in de titels en teksten.</li></ul>
@@ -78,7 +79,8 @@ EN = dict(
  desc='A pay monthly website for $49: design, copy, hosting and maintenance included. No setup fee, cancel any month. Compare renting with buying a website.',
  crumb='Pay monthly website', h1='Pay monthly website: one fixed price, no setup fee',
  answer='With a pay monthly website you pay a fixed amount each month instead of one large bill. At ToolMatch that’s $49. We build the site, write the copy and take care of hosting and maintenance. There’s no setup fee and you can cancel any month.',
- knop='Request your website', knopkort='Get your website', knop2=('/en/demo/', 'See a free example'), pakket='Website', prijs='49', per=True, stap='abonnement',
+ knop='Request your website', knopkort='Get your website', knop2=('/en/demo/', 'See a free example'), pakket='Website',
+ betaal=[('Website', '$49 per month'), ('Website per jaar', '$490 per year, 3 months free')], prijs='49', per=True, stap='abonnement',
  feit=[('$49', 'per month, excluding tax'), ('$0', 'setup fee'), ('Monthly', 'cancel any month')],
  inhoud='''<h2>What’s included in a pay monthly website?</h2>
 <ul><li><strong>Your website.</strong> With your own logo, photos and projects, on your own domain.</li><li><strong>The copy.</strong> We write it, you review it.</li><li><strong>Hosting and maintenance.</strong> Updates, backups and a secure connection.</li><li><strong>A contact form.</strong> Requests land in your inbox.</li><li><strong>Submission to Google.</strong> With your trade and service area in the titles and copy.</li></ul>

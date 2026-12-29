@@ -167,7 +167,7 @@ let tab = "site";
 const links = () => {
   const basis = bewaardId ? "/website-maken/?bekijk=" + bewaardId : "/website-maken/?demo=1";
   const v = CTA[tab]; $("dm-ctakop").textContent = v[0]; $("dm-ctasub").textContent = v[1]; $("dm-bestel").textContent = v[2]; $("dm-pasaan").textContent = v[3];
-  if (EN) { $("dm-bestel").href = "/en/website-builder/?pakket=Website+Complete&site=" + encodeURIComponent(kaal(c && c.url)) + "&utm_source=demo#live"; $("dm-pasaan").href = "/en/website-builder/#plans-done"; return; }
+  if (EN) { $("dm-bestel").href = "/en/website-builder/?pakket=Website+per+maand&site=" + encodeURIComponent(kaal(c && c.url)) + "&utm_source=demo#live"; $("dm-pasaan").href = "/en/website-builder/#plans-done"; return; }
   $("dm-bestel").href = tab === "site" ? basis + "&bestel=1&utm_source=demo" : "/?utm_source=demo#aanvragen"; $("dm-pasaan").href = tab === "site" ? basis : "/wat-kost-een-ai-tool/";
 };
 const zetTab = t => {

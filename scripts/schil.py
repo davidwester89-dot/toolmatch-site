@@ -64,7 +64,7 @@ def versies(s):
 def alles():
     n = 0
     for p in sorted(glob.glob("**/*.html", recursive=True)):
-        if p.startswith(("voorbeeld/", "scripts/", "_site/")): continue
+        if p.startswith(("voorbeeld/", "website-voorbeeld/", "en/website-example/", "scripts/", "_site/")): continue
         f = Path(p); o = f.read_text(encoding="utf8")
         s = versies(o if p in HOME else omzetten(o))
         if s != o: f.write_text(s, encoding="utf8"); n += 1

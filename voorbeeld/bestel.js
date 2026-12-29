@@ -4,6 +4,8 @@
   if (window.__atmBestel) return; window.__atmBestel = 1;
   var as = document.getElementById("assistent"), d = document.querySelector(".demo");
   var naam = (as && as.getAttribute("data-naam")) || ((d && d.textContent.match(/homepage voor (.+?), gemaakt door/)) || [])[1] || "";
+  // 15 oudere pagina's tonen een AI-tool in plaats van een website: daar past het website-aanbod niet, alleen een vraag stellen (29-12)
+  var tool = !d; if (tool && !naam) naam = (document.title.match(/^Voorbeeld voor (.+?) \| ToolMatch$/) || [])[1] || "";
   var br = (as && as.getAttribute("data-b")) || "";
   var slug = (location.pathname.match(/^\/voorbeeld\/([a-z0-9-]+)\/?/) || [])[1] || "";
   if (!slug) return;
@@ -40,7 +42,7 @@
     "@media(max-width:760px){.atm-dv-in{grid-template-columns:1fr;gap:34px;padding:44px 20px}.atm-dv .kop b{font-size:23px}}" +
     "@media(max-width:640px){.atm-bb>.w{flex-wrap:wrap;row-gap:8px;position:relative}.atm-bb>.w>p{flex:1 1 100%;padding-right:30px}.atm-bb>.w>button{position:absolute;right:6px;top:6px}.atm-bb .w{padding:10px 12px;gap:10px 16px}.atm-bb a.k{padding:10px 16px}.atm-ja input{font-size:16px}body.atm-bb-pad{padding-bottom:120px}}";
   document.head.appendChild(css);
-  var bar = document.createElement("div"); bar.className = "atm-bb"; bar.setAttribute("role", "region"); bar.setAttribute("aria-label", oudA ? "Start 2027 goed: deze website drie maanden gratis" : "Deze website live voor €49 per maand");
+  var bar = document.createElement("div"); bar.className = "atm-bb"; bar.setAttribute("role", "region"); bar.setAttribute("aria-label", tool ? "Vraag stellen over dit voorbeeld" : oudA ? "Start 2027 goed: deze website drie maanden gratis" : "Deze website live voor €49 per maand");
   var e = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   // Dave 18-12 Startaanbod 2027 (vervangt "Gratis 30 dagen live"): zelfde aanbod als in de koude mails; klik-id voorbeeld-ja-30-dagen blijft voor de meting
   var formulier = function (soort, veld, uitleg) {
@@ -48,23 +50,23 @@
       '<input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px" aria-hidden="true"><button type="submit" class="go">Versturen</button></div><div class="w"><small class="uit">' + uitleg + '</small></div></form>';
   };
   // Dave 29-12 "VEEL te verwarrend": één prijs, één knop, één rustige link. Jaarprijs, AI-assistent en uitleg horen niet in deze balk.
-  bar.innerHTML = '<div class="w"><p>' + (oudA ? '<b>Deze site voor ' + e(naam || "jullie bedrijf") + ': de eerste drie maanden gratis</b><span>Daarna €49 per maand, alleen als jullie doorgaan.</span>' :
+  bar.innerHTML = '<div class="w"><p>' + (tool ? '<b>Een vraag over dit voorbeeld?</b><span>Ik antwoord binnen één werkdag.</span>' : oudA ? '<b>Deze site voor ' + e(naam || "jullie bedrijf") + ': de eerste drie maanden gratis</b><span>Daarna €49 per maand, alleen als jullie doorgaan.</span>' :
     '<b>Deze site voor ' + e(naam || "jullie bedrijf") + ': €49 per maand</b><span>Maandelijks opzegbaar.</span>') + '</p>' +
-    '<a class="k" href="#ja">Ja, zet hem live</a><a class="k3" href="mailto:info@toolmatch.nl?subject=' + encodeURIComponent("Wat er anders moet aan het voorbeeld voor " + (naam || slug)) + '">Wat moet er anders?</a><button type="button" aria-label="Balk sluiten">×</button></div>' +
-    formulier("ja", "", "Binnen één werkdag mail ik jullie. Jullie huidige site blijft staan tot de nieuwe live is.") +
+    (tool ? '' : '<a class="k" href="#ja">Ja, zet hem live</a>') + '<a class="k3" href="mailto:info@toolmatch.nl?subject=' + encodeURIComponent((tool ? "Vraag over" : "Wat er anders moet aan") + " het voorbeeld voor " + (naam || slug)) + '">' + (tool ? "Stel een vraag" : "Wat moet er anders?") + '</a><button type="button" aria-label="Balk sluiten">×</button></div>' +
+    (tool ? '' : formulier("ja", "", "Binnen één werkdag mail ik jullie. Jullie huidige site blijft staan tot de nieuwe live is.")) +
     // Dave 29-12: kleinere eerste stap voor wie nog niet wil bestellen: één zin en een e-mailadres
-    formulier("anders", '<input class="wat" name="wat" type="text" maxlength="600" placeholder="Bijvoorbeeld: andere foto bovenaan" aria-label="Wat moet er anders?" required>', "Binnen één werkdag mail ik jullie. Dit kost niets en jullie zitten nergens aan vast.");
+    formulier("anders", '<input class="wat" name="wat" type="text" maxlength="600" ' + (tool ? 'placeholder="Jullie vraag" aria-label="Jullie vraag"' : 'placeholder="Bijvoorbeeld: andere foto bovenaan" aria-label="Wat moet er anders?"') + ' required>', "Binnen één werkdag mail ik jullie. Dit kost niets en jullie zitten nergens aan vast.");
   document.body.appendChild(bar); document.body.classList.add("atm-bb-pad");
   var kJa = bar.querySelector("a.k"), kAnders = bar.querySelector("a.k3"), fJa = bar.querySelector("form.ja"), fAnders = bar.querySelector("form.anders");
   var kop = bar.querySelector(".w p"), kopTekst = kop.innerHTML;
   function open(f) {
-    var ja = f === fJa; fJa.hidden = !ja; fAnders.hidden = ja; kJa.style.display = kAnders.style.display = "none";
-    kop.innerHTML = ja ? kopTekst : "<b>Wat moet er anders?</b><span>Eén zin is genoeg.</span>";
+    var ja = f === fJa; if (fJa) { fJa.hidden = !ja; kJa.style.display = "none"; } fAnders.hidden = ja; kAnders.style.display = "none";
+    kop.innerHTML = ja ? kopTekst : "<b>" + (tool ? "Stel een vraag" : "Wat moet er anders?") + "</b><span>Eén zin is genoeg.</span>";
     var ct = document.querySelector(".atc:not(.vol)"); if (ct) ct.style.display = "none";
     var i = f.querySelector("input"); if (i) i.focus();
   }
-  kJa.addEventListener("click", function (ev) { ev.preventDefault(); kl("voorbeeld-ja-30-dagen"); open(fJa); });
-  kAnders.addEventListener("click", function (ev) { ev.preventDefault(); kl("voorbeeld-anders"); open(fAnders); });
+  if (kJa) kJa.addEventListener("click", function (ev) { ev.preventDefault(); kl("voorbeeld-ja-30-dagen"); open(fJa); });
+  kAnders.addEventListener("click", function (ev) { ev.preventDefault(); kl(tool ? "voorbeeld-vraag" : "voorbeeld-anders"); open(fAnders); });
   var bron = " Voorbeeld toolmatch.nl" + location.pathname + (site ? " (huidige site " + site + ")" : "") + (u ? " (bron " + u.slice(0, 30) + ")" : "");
   var post = function (url, o) { return fetch(url, { method: "POST", credentials: "omit", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(o) }).then(function (r) { if (!r.ok) throw new Error(r.status); }); };
   // alleen e-mail (nacht 17-12: 2 van 2 'Ja'-klikkers op mobiel haakten af bij naam + e-mail); naam = bedrijf, die kennen we al
@@ -73,22 +75,22 @@
     f.addEventListener("submit", function (ev) {
       ev.preventDefault();
       var mail = f.elements.email.value.trim(), wat = f.elements.wat ? f.elements.wat.value.trim() : "";
-      if (f.elements.wat && wat.length < 3) { uit.textContent = "Schrijf in één zin wat er anders moet."; f.elements.wat.focus(); return; }
+      if (f.elements.wat && wat.length < 3) { uit.textContent = tool ? "Schrijf in één zin jullie vraag." : "Schrijf in één zin wat er anders moet."; f.elements.wat.focus(); return; }
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) { uit.textContent = "Vul jullie e-mailadres in."; f.elements.email.focus(); return; }
       go.disabled = true; go.textContent = "Versturen...";
-      stuur({ naam: naam || slug, bedrijf: naam || slug, email: mail, telefoon: "", website: f.elements.website.value, branche: br || "website", software: "" }, wat)
-        .then(function () { kl(code + "-verstuurd"); f.innerHTML = '<div class="w"><p><b>Bedankt.</b> ' + dank(e(mail)) + '</p></div>'; if (f === fAnders) { kJa.style.display = ""; kop.innerHTML = kopTekst; } })
+      stuur({ naam: naam || slug, bedrijf: naam || slug, email: mail, telefoon: "", website: f.elements.website.value, branche: br || (tool ? "aitool" : "website"), software: "" }, wat)
+        .then(function () { kl(code + "-verstuurd"); f.innerHTML = '<div class="w"><p><b>Bedankt.</b> ' + dank(e(mail)) + '</p></div>'; if (f === fAnders) { if (kJa) kJa.style.display = ""; kop.innerHTML = kopTekst; } })
         .catch(function () { go.disabled = false; go.textContent = "Opnieuw proberen"; uit.innerHTML = 'Versturen lukte niet. Mail even naar <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>.'; kl(code + "-mislukt"); });
     });
   }
-  koppel(fJa, "voorbeeld-ja", function (o) {
+  if (fJa) koppel(fJa, "voorbeeld-ja", function (o) {
     o.pakket = oudA ? "Start2027 Website Compleet" : "Start2027 Website Compleet nieuw aanbod";
     o.taak = (test ? "[TEST] " : "") + (oudA ? "Ja: Start 2027 goed, site live, eerste 3 maanden gratis (daarna alleen door na hun ja: €49 p/m Website Compleet, maandelijks opzegbaar; voorwaarden v18; OUD AANBOD, kreeg dat per mail)." : "Ja: site live, Website Compleet €49 p/m vanaf bestelling, maandelijks opzegbaar (nieuw aanbod 27-12; per jaar €490 voor de eerste 15 maanden).") + bron;
     return post("https://meten.aitoolmatch.nl/aanvraag", o);
   }, function (m) { return "Binnen één werkdag mail ik jullie op " + m + ". De site staat live binnen 5 werkdagen nadat ik alles heb."; });
   // naar D1 aanvraag én per mail naar info@toolmatch.nl (mailsync, D1 klantsite 'toolmatch-voorbeeld'); één van de twee gelukt = aangekomen
-  koppel(fAnders, "voorbeeld-anders", function (o, wat) {
-    o.pakket = "Voorbeeld: wat moet er anders"; o.taak = (test ? "[TEST] " : "") + "Wat moet er anders: " + wat + "\n" + bron.trim();
+  koppel(fAnders, tool ? "voorbeeld-vraag" : "voorbeeld-anders", function (o, wat) {
+    o.pakket = tool ? "Voorbeeld: vraag" : "Voorbeeld: wat moet er anders"; o.taak = (test ? "[TEST] " : "") + (tool ? "Vraag: " : "Wat moet er anders: ") + wat + "\n" + bron.trim();
     var fout = 0, mis = function (x) { if (++fout === 2) throw x; };
     return Promise.all([post("https://meten.aitoolmatch.nl/aanvraag", o).catch(mis),
       post("https://post.aitoolmatch.nl/formulier/toolmatch-voorbeeld", { naam: (test ? "[TEST] " : "") + o.naam, email: o.email, website: o.website, bericht: o.taak, akkoord: true }).catch(mis)]);

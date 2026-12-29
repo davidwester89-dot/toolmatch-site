@@ -78,7 +78,7 @@ NL = dict(
 <tr><td>Bureau of adviseur</td><td>Uren per klant, nog te factureren, opdrachten die aflopen</td></tr>
 </tbody></table></div>
 <h2>Waar komen de cijfers vandaan?</h2>
-<ul><li><strong>Uit een bestand.</strong> Je zet een export uit Excel of Google Sheets erin en het dashboard is bij.</li><li><strong>Uit je boekhouding of webshop.</strong> Dan haalt het dashboard de cijfers zelf op.</li><li><strong>Uit meer programma’s tegelijk.</strong> Bijvoorbeeld je kassa, je planning en je boekhouding naast elkaar.</li></ul>
+<ul><li><strong>Uit een bestand.</strong> Je zet een export uit Excel of Google Sheets erin en het dashboard is bij.</li><li><strong>Uit je boekhouding of webshop.</strong> Dan haalt het dashboard de cijfers zelf op.</li><li><strong>Uit meerdere programma’s tegelijk.</strong> Bijvoorbeeld je kassa, je planning en je boekhouding naast elkaar.</li></ul>
 <p>Niet elk programma laat zich koppelen. Dat zoeken we uit voordat je iets betaalt. Kan het niet, dan werkt een export vaak net zo goed.</p>
 <h2>Hoe werkt het?</h2>
 <ol class="stappen"><li><strong>Je vertelt wat je wilt weten.</strong> Noem de cijfers die je nu steeds opzoekt en waar ze staan.</li><li><strong>Je ziet een demo.</strong> Gratis en binnen 48 uur. Stuur je een voorbeeldbestand mee, dan staan jouw cijfers erin.</li><li><strong>Wij maken het af.</strong> Je geeft door wat anders moet. Twee rondes zitten in de prijs.</li><li><strong>Je dashboard staat live.</strong> Pas dan begin je met betalen.</li></ol>''',
@@ -90,7 +90,7 @@ NL = dict(
 <div class="tabel"><table><thead><tr><th>Je cijfers komen uit</th><th>Prijs</th><th>Live in</th></tr></thead><tbody>
 <tr><td>Een bestand dat je zelf bijwerkt</td><td>€99 per maand</td><td>5 werkdagen</td></tr>
 <tr><td>Eén programma, automatisch opgehaald</td><td>€249 per maand</td><td>10 werkdagen</td></tr>
-<tr><td>Meer programma’s, of collega’s met eigen rechten</td><td>vanaf €590 per maand</td><td>3 tot 6 weken</td></tr>
+<tr><td>Meerdere programma’s, of collega’s met eigen rechten</td><td>vanaf €590 per maand</td><td>3 tot 6 weken</td></tr>
 </tbody></table></div>
 <p>Alle prijzen zijn exclusief btw. Je betaalt niets vooraf en zit minimaal 12 maanden aan je dashboard vast. Betaal je per jaar, dan betaal je 10 maanden in plaats van 12.</p>
 <h2>Excel, Power BI of een dashboard op maat?</h2>
@@ -105,7 +105,7 @@ NL = dict(
       ('Kunnen anderen mijn cijfers zien?', 'Nee. Je dashboard staat achter een eigen inlog en is niet te vinden in Google. Je krijgt een <a href="/verwerkersovereenkomst/">verwerkersovereenkomst</a> waarin staat hoe we met je gegevens omgaan.'),
       ('Kan een collega of mijn boekhouder meekijken?', 'Ja. Moet iedereen iets anders kunnen zien, zoals een vestiging of alleen de planning, dan maken we rechten per persoon. Dat kan vanaf €590 per maand.'),
       ('Kan ik later een cijfer toevoegen?', 'Ja. Kleine aanpassingen zitten in het maandbedrag. Voor een nieuwe koppeling krijg je eerst een prijs.'),
-      ('Hoe lang zit ik eraan vast?', 'Minimaal 12 maanden, omdat het bouwen in het maandbedrag zit. Zeg je een maand voor het einde niet op, dan loopt het een jaar door.'),
+      ('Hoe lang zit ik eraan vast?', 'Minimaal 12 maanden, omdat het bouwen in het maandbedrag zit. Zeg je niet uiterlijk een maand voor het einde op, dan loopt het een jaar door.'),
       ('Maken jullie ook een marketingdashboard?', 'Ja. Dan staan bijvoorbeeld bezoekers, aanvragen en advertentiekosten naast elkaar, zodat je ziet wat een nieuwe klant kost.'),
       ('Zit er AI in mijn dashboard?', 'Alleen als je dat wilt. AI kan bijvoorbeeld elke maandag in drie zinnen opschrijven wat er is veranderd. Dat gebruik betaal je apart, meestal €1 tot €30 per maand.')],
  meer=[('/klantportaal-laten-maken/', 'Klantportaal laten maken'), ('/ai-automatisering-mkb/', 'AI-automatisering voor het mkb'), ('/offertes-automatiseren-met-ai/', 'Offertes automatiseren'), ('/ai-agent-laten-maken/', 'AI-agent laten maken'), ('/prijscalculator-website/', 'Prijscalculator op je website'), ('/wat-kost-een-ai-tool/', 'Wat kost een tool op maat?')])
@@ -156,7 +156,7 @@ EN = dict(
       ('Can other people see my numbers?', 'No. Your dashboard is behind its own login and can’t be found in Google. You get a <a href="/en/data-processing-agreement/">data processing agreement</a> that says how we handle your data.'),
       ('Can a colleague or my accountant look at it too?', 'Yes. If everyone needs to see something different, such as one location or only the schedule, we set up access per person. That’s possible from $590 a month.'),
       ('Can I add a number later?', 'Yes. Small changes are included in the monthly fee. For a new connection you get a price first.'),
-      ('How long is the contract?', 'At least 12 months, because building it is included in the monthly fee. If you don’t cancel a month before the end, it continues for another year.'),
+      ('How long is the contract?', 'At least 12 months, because building it is included in the monthly fee. If you don’t cancel at least a month before the end, it continues for another year.'),
       ('Do you also build marketing dashboards?', 'Yes. You can see visitors, requests and ad costs side by side, so you know what a new customer costs.'),
       ('Is there AI in my dashboard?', 'Only if you want it. AI can write three sentences every Monday about what changed, for example. You pay for that use separately, usually $1 to $30 a month.')],
  meer=[('/en/client-portal/', 'Client portal'), ('/en/ai-automation-for-small-business/', 'AI automation for small business'), ('/en/automate-quotes-with-ai/', 'Automate quotes'), ('/en/ai-agent-for-business/', 'AI agent for business'), ('/en/price-calculator-for-your-website/', 'Price calculator for your website'), ('/en/ai-tool-pricing/', 'What does a custom tool cost?')])

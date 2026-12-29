@@ -79,7 +79,7 @@ NL = dict(
 </ol>
 <h2>Waar hoef je geen geld aan uit te geven?</h2>
 <p>Je hoort vaak dat je een speciaal bestand voor AI nodig hebt, llms.txt. Google schrijft dat het zulke bestanden negeert: ze helpen niet en schaden niet. Op onze eigen sites staat er een, omdat het weinig moeite kost. Voor je klanten maakt een duidelijke pagina over je werk meer verschil.</p>
-<p>Wees ook voorzichtig met bureaus die een plek in ChatGPT garanderen. Die plek is niet te koop via je website, en hetzelfde antwoord kan morgen andere namen bevatten.</p>''',
+<p>Wees ook voorzichtig met bureaus die een plek in ChatGPT garanderen. Die plek is niet te koop via je website, en dezelfde vraag kan morgen andere namen opleveren.</p>''',
  faq=[('Hoe krijg ik mijn bedrijf in ChatGPT?', 'Zorg dat ChatGPT je website mag lezen, zet er duidelijk op wat je doet en waar, en beantwoord de vragen die klanten stellen. Laat ook andere websites je noemen. Aanmelden bij ChatGPT hoeft niet.'),
       ('Wat is het verschil tussen SEO en GEO?', 'SEO gaat over je plek in de gewone zoekresultaten. GEO gaat over genoemd worden in het antwoord van een AI-zoekmachine. De basis is hetzelfde: een leesbare site met duidelijke, eigen informatie.'),
       ('Hoe lang duurt het voordat ChatGPT mijn website kent?', 'Daar is geen vaste termijn voor. Pas je aan welke robots je site mogen lezen, dan verwerkt OpenAI dat in ongeveer 24 uur. Wanneer je daarna genoemd wordt, verschilt per vraag.'),
@@ -141,7 +141,7 @@ EN = dict(
 <p>Be careful with agencies that guarantee a spot in ChatGPT, too. Your website can’t buy that spot, and the same question may bring up different names tomorrow.</p>''',
  faq=[('How do I get my business to show up in ChatGPT?', 'Make sure ChatGPT is allowed to read your website, state clearly what you do and where, and answer the questions customers ask. Get other websites to mention you as well. You don’t need to register with ChatGPT.'),
       ('What is the difference between SEO and GEO?', 'SEO is about your place in regular search results. GEO is about being mentioned in an AI search engine’s answer. The foundation is the same: a readable site with clear information of your own.'),
-      ('How long does it take before ChatGPT knows my website?', 'There is no fixed time. If you change which crawlers may read your site, OpenAI picks that up in about 24 hours. When you get mentioned after that differs per question.'),
+      ('How long does it take before ChatGPT knows my website?', 'There is no fixed time. If you change which crawlers may read your site, OpenAI picks that up in about 24 hours. When you get mentioned after that varies by question.'),
       ('Can ToolMatch guarantee a spot in ChatGPT?', 'No, nobody can. We make sure your website is readable and clear for AI search engines and Google. Whether you get mentioned is up to them.'),
       ('What does a website that is ready for AI search cost?', 'At ToolMatch, $49 per month excluding sales tax, including copy, hosting and maintenance. You can cancel any month and you see an example for free first.')],
  endkop='Ready for customers who ask AI', endtekst='Start with a website that’s easy to read. First see for free what yours could look like.',

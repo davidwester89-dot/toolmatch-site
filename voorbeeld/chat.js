@@ -192,10 +192,11 @@
     "@media (max-width:640px){",
     ".atc{right:12px;left:12px;bottom:12px}.atc.klein{left:auto}.atc-knop{position:relative;padding:4px}.atc-knop .atc-av{width:50px;height:50px}.atc-knop span{position:absolute;right:-1px;top:-1px;width:20px;height:20px;border-radius:50%;background:#5be07a;border:2px solid #fff;font-size:0}.atc-knop span:after{content:'?';display:block;font:700 12px/16px Inter,system-ui,sans-serif;color:#06210f;text-align:center}",
     ".atc-t{width:auto;padding:14px}.atc-t p{margin:10px 0}",
+    ".atc.klein.mini{display:flex;align-items:center;gap:8px}.atc-mini{display:flex;align-items:center;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:99px;padding:0 4px 0 0;box-shadow:0 10px 30px rgba(10,20,14,.16),0 1px 4px rgba(10,20,14,.08);animation:atcin .35s cubic-bezier(.2,.8,.2,1)}.atc-mv{border:0;background:none;padding:12px 2px 12px 16px;font:600 14.5px/1.2 Inter,system-ui,sans-serif;color:#141614;cursor:pointer}.atc-mini .atc-x{position:static;width:40px;height:40px;line-height:40px}",
     ".atc.vol{left:0;right:0;bottom:0;top:0}",
     ".atc.vol .atc-p{width:100%;height:100%;max-height:none;border-radius:0;border:0}",
     "}",
-    "@media (prefers-reduced-motion:reduce){.atc-t,.atc-p,.atc-knop{transition:none;animation:none}}"
+    "@media (prefers-reduced-motion:reduce){.atc-t,.atc-p,.atc-knop,.atc-mini{transition:none;animation:none}}"
   ].join("") + (alg ? ".atc-go,.atc-in button{background:#5be07a;color:#06210f}.atc-go:hover{background:#47d069;color:#06210f}" : "");
   document.head.appendChild(css);
 
@@ -238,6 +239,13 @@
   // uitnodiging: verschijnt één keer vanzelf, met het vraagveld er al in
   function teaser() {
     if (get(KEY) === "dicht" || root.classList.contains("vol")) return;
+    // telefoon op een voorbeeldpagina: één regel naast de foto, zodat het voorbeeld zichtbaar blijft; tikken opent het gesprek
+    if (site && smal()) {
+      klein(); root.classList.add("mini");
+      root.insertAdjacentHTML("afterbegin", '<div class="atc-mini"><button class="atc-mv" type="button">' + w("Vraag over dit voorbeeld?", "Vraag over dit voorbeeld?", "Question about this example?") + '</button>' + SLUIT + '</div>');
+      put(KEY, "dicht"); meet("chat-toon", SOORT);
+      return;
+    }
     root.className = "atc"; dialoog();
     root.innerHTML = '<div class="atc-t">' + WIE + SLUIT + '<p>' + OPEN + '</p>' + VELD + '</div>';
     erin(); veld(root.querySelector(".atc-in"));
@@ -530,7 +538,7 @@
   root.addEventListener("click", function (ev) {
     var t = ev.target, x;
     if (t.closest(".atc-x")) return sluit();
-    if (t.closest(".atc-knop") || (smal() && t.closest(".atc-t"))) { paneel(); inp.focus({ preventScroll: true }); return; }
+    if (t.closest(".atc-knop,.atc-mv") || (smal() && t.closest(".atc-t"))) { paneel(); inp.focus({ preventScroll: true }); return; }
     if ((x = t.closest("a[data-n]"))) { meet("chat-stap", x.getAttribute("data-n")); if (x.pathname === pad) terug(); return; }
     if ((x = t.closest("button[data-f]"))) { meet("chat-stap", x.getAttribute("data-n")); return aanvraag(x.getAttribute("data-f")); }
     if ((x = t.closest("button[data-a]"))) {

@@ -5,6 +5,7 @@ bij 'pay monthly website' staan alleen aanbieders van dit product, bij 'website 
 Hoofdpagina voor per maand, abonnement, huren en leasen. 'Website laten maken' hoort bij /website-laten-maken/: dat woord niet in de titel of kop zetten.
 Vanafprijzen bekeken in Google en op de sites, 29-12-2026 (namen niet op de pagina): Misterdot 14,95; website-huren.nl 22; nowweb 25; De Websiteverhuurder 34,95; Webarctic 45; EasyDigital 49 (+245 start);
 Webtify 50 (+250 start); Rateflow 59; MKB Website Leasen 59,95 (1 jaar); Froseo 69 (+199 start); Yotech 75; Click Active 150. VK: Lollipop Rocks 25, Evolynk 27, Yopp 40, Netmatters 44, paymonthlywebsites.io 49,95, ThemeSmith 59.
+Website overnemen: op aanvraag, geen bedrag noemen (Dave 29-12-2026).
 Prijs of opzegregel gewijzigd: hier NL en EN aanpassen (ook de sommen over drie jaar), zie voorwaarden 15.7, 15.9 en 15.12."""
 
 NL = dict(
@@ -24,7 +25,7 @@ NL = dict(
 <tr><td>Daarna</td><td>€49 per maand</td><td>Hosting en onderhoud, samen vaak €150 tot €400 per jaar</td><td>Vanaf ongeveer €10 per maand</td></tr>
 <tr><td>Wie maakt hem?</td><td>Wij</td><td>De webdesigner</td><td>Jij</td></tr>
 <tr><td>Wie houdt hem bij?</td><td>Wij de techniek, jij tekst en foto’s</td><td>Jij, of de webdesigner tegen betaling</td><td>Jij</td></tr>
-<tr><td>Als je stopt</td><td>De site gaat offline, of je neemt hem over voor €490</td><td>De site blijft van jou</td><td>De site gaat meestal offline</td></tr>
+<tr><td>Als je stopt</td><td>De site gaat offline. Overnemen kan op aanvraag</td><td>De site blijft van jou</td><td>De site gaat meestal offline</td></tr>
 </tbody></table></div>
 <p>De prijzen van webdesigners komen uit het <a href="https://trustoo.nl/kosten/webdesign/" target="_blank" rel="noopener">prijsoverzicht van Trustoo</a>.</p>
 <h2>Wat kost een website huren over drie jaar?</h2>
@@ -47,22 +48,22 @@ NL = dict(
 <div class="tabel"><table><thead><tr><th>Vraag</th><th>Wat je vaak ziet</th><th>Bij ToolMatch</th></tr></thead><tbody>
 <tr><td>Hoe lang zit ik vast?</td><td>Eén jaar, soms tot vier jaar</td><td>Elke maand opzegbaar</td></tr>
 <tr><td>Betaal ik iets vooraf?</td><td>Soms €199 tot €250</td><td>Niets</td></tr>
-<tr><td>Wat gebeurt er als ik stop?</td><td>De site gaat offline</td><td>De site gaat offline, of je neemt hem over</td></tr>
-<tr><td>Wat kost overnemen?</td><td>Het bedrag staat er vaak niet bij</td><td>Eenmalig €490</td></tr>
+<tr><td>Wat gebeurt er als ik stop?</td><td>De site gaat offline</td><td>De site gaat ook offline</td></tr>
+<tr><td>Wat kost overnemen?</td><td>Meestal een eenmalig bedrag</td><td>Op aanvraag</td></tr>
 <tr><td>Van wie is de domeinnaam?</td><td>Verschilt, dus vraag ernaar</td><td>Van jou</td></tr>
 </tbody></table></div>
 <h2 id="zelf-aanpassen">Je tekst en foto’s pas je zelf aan</h2>
 <p>Nieuwe openingstijden of een foto van je laatste klus? Je logt in met een link in je mail, klikt op de tekst of foto en verandert hem. Je kunt ook typen wat er anders moet. Het staat direct online en je betaalt er niets extra voor. <a href="/mijn-site/#proef">Probeer het zelf</a>.</p>
 <h2>Van wie is de website als je huurt?</h2>
 <p>Zolang je huurt, gebruik je een website die wij hebben gemaakt. Je domeinnaam, je mail en je eigen teksten en foto’s zijn altijd van jou.</p>
-<p>Zeg je op, dan blijft de site online tot het einde van de maand die je hebt betaald. Wil je hem houden, dan neem je hem over voor eenmalig €490 excl. btw. Je krijgt een kopie die je bij een andere hostingpartij kunt plaatsen. Het contactformulier en de assistent werken daar niet meer in.</p>
+<p>Zeg je op, dan blijft de site online tot het einde van de maand die je hebt betaald. Wil je hem houden? Overnemen kan op aanvraag. Je krijgt dan een kopie die je bij een andere hostingpartij kunt plaatsen. Het contactformulier en de assistent werken daar niet meer in.</p>
 <h2>Wanneer kun je beter kopen?</h2>
 <p>Koop je website als je hem helemaal zelf wilt bezitten en iemand hebt die hem bijhoudt. Ook met een grote webshop of een ledengedeelte ben je beter af bij een bureau dat daarin werkt.</p>
 <p>Wil je een nette site zonder groot bedrag vooraf en zonder omkijken naar de techniek, dan past huren beter. Lees ook <a href="/website-laten-maken/">wat een website laten maken kost</a> of bekijk <a href="/website-voorbeelden/">18 website voorbeelden</a>.</p>
 <h2>Hoe werkt het?</h2>
 <ol class="stappen"><li><strong>Je vraagt je website aan.</strong> Binnen 1 werkdag hoor je van ons.</li><li><strong>Je stuurt je logo en foto’s.</strong> Heb je al een site, dan is je webadres vaak genoeg.</li><li><strong>Wij maken hem af.</strong> Binnen 5 werkdagen nadat we alles hebben, staat hij live.</li><li><strong>Je betaalt per maand.</strong> Vanaf je bestelling, tot je opzegt.</li></ol>''',
  faq=[('Wat is een website abonnement?', 'Je betaalt een vast bedrag per maand voor je website. Daar zitten meestal het ontwerp, de hosting en het onderhoud in. Je hoeft dan niet in één keer een groot bedrag te betalen.'),
-      ('Wat is het verschil tussen een website huren en leasen?', 'Aanbieders gebruiken de woorden door elkaar. Bij leasen zit er meestal een vaste looptijd aan en kun je de site daarna overnemen. Bij ons huur je per maand en kun je hem overnemen als je opzegt.'),
+      ('Wat is het verschil tussen een website huren en leasen?', 'Aanbieders gebruiken de woorden door elkaar. Bij leasen zit er meestal een vaste looptijd aan en kun je de site daarna overnemen. Bij ons huur je per maand. Overnemen kan op aanvraag.'),
       ('Kan ik mijn website abonnement elke maand opzeggen?', 'Ja, bij ToolMatch wel, als je per maand betaalt. Een mail is genoeg. Je abonnement stopt aan het einde van de betaalde maand. Betaal je per jaar, dan loopt het de eerste keer 15 maanden en daarna steeds een jaar.'),
       ('Zijn er opstartkosten?', 'Nee. Je betaalt alleen het maandbedrag of het jaarbedrag.'),
       ('Kan ik een bestaande website omzetten naar een abonnement?', 'Ja. We maken een nieuwe versie met je bestaande teksten en foto’s. Je domeinnaam en je mail blijven werken zoals nu.'),
@@ -88,7 +89,7 @@ EN = dict(
 <tr><td>After that</td><td>$49 a month</td><td>Hosting and maintenance billed separately</td><td>From about $17 a month</td></tr>
 <tr><td>Who builds it?</td><td>We do</td><td>The freelancer</td><td>You do</td></tr>
 <tr><td>Who looks after it?</td><td>We handle the technical side, you edit text and photos</td><td>You, or the freelancer for a fee</td><td>You do</td></tr>
-<tr><td>If you stop</td><td>The site goes offline, or you take it over for $490</td><td>The site stays yours</td><td>The site usually goes offline</td></tr>
+<tr><td>If you stop</td><td>The site goes offline. Taking it over is possible on request</td><td>The site stays yours</td><td>The site usually goes offline</td></tr>
 </tbody></table></div>
 <p>Prices for freelancers and website builders come from <a href="https://www.webfx.com/web-design/pricing/website-costs/" target="_blank" rel="noopener">WebFX’s 2026 price guide</a>.</p>
 <h2>What does it cost over three years?</h2>
@@ -111,15 +112,15 @@ EN = dict(
 <div class="tabel"><table><thead><tr><th>Question</th><th>What to watch for</th><th>At ToolMatch</th></tr></thead><tbody>
 <tr><td>How long am I tied in?</td><td>Some plans run for a year or more</td><td>Cancel any month</td></tr>
 <tr><td>Do I pay anything up front?</td><td>A setup fee or deposit</td><td>Nothing</td></tr>
-<tr><td>What happens if I stop?</td><td>With most plans the site goes offline</td><td>It goes offline, or you take it over</td></tr>
-<tr><td>What does taking it over cost?</td><td>Get the amount in writing</td><td>$490 once</td></tr>
+<tr><td>What happens if I stop?</td><td>With most plans the site goes offline</td><td>It goes offline too</td></tr>
+<tr><td>What does taking it over cost?</td><td>Usually a one-time fee</td><td>On request</td></tr>
 <tr><td>Who owns the domain name?</td><td>Make sure it’s in your name</td><td>You do</td></tr>
 </tbody></table></div>
 <h2 id="zelf-aanpassen">You edit text and photos yourself</h2>
 <p>New opening hours, or a photo of your latest job? You log in with a link in your email, click on the text or photo and change it. You can also type what should be different. It’s online right away and costs nothing extra. <a href="/en/my-site/#demo">Try it yourself</a>.</p>
 <h2>Who owns a pay monthly website?</h2>
 <p>While you rent, you use a website that we built. Your domain name, your email and your own copy and photos are always yours.</p>
-<p>If you cancel, the site stays online until the end of the month you paid for. Want to keep it? You can take it over for a one-time $490, excluding tax. You get a copy that you can place with another hosting company. The contact form and the assistant no longer work in it.</p>
+<p>If you cancel, the site stays online until the end of the month you paid for. Want to keep it? Taking it over is available on request. You then get a copy that you can place with another hosting company. The contact form and the assistant no longer work in it.</p>
 <h2>When is buying a better choice?</h2>
 <p>Buy your website if you want to own it outright and have someone to look after it. With a large online store or a members’ area, you’re also better off with an agency that specializes in those.</p>
 <p>If you want a good website without a large bill up front, and without looking after the technical side, renting suits you better. Read more about <a href="/en/website-for-small-business/">small business website design</a> or see <a href="/en/website-examples/">18 website examples</a>.</p>

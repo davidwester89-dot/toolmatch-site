@@ -13,7 +13,7 @@ GEMAAKT, DATUM = '2026-12-29', '2026-12-29'
 BRANCHE = [('kapper', 'Kapper', 'Hair salon'), ('horeca', 'Restaurant', 'Restaurant'), ('installateur', 'Installateur', 'HVAC and plumbing'), ('aannemer', 'Aannemer', 'Contractor'), ('hovenier', 'Hovenier', 'Landscaper'),
            ('auto', 'Autobedrijf', 'Auto repair shop'), ('makelaar', 'Makelaar', 'Real estate agent'), ('advocaat', 'Advocaat', 'Law firm'), ('notaris', 'Notaris', 'Notary office'), ('administratie', 'Administratiekantoor', 'Accounting firm'),
            ('fysio', 'Fysiotherapeut', 'Physiotherapy'), ('schoon', 'Schoonmaakbedrijf', 'Cleaning company'), ('transport', 'Transportbedrijf', 'Transport company'), ('webshop', 'Webshop', 'Online store')]
-WERK = [('van-langen-art', 'Van Langen Art', 'van-langen-art-home-640', 'van-langen-art-home-640'), ('goodfellas', 'Goodfellas Simracing', 'goodfellas-home-640', 'goodfellas-home-en-640'), ('simracingmatch', 'SimracingMatch', 'simracingmatch-home-640', 'simracingmatch-home-640')]
+WERK = [('van-langen-art', 'Van Langen Art', 'van-langen-art-home-640', 'van-langen-art-home-640'), ('simracingmatch', 'SimracingMatch', 'simracingmatch-home-640', 'simracingmatch-home-640')]
 # map, EN-map, achtergrond, tekstkleur, knopkleur, knoptekst
 TOP = [('kamer-en-ketel', 'kamer-en-ketel', '#dfe8f3', '#12142b', '#12142b', '#fff'), ('nagloed', 'nagloed', '#5b1216', '#ffe6d6', '#eeb999', '#2a0809'),
        ('eb-en-ontbijt', 'ebb-and-breakfast', '#0e2f2d', '#eaf2f0', '#e6b04a', '#0e2f2d'), ('peer-en-kap', 'peer-en-kap', '#dcd3fa', '#1c1638', '#1c1638', '#fff')]
@@ -22,7 +22,7 @@ NL = dict(lang='nl', pad='/website-voorbeelden/', alt='/en/website-examples/', a
  title='Website voorbeelden: probeer 18 sites zelf uit | ToolMatch',
  desc='Website voorbeelden om zelf uit te proberen: kies een tafel, boek een kamer, vul een winkelwagen of bekijk jouw branche. Zo’n site kan ook voor jou.',
  h1='Website voorbeelden die je zelf kunt proberen', crumb='Website voorbeelden',
- answer='Hier staan vier complete voorbeeldsites met een eigen stijl en iets wat echt werkt. Kies een tafel, boek een kamer, vul een winkelwagen of loop door een huis. Daaronder vind je 14 voorbeelden per branche en drie sites die nu al draaien. Alles is gemaakt door ToolMatch, en we maken er graag een voor jouw bedrijf.',
+ answer='Hier staan vier complete voorbeeldsites met een eigen stijl en iets wat echt werkt. Kies een tafel, boek een kamer, vul een winkelwagen of loop door een huis. Daaronder vind je 14 voorbeelden per branche en twee sites die nu al draaien. Alles is gemaakt door ToolMatch, en we maken er graag een voor jouw bedrijf.',
  knop=('/website-maken/', 'Zie jouw eigen voorbeeld'), knop2=('#branches', 'Kies je branche'), open='Open de site',
  top=[('Installateur: klanten lopen door het huis', 'Bezoekers scrollen door een opengewerkt huis, van de warmtepomp buiten tot de panelen op het dak. Ze tikken aan wat ze nodig hebben en sturen het in één keer op. Jij weet meteen waar de aanvraag over gaat.', 'Kamer & Ketel'),
       ('Restaurant: gasten kiezen zelf hun tafel', 'Op de plattegrond zien gasten welke tafels vrij zijn. Tikken ze er een aan, dan gaat daar de kaars branden. De reservering komt binnen met naam, tijd en tafelnummer.', 'Nagloed'),
@@ -37,7 +37,7 @@ NL = dict(lang='nl', pad='/website-voorbeelden/', alt='/en/website-examples/', a
  pkop='Wat kost zo’n website?', ptekst='Een website van ToolMatch kost €49 per maand, met teksten, hosting en onderhoud erbij. Je kunt elke maand opzeggen. Wil je ook dat bezoekers er een tafel, een kamer of een product kunnen kiezen en bestellen? Vertel wat je nodig hebt, dan hoor je vooraf wat het kost. Prijzen excl. btw.',
  pknop=[('/website-laten-maken/#aanvragen', 'Vraag je website aan'), ('/prijzen/', 'Bekijk de prijzen')],
  faq=[('Kan ik zo’n voorbeeld voor mijn eigen bedrijf krijgen?', 'Ja. We nemen het idee over, maar niet het uiterlijk. Je krijgt een eigen stijl, eigen teksten en foto’s, en de onderdelen die bij jouw werk passen.'),
-      ('Bestaan de bedrijven in de vier voorbeelden echt?', 'Nee. Kamer & Ketel, Nagloed, Eb & Ontbijt en Peer & Kap hebben we bedacht om te laten zien wat er kan. Van Langen Art, Goodfellas en SimracingMatch zijn echte sites die je nu kunt bezoeken.'),
+      ('Bestaan de bedrijven in de vier voorbeelden echt?', 'Nee. Kamer & Ketel, Nagloed, Eb & Ontbijt en Peer & Kap hebben we bedacht om te laten zien wat er kan. Van Langen Art en SimracingMatch zijn echte sites die je nu kunt bezoeken.'),
       ('Kan ik eerst zien hoe mijn eigen website wordt?', 'Ja, gratis. Vul je huidige website in bij <a href="/website-maken/">website maken met gratis voorbeeld</a> en je ziet binnen 2 minuten een eerste versie met je eigen teksten.'),
       ('Kunnen klanten ook echt boeken of betalen op mijn site?', 'Ja. Een reservering of boeking komt in je mail of agenda. Voor een webshop koppelen we een betaaldienst zoals Mollie, zodat klanten met iDEAL kunnen betalen. Wat dat voor jouw site kost, hoor je vooraf.'),
       ('Kan ik de tekst en foto’s later zelf aanpassen?', 'Ja. Je klikt op een tekst of foto, past hem aan en het staat meteen online. Je kunt het <a href="/mijn-site/#proef">hier uitproberen</a>.')],
@@ -48,7 +48,7 @@ EN = dict(lang='en', pad='/en/website-examples/', alt='/website-voorbeelden/', a
  title='Business website examples: try 18 sites | ToolMatch',
  desc='Business website examples you can try yourself: choose a table, book a room, fill a shopping bag or see your own industry. We can build one for you too.',
  h1='Business website examples you can try yourself', crumb='Website examples',
- answer='Here are four complete example sites, each with its own style and something that really works. Choose a table, book a room, fill a shopping bag or walk through a house. Below you’ll find 14 examples by industry and three sites that are live today. ToolMatch made all of them, and we’d love to make one for your business.',
+ answer='Here are four complete example sites, each with its own style and something that really works. Choose a table, book a room, fill a shopping bag or walk through a house. Below you’ll find 14 examples by industry and two sites that are live today. ToolMatch made all of them, and we’d love to make one for your business.',
  knop=('/en/website-builder/', 'See your own example'), knop2=('#industries', 'Choose your industry'), open='Open the site',
  top=[('HVAC and plumbing: customers walk through the house', 'Visitors scroll through a cutaway house, from the heat pump outside to the panels on the roof. They tap what they need and send it all at once. You know right away what the request is about.', 'Kamer & Ketel'),
       ('Restaurant: guests choose their own table', 'The floor plan shows guests which tables are free. Tap one and its candle lights up. The booking comes in with a name, a time and a table number.', 'Nagloed'),
@@ -63,7 +63,7 @@ EN = dict(lang='en', pad='/en/website-examples/', alt='/website-voorbeelden/', a
  pkop='What does a website like this cost?', ptekst='A ToolMatch website costs $49 a month, with copy, hosting and maintenance included. You can cancel any month. Do you also want visitors to choose and order a table, a room or a product? Tell us what you need and you’ll know the price up front. Prices exclude tax.',
  pknop=[('/en/website-builder/', 'See your own example'), ('/en/pricing/', 'See pricing')],
  faq=[('Can I get one of these examples for my own business?', 'Yes. We reuse the idea, not the look. You get your own style, your own copy and photos, and the parts that suit your work.'),
-      ('Are the businesses in the four examples real?', 'No. We made up Kamer & Ketel, Nagloed, Ebb & Breakfast and Peer & Kap to show what is possible. Van Langen Art, Goodfellas and SimracingMatch are real sites you can visit today.'),
+      ('Are the businesses in the four examples real?', 'No. We made up Kamer & Ketel, Nagloed, Ebb & Breakfast and Peer & Kap to show what is possible. Van Langen Art and SimracingMatch are real sites you can visit today.'),
       ('Can I see what my own website would look like first?', 'Yes, for free. Enter your current website in our <a href="/en/website-builder/">website builder with a free example</a> and you’ll see a first version with your own copy within 2 minutes.'),
       ('Can customers really book or pay on my site?', 'Yes. A reservation or booking lands in your inbox or calendar. For an online store we connect a payment provider, so customers can pay by card. You’ll know what that costs for your site up front.'),
       ('Can I change the text and photos myself later?', 'Yes. Click a text or photo, change it and it’s live right away. You can <a href="/en/my-site/#demo">try it here</a>.')],

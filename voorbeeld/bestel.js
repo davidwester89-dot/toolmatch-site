@@ -30,7 +30,7 @@
     ".atm-bb a.k{flex:none;text-transform:none;letter-spacing:0;font-size:15px;background:#5be07a;color:#0b1a10;font-weight:800;border-radius:10px;padding:11px 18px;text-decoration:none;white-space:nowrap}.atm-bb a.k:hover{background:#7aeb93}" +
     ".atm-bb a.k3{flex:none;color:#cfe9d6;font-size:13.5px;text-decoration:underline;white-space:nowrap}.atm-bb a.k3:hover{color:#fff}" +
     ".atm-bb button{flex:none;background:none;border:0;color:#9fb0a5;font-size:20px;line-height:1;cursor:pointer;padding:4px 6px}" +
-    "body.atm-bb-pad{padding-bottom:76px}" +
+    "body.atm-bb-pad{padding-bottom:76px}.consent{z-index:61!important}" +
     ".atm-ja .w{padding-top:0;flex-wrap:wrap}.atm-ja input{flex:1 1 180px;min-width:0;border:1px solid #3a463e;background:#1a221d;color:#fff;border-radius:9px;padding:10px 12px;font:inherit}" +
     ".atm-ja .go{flex:none;background:#5be07a;color:#0b1a10;font-weight:800;border:0;border-radius:10px;padding:11px 18px;font:inherit;font-weight:800;cursor:pointer}.atm-ja small{color:#9fb0a5;font-size:12.5px}.atm-ja small a{color:#cfe9d6}" +
     "@media(max-width:480px){header .btn,.nav .btn,header a.btn{white-space:normal;text-align:center;line-height:1.2;max-width:46vw;padding:9px 12px;font-size:13px}header .wrap,.nav .wrap{gap:10px}header .logo,.nav .logo{min-width:0}.feit{min-width:0}.feit b{overflow-wrap:anywhere}}" +
@@ -118,7 +118,13 @@
   var dicht = false; try { dicht = sessionStorage.getItem("atm-bb-dicht") === "1"; } catch (x) {}
   if (dicht) { document.body.classList.remove("atm-bb-pad"); return; }
   // pas tonen als iemand een flink stuk heeft gekeken, zodat het voorbeeld eerst rustig in beeld is
-  var toon = function () { if (!bar.classList.contains("op")) { bar.classList.add("op"); } window.removeEventListener("scroll", sc); };
+  // staat de cookiemelding nog open (alleen de AI-toolvoorbeelden hebben die), dan wacht de balk tot daar een keuze is gemaakt
+  var toon = function () {
+    window.removeEventListener("scroll", sc);
+    var ck = document.querySelector(".consent");
+    if (ck && ck.getClientRects().length) { if (!toon.w) toon.w = setInterval(function () { if (!ck.getClientRects().length) { clearInterval(toon.w); toon.w = 0; toon(); } }, 400); return; }
+    bar.classList.add("op");
+  };
   var sc = function () { if (scrollY > Math.max(600, (document.body.scrollHeight - innerHeight) * 0.35)) toon(); };
   window.addEventListener("scroll", sc, { passive: true });
   // na 25 s ook tonen voor wie rustig bovenaan blijft lezen

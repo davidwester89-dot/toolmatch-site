@@ -68,6 +68,7 @@ BLOKKEN = [
   ("/social-media-uitbesteden/", "Social media uitbesteden", "8 berichten per maand voor €79", "/en/social-media-packages/", "Social media packages", "8 posts a month for $79"),
   ("/leadgeneratie/", "Leadgeneratie", "Elke maand 50 leads die passen", "/en/lead-generation-for-small-business/", "Lead generation", "50 matching leads a month"),
   ("/google-bedrijfsprofiel/", "Google Bedrijfsprofiel", "Aanmaken en verbeteren in 7 stappen", "/en/google-business-profile-setup/", "Google Business Profile", "Set it up step by step"),
+  ("/vindbaar-in-chatgpt/", "Vindbaar in ChatGPT", "Wat AI-zoekmachines van je site willen", "/en/ai-search-optimization/", "AI search optimization", "How to show up in ChatGPT"),
   ("/social-media-posts-maken/", "Social media posts maken", "Drie posts in jouw kleuren uit één zin", "/en/social-media-posts-with-ai/", "Social media post generator", "Three posts in your colors from one line")]),
  (("Gratis hulpmiddelen", "gratis"), ("Free tools", "free"), [
   ("/website-check/", "Website check", "Zie wat er beter kan aan je site", "/en/website-grader/", "Website grader", "See what to fix first"),

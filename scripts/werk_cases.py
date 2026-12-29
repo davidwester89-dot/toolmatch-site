@@ -3,7 +3,7 @@
 Vervangt alleen het <article> op de pagina en de blokken tussen <!--werk--> en <!--werk-eigen-->; kop, menu en voettekst blijven staan.
 Idempotent. Draaien vanuit de repo-root: python3 scripts/werk_cases.py
 Nieuw project: kopieer een bestaande pagina, pas de <head> aan en voeg hieronder een project toe.
-Regels: Van Langen Art = 'door ons gemaakt', Goodfellas = communityproject, SimracingMatch = eigen internationaal project; geen van drie 'klant' noemen."""
+Regels: Van Langen Art = 'door ons gemaakt', SimracingMatch = eigen internationaal project; geen van beide 'klant' noemen. Goodfellas is op Daves verzoek weg als voorbeeld (29-12-2026); /werk/goodfellas/ stuurt door naar /website-voorbeelden/."""
 import re
 from pathlib import Path
 from apparaten import macbook, iphone
@@ -35,38 +35,6 @@ P = {
   nah='What we keep doing', nat='New pieces are added and prices are updated. We also write blog posts about their work and their exhibitions. Peter and Lia don’t have to maintain the site themselves.',
   telalt=('Painting above a sofa on a phone', 'Homepage on a phone', 'Page for a single painting on a phone'),
   kaart='The website of painters Peter and Lia van Langen, with a gallery, paintings for sale and a blog.')),
-'goodfellas': dict(adres='goodfellassimracing.nl', live={'nl': 'https://www.goodfellassimracing.nl/', 'en': 'https://www.goodfellassimracing.nl/en/'},
- kleur='#fff', pc=('goodfellas-home', '?v=2', True), lang=('goodfellas-lang', '', True),
-  tel=('goodfellas-tel2{t}-780.webp?v=2', 'goodfellas-mobiel{t}-780.webp?v=2', 'goodfellas-tel3{t}-780.webp?v=2'), licht=True, v='?v=2', google='goodfellas-google',
- nl=dict(naam='Goodfellas Simracing', label='Communityproject', h1='Goodfellas Simracing, een communityproject',
-  lead='Goodfellas is een community voor simracers in Nederland en België. We bouwden de site en houden hem elke week bij.',
-  pcalt='Homepage van Goodfellas Simracing met een blauwe raceauto, in de browser van een laptop',
-  # stand uit Google Search Console, 24-9 t/m 23-12-2026
-  gh='Steeds vaker gevonden in Google', gt='Stand uit Google Search Console, van 24 september tot en met 23 december 2026.',
-  cijfers=[('53.900', 'keer getoond in Google'), ('819', 'keer aangeklikt'), ('5×', 'zo vaak per dag getoond in december als eind september')],
-  galt='Grafiek uit Google Search Console met 819 klikken en 53.900 vertoningen in drie maanden, met een stijgende lijn',
-  rijen=[('goodfellas-snel', 1, 'Meteen naar wat je zoekt', 'De rekentools staan direct onder de grote foto op de homepage. Voor beginners zijn er gidsen over wat je nodig hebt en wat het kost.', 'Gidsen voor beginners op de homepage van Goodfellas'),
-         ('goodfellas-reken', 1, 'Een rekentool op maat', 'Een simracer schuift met zijn schermmaat en kijkafstand en ziet direct welke instelling hij nodig heeft. Voor jouw bedrijf kan zo’n tool bijvoorbeeld <a href="/prijscalculator-website/">een prijs uitrekenen</a>.', 'Rekentool van Goodfellas met twee schuiven en een uitkomst van 140 graden'),
-         ('goodfellas-posters', 1, 'Een shop in dezelfde stijl', 'Bezoekers kiezen een circuit en bestellen een poster, mok of shirt. De shop hoort bij de site en heeft dezelfde kleuren en letters.', 'Shop van Goodfellas met een circuitposter en een teamshirt')],
-  telh='Net zo makkelijk op je telefoon', telt='De tools, gidsen en shop werken ook op een klein scherm. De knoppen zijn groot genoeg voor je duim.',
-  nah='Elke week bijgewerkt', nat='Er komt elke week nieuws bij. De belangrijkste pagina’s staan ook in het Engels, voor racers uit andere landen.',
-  telalt=('Rekentool op een telefoon', 'Homepage van Goodfellas op een telefoon', 'Shop van Goodfellas op een telefoon'),
-  kaart='Een website met rekentools, gidsen, nieuws en een shop. In drie maanden 53.900 keer getoond in Google.',
-  onder='een communityproject. In drie maanden 53.900 keer getoond in Google.'),
- en=dict(naam='Goodfellas Sim Racing', label='Community project', h1='Goodfellas Sim Racing, a community project',
-  lead='Goodfellas is a community for sim racers in the Netherlands and Belgium. We built the site and update it every week.',
-  pcalt='Goodfellas Sim Racing homepage with a blue race car, in a laptop browser',
-  gh='Found on Google more and more', gt='From Google Search Console, September 24 to December 23, 2026.',
-  cijfers=[('53,900', 'times shown on Google'), ('819', 'clicks'), ('5×', 'as many daily views on Google in December as in late September')],
-  galt='Google Search Console chart with 819 clicks and 53,900 impressions in three months, trending up',
-  rijen=[('goodfellas-snel', 1, 'Straight to what you need', 'The calculators sit right below the big photo on the homepage. Beginners find guides on what they need and what it costs.', 'Guides for beginners on the Goodfellas homepage'),
-         ('goodfellas-reken', 1, 'A custom calculator', 'A sim racer slides to their screen size and viewing distance and instantly sees the setting they need. For your business, a tool like this could <a href="/en/price-calculator-for-your-website/">work out a price</a>.', 'Goodfellas calculator with two sliders and a result of 140 degrees'),
-         ('goodfellas-posters', 1, 'A shop in the same style', 'Visitors pick a race track and order a poster, mug or shirt. The shop is part of the site and uses the same colors and fonts.', 'Goodfellas shop with a race track poster and a team shirt')],
-  telh='Just as easy on a phone', telt='The tools, guides and shop work on a small screen too. The buttons are big enough for your thumb.',
-  nah='Updated every week', nat='We add news every week. The main pages are available in Dutch and English, for racers from other countries.',
-  telalt=('Calculator on a phone', 'Goodfellas homepage on a phone', 'Goodfellas shop on a phone'),
-  kaart='A website with calculators, guides, news and a shop. Shown 53,900 times on Google in three months.',
-  onder='a community project. Shown 53,900 times on Google in three months.')),
 'simracingmatch': dict(adres='simracingmatch.com', live={'nl': 'https://simracingmatch.com/', 'en': 'https://simracingmatch.com/'},
  kleur='#fff', pc=('simracingmatch-home', '?v=2', False), lang=('simracingmatch-lang', '', False),
   tel=('simracingmatch-tel2-780.webp?v=2', 'simracingmatch-mobiel-780.webp?v=2', 'simracingmatch-tel3-780.webp?v=2'), licht=True, v='?v=2', google='simracingmatch-google',
@@ -164,6 +132,6 @@ if __name__ == '__main__':
             vervang(url(slug, taal).strip('/') + '/index.html', r'<article class="doc werk.*?</article>', artikel(slug, taal))
     for taal, home, dienst in (('nl', 'index.html', 'website-laten-maken/index.html'), ('en', 'en/index.html', 'en/website-for-small-business/index.html')):
         for pad, vorm in ((home, toon), (dienst, breed)):
-            vervang(pad, r'<!--werk-eigen-->.*?<!--/werk-eigen-->', '<!--werk-eigen-->' + ''.join(vorm(x, taal) for x in ('goodfellas', 'simracingmatch')) + '<!--/werk-eigen-->')
+            vervang(pad, r'<!--werk-eigen-->.*?<!--/werk-eigen-->', '<!--werk-eigen-->' + ''.join(vorm(x, taal) for x in ('simracingmatch',)) + '<!--/werk-eigen-->')
         vervang(dienst, r'<!--werk-->.*?<!--/werk-->', '<!--werk-->' + breed('van-langen-art', taal) + '<!--/werk-->')
     schil()

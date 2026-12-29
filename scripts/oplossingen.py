@@ -22,7 +22,6 @@ BLOKKEN = [
   ("/start-2027/", "Startaanbod 2027", "3 maanden gratis bij een jaar", "/en/start-2027/", "Start 2027 offer", "3 months free when you pay for a year")]),
  (("Door ons gemaakt", "werk"), ("Our work", "work"), [
   ("/werk/van-langen-art/", "Van Langen Art", "Galerie met schilderijen te koop", "/en/work/van-langen-art/", "Van Langen Art", "Gallery with paintings for sale"),
-  ("/werk/goodfellas/", "Goodfellas Simracing", "Communityproject met rekentools en shop", "/en/work/goodfellas/", "Goodfellas Sim Racing", "Community project with tools and a shop"),
   ("/werk/simracingmatch/", "SimracingMatch", "Ons eerste internationale project", "/en/work/simracingmatch/", "SimracingMatch", "Our first international project")]),
  (("Klantvragen en chat", "chat"), ("Customer questions and chat", "chat"), [
   ("/assistent/", "AI-assistent voor je website", "Beantwoordt vragen dag en nacht", "/en/assistant/", "AI assistant for your website", "Answers questions day and night"),

@@ -476,7 +476,7 @@
       return th === "site" ? aanvraag("site") : th === "tool" ? aanvraag("tool") : mailDave(t);
     }
     if (NUMMER.test(t) || BEL.test(t) && /\b(mij|me|ons|dave|jullie|iemand|you|someone)\b/i.test(t) && ts.indexOf("telefoon") < 0) { onthoud(t, "(formulier getoond)"); return alg ? mailDave(t, true) : bel(); }
-    if (/garantie|geld terug|geld-terug|niet goed,? geld|money.?back|refund|guarantee/i.test(t)) { onthoud(t, GARANTIE); zeg("bot", GARANTIE); return; }
+    if (/garantie|geld terug|geld-terug|niet goed,? geld|money.?back|refund|guarantee/i.test(t) && !(ts.indexOf("vindbaar") > -1 || /google|\b(plek|positie|spot|rank\w*)\b/i.test(t))) { onthoud(t, GARANTIE); zeg("bot", GARANTIE); return; }
     bezig = true; sendBtn.disabled = true;
     var d = dots(), body = { modus: "chat", invoer: invoer(t), pagina: pad, bron: ("chat-" + utm).slice(0, 60), test: test ? 1 : 0, branche: "chat-popup" };
     if (en) body.taal = "en";

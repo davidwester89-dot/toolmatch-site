@@ -156,7 +156,7 @@ EN = dict(
     pay_h="How you pay",
     pay=[("Custom tool","Nothing up front. The monthly fee only starts when everything is live. Minimum 12 months."),
          ("Website plans","No setup fee. You pay monthly from your order and can cancel any month. Pay for a year and get 3 months free."),
-         ("AI assistant and phone assistant","You sign up online yourself. Cancel monthly, or pay yearly and save. With a yearly AI assistant plan the first month is free."),
+         ("AI assistant and phone assistant","You sign up online yourself. Cancel any month, or pay yearly and save. With a yearly AI assistant plan the first month is free."),
          ("Refer a business","Recommend us to another business owner and you both get one month free.")],
     faq_h="Questions about pricing",
     faq=[("Are there setup costs?","No. Every plan is just a monthly or yearly fee. The build is included."),

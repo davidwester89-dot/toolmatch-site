@@ -14,7 +14,7 @@ NL = dict(
  knop='Laat je website bekijken', knopkort='Laat je site bekijken', knop2=('#kosten', 'Bekijk wat het kost'), pakket='Website (servicecontract)', prijs='99', per=True, stap='service',
  feit=[('€99', 'per maand, excl. btw'), ('4 werkuren', 'reactietijd bij een storing'), ('Per maand', 'opzegbaar')],
  inhoud='''<h2>Wat zit er in het servicecontract?</h2>
-<ul><li><strong>Updates.</strong> Van WordPress, je thema en je plug-ins. Daarna kijken we of alles nog werkt.</li><li><strong>Back-ups.</strong> Gaat er iets mis, dan zetten we een eerdere versie terug.</li><li><strong>Controle.</strong> We houden in de gaten of je website bereikbaar is.</li><li><strong>1 uur werk per maand.</strong> Voor een nieuwe tekst, een extra foto of iets dat niet goed staat. Wat je niet gebruikt, schuift niet door.</li></ul>
+<ul><li><strong>Updates.</strong> Van WordPress, je thema en je plugins. Daarna kijken we of alles nog werkt.</li><li><strong>Back-ups.</strong> Gaat er iets mis, dan zetten we een eerdere versie terug.</li><li><strong>Controle.</strong> We houden in de gaten of je website bereikbaar is.</li><li><strong>1 uur werk per maand.</strong> Voor een nieuwe tekst, een extra foto of iets dat niet goed staat. Wat je niet gebruikt, schuift niet door.</li></ul>
 <h2 id="reactietijd">Hoe snel reageren we?</h2>
 <div class="tabel"><table><thead><tr><th>Wat er is</th><th>Reactie</th></tr></thead><tbody>
 <tr><td>Je website is niet bereikbaar</td><td>Binnen 4 werkuren</td></tr>
@@ -29,7 +29,7 @@ NL = dict(
            vraag='Wat gaat er nu niet goed?', vraagkop='Speelt nu', vb='Bijv. de bouwer reageert niet meer en er staan 14 updates open',
            dank='Dank je! Je hoort binnen 1 werkdag of wij je website kunnen onderhouden.'),
  na='''<h2 id="kosten">Wat kost WordPress onderhoud?</h2>
-<p>Bij ons betaal je €99 per maand exclusief btw. Je hosting, je domeinnaam en betaalde plug-ins blijven op jouw naam staan en betaal je zelf. Is 1 uur niet genoeg, dan krijg je eerst een prijs voor het extra werk.</p>
+<p>Bij ons betaal je €99 per maand exclusief btw. Je hosting, je domeinnaam en betaalde plugins blijven op jouw naam staan en betaal je zelf. Is 1 uur niet genoeg, dan krijg je eerst een prijs voor het extra werk.</p>
 <p>Een nieuwe website kan goedkoper zijn dan je oude laten onderhouden. Dit is het verschil:</p>
 <div class="tabel"><table><thead><tr><th></th><th>Je website houden</th><th>Een website van ons</th></tr></thead><tbody>
 <tr><td>Prijs</td><td>€99 per maand</td><td>€49 per maand</td></tr>
@@ -40,7 +40,7 @@ NL = dict(
 </tbody></table></div>
 <p>Heb je een webshop, een ledengedeelte of veel pagina’s, dan is houden vaak verstandiger. Heb je een website van vijf pagina’s, bekijk dan eerst <a href="/website-vernieuwen/">wat vernieuwen inhoudt</a>.</p>
 <h2>Waarom heeft WordPress onderhoud nodig?</h2>
-<p>Een WordPress-website bestaat uit het systeem zelf, een thema en vaak tien of meer plug-ins. Elk onderdeel komt van een andere maker en krijgt eigen updates. Sla je die over, dan blijven bekende lekken openstaan. Voer je ze allemaal tegelijk uit, dan kan er iets omvallen. Daarom maken we eerst een back-up en kijken we na een update of alles nog werkt.</p>
+<p>Een WordPress-website bestaat uit het systeem zelf, een thema en vaak tien of meer plugins. Elk onderdeel komt van een andere maker en krijgt eigen updates. Sla je die over, dan blijven bekende lekken openstaan. Voer je ze allemaal tegelijk uit, dan kan er iets omvallen. Daarom maken we eerst een back-up en kijken we na een update of alles nog werkt.</p>
 <h2>Wat is een service level agreement?</h2>
 <p>Een service level agreement (SLA) is een afspraak over hoe snel iemand reageert en wat er is inbegrepen. Bij ons is dat dit servicecontract. De reactietijden staan ook in <a href="/algemene-voorwaarden/#artikel-15">onze voorwaarden</a>, zodat je weet waar je op kunt rekenen.</p>
 <h2>Voor wie is dit niet geschikt?</h2>

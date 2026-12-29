@@ -139,3 +139,5 @@ var o=new IntersectionObserver(function(l){l.forEach(function(x){var e=x.target;
 
 if __name__ == '__main__':
     bouw(NL); bouw(EN)
+    import subprocess  # zonder deze stap staan de twee pagina's in de oude vormgeving
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'oplossingen.py')], check=True)

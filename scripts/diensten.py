@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 """Dashboards, servicecontract en merkstrategie (Dave 28-12-2026: "Dashboards kunnen we toch ook?", "Merkstrategie ook", "En servicecontracten helemaal").
-/dashboard-laten-maken/, /wordpress-onderhoud/, /merkstrategie/ en de Engelse versies. Inhoud per dienst in dienst_*.py, opbouw hier.
+/dashboard-laten-maken/, /wordpress-onderhoud/, /merkstrategie/, /website-abonnement/ en de Engelse versies. Inhoud per dienst in dienst_*.py, opbouw hier.
 Een dashboard is een tool op maat: prijzen Start, Pro en Ultra zoals op /prijzen/. Wijzigt een prijs, dan ook in KEN in voorbeeld/chat.js, llms.txt en de voorwaarden.
 Draai vanuit de repo-root: python3 scripts/diensten.py en daarna python3 scripts/oplossingen.py"""
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import koopwoord_paginas as kp  # noqa: E402
-import dienst_dashboard, dienst_merk, dienst_service  # noqa: E402
+import dienst_abonnement, dienst_dashboard, dienst_merk, dienst_service  # noqa: E402
 
 MND = {'nl': 'januari februari maart april mei juni juli augustus september oktober november december'.split(),
        'en': 'January February March April May June July August September October November December'.split()}
@@ -89,4 +89,4 @@ def bouw(p):
 
 
 if __name__ == '__main__':
-    for d in (dienst_dashboard, dienst_service, dienst_merk): bouw(d.NL); bouw(d.EN)
+    for d in (dienst_abonnement, dienst_dashboard, dienst_service, dienst_merk): bouw(d.NL); bouw(d.EN)

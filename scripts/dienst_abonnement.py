@@ -34,7 +34,7 @@ NL = dict(
            vraag='Wat voor bedrijf heb je en waar zit je?', vraagkop='Bedrijf en plaats', vb='Bijv. hovenier in Hoorn, vooral tuinonderhoud',
            dank='Dank je! Je hoort binnen 1 werkdag van ons.'),
  na='''<h2 id="kosten">Wat kost een website per maand?</h2>
-<p>Op 29 december 2026 bekeken we twaalf Nederlandse aanbieders. Hun goedkoopste abonnement kost €15 tot €150 per maand, en bij de meeste €35 tot €75. Bij een laag bedrag krijg je vaak een paar pagina’s en lever je de teksten zelf aan. Soms betaal je ook opstartkosten. Die lagen tussen €199 en €250.</p>
+<p>Eind 2026 bekeken we twaalf Nederlandse aanbieders. Hun goedkoopste abonnement kost €15 tot €150 per maand, en bij de meeste €35 tot €75. Bij een laag bedrag krijg je vaak een paar pagina’s en lever je de teksten zelf aan. Soms betaal je ook opstartkosten. Die lagen tussen €199 en €250.</p>
 <p>Bij ons kies je één website en breid je hem uit als je dat wilt.</p>
 <div class="tabel"><table><thead><tr><th>Abonnement</th><th>Per maand</th><th>Per jaar</th></tr></thead><tbody>
 <tr><td>Website</td><td>€49</td><td>€490</td></tr>
@@ -98,7 +98,7 @@ EN = dict(
            vraag='What kind of business do you have, and where?', vraagkop='Business and location', vb='E.g. landscaper in Leeds, mostly garden maintenance',
            dank='Thank you! You’ll hear from us within 1 working day.'),
  na='''<h2 id="cost">How much does a pay monthly website cost?</h2>
-<p>On 29 December 2026 we looked at six UK providers. Their cheapest plans start at £25 to £59 a month. Check what you get for that: the number of pages, who writes the copy and whether changes cost extra.</p>
+<p>In late 2026 we looked at six UK providers. Their cheapest plans start at £25 to £59 a month. Check what you get for that: the number of pages, who writes the copy and whether changes cost extra.</p>
 <p>With us you choose one website and add to it if you like.</p>
 <div class="tabel"><table><thead><tr><th>Plan</th><th>Per month</th><th>Per year</th></tr></thead><tbody>
 <tr><td>Website</td><td>$49</td><td>$490</td></tr>

@@ -135,3 +135,4 @@ section{padding-block:clamp(68px,10vw,140px)}
 @media(max-width:760px){.lees{grid-template-columns:1fr}}
 .formbox{margin-top:clamp(30px,4vw,48px)}
 #contact a{text-decoration:underline;text-underline-offset:3px}
+.meer-vb{margin:clamp(64px,8vw,110px) 0 0;text-align:center}

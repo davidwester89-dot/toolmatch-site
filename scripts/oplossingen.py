@@ -16,6 +16,8 @@ BLOKKEN = [
   ("/website-vernieuwen/", "Website vernieuwen", "Van verouderd naar snel en mobiel", "/en/website-redesign/", "Website redesign", "From outdated to fast and mobile"),
   ("/website-laten-maken-zzp/", "Website laten maken voor zzp", "Voor wie voor zichzelf werkt", "/en/contractor-website-design/", "Contractor website design", "For trades and home services"),
   ("/website-onderhoud/", "Website onderhoud", "Updates en back-ups, tekst en foto’s pas je zelf aan", "/en/website-maintenance/", "Website maintenance", "Updates and backups, you edit text and photos"),
+  ("/wordpress-onderhoud/", "WordPress onderhoud", "Servicecontract voor een site die een ander bouwde", "/en/wordpress-maintenance-services/", "WordPress maintenance", "A plan for a site someone else built"),
+  ("/website-voorbeelden/", "Website voorbeelden", "Probeer 18 sites zelf uit", "/en/website-examples/", "Website examples", "Try 18 sites yourself"),
   ("/start-2027/", "Startaanbod 2027", "3 maanden gratis bij een jaar", "/en/start-2027/", "Start 2027 offer", "3 months free when you pay for a year")]),
  (("Door ons gemaakt", "werk"), ("Our work", "work"), [
   ("/werk/van-langen-art/", "Van Langen Art", "Galerie met schilderijen te koop", "/en/work/van-langen-art/", "Van Langen Art", "Gallery with paintings for sale"),
@@ -42,6 +44,7 @@ BLOKKEN = [
   ("/offertes-automatiseren-met-ai/", "Offertes automatiseren", "Van notities naar offerte in minuten", "/en/automate-quotes-with-ai/", "Automate quotes", "From notes to quote in minutes"),
   ("/ai-agent-laten-maken/", "AI-agent laten maken", "Voert vaste taken stap voor stap uit", "/en/ai-agent-for-business/", "AI agent for business", "Handles routine tasks step by step"),
   ("/prijscalculator-website/", "Prijscalculator op je website", "Klanten rekenen zelf hun prijs uit", "/en/price-calculator-for-your-website/", "Price calculator for your website", "Customers work out their own price"),
+  ("/dashboard-laten-maken/", "Dashboard laten maken", "Je cijfers op één scherm", "/en/small-business-dashboard/", "Small business dashboard", "Your numbers on one screen"),
   ("/klantportaal-laten-maken/", "Klantportaal laten maken", "Voortgang, bestanden en akkoord op één plek", "/en/client-portal/", "Client portal", "Progress, files and approvals in one place"),
   ("/ai-scan/", "AI-scan voor je bedrijf", "Welke drie taken kunnen slimmer?", "/en/ai-readiness-assessment/", "AI readiness assessment", "Which three tasks could run smarter?")]),
  (("Per branche", "branches"), ("By industry", "industries"), [
@@ -61,6 +64,7 @@ BLOKKEN = [
   ("/ai-voor-advocaten/", "AI voor advocaten", "Wat mag en wat werkt", "/en/ai-for-law-firms/", "AI for law firms", "Intake and the rules"),
   ("/ai-voor-notarissen/", "AI voor notarissen", "Wat kan veilig in het notariaat", "/en/ai-for-notaries/", "AI for notaries", "Calls and client questions")]),
  (("Klanten vinden", "klanten"), ("Getting customers", "marketing"), [
+  ("/merkstrategie/", "Merkstrategie", "Waarom klanten jou kiezen, voor €490", "/en/brand-strategy-services/", "Brand strategy", "Why customers pick you, for $490"),
   ("/social-media-uitbesteden/", "Social media uitbesteden", "8 berichten per maand voor €79", "/en/social-media-packages/", "Social media packages", "8 posts a month for $79"),
   ("/leadgeneratie/", "Leadgeneratie", "Elke maand 50 leads die passen", "/en/lead-generation-for-small-business/", "Lead generation", "50 matching leads a month"),
   ("/google-bedrijfsprofiel/", "Google Bedrijfsprofiel", "Aanmaken en verbeteren in 7 stappen", "/en/google-business-profile-setup/", "Google Business Profile", "Set it up step by step"),
@@ -111,7 +115,7 @@ PAG = {
      ("Mijn website is goed, maar ik verlies tijd aan kantoorwerk.", "Kies de taak die het vaakst terugkomt, zoals offertes, klantmails of de telefoon. Een tool op maat kost vanaf €99 per maand. Je ziet eerst een gratis demo met je eigen voorbeeld."),
      ("Kan ik een website en een assistent combineren?", "Ja. Een AI-assistent bij je website kost €30 per maand extra. Met een telefoonassistent erbij komt daar €70 per maand bij.")],
    eind=("Weet je het nog niet?", "Schrijf in een paar zinnen wat je zoekt. Binnen 1 werkdag heb je antwoord van Dave."),
-   menu='<a href="/website-laten-maken/">Websites</a><a href="/#werk">Voorbeelden</a><a href="/prijzen/">Prijzen</a><a href="/over-ons/">Over ons</a><a class="lang" href="/en/solutions/" hreflang="en" lang="en" title="English">EN</a><a class="btn sm" href="/#aanvragen">Vraag je website aan</a>',
+   menu='<a href="/website-laten-maken/">Websites</a><a href="/website-voorbeelden/">Voorbeelden</a><a href="/prijzen/">Prijzen</a><a href="/over-ons/">Over ons</a><a class="lang" href="/en/solutions/" hreflang="en" lang="en" title="English">EN</a><a class="btn sm" href="/#aanvragen">Vraag je website aan</a>',
    skip="Naar de inhoud", thuis="/", kl="Kruimelpad", loc="nl_NL", lang="nl-NL"),
  "en": dict(pad="en/solutions/index.html", url="/en/solutions/", titel="Business solutions: website to phone | ToolMatch", h1="All solutions for your business",
    desc="Everything ToolMatch does on one page: your website, customer questions, phone, quotes, 15 industries and free tools. See it first, then pay.",
@@ -122,7 +126,7 @@ PAG = {
      ("My website is fine, but I lose time on admin.", "Pick the task that comes back most often, such as quotes, customer emails or the phone. A custom tool starts at $99 per month. You see a free demo with your own example first."),
      ("Can I combine a website and an assistant?", "Yes. An AI assistant adds $30 per month to your website. A phone assistant adds another $70 per month.")],
    eind=("Not sure yet?", "Tell us in a few sentences what you are looking for. Dave replies within 1 working day."),
-   menu='<a href="/en/website-for-small-business/">Websites</a><a href="/en/#work">Examples</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a class="lang" href="/oplossingen/" hreflang="nl" lang="nl" title="Nederlands">NL</a><a class="btn sm" href="/en/#request">Get your website</a>',
+   menu='<a href="/en/website-for-small-business/">Websites</a><a href="/en/website-examples/">Examples</a><a href="/en/pricing/">Pricing</a><a href="/en/about/">About</a><a class="lang" href="/oplossingen/" hreflang="nl" lang="nl" title="Nederlands">NL</a><a class="btn sm" href="/en/#request">Get your website</a>',
    skip="Skip to content", thuis="/en/", kl="Breadcrumb", loc="en_US", lang="en"),
 }
 

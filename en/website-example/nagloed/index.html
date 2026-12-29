@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nagloed: example website for a restaurant | ToolMatch</title>
+<meta name="description" content="Example website for a restaurant: browse the menu, pick your own table on the floor plan and book.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#eeb999">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/website-voorbeeld/f/leaguegothic.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/website-voorbeeld/f/spectral.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/website-voorbeeld/nagloed/site.css?v=90be9681">
+<link rel="stylesheet" href="/website-voorbeeld/balk.css?v=1">
+</head>
+<body>
+<header class="kop"><a class="merk" href="#top">Nagloed</a><nav aria-label="Main menu"><a href="#kaart">Menu</a><a href="#avond">The evening</a><a href="#tafel">Book</a></nav></header>
+<main id="top">
+<section class="open">
+<h1 aria-label="Nagloed"><span aria-hidden="true">Nagloed</span></h1>
+<img class="kok" src="/website-voorbeeld/nagloed/b/kok-1500.webp" srcset="/website-voorbeeld/nagloed/b/kok-800.webp 800w,/website-voorbeeld/nagloed/b/kok-1500.webp 1500w" sizes="(max-width:800px) 130vw, 78vw" width="1500" height="1185" alt="Chef flaming vegetables in a pan" fetchpriority="high">
+<canvas class="vonken" aria-hidden="true"></canvas>
+<div class="zin"><p>A restaurant with one fire. Everything on your plate has been through it tonight.</p><a class="knop" href="#tafel">Choose your table</a></div>
+</section>
+
+<section class="kaart" id="kaart">
+<h2>What's burning tonight</h2>
+<div class="gangen">
+<div class="gang"><h3>Small</h3><ul>
+<li><b>Bread from the ashes</b><span>smoked butter, coarse salt</span><i>7</i></li>
+<li><b>Leek, burnt black</b><span>hazelnut, sour cream</span><i>12</i></li>
+<li><b>Oyster on coals</b><span>bone marrow, lemon</span><i>5</i></li></ul></div>
+<div class="gang"><h3>From the fire</h3><ul>
+<li><b>Flatbread with sheep's milk cheese</b><span>tomato, oregano, oil</span><i>17</i></li>
+<li><b>Flamed peppers</b><span>zucchini, chermoula</span><i>19</i></li>
+<li><b>Lamb neck, eight hours</b><span>bone gravy, fava beans</span><i>28</i></li>
+<li><b>Sea bass on the hook</b><span>fennel, brown butter</span><i>31</i></li></ul></div>
+<div class="gang"><h3>To finish</h3><ul>
+<li><b>Spit-roast pineapple</b><span>rum, black pepper</span><i>11</i></li>
+<li><b>Burnt milk ice cream</b><span>straw ash, honey</span><i>10</i></li></ul></div>
+</div>
+<div class="platen"><figure><img src="/media/branche/horeca-2-1600.webp" srcset="/media/branche/horeca-2-800.webp 800w,/media/branche/horeca-2-1600.webp 1600w" sizes="(max-width:800px) 90vw,46vw" width="1600" height="900" loading="lazy" decoding="async" alt="Chefs placing the last herbs on a plate"></figure><figure><img src="/media/branche/horeca-3-1600.webp" srcset="/media/branche/horeca-3-800.webp 800w,/media/branche/horeca-3-1600.webp 1600w" sizes="(max-width:800px) 90vw,46vw" width="1600" height="900" loading="lazy" decoding="async" alt="Flatbread going into the wood oven"></figure></div>
+</section>
+
+<section class="avond" id="avond">
+<h2>How an evening burns</h2>
+<ol><li><time datetime="15:00">3 pm</time><p>We light the fire. Oak, dried for two years.</p></li><li><time datetime="17:30">5:30 pm</time><p>The first tables. There are flames, so now comes the quick cooking.</p></li><li><time datetime="20:00">8 pm</time><p>Glowing coals. The best moment for meat and fish.</p></li><li><time datetime="22:30">10:30 pm</time><p>Afterglow. Dessert comes from the ashes and nobody checks the time.</p></li></ol>
+</section>
+
+<section class="tafel" id="tafel">
+<div class="keuze"><h2>Choose your table</h2>
+<fieldset><legend>When are you coming?</legend><div class="dagen"></div></fieldset>
+<div class="naast"><fieldset><legend>How many?</legend><div class="tel"><button type="button" data-d="-1" aria-label="One fewer">–</button><output aria-live="polite">2</output><button type="button" data-d="1" aria-label="One more">+</button></div></fieldset>
+<fieldset><legend>What time?</legend><div class="tijden"></div></fieldset></div>
+<p class="stand" aria-live="polite"></p>
+<form novalidate hidden><label>Your name<input name="naam" autocomplete="name"></label><label>Your email<input name="mail" type="email" autocomplete="email"></label><p class="fout" role="alert" hidden></p><button class="knop" type="submit"></button></form>
+</div>
+<div class="zaal"><div class="plan"><img class="basis" src="/website-voorbeeld/nagloed/b/basis.webp" width="1000" height="1200" loading="lazy" decoding="async" alt="Floor plan of the restaurant seen from above"><img class="licht vuur" src="/website-voorbeeld/nagloed/b/vuur.webp" width="1000" height="1200" loading="lazy" decoding="async" alt=""></div></div>
+<div class="bon" hidden tabindex="-1"><p class="bon-kop">This is how the booking lands in the restaurant's calendar</p><div class="strook"></div><button class="link" type="button">Choose another table</button></div>
+</section>
+
+<section class="uit"><img src="/media/branche/horeca-5-1600.webp" srcset="/media/branche/horeca-5-800.webp 800w,/media/branche/horeca-5-1600.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" decoding="async" alt="Hostess lighting a candle on a table"><div><h2>We'll light your candle</h2><p>Open Wednesday to Sunday, from 5:30 pm.</p><a class="knop" href="#tafel">Book a table</a></div></section>
+</main>
+<aside class="tmbalk"><p>Example site by ToolMatch.<span> We can make one like this for you.</span></p><a href="/en/website-builder/?utm_source=voorbeeldsite-nagloed">Make your own site</a></aside>
+<script type="application/json" id="t">{"tafels":{"1":{"p":[0.1393,0.3012],"v":"r4","s":4},"2":{"p":[0.3895,0.3303],"v":"rond","s":4},"3":{"p":[0.6222,0.3303],"v":"rond","s":4},"4":{"p":[0.116,0.5145],"v":"v2","s":2},"5":{"p":[0.116,0.6697],"v":"v2","s":2},"6":{"p":[0.116,0.8248],"v":"v2","s":2},"7":{"p":[0.3836,0.5533],"v":"r4","s":4},"8":{"p":[0.6338,0.5727],"v":"r4","s":4},"9":{"p":[0.4127,0.7909],"v":"lang","s":8},"10":{"p":[0.82,0.8103],"v":"rond6","s":6}},"tafel":"Table","plekken":"seats","bezet":"taken","maat":"not the right size for your party","vrij":"free","kies":"There are % tables free on %d. Tap one on the floor plan.","vol":"No table is free for your party at this time. Try another time.","knop":"Book table %t for %n","gast":"guest","gasten":"guests","f1":"Fill in your name.","f2":"That email address isn't right. Please check it.","wat":{"1":"seats four, in the corner by the open kitchen","2":"round, right in front of the fire","3":"round, with a view of the chefs","4":"for two, against the wall and close to the heat","5":"for two, halfway down the room","6":"for two, the quietest spot","7":"seats four, in the middle of the room","8":"seats four, next to the bar","9":"the long table, for a big party","10":"large round table in the corner"},"beeld":"/website-voorbeeld/nagloed/b/"}</script>
+<script src="/website-voorbeeld/nagloed/app.js?v=90be9681" defer></script>
+<script src="/meet.js" defer></script>
+</body></html>

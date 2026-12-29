@@ -22,6 +22,14 @@
   var lead = get(ss, "kt_lead");
   var gv = q.get("d") || q.get("bekijk");
   if (gv && /^[a-z0-9]{8,64}$/i.test(gv)) { gv = "gv-" + gv.slice(0, 32); if (!lead) { lead = gv; put(ss, "kt_lead", lead); } } else gv = null;
+  // Klik op een betaalde advertentie: campagne, groep en zoekwoord uit het adres, één keer per bezoek vastgelegd.
+  // De sessiecode koppelt dit aan voorbeeld, aanvraag en bestelling in hetzelfde tabblad. De klikcode van Google (gclid) slaan we niet op.
+  var adv = "";
+  if (/^(cpc|ppc|paid)$/i.test(q.get("utm_medium") || "")) {
+    var net = function (k, n) { return (q.get(k) || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, n) || "-"; };
+    adv = [net("utm_campaign", 30), net("utm_content", 25), net("utm_term", 50), net("mt", 3)].join("/");
+    if (get(ss, "kt_adv") === adv) adv = ""; else put(ss, "kt_adv", adv);
+  }
   var w = innerWidth || 1200, dev = w < 768 ? "mobiel" : (matchMedia("(pointer: coarse)").matches && w < 1280 ? "tablet" : "desktop");
   var maxSc = 0, sec = 0, t0 = document.visibilityState === "visible" ? Date.now() : 0, gelezen = false;
   var tijd = function () { return Math.round(sec + (t0 ? (Date.now() - t0) / 1000 : 0)); };
@@ -53,6 +61,7 @@
   addEventListener("pagehide", verlaat);
   window.ktStap = function (st, x) { stuur(String(st || "").slice(0, 50), String(x || "").slice(0, 60), true); };
   stuur("bekeken");
+  if (adv) stuur("advertentie", adv);
   setTimeout(meetScroll, 1500);
   document.addEventListener("click", function (e) {
     var el = e.target.closest && e.target.closest("a,button");
@@ -86,6 +95,9 @@
     if (typeof org !== "function" || org.__ktm) return;
     var nieuw = function (label, doel, pos) { org(label, doel, pos); stuur(String(label || "").slice(0, 50), String(pos || "").slice(0, 60)); };
     nieuw.__ktm = 1; window.ktKlik = nieuw;
+    // klikken van vóór dit script (een voorbeeld dat vanzelf start, de bestelpagina) alsnog als stap
+    var w8 = window.ktWacht || []; window.ktWacht = 0;
+    w8.forEach(function (k) { stuur(String(k[0] || "").slice(0, 50), String(k[1] || "").slice(0, 60)); });
   };
   hang(); setTimeout(hang, 0); addEventListener("DOMContentLoaded", hang);
   // Voorbeeldpagina's tonen foto's van de site van de klant zelf. Haalt die een foto weg, dan geen kapot plaatje:

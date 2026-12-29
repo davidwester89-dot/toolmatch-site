@@ -1,6 +1,6 @@
 # Terms and conditions ToolMatch
 
-Version 23, 28 December 2026. Matchcheck (sole proprietorship), KvK 42213411, the Netherlands.
+Version 24, 29 December 2026. Matchcheck (sole proprietorship), KvK 42213411, the Netherlands.
 
 ---
 
@@ -279,6 +279,19 @@ Cancellation can be done by email. Amounts paid are not refunded if the client c
 - ToolMatch does not charge for switching.
 - If the client thereby stops before the end of an agreed term, the amounts up to the end of that term remain due as compensation for stopping early. A yearly amount that has been paid is not refunded.
 - If the tool was largely custom-made for one client, the switching rules of the European Data Act apply only insofar as that act provides for custom-made services.
+
+15.16 **Service contract.** For a service contract on a website or tool, the following applies instead of article 15.2:
+- ToolMatch first looks at the website or tool free of charge and lets the client know whether it can take over the maintenance. Only then can the client order. ToolMatch may decline a request.
+- The contract costs €99 per month excluding VAT (for a contract in dollars: $99), per website or tool, payable in advance. There is no minimum term: the client can cancel by email at any time and the contract ends at the end of the paid month.
+- Included are updates, backups, checking whether the website is reachable and 1 hour of work per month for changes. Unused time does not carry over. Article 6.7 applies to more work: first a price, and only then the work starts.
+- In the event of an outage, ToolMatch responds within 4 working hours and starts investigating. An outage means that the website or tool is not reachable, or that visitors cannot send a form or place an order. ToolMatch responds to other questions within 1 working day.
+- Working hours are Monday to Friday from 9:00 to 17:00 Dutch time, except on official Dutch public holidays. A response time is not a repair time: ToolMatch does not promise within what time an outage will be resolved.
+- Hosting, domain name and licences for third-party software remain in the name and at the expense of the client. ToolMatch repairs errors that already existed when the contract started as additional work.
+
+15.17 **Brand strategy.** The brand strategy is a one-off order of €490 excluding VAT (for an order in dollars: $490), payable in advance:
+- The client completes a questionnaire. Within 10 working days after ToolMatch has received the payment and the completed questionnaire, the client receives a document with its target group, its position in relation to competitors, its promise, its key messages and its writing style. This includes 2 correction rounds, in accordance with article 6.
+- Contrary to article 13, after payment the client may use and adapt the document for an indefinite period and have it developed further by others.
+- Not included are a logo, a visual identity and the registration of a trademark. ToolMatch does not investigate whether a name or slogan has already been registered as a trademark by someone else.
 
 ## Article 16. Suspension and termination
 

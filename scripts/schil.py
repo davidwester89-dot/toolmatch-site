@@ -7,7 +7,7 @@ Het script mag je zo vaak draaien als je wilt. voorbeeld/ (voorbeelden voor ande
 import glob, re, sys
 from pathlib import Path
 
-APPLE_V, HOME_V, PAGINA_V = "3", "6", "5"    # apple.css, home.css, pagina.css
+APPLE_V, HOME_V, PAGINA_V = "3", "7", "7"    # apple.css, home.css, pagina.css
 APP_V, PRIJS_V = "20270101", "3"
 sys.path.insert(0, str(Path(__file__).parent))
 from apparaten import iphone
@@ -64,7 +64,7 @@ def versies(s):
 def alles():
     n = 0
     for p in sorted(glob.glob("**/*.html", recursive=True)):
-        if p.startswith(("voorbeeld/", "scripts/", "_site/")): continue
+        if p.startswith(("voorbeeld/", "website-voorbeeld/", "en/website-example/", "scripts/", "_site/")): continue
         f = Path(p); o = f.read_text(encoding="utf8")
         s = versies(o if p in HOME else omzetten(o))
         if s != o: f.write_text(s, encoding="utf8"); n += 1

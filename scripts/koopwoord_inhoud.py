@@ -44,7 +44,7 @@ PAGINAS.append(dict(
 <tr><td>Website + AI</td><td>€79</td><td>Plus een assistent die vragen van bezoekers beantwoordt en een offertetool</td></tr>
 <tr><td>Website + AI + telefoon</td><td>€149</td><td>Plus een telefoonassistent die opneemt als jij het niet kunt</td></tr>
 </tbody></table></div>
-<p>Alle prijzen zijn excl. btw. Per jaar betaal je 10 maanden in plaats van 12. Je huidige hosting kun je opzeggen, dat scheelt vaak €10 tot €30 per maand.</p>
+<p>Alle prijzen zijn excl. btw. Betaal je per jaar €490, dan krijg je de eerste keer 3 maanden gratis. Je huidige hosting kun je opzeggen, dat scheelt vaak €10 tot €30 per maand.</p>
 <div class="pcta"><a class="btn" href="#aanvragen">Vraag je website aan</a><a class="btn ghost" href="/start-2027/">Start 2027: 3 maanden gratis bij een jaar</a></div>
 <h2>Wat zit erin?</h2>
 <ul><li><strong>Teksten.</strong> Wij schrijven de teksten op basis van een kort gesprek of je huidige site. Jij leest mee en keurt goed.</li><li><strong>Je eigen foto’s en projecten.</strong> Geen stockfoto’s van vreemden, maar jouw werk, je bus, je team.</li><li><strong>Gevonden worden.</strong> Elke pagina krijgt een titel en omschrijving voor Google, met je vak en je werkgebied. We melden de site aan bij Google.</li><li><strong>Mobiel eerst.</strong> De meeste klanten zoeken op hun telefoon. Je site laadt snel en je telefoonnummer staat altijd binnen één tik.</li><li><strong>Contactformulier en offerteaanvraag.</strong> Aanvragen komen direct in je mail.</li><li><strong>Hosting, beveiliging en onderhoud.</strong> Updates, back-ups en een beveiligde verbinding regelen wij.</li></ul>
@@ -88,7 +88,7 @@ PAGINAS.append(dict(
 <tr><td>Tekst of foto aanpassen</td><td>Per uur</td><td>Doe je zelf, zonder kosten</td></tr>
 <tr><td>Totaal</td><td>Wisselend per maand</td><td>€49 per maand</td></tr>
 </tbody></table></div>
-<p>Prijzen excl. btw. Per jaar betaal je €490, dat is 10 maanden in plaats van 12.</p>
+<p>Prijzen excl. btw. Betaal je per jaar €490, dan krijg je de eerste keer 3 maanden gratis.</p>
 <div class="pcta"><a class="btn" href="#aanvragen">Vraag een voorstel aan</a><a class="btn ghost" href="/website-laten-maken/">Of laat een nieuwe site maken</a></div>
 <h2>Je bestaande website overzetten</h2>
 <p>Heb je nu een WordPress-site of een site bij een ander bureau? Dan maken we een nieuwe, snelle versie met je bestaande teksten en foto’s. Je domein en je mail houd je. Zodra de nieuwe site live staat, kun je je oude hosting en onderhoudscontract opzeggen. Dat scheelt vaak meteen €10 tot €30 per maand.</p>
@@ -212,7 +212,7 @@ PAGINAS.append(dict(
 <tr><td>Website + AI</td><td>$79</td><td>Plus an assistant that answers visitors’ questions and a quote tool</td></tr>
 <tr><td>Website + AI + phone</td><td>$149</td><td>Plus a phone assistant that answers when you can’t</td></tr>
 </tbody></table></div>
-<p>Prices excl. sales tax/VAT. EU customers pay in euros. Pay yearly and you pay for 10 months instead of 12.</p>
+<p>Prices excl. sales tax/VAT. EU customers pay in euros. Pay $490 for a year and your first year comes with 3 extra months free.</p>
 <h2>What is included</h2>
 <ul><li><strong>Copy.</strong> We write it from a short call or your current site. You review and approve.</li><li><strong>Your own photos and projects.</strong> Your work, your van, your team, not stock photos.</li><li><strong>Found on Google.</strong> Every page gets a title and description with your trade and service area, and we submit the site to Google.</li><li><strong>Mobile first.</strong> Fast on phones, with your number always one tap away.</li><li><strong>Contact and quote forms.</strong> Requests land straight in your inbox.</li><li><strong>Hosting, security and maintenance.</strong> Updates and backups are on us.</li></ul>
 <h2>How it works</h2><ol class="stappen"><li><strong>Request.</strong> You sign up. You hear from us within 1 working day.</li><li><strong>Content.</strong> You send your logo, photos and what you do.</li><li><strong>Live.</strong> Within 5 working days your site is on your own domain.</li><li><strong>Updates.</strong> Want a change? Send an email and we make it.</li></ol>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ebb &amp; Breakfast: example website for a bed and breakfast | ToolMatch</title>
+<meta name="description" content="Example website for a hotel or bed and breakfast: browse the rooms, pick your dates in the calendar and book directly.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#0e2f2d">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/website-voorbeeld/f/ysabeau.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/website-voorbeeld/eb-en-ontbijt/site.css?v=48002226">
+<link rel="stylesheet" href="/website-voorbeeld/balk.css?v=1">
+</head>
+<body>
+<header class="kop"><a class="merk" href="#top">Ebb &amp; Breakfast</a><nav aria-label="Main menu"><a href="#kamers">Rooms</a><a href="#huis">The house</a></nav><a class="knop" href="#boeken">Book your room</a></header>
+<main id="top">
+<section class="nacht" aria-label="A night in the Vloed room">
+<div class="baan"><div class="toneel"><canvas role="img" aria-label="Room with a sea view, from afternoon to the next morning"></canvas><p class="klok" aria-hidden="true">15:00</p></div></div>
+<article class="m0"><div><h1>Sleep with the sea<br>in your room</h1><form class="zoek"><button type="button" data-w="in"><small>Arrival</small><b></b></button><button type="button" data-w="uit"><small>Departure</small><b></b></button><a class="knop" href="#boeken">See what's free</a></form></div></article>
+<article><p>You arrive, put your bag down and open the window.</p></article>
+<article><p>The sun drops into the sea. The view from bed beats the one from the beach.</p></article>
+<article><p>At night all you hear is the surf.</p></article>
+<article><p>And at a quarter to nine, breakfast arrives in bed.</p></article>
+</section>
+
+<section class="kamers" id="kamers">
+<h2>Three rooms, all facing the sea</h2>
+<article class="kamer"><img src="/website-voorbeeld/eb-en-ontbijt/b/vloed-1440.webp" srcset="/website-voorbeeld/eb-en-ontbijt/b/vloed-800.webp 800w,/website-voorbeeld/eb-en-ontbijt/b/vloed-1440.webp 1440w" sizes="(max-width:900px) 100vw,72vw" width="1440" height="900" loading="lazy" decoding="async" alt="Vloed room with green paneling and a window onto the sea"><div><h3>Vloed</h3><p>The largest room, with a window from wall to wall. In the evening the sun sets right in front of your bed.</p><p class="feit">365 sq ft, king-size bed</p><p class="prijs"></p><button class="knop" type="button" data-kamer="vloed">Choose Vloed</button></div></article>
+<article class="kamer"><img src="/website-voorbeeld/eb-en-ontbijt/b/zandbank-1440.webp" srcset="/website-voorbeeld/eb-en-ontbijt/b/zandbank-800.webp 800w,/website-voorbeeld/eb-en-ontbijt/b/zandbank-1440.webp 1440w" sizes="(max-width:900px) 100vw,72vw" width="1440" height="900" loading="lazy" decoding="async" alt="Zandbank room with a freestanding bath by the window"><div><h3>Zandbank</h3><p>Here the bath stands by the window. You lie warm and watch the walkers brave the wind.</p><p class="feit">320 sq ft, freestanding bath, king-size bed</p><p class="prijs"></p><button class="knop" type="button" data-kamer="zandbank">Choose Zandbank</button></div></article>
+<article class="kamer"><img src="/website-voorbeeld/eb-en-ontbijt/b/nok-1440.webp" srcset="/website-voorbeeld/eb-en-ontbijt/b/nok-800.webp 800w,/website-voorbeeld/eb-en-ontbijt/b/nok-1440.webp 1440w" sizes="(max-width:900px) 100vw,72vw" width="1440" height="900" loading="lazy" decoding="async" alt="Nok room under the sloping wooden roof"><div><h3>Nok</h3><p>Right at the top, under the wooden roof. The smallest room, and often the first to go.</p><p class="feit">225 sq ft, under the beams, queen-size bed</p><p class="prijs"></p><button class="knop" type="button" data-kamer="nok">Choose Nok</button></div></article>
+</section>
+
+<section class="boeken" id="boeken">
+<div class="links"><h2>Book your room</h2>
+<div class="kies" role="radiogroup" aria-label="Room"></div>
+<div class="kal"><div class="kal-kop"><button type="button" class="vorige" aria-label="Previous month">←</button><p aria-live="polite"></p><button type="button" class="volgende" aria-label="Next month">→</button></div><div class="maanden"></div></div>
+</div>
+<div class="rechts">
+<div class="som"><p class="hint" aria-live="polite"></p><dl></dl>
+<fieldset><legend>Anything extra?</legend><label><input type="checkbox" value="fiets"><span>Two bikes ready at the door</span><i>$24</i></label><label><input type="checkbox" value="laat"><span>Sleep in until 1 pm</span><i>$25</i></label></fieldset>
+<p class="totaal"><span>Total, with breakfast</span><b></b></p>
+<form novalidate class="wie"><label>Your name<input name="naam" autocomplete="name"></label><label>Your email<input name="mail" type="email" autocomplete="email"></label><p class="fout" role="alert" hidden></p><button class="knop" type="submit">Book this room</button></form></div>
+<div class="label" hidden tabindex="-1"><p class="label-kop">This is how the booking reaches the owner</p><div class="hanger"></div><button class="link" type="button">Choose other dates</button></div>
+</div>
+</section>
+
+<section class="huis" id="huis">
+<figure class="zee"><img src="/website-voorbeeld/eb-en-ontbijt/b/uitzicht-1280.webp" srcset="/website-voorbeeld/eb-en-ontbijt/b/uitzicht-800.webp 800w,/website-voorbeeld/eb-en-ontbijt/b/uitzicht-1280.webp 1280w" sizes="(max-width:900px) 100vw,60vw" width="1280" height="800" loading="lazy" decoding="async" alt="View over the dunes and the sea at sunset"></figure>
+<div class="tekst"><h2>Behind the last dune</h2><p>From your bed to the water is a four-minute walk, barefoot. Boots, towels and a thermos are waiting in the hall.</p></div>
+<figure class="ontbijt"><img src="/website-voorbeeld/eb-en-ontbijt/b/ontbijt-1280.webp" srcset="/website-voorbeeld/eb-en-ontbijt/b/ontbijt-800.webp 800w,/website-voorbeeld/eb-en-ontbijt/b/ontbijt-1280.webp 1280w" sizes="(max-width:900px) 100vw,44vw" width="1280" height="800" loading="lazy" decoding="async" alt="Breakfast in bed with coffee, juice and rolls"></figure>
+<div class="tekst"><h2>Breakfast is included</h2><p>Warm bread, a boiled egg and coffee the way you like it. In bed or downstairs at the long table, just say so the night before.</p><a class="knop" href="#boeken">Choose your dates</a></div>
+</section>
+</main>
+<aside class="tmbalk"><p>Example site by ToolMatch.<span> We can make one like this for you.</span></p><a href="/en/website-builder/?utm_source=voorbeeldsite-ebb-and-breakfast">Make your own site</a></aside>
+<script type="application/json" id="t">{"kamers":{"vloed":{"n":"Vloed","p":185},"zandbank":{"n":"Zandbank","p":205},"nok":{"n":"Nok","p":149}},"vanaf":"from","pernacht":"per night, with breakfast","bezet":"taken","kiesdag":"Pick a date","weg":"% isn't free on those dates. Choose other dates in the calendar.","h1":"Choose your arrival date in the calendar.","h2":"Now choose the day you leave.","tot":"to","nacht":"night","nachten":"nights","fiets":"Two bikes","laat":"Late checkout, 1 pm","f0":"Choose your dates in the calendar first.","f1":"Fill in your name.","f2":"That email address isn't right. Please check it.","beeld":"/website-voorbeeld/eb-en-ontbijt/b/"}</script>
+<script src="/website-voorbeeld/eb-en-ontbijt/app.js?v=48002226" defer></script>
+<script src="/meet.js" defer></script>
+</body></html>

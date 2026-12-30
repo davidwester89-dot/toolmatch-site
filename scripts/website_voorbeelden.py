@@ -28,7 +28,7 @@ NL = dict(lang='nl', pad='/website-voorbeelden/', alt='/en/website-examples/', a
       ('Restaurant: gasten kiezen zelf hun tafel', 'Op de plattegrond zien gasten welke tafels vrij zijn. Tikken ze er een aan, dan gaat daar de kaars branden. De reservering komt binnen met naam, tijd en tafelnummer.', 'Nagloed'),
       ('Bed and breakfast: kijken, kiezen en boeken', 'De site begint om drie uur ’s middags en eindigt met ontbijt op bed. Daarna kiest de gast een kamer en vrije nachten, en boekt rechtstreeks bij jou. Dan betaal je geen commissie aan een boekingssite.', 'Eb & Ontbijt'),
       ('Webshop voorbeeld: eerst aanzetten, dan bestellen', 'Elke lamp kun je aan- en uitzetten, in drie kleuren bekijken en in je tas doen. Met één knop gaat het licht in de hele winkel uit. De bestelling komt compleet binnen, met aantallen en het totaalbedrag.', 'Peer & Kap')],
- bkop='Mooie website voorbeelden per branche', btekst='Bekijk hoe een site voor jouw vak eruitziet. In het echt krijgt hij jouw naam, teksten, kleuren en foto’s.',
+ bkop='Website voorbeelden per branche', btekst='Bekijk hoe een site voor jouw vak eruitziet. In het echt krijgt hij jouw naam, teksten, kleuren en foto’s.',
  goedkop='Goede website voorbeelden: waar let je op?', goed=[('Je snapt hem in vijf seconden', 'Op de eerste blik zie je wat het bedrijf doet en wat je er kunt doen. Bij de installateur is dat één huis met zes dingen die je kunt laten plaatsen.'),
   ('Je kunt meteen iets doen', 'Een bezoeker die een tafel kiest of een datum aantikt, is al halverwege. Dat werkt beter dan een contactformulier onderaan de pagina.'),
   ('Hij werkt met één duim', 'De meeste mensen kijken op hun telefoon. Pak de jouwe er eens bij en probeer een kamer te boeken bij Eb & Ontbijt.'),

@@ -312,7 +312,7 @@ def pricing():
   <h2>What does the AI usage itself cost?</h2><p>You pay for AI usage directly to the provider, through an account in your name. That is usually $1 to $30 per month, depending on how much you use the tool. That way you know exactly what you pay and your data stays yours.</p>
   <h2>How does that compare to an agency?</h2><p>Agencies often quote by the hour and start with a long discovery phase. We work with fixed plans and a free working demo first, so you see the result before you commit. Most businesses start with one tool for one task and expand once it pays off.</p>
   <div class="pcta"><a class="btn" href="/en/#request">Request a free demo</a><a class="btn ghost" href="/en/try-ai-free/">Try the free AI tool</a></div>"""
-    article("/en/ai-tool-pricing/", "Pricing", "What does a custom AI tool cost? Pricing 2026 | ToolMatch",
+    article("/en/ai-tool-pricing/", "Pricing", "What does a custom AI tool cost? Pricing 2027 | ToolMatch",
             "What does a custom AI tool or AI chatbot cost for your business? Start $99, Pro $249, Ultra from $590 per month, nothing upfront. All costs explained.",
             "What does a custom AI tool cost?",
             "A custom AI tool from ToolMatch costs $99 per month for one task, $249 per month for an integration or custom chatbot, and from $590 per month for Ultra. On top of that comes AI usage through an account in your name, usually $1 to $30 per month.",

@@ -88,7 +88,7 @@ NL = dict(
  endkop='Klaar voor klanten die het aan AI vragen', endtekst='Begin met een website die goed te lezen is. Bekijk eerst gratis hoe die van jou eruit kan zien.',
  endknoppen='<a class="btn" href="#voorbeeld">Bekijk gratis je nieuwe website</a>',
  meer=[('/website-laten-maken/', 'Website laten maken'), ('/website-check/', 'Gratis website check'), ('/google-bedrijfsprofiel/', 'Google Bedrijfsprofiel aanmaken'), ('/website-vernieuwen/', 'Website vernieuwen'),
-       ('/assistent/', 'AI-assistent voor je website'), ('/prijzen/', 'Prijzen')])
+       ('/assistent/', 'AI-assistent voor je website'), ('/prijzen/', 'Prijzen'), ('/meer-klanten-aantrekken/', 'Meer klanten aantrekken')])
 
 EN = dict(
  lang='en', pad='/en/ai-search-optimization/', alt='/vindbaar-in-chatgpt/', auteur='Joris Veenstra', zonderform=True, datum=ISO, voordelen=[],
@@ -147,7 +147,7 @@ EN = dict(
  endkop='Ready for customers who ask AI', endtekst='Start with a website that’s easy to read. First see for free what yours could look like.',
  endknoppen='<a class="btn" href="#voorbeeld">See your new website for free</a>',
  meer=[('/en/website-for-small-business/', 'Website for your business'), ('/en/website-grader/', 'Free website grader'), ('/en/google-business-profile-setup/', 'Google Business Profile setup'), ('/en/website-redesign/', 'Website redesign'),
-       ('/en/assistant/', 'AI assistant for your website'), ('/en/pricing/', 'Pricing')])
+       ('/en/assistant/', 'AI assistant for your website'), ('/en/pricing/', 'Pricing'), ('/en/how-to-get-more-customers/', 'How to get more customers')])
 
 if __name__ == '__main__':
     for p in (NL, EN):

@@ -136,6 +136,7 @@ PAGINAS = {
     "assistent/tidio-alternatief": P("3d:vergelijken", ["tel:chat", "assistent-avond"], "kapper-5"),
     "muse-whatsapp": P("foto:kapper-telefoon", ["assistent-avond", "tel:chat"], "vakman-telefoon"),
     # klanten vinden
+    "meer-klanten-aantrekken": P("foto:horeca-4", ["site:kapper", "bakker-3"], "hovenier-3"),
     "social-media-posts-maken": P("tel:bericht", ["mac:kalender", "bakker-3"], "horeca-2"),
     "social-media-uitbesteden": P("mactel:kalender:bericht", ["bakker-2", "kapper-1", "avondwerk"], slot="horeca-2", tekst="social"),
     "contentkalender": P("3d:kalender", ["bakker-3"], "horeca-2"),

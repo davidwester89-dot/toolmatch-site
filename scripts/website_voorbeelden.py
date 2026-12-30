@@ -9,7 +9,7 @@ import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import koopwoord_paginas as kp  # noqa: E402
 
-GEMAAKT, DATUM = '2026-12-29', '2026-12-29'
+GEMAAKT, DATUM = '2026-12-29', '2026-12-31'
 BRANCHE = [('kapper', 'Kapper', 'Hair salon'), ('horeca', 'Restaurant', 'Restaurant'), ('installateur', 'Installateur', 'HVAC and plumbing'), ('aannemer', 'Aannemer', 'Contractor'), ('hovenier', 'Hovenier', 'Landscaper'),
            ('auto', 'Autobedrijf', 'Auto repair shop'), ('makelaar', 'Makelaar', 'Real estate agent'), ('advocaat', 'Advocaat', 'Law firm'), ('notaris', 'Notaris', 'Notary office'), ('administratie', 'Administratiekantoor', 'Accounting firm'),
            ('fysio', 'Fysiotherapeut', 'Physiotherapy'), ('schoon', 'Schoonmaakbedrijf', 'Cleaning company'), ('transport', 'Transportbedrijf', 'Transport company'), ('webshop', 'Webshop', 'Online store')]
@@ -39,7 +39,7 @@ NL = dict(lang='nl', pad='/website-voorbeelden/', alt='/en/website-examples/', a
  faq=[('Kan ik zo’n voorbeeld voor mijn eigen bedrijf krijgen?', 'Ja. We nemen het idee over, maar niet het uiterlijk. Je krijgt een eigen stijl, eigen teksten en foto’s, en de onderdelen die bij jouw werk passen.'),
       ('Bestaan de bedrijven in de vier voorbeelden echt?', 'Nee. Kamer & Ketel, Nagloed, Eb & Ontbijt en Peer & Kap hebben we bedacht om te laten zien wat er kan. Van Langen Art en SimracingMatch zijn echte sites die je nu kunt bezoeken.'),
       ('Kan ik eerst zien hoe mijn eigen website wordt?', 'Ja, gratis. Vul je huidige website in bij <a href="/website-maken/">website maken met gratis voorbeeld</a> en je ziet binnen 2 minuten een eerste versie met je eigen teksten.'),
-      ('Kunnen klanten ook echt boeken of betalen op mijn site?', 'Ja. Een reservering of boeking komt in je mail of agenda. Voor een webshop koppelen we een betaaldienst zoals Mollie, zodat klanten met iDEAL kunnen betalen. Wat dat voor jouw site kost, hoor je vooraf.'),
+      ('Kunnen klanten ook echt boeken of betalen op mijn site?', 'Ja. Een reservering of boeking komt in je mail of agenda. Voor een webshop koppelen we een betaaldienst zoals Mollie, zodat klanten met iDEAL kunnen betalen. Lees wat je krijgt als je een <a href="/webshop-laten-maken/">webshop laat maken</a>. De prijs hoor je vooraf.'),
       ('Kan ik de tekst en foto’s later zelf aanpassen?', 'Ja. Je klikt op een tekst of foto, past hem aan en het staat meteen online. Je kunt het <a href="/mijn-site/#proef">hier uitproberen</a>.')],
  endkop='Hoe ziet die van jou eruit?', endtekst='Vul je huidige website in en zie binnen 2 minuten een eerste versie. Dat is gratis en je zit nergens aan vast.', endknoppen=[('/website-maken/', 'Zie jouw eigen voorbeeld'), ('/website-laten-maken/', 'Wij maken hem voor je')],
  meer=[('/website-laten-maken/', 'Website laten maken'), ('/website-vernieuwen/', 'Website vernieuwen'), ('/website-laten-maken-zzp/', 'Website laten maken voor zzp'), ('/prijscalculator-website/', 'Prijscalculator op je website'), ('/prijzen/', 'Prijzen')])
@@ -65,7 +65,7 @@ EN = dict(lang='en', pad='/en/website-examples/', alt='/website-voorbeelden/', a
  faq=[('Can I get one of these examples for my own business?', 'Yes. We reuse the idea, not the look. You get your own style, your own copy and photos, and the parts that suit your work.'),
       ('Are the businesses in the four examples real?', 'No. We made up Kamer & Ketel, Nagloed, Ebb & Breakfast and Peer & Kap to show what is possible. Van Langen Art and SimracingMatch are real sites you can visit today.'),
       ('Can I see what my own website would look like first?', 'Yes, for free. Enter your current website in our <a href="/en/website-builder/">website builder with a free example</a> and you’ll see a first version with your own copy within 2 minutes.'),
-      ('Can customers really book or pay on my site?', 'Yes. A reservation or booking lands in your inbox or calendar. For an online store we connect a payment provider, so customers can pay by card. You’ll know what that costs for your site up front.'),
+      ('Can customers really book or pay on my site?', 'Yes. A reservation or booking lands in your inbox or calendar. For an online store we connect a payment provider, so customers can pay by card. See what’s included in our <a href="/en/ecommerce-website-design/">ecommerce website design</a>. You’ll know the price up front.'),
       ('Can I change the text and photos myself later?', 'Yes. Click a text or photo, change it and it’s live right away. You can <a href="/en/my-site/#demo">try it here</a>.')],
  endkop='What will yours look like?', endtekst='Enter your current website and see a first version within 2 minutes. It’s free and there’s no obligation.', endknoppen=[('/en/website-builder/', 'See your own example'), ('/en/website-for-small-business/', 'We build it for you')],
  meer=[('/en/website-for-small-business/', 'Small business website design'), ('/en/website-redesign/', 'Website redesign'), ('/en/contractor-website-design/', 'Contractor website design'), ('/en/price-calculator-for-your-website/', 'Price calculator for your website'), ('/en/pricing/', 'Pricing')])

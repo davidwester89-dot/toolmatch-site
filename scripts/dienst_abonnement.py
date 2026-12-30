@@ -9,7 +9,7 @@ Website overnemen: op aanvraag, geen bedrag noemen (Dave 29-12-2026).
 Prijs of opzegregel gewijzigd: hier NL en EN aanpassen (ook de sommen over drie jaar), zie voorwaarden 15.7, 15.9 en 15.12."""
 
 NL = dict(
- lang='nl', pad='/website-abonnement/', alt='/en/pay-monthly-website/', auteur='Eva Dijkstra', gemaakt='2026-12-29', datum='2026-12-29',
+ lang='nl', pad='/website-abonnement/', alt='/en/pay-monthly-website/', auteur='Eva Dijkstra', gemaakt='2026-12-29', datum='2026-12-31',
  title='Website abonnement: €49 per maand, alles erin | ToolMatch',
  desc='Een website abonnement voor €49 per maand: ontwerp, teksten, hosting en onderhoud. Geen opstartkosten en elke maand opzegbaar. Vergelijk huren en kopen.',
  crumb='Website abonnement', h1='Website abonnement: huur je website voor een vast bedrag per maand',
@@ -59,7 +59,7 @@ NL = dict(
 <p>Zolang je huurt, gebruik je een website die wij hebben gemaakt. Je domeinnaam, je mail en je eigen teksten en foto’s zijn altijd van jou.</p>
 <p>Zeg je op, dan blijft de site online tot het einde van de maand die je hebt betaald. Wil je hem houden? Overnemen kan op aanvraag. Je krijgt dan een kopie die je bij een andere hostingpartij kunt plaatsen. Het contactformulier en de assistent werken daar niet meer in.</p>
 <h2>Wanneer kun je beter kopen?</h2>
-<p>Koop je website als je hem helemaal zelf wilt bezitten en iemand hebt die hem bijhoudt. Ook met een grote webshop of een ledengedeelte ben je beter af bij een bureau dat daarin werkt.</p>
+<p>Koop je website als je hem helemaal zelf wilt bezitten en iemand hebt die hem bijhoudt. Ook voor een site met een ledengedeelte ben je beter af bij een bureau dat daarin werkt. Wil je producten verkopen? Dan krijg je een eigen prijs, lees meer over een <a href="/webshop-laten-maken/">webshop laten maken</a>.</p>
 <p>Wil je een nette site zonder groot bedrag vooraf en zonder omkijken naar de techniek, dan past huren beter. Lees ook <a href="/website-laten-maken/">wat een website laten maken kost</a> of bekijk <a href="/website-voorbeelden/">18 website voorbeelden</a>.</p>
 <h2>Hoe werkt het?</h2>
 <ol class="stappen"><li><strong>Je vraagt je website aan.</strong> Binnen 1 werkdag hoor je van ons.</li><li><strong>Je stuurt je logo en foto’s.</strong> Heb je al een site, dan is je webadres vaak genoeg.</li><li><strong>Wij maken hem af.</strong> Binnen 5 werkdagen nadat we alles hebben, staat hij live.</li><li><strong>Je betaalt per maand.</strong> Vanaf je bestelling, tot je opzegt.</li></ol>''',
@@ -70,11 +70,11 @@ NL = dict(
       ('Kan ik een bestaande website omzetten naar een abonnement?', 'Ja. We maken een nieuwe versie met je bestaande teksten en foto’s. Je domeinnaam en je mail blijven werken zoals nu.'),
       ('Kan ik eerst zien hoe mijn website wordt?', 'Ja. Vul je huidige webadres in en je ziet gratis een voorbeeld. Je zit dan nog nergens aan vast.'),
       ('Is een website abonnement aftrekbaar?', 'Het maandbedrag voor een zakelijke website hoort bij je bedrijfskosten, dus dat trek je af van je winst. De btw krijg je terug als je btw-aangifte doet. Gebruik je de kleineondernemersregeling, dan kan dat niet.'),
-      ('Kan ik ook een webshop huren?', 'Dit abonnement is voor een gewone website. Wil je online verkopen, zet dan in je aanvraag hoeveel producten je hebt. Dan laten we weten of wij je kunnen helpen.')],
+      ('Kan ik ook een webshop huren?', 'Dit abonnement is voor een website zonder winkel. Een webshop maken we ook, maar die heeft een eigen prijs. Vertel wat je verkoopt, dan hoor je <a href="/webshop-laten-maken/">vooraf wat je webshop kost</a>.')],
  meer=[('/website-laten-maken/', 'Website laten maken'), ('/website-laten-maken-zzp/', 'Website voor zzp’ers'), ('/website-vernieuwen/', 'Website vernieuwen'), ('/website-onderhoud/', 'Website onderhoud'), ('/website-voorbeelden/', 'Website voorbeelden'), ('/start-2027/', 'Start 2027: 3 maanden gratis bij een jaar')])
 
 EN = dict(
- lang='en', pad='/en/pay-monthly-website/', alt='/website-abonnement/', auteur='Eva Dijkstra', gemaakt='2026-12-29', datum='2026-12-29',
+ lang='en', pad='/en/pay-monthly-website/', alt='/website-abonnement/', auteur='Eva Dijkstra', gemaakt='2026-12-29', datum='2026-12-31',
  title='Pay monthly website: $49, everything included | ToolMatch',
  desc='A pay monthly website for $49: design, copy, hosting and maintenance included. No setup fee, cancel any month. Compare renting with buying a website.',
  crumb='Pay monthly website', h1='Pay monthly website: one fixed price, no setup fee',
@@ -124,7 +124,7 @@ EN = dict(
 <p>While you rent, you use a website that we built. Your domain name, your email and your own copy and photos are always yours.</p>
 <p>If you cancel, the site stays online until the end of the month you paid for. Want to keep it? Taking it over is available on request. You then get a copy that you can place with another hosting company. The contact form and the assistant no longer work in it.</p>
 <h2>When is buying a better choice?</h2>
-<p>Buy your website if you want to own it outright and have someone to look after it. With a large online store or a members’ area, you’re also better off with an agency that specializes in those.</p>
+<p>Buy your website if you want to own it outright and have someone to look after it. For a site with a members’ area, you’re also better off with an agency that specializes in those. Do you want to sell products? Then you get your own price. Read more about <a href="/en/ecommerce-website-design/">ecommerce website design</a>.</p>
 <p>If you want a good website without a large bill up front, and without looking after the technical side, renting suits you better. Read more about <a href="/en/website-for-small-business/">small business website design</a> or see <a href="/en/website-examples/">18 website examples</a>.</p>
 <h2>How does it work?</h2>
 <ol class="stappen"><li><strong>You request your website.</strong> You’ll hear from us within 1 working day.</li><li><strong>You send your logo and photos.</strong> If you already have a site, your web address is often enough.</li><li><strong>We finish it.</strong> It’s live within 5 working days once we have everything.</li><li><strong>You pay monthly.</strong> From the day you order until you cancel.</li></ol>''',
@@ -134,5 +134,5 @@ EN = dict(
       ('Can you turn my current website into a pay monthly one?', 'Yes. We build a new version with your existing copy and photos. Your domain name and email keep working as they do now.'),
       ('Can I see my website before I pay?', 'Yes. Enter your current web address and you’ll see a free example. You’re not committed to anything at that point.'),
       ('Do you work with businesses outside the Netherlands?', 'Yes. We work online and in English, with businesses in the US, the UK, Europe and beyond.'),
-      ('Can I get a pay monthly online store?', 'This plan is for a regular website. If you want to sell online, tell us how many products you have. We’ll let you know whether we can help.')],
+      ('Can I get a pay monthly online store?', 'This plan is for a website without a store. We build online stores too, but those have their own price. Tell us what you sell and you’ll know <a href="/en/ecommerce-website-design/">what your store costs up front</a>.')],
  meer=[('/en/website-for-small-business/', 'Small business website design'), ('/en/contractor-website-design/', 'Contractor websites'), ('/en/website-redesign/', 'Website redesign'), ('/en/website-maintenance/', 'Website maintenance'), ('/en/website-examples/', 'Website examples'), ('/en/start-2027/', 'Start 2027: 3 months free with a yearly plan')])

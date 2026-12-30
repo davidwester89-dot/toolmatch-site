@@ -54,7 +54,7 @@ NL = dict(
 <tr><td>Van wie is de domeinnaam?</td><td>Verschilt, dus vraag ernaar</td><td>Van jou</td></tr>
 </tbody></table></div>
 <h2 id="zelf-aanpassen">Je tekst en foto’s pas je zelf aan</h2>
-<p>Nieuwe openingstijden of een foto van je laatste klus? Je logt in met een link in je mail, klikt op de tekst of foto en verandert hem. Je kunt ook typen wat er anders moet. Het staat direct online en je betaalt er niets extra voor. <a href="/mijn-site/#proef">Probeer het zelf</a>.</p>
+<p>Nieuwe openingstijden of een foto van je laatste klus? Je logt in met een link in je mail, klikt op de tekst of foto en verandert hem. Je kunt ook typen wat er anders moet. Het staat direct online en je betaalt er niets extra’s voor. <a href="/mijn-site/#proef">Probeer het zelf</a>.</p>
 <h2>Van wie is de website als je huurt?</h2>
 <p>Zolang je huurt, gebruik je een website die wij hebben gemaakt. Je domeinnaam, je mail en je eigen teksten en foto’s zijn altijd van jou.</p>
 <p>Zeg je op, dan blijft de site online tot het einde van de maand die je hebt betaald. Wil je hem houden? Overnemen kan op aanvraag. Je krijgt dan een kopie die je bij een andere hostingpartij kunt plaatsen. Het contactformulier en de assistent werken daar niet meer in.</p>
@@ -69,7 +69,7 @@ NL = dict(
       ('Zijn er opstartkosten?', 'Nee. Je betaalt alleen het maandbedrag of het jaarbedrag.'),
       ('Kan ik een bestaande website omzetten naar een abonnement?', 'Ja. We maken een nieuwe versie met je bestaande teksten en foto’s. Je domeinnaam en je mail blijven werken zoals nu.'),
       ('Kan ik eerst zien hoe mijn website wordt?', 'Ja. Vul je huidige webadres in en je ziet gratis een voorbeeld. Je zit dan nog nergens aan vast.'),
-      ('Is een website abonnement aftrekbaar?', 'Het maandbedrag voor een zakelijke website zijn bedrijfskosten, dus die trek je af van je winst. De btw krijg je terug als je btw-aangifte doet. Gebruik je de kleineondernemersregeling, dan kan dat niet.'),
+      ('Is een website abonnement aftrekbaar?', 'Het maandbedrag voor een zakelijke website hoort bij je bedrijfskosten, dus dat trek je af van je winst. De btw krijg je terug als je btw-aangifte doet. Gebruik je de kleineondernemersregeling, dan kan dat niet.'),
       ('Kan ik ook een webshop huren?', 'Dit abonnement is voor een gewone website. Wil je online verkopen, zet dan in je aanvraag hoeveel producten je hebt. Dan laten we weten of wij je kunnen helpen.')],
  meer=[('/website-laten-maken/', 'Website laten maken'), ('/website-laten-maken-zzp/', 'Website voor zzp’ers'), ('/website-vernieuwen/', 'Website vernieuwen'), ('/website-onderhoud/', 'Website onderhoud'), ('/website-voorbeelden/', 'Website voorbeelden'), ('/start-2027/', 'Start 2027: 3 maanden gratis bij een jaar')])
 

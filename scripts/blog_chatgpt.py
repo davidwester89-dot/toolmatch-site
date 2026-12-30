@@ -59,7 +59,7 @@ NL = dict(
 <tr><td>Aangemeld bij Google</td><td>Zonder Google ook geen AI-antwoord in Google</td><td>Ja, met een sitemap</td></tr>
 <tr><td>Vermeldingen op andere websites</td><td>Een ander die jou noemt, weegt anders dan je eigen verhaal</td><td>Nee, dat doe je zelf</td></tr>
 </tbody></table></div>
-<p>Alles met een ja zit in de €49 per maand voor een <a href="/website-laten-maken/">website van ToolMatch</a>. Je betaalt er niets extra voor.</p>
+<p>Alles met een ja zit in de €49 per maand voor een <a href="/website-laten-maken/">website van ToolMatch</a>. Je betaalt er niets extra’s voor.</p>
 {voorbeeld('nl')}
 <h2>Waarom kan ToolMatch dit goed?</h2>
 <p>Omdat we het eerst op onze eigen websites doen. We hebben er ruim tien, en we meten elke week wat AI ermee doet. Dit telde Google in drie maanden, tot en met 26 december 2026:</p>

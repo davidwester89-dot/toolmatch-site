@@ -21,8 +21,8 @@ button{font:inherit;color:inherit}
 @keyframes op{to{transform:none}}
 
 /* header */
-header.nav{position:fixed;top:0;left:0;right:0;z-index:60;transition:transform .5s var(--ease),background .4s,backdrop-filter .4s;padding-top:30px}
-header.nav.vast{background:rgba(14,16,19,.72);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);padding-top:0}
+header.nav{position:fixed;top:0;left:0;right:0;z-index:60;transition:transform .5s var(--ease),background .4s,backdrop-filter .4s}
+header.nav.vast{background:rgba(14,16,19,.72);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4)}
 body.licht header.nav.vast{background:rgba(244,241,236,.78)}
 header.nav.verstop{transform:translateY(-100%)}
 header.nav .wrap{display:flex;align-items:center;gap:28px;height:76px}
@@ -225,6 +225,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .tv{grid-template-columns:1fr}
   .kaart{padding:26px;border-radius:22px}
   .hero .wrap{padding-bottom:12vh}
+  .hero h1{font-size:clamp(40px,11vw,60px);line-height:.98}
+  header.nav .wrap{height:64px}
+  .logo img{height:32px}
+  header .btn{padding:11px 18px;font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition-duration:.01ms!important}

@@ -154,13 +154,13 @@
 
   /* alles wat met scrollen meebeweegt */
   var rollen = $$(".rol"), rolX = rollen.map(function () { return 0; }), vorigY = scrollY, snel = 0, richting = 1;
-  var header = $("header.nav"), beeld = $(".hero .beeld"), stappen = $$(".stappen li"), slot = $(".slot .groot");
+  var demo = $(".demo"), header = $("header.nav"), beeld = $(".hero .beeld"), stappen = $$(".stappen li"), slot = $(".slot .groot");
   rollen.forEach(function (r) { r.innerHTML += r.innerHTML; });
   function frame() {
     var y = scrollY, dy = y - vorigY; vorigY = y;
     if (dy) richting = dy > 0 ? 1 : -1;
     snel += (Math.abs(dy) - snel) * 0.1;
-    if (header) { header.classList.toggle("vast", y > 40); if (Math.abs(dy) > 2) header.classList.toggle("verstop", dy > 0 && y > 500); }
+    if (header) { header.style.top = (demo ? Math.max(0, demo.offsetHeight - y) : 0) + "px"; header.classList.toggle("vast", y > 40); if (Math.abs(dy) > 2) header.classList.toggle("verstop", dy > 0 && y > 500); }
     if (!stil) {
       if (beeld && y < innerHeight * 1.2) beeld.style.transform = "translate3d(0," + (y * 0.28) + "px,0)";
       rollen.forEach(function (r, i) {

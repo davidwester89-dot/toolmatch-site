@@ -126,7 +126,7 @@ h2{font-size:clamp(38px,5.4vw,84px);line-height:.98;letter-spacing:-.04em;font-w
 .spoor{align-items:center}
 .spoor button{all:unset;flex:none;height:min(58vh,560px);aspect-ratio:4/3;border-radius:22px;overflow:hidden;position:relative;cursor:pointer}
 .spoor button:nth-child(even){height:min(50vh,480px);aspect-ratio:4/5}
-.spoor img{position:absolute;inset:0 -12%;width:124%;height:100%;object-fit:cover;transition:scale 1.2s var(--ease)}
+.spoor img{position:absolute;inset:0 -12%;width:124%;max-width:none;height:100%;object-fit:cover;transition:scale 1.2s var(--ease)}
 .spoor button:hover img{scale:1.06}
 .spoor .nr{position:absolute;left:20px;bottom:16px;z-index:1;color:#fff;font-weight:800;font-size:clamp(28px,3vw,48px);letter-spacing:-.03em;text-shadow:0 2px 20px rgba(0,0,0,.4)}
 .balk{height:2px;background:rgba(127,127,127,.25);margin-top:30px;position:relative}

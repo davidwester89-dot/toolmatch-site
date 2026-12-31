@@ -46,7 +46,7 @@ header nav a:hover:after{transform:scaleX(1);transform-origin:left}
 @keyframes pop{40%{transform:scale(1.5)}}
 
 /* hero */
-.hero{position:relative;height:100vh;height:100svh;min-height:620px;overflow:hidden;color:#fff}
+.hero{position:relative;height:calc(100vh - var(--dh,0px));height:calc(100svh - var(--dh,0px));min-height:560px;overflow:hidden;color:#fff}
 .hero .beeld{position:absolute;inset:-6% 0;will-change:transform}
 .hero .beeld img{width:100%;height:100%;object-fit:cover;transform:scale(1.25);transition:transform 2.2s var(--ease)}
 body.klaar .hero .beeld img{transform:scale(1.06)}
@@ -209,7 +209,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .cur-r.knop{width:64px;height:64px}
 @media (pointer:fine){body.cursor,body.cursor a,body.cursor button,body.cursor label{cursor:none}}
 
-@media (max-width:900px){
+.logo.pil{background:#fff;padding:7px 12px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.18)}.logo.pil img{height:34px}body.licht header.nav.vast .logo.pil img{filter:none}.logo.woord{gap:10px;font-weight:800;font-size:19px;letter-spacing:-.01em;color:inherit;white-space:nowrap}.logo.woord .m{width:36px;height:36px;border-radius:10px;background:var(--a);color:#111;display:grid;place-items:center;font-size:18px;flex:none}.hero .beeld.leeg{background:radial-gradient(120% 90% at 70% 30%,var(--k),#0e1013 70%)}
+@media (max-width:900px){.logo.pil{padding:5px 9px}.logo.pil img{height:26px}.logo.woord{font-size:16px}.logo.woord b{overflow:hidden;text-overflow:ellipsis}.logo.woord .m{width:30px;height:30px}
   header nav{display:none}
   .sec{padding:96px 0}
   .bouwer .twee,.stap-raam,.aanvraag .twee{grid-template-columns:1fr;gap:40px}
@@ -224,8 +225,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .punt{width:30px;height:30px;font-size:18px}
   .tv{grid-template-columns:1fr}
   .kaart{padding:26px;border-radius:22px}
-  .hero .wrap{padding-bottom:12vh}
-  .hero h1{font-size:clamp(40px,11vw,60px);line-height:1.04}
+  .hero .wrap{padding-bottom:8vh}.hero .onder{margin-top:24px;gap:22px}
+  .hero h1{font-size:clamp(36px,10.2vw,58px);line-height:1.04}
   .logo{min-width:0;overflow:hidden}
   header.nav .wrap{height:64px}
   .logo img{height:32px}

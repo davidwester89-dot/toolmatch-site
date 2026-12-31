@@ -49,7 +49,7 @@ NL = dict(
 <h3>4. Maak contact opnemen makkelijk</h3>
 <p>Pak je telefoon en doe alsof je klant bent. Kun je binnen een paar tellen bellen of een bericht sturen? Zet je nummer bovenaan, zodat het met één tik belt. Vraag in je formulier alleen wat je echt nodig hebt: naam, telefoon of e-mail en de vraag. De rest hoor je later wel.</p>
 <h3>5. Antwoord dezelfde dag</h3>
-<p>Wie een offerte aanvraagt, stuurt vaak meer bedrijven een bericht. Je hoeft niet meteen een prijs te geven. Laat wel weten dat je het gelezen hebt en wanneer je terugkomt:</p>
+<p>Wie een offerte aanvraagt, stuurt vaak meerdere bedrijven een bericht. Je hoeft niet meteen een prijs te geven. Laat wel weten dat je het gelezen hebt en wanneer je terugkomt:</p>
 <div class="vm"><p>Hoi Marieke, bedankt voor je bericht over de badkamer. Ik kan donderdag of vrijdag langskomen om op te meten. Welke dag past jou? Heb je alvast een paar foto’s, stuur die dan gerust mee.</p></div>
 <p>Sta je de hele dag bij klanten? Dan kan een <a href="/telefoonassistent/">telefoonassistent</a> opnemen en de vraag voor je noteren.</p>
 <h3>6. Volg elke offerte op</h3>
@@ -72,7 +72,7 @@ NL = dict(
 <p>Doe de <a href="/website-check/">gratis website check</a>. Je ziet binnen een halve minuut hoe je homepage scoort op telefoon, snelheid, veiligheid en Google. Laat hem daarna aan iemand zien die je bedrijf niet kent. Weet die na vijf seconden wat je doet, waar je werkt en hoe hij je bereikt? Dan zit de basis goed.</p>
 <p>Zo niet, dan kun je hem zelf aanpassen of <a href="/website-laten-maken/">een nieuwe website laten maken</a>. Bij ToolMatch kost dat €49 per maand exclusief btw, met teksten, hosting en onderhoud.</p>
 <h2>Meer klanten in je winkel, zaak of agenda</h2>
-<p>De stappen zijn voor iedereen hetzelfde, maar wat het eerst telt verschilt:</p>
+<p>De stappen zijn voor iedereen hetzelfde, maar wat het eerst telt, verschilt:</p>
 <ul>
 <li><strong>Winkel:</strong> houd je openingstijden in Google actueel, ook op feestdagen. Zet foto’s van je assortiment online, zodat mensen weten waarvoor ze langskomen.</li>
 <li><strong>Restaurant of café:</strong> zorg dat je menukaart op een telefoon te lezen is en dat reserveren zonder bellen kan.</li>
@@ -114,7 +114,7 @@ EN = dict(
 </tbody></table></div>
 <h2>How to attract more customers in 7 steps</h2>
 <h3>1. Decide which customers you want</h3>
-<p>Write down the work you enjoy most and earn well on. A painter who offers “all painting work” looks like every other painter. A painter who mainly does stairwells and window frames in and around Denver is easier to remember. Put that work first on your website and in your profiles.</p>
+<p>Write down the work you enjoy most and that pays well. A painter who offers “all painting work” looks like every other painter. A painter who mainly does stairwells and window frames in and around Denver is easier to remember. Put that work first on your website and in your profiles.</p>
 <h3>2. Get found by trade and location</h3>
 <p>People search for “hair salon Austin” or “plumber near me”. You need two things to show up there:</p>
 <ul>
@@ -123,7 +123,7 @@ EN = dict(
 </ul>
 <h3>3. Show what you can do</h3>
 <p>A new customer doesn’t know yet whether you’re good. Your own photos help: the situation before, the result and one sentence about what you did. Add a few reviews. According to Google, more reviews and positive ratings can also help your local ranking.</p>
-<p>Give people an idea of the price, too. A starting price or an example like “this 600 sq ft yard cost this much” keeps people from leaving because they don’t dare to ask.</p>
+<p>Give people an idea of the price, too. A starting price or an example like “this 600 sq ft yard cost this much” keeps people from leaving because they’re afraid to ask.</p>
 <h3>4. Make it easy to get in touch</h3>
 <p>Pick up your phone and pretend you’re a customer. Can you call or send a message within a few seconds? Put your number at the top so that one tap starts the call. In your form, only ask for what you really need: name, phone or email, and the question. The rest can wait.</p>
 <h3>5. Reply the same day</h3>
@@ -131,7 +131,7 @@ EN = dict(
 <div class="vm"><p>Hi Megan, thanks for your message about the bathroom. I can come by on Thursday or Friday to measure. Which day works for you? If you have a few photos already, feel free to send them.</p></div>
 <p>With customers all day? A <a href="/en/phone-assistant/">phone assistant</a> can pick up and write down the question for you.</p>
 <h3>6. Follow up on every quote</h3>
-<p>No reply doesn’t always mean no. Your quote may be buried in their inbox, or there may be a question left. Send one friendly message after a week:</p>
+<p>No reply doesn’t always mean no. Your quote may be buried in their inbox, or they may still have a question. Send one friendly message after a week:</p>
 <div class="vm"><p>Hi Megan, I sent you the quote for the bathroom last week. Do you have any questions, or would you like to see something different? Just let me know, even if you go with someone else.</p></div>
 <p>Does a quote take you half an evening? Start with a fixed structure. See our <a href="/en/quote-template/">quote template</a> with examples per trade.</p>
 <h3>7. Ask happy customers for help</h3>
@@ -142,7 +142,7 @@ EN = dict(
 <tr><td>Now</td><td>200</td><td>4</td><td>2</td></tr>
 <tr><td>Twice as many visitors</td><td>400</td><td>8</td><td>4</td></tr>
 <tr><td>Same visitors, twice as many inquiries</td><td>200</td><td>8</td><td>4</td></tr>
-<tr><td>Same inquiries, more often a yes</td><td>200</td><td>4</td><td>3</td></tr>
+<tr><td>Same inquiries, more people say yes</td><td>200</td><td>4</td><td>3</td></tr>
 </tbody></table></div>
 <p>So a website that convinces more people can do as much as twice the visitors. That’s why we suggest getting your website and your follow-up right first, and only then advertising. Otherwise you pay for visitors who leave again.</p>
 {blok('en')}
@@ -150,12 +150,12 @@ EN = dict(
 <p>Try the <a href="/en/website-grader/">free website grader</a>. Within half a minute you see how your homepage scores on mobile, speed, security and Google. Then show it to someone who doesn’t know your business. After five seconds, can they tell what you do, where you work and how to reach you? Then the basics are right.</p>
 <p>If not, you can change it yourself or have <a href="/en/website-for-small-business/">a new website designed for you</a>. At ToolMatch that costs $49 per month excluding sales tax, including copy, hosting and maintenance.</p>
 <h2>More customers for your store, restaurant or schedule</h2>
-<p>The steps are the same for everyone, but what matters first differs:</p>
+<p>The steps are the same for everyone, but where to start depends on your business:</p>
 <ul>
 <li><strong>Store:</strong> keep your opening hours on Google up to date, including holidays. Put photos of your products online, so people know what to come in for.</li>
 <li><strong>Restaurant or café:</strong> make sure your menu is easy to read on a phone and people can book without calling.</li>
 <li><strong>Hair salon or practice:</strong> show when you have openings and what a treatment costs.</li>
-<li><strong>Construction and trades:</strong> show projects with the location and be honest about when you have time again.</li>
+<li><strong>Construction and trades:</strong> show projects with the location and be honest about when you’re available again.</li>
 <li><strong>Business customers:</strong> don’t just wait for them to find you. Make a short list of companies that fit and tell each one why you’re getting in touch. You can also have a list made, see <a href="/en/lead-generation-for-small-business/">lead generation</a>.</li>
 </ul>
 <h2>Start with three things this week</h2>
@@ -166,7 +166,7 @@ EN = dict(
 </ol>''',
  faq=[('How can I get more customers without a budget?', 'Complete your Google Business Profile, ask happy customers for a review and follow up on open quotes. That only takes time. After that, it makes sense to spend money on a website or ads.'),
       ('How do I get more customers in my store?', 'Make sure your opening hours, address and photos on Google are right, and show online what you sell. That way people nearby know what they can come in for.'),
-      ('How fast can I get more customers?', 'Following up on quotes and replying faster can bring something in this week. Getting found on Google takes longer, often a few months. Nobody can promise you a fixed number of customers.'),
+      ('How fast can I get more customers?', 'Following up on quotes and replying faster can pay off as early as this week. Getting found on Google takes longer, often a few months. Nobody can promise you a fixed number of customers.'),
       ('Does advertising work to attract customers?', 'It can, if your website also convinces visitors. Start with a small amount, focus on one service in your own area and track how many inquiries you get from it.'),
       ('Do I need a website to get customers?', 'Not always. If you get enough work through people you know, you can do without. If you want customers who don’t know you yet, a website is where they can check your work, prices and reviews.')],
  endkop='A website that turns visitors into customers', endtekst='First see for free what yours could look like. Then decide if you want to go ahead.',

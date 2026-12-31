@@ -95,7 +95,7 @@ EN = dict(
            vraag='What do you sell, and do you have a website?', vraagkop='Sells', vb='E.g. handmade bags. I already have a site: yourcompany.com',
            dank='Thank you! You’ll hear from us within 1 working day.'),
  voorvul=('My website is', 'I sell'),
- na='''<h2>Which costs come on top each year?</h2>
+ na='''<h2>What other costs are there each year?</h2>
 <p>The build isn’t the only thing you pay for. With every quote, ask which of these are already included:</p>
 <div class="tabel"><table><thead><tr><th>What for</th><th>What to expect</th></tr></thead><tbody>
 <tr><td>Hosting and maintenance</td><td>Often billed separately. Included with us</td></tr>
@@ -114,7 +114,7 @@ EN = dict(
 <p>Have your store built if you’d rather spend your time on your products, or if it has to connect to other software. Not ready to sell online yet? Then a <a href="/en/website-for-small-business/">regular website for $49 a month</a> is enough.</p>
 <h2>How does it work?</h2>
 <ol class="stappen"><li><strong>You request your price.</strong> You’ll hear from us within 1 working day.</li><li><strong>You get a proposal.</strong> It says what we build, what it costs and when it’s ready.</li><li><strong>You send your products.</strong> A spreadsheet and a folder of photos will do.</li><li><strong>You place a test order.</strong> If everything is right, your store opens.</li></ol>''',
- faq=[('How much does an ecommerce website cost for a small business?', 'Having one built usually costs $2,000 to $25,000, depending on the number of products and features. Hosting and maintenance come on top. With ToolMatch you know the price of your store up front.'),
+ faq=[('How much does an ecommerce website cost for a small business?', 'Having one built usually costs $2,000 to $25,000, depending on the number of products and features. Hosting and maintenance are extra. With ToolMatch you know the price of your store up front.'),
       ('Is an online store included in the $49 plan?', 'No, the $49 is for a website without a store. For an online store you get your own price up front, because there’s more work in it.'),
       ('How do customers pay in my store?', 'We connect your store to a payment provider, with an account in your name. Customers can pay by card, and you can switch on other payment methods there too.'),
       ('How long does it take to build an online store?', 'That depends on the number of products and the connections you need. Your proposal says when it will be ready.'),

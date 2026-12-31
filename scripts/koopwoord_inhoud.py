@@ -725,7 +725,7 @@ _EN['/en/website-for-small-business/'].update(
  answer='Small business website design with ToolMatch costs $49 per month, with no setup fee. We write the copy, add your own photos and projects, and take care of hosting and maintenance. Your site goes live on your own domain within 5 working days once we have everything. ' + _W)
 _EN['/en/website-for-small-business/']['inhoud'] = _EN['/en/website-for-small-business/']['inhoud'].replace(
  '<h2>What does a business website cost?</h2>\n<p>A web agency often charges $1,000 to $5,000 up front for a business website, plus hosting, updates and small changes every month. With us it is one amount:</p>',
- '<h2>Average cost of website design for a small business</h2>\n<p>A web agency or freelance designer often charges $1,000 to $5,000 up front for a small business website, and more for custom work. Hosting, updates and changes come on top every month. Our small business website packages put it all in one amount:</p>')
+ '<h2>Average cost of website design for a small business</h2>\n<p>A web agency or freelance designer often charges $1,000 to $5,000 up front for a small business website, and more for custom work. Hosting, updates and changes cost extra every month. Our small business website packages put it all in one amount:</p>')
 _EN['/en/website-for-small-business/']['faq'].insert(0, ('What is the average cost of website design for a small business?', 'Agencies and freelancers often charge $1,000 to $5,000 up front, plus hosting and maintenance. Our packages start at $49 a month excl. tax with no upfront fee.'))
 
 _EN['/en/website-maintenance/'].update(

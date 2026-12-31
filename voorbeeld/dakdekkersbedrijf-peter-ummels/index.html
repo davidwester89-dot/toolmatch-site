@@ -1,60 +1,57 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>Dakdekkersbedrijf Peter Ummels: voorbeeld nieuwe website</title>
-<style>:root{--k:#116dff;--a:#d9822b}@font-face{font-family:Inter;src:url(/fonts/inter-400.woff2) format("woff2");font-weight:400}
-@font-face{font-family:Inter;src:url(/fonts/inter-600.woff2) format("woff2");font-weight:600 800}
-@font-face{font-family:Archivo;src:url(/fonts/archivo-black.woff2) format("woff2")}
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,sans-serif;color:#1d2a22;background:#fff;line-height:1.55}
-a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:400;line-height:1.12;letter-spacing:-.01em}
-.demo{background:#111;color:#eee;font-size:13px;text-align:center;padding:7px 12px}
-.nav{background:#fff;border-bottom:1px solid #e6ebe6;position:sticky;top:0;z-index:5}.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
-.logo{display:flex;gap:10px;align-items:center}.mark{width:40px;height:40px;border-radius:12px 2px 12px 2px;background:var(--k);color:#fff;display:grid;place-items:center;font-family:Archivo;font-size:21px}
-.name{font-family:Archivo;font-size:20px;color:var(--k);line-height:1}.name small{display:block;font:600 11px Inter;letter-spacing:.14em;text-transform:uppercase;color:#6d7a70;margin-top:4px}
-.nav nav{display:flex;gap:28px;font-weight:600;font-size:15px}
-.btn{white-space:nowrap;display:inline-flex;align-items:center;border-radius:10px;padding:13px 20px;font-weight:700;font-size:15px;background:var(--a);color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.12)}
-.btn.ghost{background:transparent;color:var(--k);border:1.5px solid var(--k);box-shadow:none}.btn.light{background:#fff;color:var(--k)}
-.hero{background:linear-gradient(180deg,#f3f7f1,#fff)}.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 24px 72px}
-.kick{display:inline-block;background:#fff;border:1px solid #dfe7dc;border-radius:99px;padding:6px 13px;font-size:13.5px;font-weight:600;color:var(--k)}
-.hero h1{font-size:50px;margin:18px 0;color:#14231a}.hero h1 em{font-style:normal;color:var(--k)}
-.lead{font-size:18px;color:#46564b;max-width:34em}.cta{display:flex;gap:12px;margin:28px 0 20px;flex-wrap:wrap}
-.usp{list-style:none;display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:#46564b}.usp li:before{content:"✓ ";color:var(--k);font-weight:800}
-.heroimg{position:relative}.heroimg svg{width:100%;border-radius:22px;display:block;box-shadow:0 30px 60px rgba(20,40,25,.18)}
-.badge{position:absolute;left:-18px;bottom:26px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 12px 30px rgba(0,0,0,.14);font-size:13px}.badge b{display:block;font-size:14px}.badge span{color:#5d6b62}
-.feiten{background:var(--k);color:#fff}.feiten .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:30px 24px}
-.feit b{display:block;font-family:Archivo;font-size:32px;font-weight:400}.feit span{opacity:.85;font-size:14.5px}
-.sec{padding:80px 0}.sec.alt{background:#f5f8f3}.k{color:var(--a);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-.sec h2{font-size:36px;margin:10px 0 36px;max-width:18em}
-.diensten{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.dienst{border:1px solid #e3e9e1;border-radius:16px;padding:24px;background:#fff}
-.dienst svg{color:var(--k);background:#eef4ec;border-radius:10px;padding:8px;width:40px;height:40px}.dienst h3{font-size:18px;margin:14px 0 8px}.dienst p{font-size:14.5px;color:#56645a}.dienst a{display:inline-block;margin-top:12px;font-weight:700;font-size:14px;color:var(--k)}
-.projs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.proj b{display:block;margin-top:12px}.proj span{color:#6b786e;font-size:14px}.pimg svg{width:100%;display:block;border-radius:16px}
-.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}.wie{color:#46564b}
-.stap{list-style:none;counter-reset:s;display:grid;gap:16px}.stap li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:4px 14px;background:#f5f8f3;border-radius:14px;padding:18px}
-.stap li:before{content:counter(s);grid-row:span 2;width:36px;height:36px;border-radius:50%;background:var(--k);color:#fff;display:grid;place-items:center;font-weight:800}.stap span{color:#56645a;font-size:14.5px}
-.band .wrap{background:var(--k);color:#fff;border-radius:22px;padding:40px 44px;display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:70px}.band h2{font-size:30px}.band p{opacity:.9}
-footer{background:#14231a;color:#c9d4cb;font-size:14.5px}footer .wrap{display:flex;justify-content:space-between;gap:24px;padding:36px 24px}footer b{color:#fff}
-@media(max-width:860px){.nav nav{display:none}.hero .wrap,.two{grid-template-columns:1fr}.hero h1{font-size:36px}.diensten,.projs{grid-template-columns:1fr 1fr}.feiten .wrap{grid-template-columns:1fr 1fr 1fr}.feit b{font-size:22px}.band .wrap{flex-direction:column;align-items:flex-start}.badge{left:10px}.nav .btn{padding:10px 14px;font-size:14px}}
-@media(max-width:520px){.diensten,.projs{grid-template-columns:1fr}.sec h2{font-size:28px}}
-.flip svg{transform:scaleX(-1)}
-.eigenlogo{height:50px;max-width:230px;width:auto;object-fit:contain;object-position:left center;display:block}.nav.donker{background:var(--k);border-color:transparent}.nav.donker nav a{color:#fff}
-.heroimg>img{width:100%!important;height:auto!important;aspect-ratio:4/3;border-radius:22px;box-shadow:0 30px 60px rgba(20,40,25,.18)}.pimg img{aspect-ratio:4/3;height:auto!important}
-</style><script src="/meet.js?v=1" defer></script></head><body>
-<div class="demo">Voorbeeld van een nieuwe homepage voor Dakdekkersbedrijf Peter Ummels, gemaakt door ToolMatch (voorheen AI Tool Match).</div>
-<header class="nav"><div class="wrap"><a class="logo" href="#"><img class="eigenlogo" src="https://static.wixstatic.com/media/648e62_83b5b612e79e418288b2dd715c9eff31~mv2.png/v1/fill/w_168,h_119,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo%20dak_edited.png" alt="Dakdekkersbedrijf Peter Ummels" referrerpolicy="no-referrer"></a>
-<nav><a href="#diensten">Diensten</a><a href="#diensten">Projecten</a><a href="#diensten">Werkwijze</a><a href="#contact">Contact</a></nav>
-<a class="btn" href="#contact">Vraag een offerte aan</a></div></header>
-<section class="hero"><div class="wrap"><div><span class="kick">Dakdekker in Brunssum</span>
-<h1>Een dak dat er weer jaren tegen kan, <em>in Brunssum</em></h1><p class="lead">Platte en hellende daken, reparatie en onderhoud. Snel ter plaatse bij lekkage, met een heldere prijs vooraf.</p>
-<div class="cta"><a class="btn" href="#contact">Vraag een offerte aan</a></div>
-<ul class="usp"><li>Garantie op het werk</li><li>Prijs vooraf</li><li>Snel bij lekkage</li></ul></div>
-<div class="heroimg"><img src="https://static.wixstatic.com/media/648e62_43294d4c66984fb0b05617fe7483001b%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/648e62_43294d4c66984fb0b05617fe7483001b%7Emv2.jpg" alt="Dakdekkersbedrijf Peter Ummels" referrerpolicy="no-referrer" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><div class="badge"><b>Lekkage?</b><span>Snel ter plaatse in de regio</span></div></div></div></section>
-<section class="feiten"><div class="wrap"><div class="feit"><b>Brunssum</b><span>en omgeving</span></div><div class="feit"><b>24/7</b><span>online offerte aanvragen</span></div><div class="feit"><b>Mobiel</b><span>snel op elke telefoon</span></div></div></section>
-<section id="diensten" class="sec"><div class="wrap"><p class="k">Diensten</p><h2>Waar we u mee helpen</h2><div class="diensten"><div class="dienst"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ico"><path d="M5 12l5 5L20 7"/></svg><h3>Platte daken</h3><p>Bitumen en EPDM, vakkundig gelegd.</p><a href="#contact">Meer over platte daken &rarr;</a></div><div class="dienst"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ico"><path d="M5 12l5 5L20 7"/></svg><h3>Hellende daken</h3><p>Pannen, nokvorsten en dakgoten in orde.</p><a href="#contact">Meer over hellende daken &rarr;</a></div><div class="dienst"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ico"><path d="M5 12l5 5L20 7"/></svg><h3>Reparatie</h3><p>Lekkages snel en blijvend verholpen.</p><a href="#contact">Meer over reparatie &rarr;</a></div><div class="dienst"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ico"><path d="M5 12l5 5L20 7"/></svg><h3>Dakisolatie</h3><p>Lagere stookkosten en een droog huis.</p><a href="#contact">Meer over dakisolatie &rarr;</a></div></div></div></section>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Dakdekkersbedrijf Peter Ummels: voorbeeld nieuwe website</title>
+<link rel="preload" href="/website-voorbeeld/f/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="https://static.wixstatic.com/media/648e62_43294d4c66984fb0b05617fe7483001b%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/648e62_43294d4c66984fb0b05617fe7483001b%7Emv2.jpg" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="/voorbeeld/x1.css?v=9"><style>:root{--k:#116dff;--a:#d9822b}</style></head><body>
+<div class="intro" aria-hidden="true"><div class="i-naam"><span>Dakdekkersbedrijf Peter Ummels</span></div><div class="i-tel">00</div></div>
+<div class="korrel" aria-hidden="true"></div>
+<div class="demo">Voorbeeld van een nieuwe homepage voor Dakdekkersbedrijf Peter Ummels, gemaakt door ToolMatch.</div>
+<header class="nav"><div class="wrap"><a class="logo pil" href="#"><img src="https://static.wixstatic.com/media/648e62_83b5b612e79e418288b2dd715c9eff31~mv2.png/v1/fill/w_168,h_119,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo%20dak_edited.png" alt="Dakdekkersbedrijf Peter Ummels" referrerpolicy="no-referrer"></a>
+<nav><a href="#diensten">Diensten</a><a href="#werkwijze">Werkwijze</a><a href="#contact">Contact</a></nav>
+<a class="btn mag" href="#aanvraag">Vraag offerte <span class="tel">0</span></a></div></header>
+<main>
+<section class="hero" data-kleur><div class="beeld"><img src="https://static.wixstatic.com/media/648e62_43294d4c66984fb0b05617fe7483001b%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/648e62_43294d4c66984fb0b05617fe7483001b%7Emv2.jpg" alt="Dakdekkersbedrijf Peter Ummels" referrerpolicy="no-referrer" fetchpriority="high"></div><div class="licht"></div>
+<div class="wrap"><span class="kick">Dakdekker in Brunssum</span><h1 class="split">Een dak dat droog blijft, <em>in Brunssum</em>.</h1>
+<div class="onder"><p class="lead">Plat dak of pannendak, lekkage of renovatie: Dakdekkersbedrijf Peter Ummels lost het vakkundig op, met een heldere prijs vooraf. Wijs hieronder aan wat je nodig hebt.</p>
+<div class="cta"><a class="btn mag" href="#diensten">Wijs aan wat je wilt</a></div></div></div><span class="scrol" aria-hidden="true"></span></section>
+<section class="band" data-kleur aria-hidden="true"><div class="rol"><span>Lekkage</span><span>Plat</span><span>Pannendak</span><span>Dakgoten</span><span>Dakisolatie</span><span>Dakrenovatie</span><span>Lekkage</span><span>Plat</span><span>Pannendak</span><span>Dakgoten</span><span>Dakisolatie</span><span>Dakrenovatie</span></div><div class="rol leeg"><span>Lekkage</span><span>Plat</span><span>Pannendak</span><span>Dakgoten</span><span>Dakisolatie</span><span>Dakrenovatie</span><span>Lekkage</span><span>Plat</span><span>Pannendak</span><span>Dakgoten</span><span>Dakisolatie</span><span>Dakrenovatie</span></div></section>
+<section id="diensten" class="sec bouwer" data-kleur data-licht><div class="wrap"><p class="k">Diensten</p><h2 class="rv">Wijs aan wat er met je dak is.</h2><p class="sub rv" data-d="100">Tik op de tekening of in de lijst. Je keuze staat meteen klaar in je aanvraag.</p>
+<div class="twee"><div class="huis"><svg viewBox="0 0 800 520" aria-hidden="true"><path class="zacht" d="M20 470 H780"/>
+<path class="zacht" d="M715 470 V410 M715 410 C680 410 668 362 698 346 C704 314 746 314 752 346 C782 362 770 410 715 410"/>
+<path d="M140 470 V252 H460 V470"/>
+<path d="M300 470 V385 H345 V470 M335 428 V432"/>
+<path d="M175 280 H245 V335 H175 Z M210 280 V335 M175 307 H245"/>
+<path d="M355 280 H425 V335 H355 Z M390 280 V335 M355 307 H425"/>
+<path d="M370 390 H440 V440 H370 Z M405 390 V440"/>
+<path d="M460 330 H650 V470 M490 470 V360 H620 V470 M555 360 V470"/>
+<g class="deel" data-k="reno"><path class="vlak" d="M108 262 L300 106 L492 262 Z"/><path d="M108 262 L300 106 L492 262"/><path d="M380 172 V126 H406 V192"/></g>
+<g class="deel" data-k="pan"><path class="vlak" d="M167 214 L201 186 L236 158 H364 L399 186 L433 214 Z"/><path d="M173.1 214 H374 M412 214 H426.9 M207.5 186 H374 M412 186 H392.5 M242 158 H358 "/><path d="M185.1 214 v-12 M209.1 214 v-12 M233.1 214 v-12 M257.1 214 v-12 M281.1 214 v-12 M305.1 214 v-12 M329.1 214 v-12 M353.1 214 v-12 M231.5 186 v-12 M255.5 186 v-12 M279.5 186 v-12 M303.5 186 v-12 M327.5 186 v-12 M351.5 186 v-12 M254 158 v-12 M278 158 v-12 M302 158 v-12 M326 158 v-12 "/></g>
+<g class="deel" data-k="iso"><path class="vlak" d="M150 236 H450 V250 H150 Z"/><path d="M150 244 L160 236 L170 250 L180 236 L190 250 L200 236 L210 250 L220 236 L230 250 L240 236 L250 250 L260 236 L270 250 L280 236 L290 250 L300 236 L310 250 L320 236 L330 250 L340 236 L350 250 L360 236 L370 250 L380 236 L390 250 L400 236 L410 250 L420 236 L430 250 L440 236 L450 250"/></g>
+<g class="deel" data-k="lek"><path class="vlak" d="M300 275 C306 283 307 290 300 291 C293 290 294 283 300 275 Z M300 299 C306 307 307 314 300 315 C293 314 294 307 300 299 Z"/><path d="M282 256 q9 8 18 0 q9 8 18 0"/><path d="M300 275 C306 283 307 290 300 291 C293 290 294 283 300 275 Z"/><path d="M300 299 C306 307 307 314 300 315 C293 314 294 307 300 299 Z"/><path d="M284 352 q16 6 32 0"/></g>
+<g class="deel" data-k="goot"><path class="vlak" d="M98 262 H128 V274 H98 Z M472 262 H502 V274 H472 Z"/><path d="M98 262 V268 Q98 274 104 274 H122 Q128 274 128 268 V262"/><path d="M113 274 V290 L128 305 V470"/><path d="M472 262 V268 Q472 274 478 274 H496 Q502 274 502 268 V262"/><path d="M487 274 V290 L472 305 V322"/></g>
+<g class="deel" data-k="plat"><path class="vlak" d="M455 318 H658 V330 H455 Z"/><path d="M455 322 H658 V330 H455 Z"/><path d="M452 318 H661"/><path d="M480 326 h8 M520 326 h8 M560 326 h8 M600 326 h8"/></g></svg><button class="punt" type="button" data-k="lek" style="left:41.75%;top:57.69%" aria-label="Lekkage">+<i>Lekkage</i></button><button class="punt" type="button" data-k="plat" style="left:75.00%;top:62.31%" aria-label="Plat dak">+<i>Plat dak</i></button><button class="punt" type="button" data-k="pan" style="left:29.50%;top:38.46%" aria-label="Pannendak">+<i>Pannendak</i></button><button class="punt" type="button" data-k="goot" style="left:14.12%;top:57.69%" aria-label="Dakgoten">+<i>Dakgoten</i></button><button class="punt" type="button" data-k="iso" style="left:51.25%;top:46.73%" aria-label="Dakisolatie">+<i>Dakisolatie</i></button><button class="punt" type="button" data-k="reno" style="left:37.50%;top:25.38%" aria-label="Dakrenovatie">+<i>Dakrenovatie</i></button></div><div><ul class="lijst"><li><button type="button" data-k="lek"><span class="nr">01</span><span><b>Lekkage</b><small>Snel gevonden en duurzaam opgelost.</small></span><span class="plus">+</span></button></li><li><button type="button" data-k="plat"><span class="nr">02</span><span><b>Plat dak</b><small>Bitumen of EPDM, strak gelegd en jaren waterdicht.</small></span><span class="plus">+</span></button></li><li><button type="button" data-k="pan"><span class="nr">03</span><span><b>Pannendak</b><small>Pannen vervangen, nokvorst herstellen of een nieuw dak.</small></span><span class="plus">+</span></button></li><li><button type="button" data-k="goot"><span class="nr">04</span><span><b>Dakgoten</b><small>Zink of kunststof, vervangen of gerepareerd.</small></span><span class="plus">+</span></button></li><li><button type="button" data-k="iso"><span class="nr">05</span><span><b>Dakisolatie</b><small>Minder warmteverlies en een lagere energierekening.</small></span><span class="plus">+</span></button></li><li><button type="button" data-k="reno"><span class="nr">06</span><span><b>Dakrenovatie</b><small>Het hele dak in één keer goed, met garantie.</small></span><span class="plus">+</span></button></li></ul><div class="keuze" aria-live="polite"><span></span><a class="btn mag" href="#aanvraag">Naar je aanvraag</a></div></div></div></div></section>
 
-<section class="sec"><div class="wrap two"><div><p class="k">Zo werkt het</p><h2>Eenvoudig geregeld</h2></div>
-<ol class="stap"><li><b>Foto&#x27;s sturen</b><span>Stuur een paar foto&#x27;s van uw dak.</span></li><li><b>Prijs op maat</b><span>U hoort snel wat het kost.</span></li><li><b>Klaar</b><span>Vakkundig uitgevoerd, met garantie.</span></li></ol></div></section>
-<section id="assistent" data-b="dakdekker" data-naam="Dakdekkersbedrijf Peter Ummels" data-tel=""></section>
-<section id="contact" class="band"><div class="wrap"><div><h2>Iets met uw dak?</h2><p>Vraag vrijblijvend een offerte aan. We reageren binnen één werkdag.</p></div><a class="btn light" href="#">Vraag een offerte aan</a></div></section>
-<footer><div class="wrap"><div><b>Dakdekkersbedrijf Peter Ummels</b><br>Brunssum</div><div>Brunssum en omgeving</div></div></footer>
+<section id="werkwijze" class="sec" data-kleur data-licht><div class="wrap stap-raam"><div class="vast"><p class="k">Werkwijze</p><h2 class="rv">Drie stappen, dan is het geregeld.</h2></div>
+<ol class="stappen"><li><b>01</b><div><h3>We komen kijken</h3><p>We bekijken je dak en zoeken de oorzaak.</p></div></li><li><b>02</b><div><h3>Heldere offerte</h3><p>Eén prijs, met materiaal en afvoer erin.</p></div></li><li><b>03</b><div><h3>Vakkundig gedekt</h3><p>Netjes gelegd en opgeruimd achtergelaten.</p></div></li></ol></div></section>
+<section id="assistent" data-b="dakdekker" data-naam="Dakdekkersbedrijf Peter Ummels" data-tel="" data-kleur data-licht></section>
+<section id="aanvraag" class="sec aanvraag" data-kleur><div class="wrap twee"><div><p class="k">Aanvraag</p><h2 class="rv">Jouw aanvraag, in een minuut.</h2><p class="sub rv" data-d="100">Dakdekkersbedrijf Peter Ummels reageert binnen één werkdag.</p></div>
+<div><div class="kaart"><form novalidate>
+<fieldset><legend>Wat heb je nodig?</legend><div class="chips"></div></fieldset>
+<fieldset><legend>Wat voor dak heb je?</legend><div class="rij" role="radiogroup"><label><input type="radio" name="soort" value="Plat dak" checked><span>Plat dak</span></label><label><input type="radio" name="soort" value="Pannendak"><span>Pannendak</span></label><label><input type="radio" name="soort" value="Weet ik niet"><span>Weet ik niet</span></label></div></fieldset>
+<div class="schuif"><label for="sch">Oppervlakte dak <output for="sch"></output></label><input type="range" id="sch" min="5" max="300" step="5" value="50" data-suf=" m²"></div>
+<div class="tv"><label>Je naam<input name="naam" autocomplete="name" required></label><label>Je e-mailadres<input name="mail" type="email" autocomplete="email" required></label></div>
+<label>Wil je nog iets kwijt?<textarea name="extra" rows="3"></textarea></label>
+<p class="fout" role="alert" hidden></p>
+<button class="btn groot" type="submit">Verstuur je aanvraag</button></form></div>
+<div class="brief" hidden tabindex="-1" aria-live="polite"><div class="vink"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="22" pathLength="1"/><path d="M15 26 l7 7 l14 -15" pathLength="1"/></svg>Zo komt je aanvraag bij Dakdekkersbedrijf Peter Ummels binnen</div><div class="mail"></div><button class="link" type="button">Pas je aanvraag aan</button></div>
+</div></div></section>
+<section id="contact" class="slot" data-kleur><div class="wrap"><p class="groot">Een dak <em>zonder zorgen</em>.</p><div class="cta"><a class="btn mag" href="#aanvraag">Stel je aanvraag samen</a></div></div></section>
+</main>
+<footer><div class="wrap"><div><b>Dakdekkersbedrijf Peter Ummels</b> · Brunssum</div><div>Brunssum en omgeving</div></div></footer>
 <script>(function(){try{var u=new URLSearchParams(location.search).get("utm_source"),b=u?"utm-"+u.toLowerCase().replace(/[^a-z0-9.-]/g,"").slice(0,30):(document.referrer?"verwijzing":"direct"),w=innerWidth||1200,d=w<768?"mobiel":"desktop";fetch("https://meten.aitoolmatch.nl/",{method:"POST",keepalive:true,credentials:"omit",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({s:"atm",p:location.pathname,l:"voorbeeld-bekeken",t:"aitoolmatch.nl"+location.pathname,b:b,d:d,k:"-"})}).catch(function(){})}catch(e){}})();</script>
+<script src="/voorbeeld/x1.js?v=9" defer></script>
+<script src="/meet.js?v=1" defer></script>
 <script src="/voorbeeld/assistent.js?v=18" defer></script>
 </body></html>

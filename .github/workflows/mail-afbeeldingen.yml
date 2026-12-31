@@ -1,0 +1,51 @@
+name: Mail-afbeeldingen voorbeelden
+# Eenmalig (Dave 31-12): maakt de mail-afbeelding.jpg van de voorbeeldpagina's in scripts/mailbeeld-lijst.txt en zet ze terug op dezelfde branch.
+on:
+  push:
+    branches: ['claude/mailbeeld-*']
+    paths: ['scripts/mailbeeld-lijst.txt']
+permissions:
+  contents: write
+concurrency:
+  group: mailbeeld-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  beelden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Playwright en Pillow
+        run: npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium && pip install pillow
+      - name: Beelden maken
+        run: |
+          python3 -m http.server 8123 >/dev/null 2>&1 &
+          sleep 2
+          node scripts/mail_afbeeldingen.cjs scripts/mailbeeld-lijst.txt
+          python3 - <<'PY'
+          import json, os
+          from PIL import Image
+          r = json.load(open('scripts/mailbeeld-rapport.json'))
+          for sl, v in r.items():
+              f = f'voorbeeld/{sl}/mail-afbeelding.png'
+              if not os.path.exists(f): continue
+              if v.get('hero'):
+                  im = Image.open(f).convert('RGB')
+                  if im.size != (896, 504): im = im.resize((896, 504))
+                  im.crop((0, 0, 896, 503)).save(f[:-3] + 'jpg', 'JPEG', quality=86, optimize=True, progressive=True)
+              os.remove(f)
+          print(sum(1 for v in r.values() if v.get('hero')), 'van', len(r), 'met hoofdfoto')
+          PY
+      - name: Terugzetten
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add voorbeeld scripts/mailbeeld-rapport.json
+          git commit -m "Mail-afbeeldingen voorbeelden (automatisch)" || exit 0
+          git push

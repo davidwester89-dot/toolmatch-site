@@ -126,7 +126,7 @@
   var huis = $(".huis");
   if (huis) {
     $$("path", huis).forEach(function (p, i) { p.setAttribute("pathLength", "1"); p.style.transitionDelay = (i * 0.045) + "s"; });
-    $$(".punt", huis).forEach(function (p, i) { p.style.transitionDelay = (0.9 + i * 0.08) + "s"; });
+    $$(".punt", huis).forEach(function (p, i) { var d = (0.9 + i * 0.08) + "s"; p.style.transitionDelay = d + "," + d + ",0s,0s"; });
     new IntersectionObserver(function (es, o) { es.forEach(function (e) { if (e.isIntersecting) { huis.classList.add("teken"); o.disconnect(); } }); }, { threshold: 0.3 }).observe(huis);
   }
 
@@ -154,13 +154,14 @@
 
   /* alles wat met scrollen meebeweegt */
   var rollen = $$(".rol"), rolX = rollen.map(function () { return 0; }), vorigY = scrollY, snel = 0, richting = 1;
-  var demo = $(".demo"), header = $("header.nav"), beeld = $(".hero .beeld"), stappen = $$(".stappen li"), slot = $(".slot .groot");
+  var vorigDh = -1, demo = $(".demo"), header = $("header.nav"), beeld = $(".hero .beeld"), stappen = $$(".stappen li"), slot = $(".slot .groot");
   rollen.forEach(function (r) { r.innerHTML += r.innerHTML; });
   function frame() {
     var y = scrollY, dy = y - vorigY; vorigY = y;
     if (dy) richting = dy > 0 ? 1 : -1;
     snel += (Math.abs(dy) - snel) * 0.1;
-    if (header) { header.style.top = (demo ? Math.max(0, demo.offsetHeight - y) : 0) + "px"; header.classList.toggle("vast", y > 40); if (Math.abs(dy) > 2) header.classList.toggle("verstop", dy > 0 && y > 500); }
+    var dh = demo ? demo.offsetHeight : 0; if (dh !== vorigDh) { vorigDh = dh; document.documentElement.style.setProperty("--dh", dh + "px"); }
+    if (header) { header.style.top = Math.max(0, dh - y) + "px"; header.classList.toggle("vast", y > 40); if (Math.abs(dy) > 2) header.classList.toggle("verstop", dy > 0 && y > 500); }
     if (!stil) {
       if (beeld && y < innerHeight * 1.2) beeld.style.transform = "translate3d(0," + (y * 0.28) + "px,0)";
       rollen.forEach(function (r, i) {
@@ -190,7 +191,7 @@
   /* aanvraag */
   var form = $(".aanvraag form"), kaart = $(".aanvraag .kaart"), brief = $(".brief");
   var sch = $("#sch"), out = sch && $("output[for=sch]");
-  function schuif() { var p = (sch.value - sch.min) / (sch.max - sch.min) * 100; sch.style.setProperty("--v", p + "%"); out.textContent = sch.value + (sch.getAttribute("data-suf") || ""); }
+  function schuif() { var p = (sch.value - sch.min) / (sch.max - sch.min) * 100; sch.style.setProperty("--v", p + "%"); var v = +sch.value; out.textContent = (v >= 10000 ? v.toLocaleString("nl-NL") : String(v)) + (sch.getAttribute("data-suf") || ""); }
   if (sch) { sch.addEventListener("input", schuif); schuif(); }
   if (form) form.addEventListener("submit", function (e) {
     e.preventDefault();

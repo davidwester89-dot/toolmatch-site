@@ -72,7 +72,7 @@ body.klaar .hero .lead,body.klaar .hero .cta{opacity:1;transform:none}
 .rol{display:flex;width:max-content;will-change:transform}
 .rol span{font-size:clamp(54px,8vw,120px);font-weight:800;letter-spacing:-.04em;line-height:1.05;white-space:nowrap;padding-right:.5em;display:flex;align-items:center;gap:.5em}
 .rol span:after{content:"";width:.32em;height:.32em;border-radius:50%;background:var(--a)}
-.rol.leeg span{color:transparent;-webkit-text-stroke:1.5px var(--fg)}
+.rol.leeg span{color:color-mix(in srgb,var(--fg) 16%,transparent)}
 
 /* secties */
 .sec{padding:140px 0}
@@ -122,13 +122,14 @@ h2{font-size:clamp(38px,5.4vw,84px);line-height:.98;letter-spacing:-.04em;font-w
 .werk .teller{font-size:15px;font-variant-numeric:tabular-nums;opacity:.6}
 .pin{height:var(--h,300vh)}
 .pin .plak{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
-.spoor{display:flex;gap:3vw;padding:40px 24px 0 max(24px,calc((100vw - 1240px)/2));will-change:transform}
-.spoor button{all:unset;flex:none;width:min(56vw,760px);aspect-ratio:4/3;border-radius:22px;overflow:hidden;position:relative;cursor:pointer}
-.spoor button:nth-child(even){width:min(40vw,540px);aspect-ratio:3/4;align-self:center}
+.spoor{display:flex;gap:3vw;padding:28px 24px 0 max(24px,calc((100vw - 1240px)/2));will-change:transform}
+.spoor{align-items:center}
+.spoor button{all:unset;flex:none;height:min(58vh,560px);aspect-ratio:4/3;border-radius:22px;overflow:hidden;position:relative;cursor:pointer}
+.spoor button:nth-child(even){height:min(50vh,480px);aspect-ratio:4/5}
 .spoor img{position:absolute;inset:0 -12%;width:124%;height:100%;object-fit:cover;transition:scale 1.2s var(--ease)}
 .spoor button:hover img{scale:1.06}
 .spoor .nr{position:absolute;left:20px;bottom:16px;z-index:1;color:#fff;font-weight:800;font-size:clamp(28px,3vw,48px);letter-spacing:-.03em;text-shadow:0 2px 20px rgba(0,0,0,.4)}
-.balk{height:2px;background:rgba(127,127,127,.25);margin-top:44px;position:relative}
+.balk{height:2px;background:rgba(127,127,127,.25);margin-top:30px;position:relative}
 .balk i{position:absolute;inset:0;background:var(--a);transform-origin:0;transform:scaleX(var(--p,0))}
 .lichtbak{position:fixed;inset:0;z-index:95;background:rgba(5,6,8,.95);display:grid;place-items:center;padding:30px;opacity:0;pointer-events:none;transition:opacity .4s}
 .lichtbak.op{opacity:1;pointer-events:auto}
@@ -146,8 +147,8 @@ h2{font-size:clamp(38px,5.4vw,84px);line-height:.98;letter-spacing:-.04em;font-w
 .stappen{list-style:none;margin:0;padding:0}
 .stappen li{display:grid;grid-template-columns:auto 1fr;gap:28px;padding:44px 0;border-top:1px solid rgba(127,127,127,.25);opacity:.28;transition:opacity .6s var(--ease)}
 .stappen li.aan{opacity:1}
-.stappen b{font-size:clamp(60px,7vw,110px);line-height:.8;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px var(--fg);transition:color .6s}
-.stappen li.aan b{color:var(--a);-webkit-text-stroke-color:var(--a)}
+.stappen b{font-size:clamp(60px,7vw,110px);line-height:.8;letter-spacing:-.06em;color:color-mix(in srgb,var(--fg) 18%,transparent);transition:color .6s}
+.stappen li.aan b{color:var(--a)}
 .stappen h3{font-size:28px;letter-spacing:-.02em;margin:4px 0 8px}
 .stappen p{margin:0;opacity:.75;font-size:18px}
 
@@ -217,7 +218,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .pin .plak{position:static;height:auto;display:block}
   .spoor{transform:none!important;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 24px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
   .spoor::-webkit-scrollbar{display:none}
-  .spoor button,.spoor button:nth-child(even){width:78vw;aspect-ratio:4/5;scroll-snap-align:center}
+  .spoor button,.spoor button:nth-child(even){height:auto;width:78vw;aspect-ratio:4/5;scroll-snap-align:center}
   .spoor img{inset:0;width:100%}
   .balk{display:none}
   .punt{width:30px;height:30px;font-size:18px}

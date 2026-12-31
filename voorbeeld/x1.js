@@ -14,6 +14,10 @@
     var i = 0;
     (function loop(n) {
       Array.prototype.slice.call(n.childNodes).forEach(function (c) {
+        if (c.nodeType === 3 && /^[.,!?:;]+$/.test(c.textContent) && c.previousSibling && c.previousSibling.nodeType === 1) {
+          var ws = c.previousSibling.querySelectorAll(".w > span"), lw = ws[ws.length - 1];
+          if (lw) { var pt = document.createElement("span"); pt.textContent = c.textContent; pt.style.color = getComputedStyle(el).color; lw.appendChild(pt); n.removeChild(c); return; }
+        }
         if (c.nodeType === 3) {
           var f = document.createDocumentFragment();
           c.textContent.split(/(\s+)/).forEach(function (w) {

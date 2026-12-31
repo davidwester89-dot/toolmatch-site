@@ -49,10 +49,11 @@
   $$(".rv").forEach(function (el) { el.style.transitionDelay = (el.getAttribute("data-d") || 0) + "ms"; io.observe(el); });
 
   /* licht of donker per sectie */
-  var kleur = new IntersectionObserver(function (es) {
-    es.forEach(function (e) { if (e.isIntersecting) body.classList.toggle("licht", e.target.hasAttribute("data-licht")); });
-  }, { rootMargin: "-50% 0px -50% 0px" });
-  $$("[data-kleur]").forEach(function (el) { kleur.observe(el); });
+  var kleurEl = $$("[data-kleur]");
+  function kleur() {
+    var m = innerHeight / 2;
+    for (var i = 0; i < kleurEl.length; i++) { var r = kleurEl[i].getBoundingClientRect(); if (r.top <= m && r.bottom > m) { body.classList.toggle("licht", kleurEl[i].hasAttribute("data-licht")); return; } }
+  }
 
   /* lichtkegel in de hero */
   var hero = $(".hero");
@@ -180,6 +181,7 @@
       }
       if (slot) { var s = slot.getBoundingClientRect(), t = klem(1 - (s.top - innerHeight * 0.2) / innerHeight, 0, 1); slot.style.setProperty("--s", (0.72 + 0.28 * t).toFixed(3)); }
     }
+    kleur();
     stappen.forEach(function (li) { li.classList.toggle("aan", li.getBoundingClientRect().top < innerHeight * 0.62); });
     requestAnimationFrame(frame);
   }

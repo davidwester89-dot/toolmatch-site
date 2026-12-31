@@ -57,7 +57,8 @@
   function vul() { if (!lijn) return; var r = lijn.getBoundingClientRect(), t = stil ? 1 : Math.min(1, Math.max(0, (innerHeight * .9 - r.top) / (innerHeight * .55))); lijn.style.setProperty('--p', (1 - t).toFixed(3)); stappen.forEach(function (li, i) { li.classList.toggle('aan', t >= i / stappen.length + .05 || innerWidth < 900); }); }
   /* aanvraag */
   var sch = $('#sch'), uit = $('.schuif output');
-  if (sch) { var z = function () { uit.textContent = sch.value + (sch.dataset.suf || ''); sch.style.setProperty('--v', (sch.value - sch.min) / (sch.max - sch.min)); }; sch.addEventListener('input', z); z(); }
+  function nl(v) { v = +v; return v >= 10000 ? v.toLocaleString('nl-NL') : String(v); }
+  if (sch) { var z = function () { uit.textContent = nl(sch.value) + (sch.dataset.suf || ''); sch.style.setProperty('--v', (sch.value - sch.min) / (sch.max - sch.min)); }; sch.addEventListener('input', z); z(); }
   var form = $('#aanvraag form'), brief = $('.brief'), fout = $('.fout');
   if (form) form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -67,7 +68,7 @@
     var rg = $('.rij input:checked', form), lg = $('.rij', form) && $('legend', $('.rij', form).parentNode);
     var r = [['Van', nm + ' (' + m + ')'], ['Nodig', l.map(function (k) { return naamVan[k]; }).join(', ')]];
     if (rg && lg) r.push([lg.textContent.replace(/\?$/, ''), rg.value]);
-    if (sch) r.push([$('.schuif label').firstChild.textContent.trim(), sch.value + (sch.dataset.suf || '')]);
+    if (sch) r.push([$('.schuif label').firstChild.textContent.trim(), nl(sch.value) + (sch.dataset.suf || '')]);
     if (form.extra.value.trim()) r.push(['Opmerking', form.extra.value.trim()]);
     var d = $('.mail'); d.textContent = '';
     var h = document.createElement('p'); h.className = 'ond'; h.textContent = 'Nieuwe aanvraag: ' + l.map(function (k) { return naamVan[k].toLowerCase(); }).join(', '); d.appendChild(h);

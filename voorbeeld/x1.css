@@ -211,6 +211,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 .logo.pil{background:#fff;padding:7px 12px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.18)}.logo.pil img{height:34px}body.licht header.nav.vast .logo.pil img{filter:none}.logo.woord{gap:10px;font-weight:800;font-size:19px;letter-spacing:-.01em;color:inherit;white-space:nowrap}.logo.woord .m{width:36px;height:36px;border-radius:10px;background:var(--a);color:#111;display:grid;place-items:center;font-size:18px;flex:none}.hero .beeld.leeg{background:radial-gradient(120% 90% at 70% 30%,var(--k),#0e1013 70%)}
 @media (min-width:901px) and (max-height:800px){.hero .wrap{padding-bottom:6vh}.hero .onder{margin-top:24px}.hero h1{font-size:clamp(44px,min(8.4vw,10.5vh),138px)}}
+@media (min-width:1200px) and (max-width:1720px){.hero .onder{justify-content:flex-start;gap:36px}.hero .lead{max-width:430px}}
 @media (max-width:900px){.logo.pil{padding:5px 9px}.logo.pil img{height:26px}.logo.woord{font-size:16px}.logo.woord b{overflow:hidden;text-overflow:ellipsis}.logo.woord .m{width:30px;height:30px}
   header nav{display:none}
   .sec{padding:96px 0}
@@ -226,12 +227,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .punt{width:30px;height:30px;font-size:18px}
   .tv{grid-template-columns:1fr}
   .kaart{padding:26px;border-radius:22px}
-  .hero .wrap{padding-bottom:8vh}.hero .onder{margin-top:24px;gap:22px}
+  .hero{height:auto;min-height:calc(100vh - var(--dh,0px));min-height:calc(100svh - var(--dh,0px));display:flex}
+  .hero .wrap{height:auto;padding-top:88px;padding-bottom:8vh}.hero .onder{margin-top:24px;gap:22px}
+  .intro .i-naam{padding:0 24px;text-align:center}
   .hero h1{font-size:clamp(36px,10.2vw,58px);line-height:1.04}
   .logo{min-width:0;overflow:hidden}
   header.nav .wrap{height:64px}
   .logo img{height:32px}
   header .btn{padding:11px 18px;font-size:15px}
+  header.nav .btn{white-space:nowrap;padding:12px 16px;font-size:14px}
+  header .btn .tel:not(.aan){display:none}
+  body:has(.atm-bb.op) .atc-mini{display:none}
+}
+@media (max-width:900px) and (max-height:700px){
+  .kick{font-size:12.5px;letter-spacing:.1em;margin-bottom:14px}
+  .hero h1{font-size:clamp(32px,9.4vw,52px)}
+  .hero .wrap{padding-top:80px;padding-bottom:84px}.hero .onder{margin-top:18px;gap:18px}.hero .lead{font-size:16.5px;line-height:1.5}
+  .hero .cta{gap:10px}.hero .cta .btn{padding:13px 16px;font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition-duration:.01ms!important}

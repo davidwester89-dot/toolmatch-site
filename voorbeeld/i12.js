@@ -2,7 +2,7 @@
 (function () {
   var $ = function (s, o) { return (o || document).querySelector(s); }, $$ = function (s, o) { return [].slice.call((o || document).querySelectorAll(s)); };
   var stil = matchMedia('(prefers-reduced-motion:reduce)').matches, gekozen = {};
-  var naamVan = {}; $$('.kaart').forEach(function (k) { naamVan[k.dataset.k] = $('h3', k).textContent; });
+  var naamVan = {}; $$('.kaarten .kaart').forEach(function (k) { naamVan[k.dataset.k] = $('h3', k).textContent; });
   /* verschijnen */
   if ('IntersectionObserver' in window && !stil) {
     var io = new IntersectionObserver(function (e) { e.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('zie'); io.unobserve(x.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
@@ -11,19 +11,19 @@
   /* hero: foto zoomt mee met scrollen, of de fotokaart kantelt mee met de muis */
   var hb = $('.hero .beeld img'), hero = $('.hero');
   function zoom() { if (hb && !stil) { var t = Math.min(1, Math.max(0, scrollY / (hero.offsetHeight || 1))); hb.style.setProperty('--z', (1.04 + t * .12).toFixed(4)); } }
-  var fk = $('.hero.kaart .foto img');
+  var fk = $('.hero.smal .foto img');
   if (fk && !stil) hero.addEventListener('mousemove', function (e) { var r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; fk.style.setProperty('--ry', (x * 14 - 4).toFixed(2) + 'deg'); fk.style.setProperty('--rx', (-y * 10 + 2).toFixed(2) + 'deg'); });
   /* diensten kiezen */
   var tel = $('.nav .tel'), keuze = $('.keuze');
   function toon() {
     var l = Object.keys(naamVan).filter(function (k) { return gekozen[k]; });
-    $$('.kaart').forEach(function (k) { var a = !!gekozen[k.dataset.k], b = $('.voeg', k); k.classList.toggle('aan', a); b.setAttribute('aria-pressed', a); b.textContent = a ? '✓ Op je lijst' : '+ Op mijn lijst'; });
+    $$('.kaarten .kaart').forEach(function (k) { var a = !!gekozen[k.dataset.k], b = $('.voeg', k); k.classList.toggle('aan', a); b.setAttribute('aria-pressed', a); b.textContent = a ? '✓ Op je lijst' : '+ Op mijn lijst'; });
     $$('.chips input').forEach(function (i) { i.checked = !!gekozen[i.value]; });
     if (tel) { tel.hidden = !l.length; tel.textContent = l.length; }
     if (keuze) { keuze.classList.toggle('zie', !!l.length); $('span', keuze).textContent = l.length + ' gekozen: ' + l.map(function (k) { return naamVan[k]; }).join(', '); }
   }
   function wissel(k, aan) { gekozen[k] = aan == null ? !gekozen[k] : aan; toon(); }
-  $$('.kaart').forEach(function (k) {
+  $$('.kaarten .kaart').forEach(function (k) {
     k.addEventListener('click', function () { wissel(k.dataset.k); });
     k.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); wissel(k.dataset.k); } });
   });

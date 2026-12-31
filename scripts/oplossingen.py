@@ -12,6 +12,7 @@ import schil
 BLOKKEN = [
  (("Websites", "websites"), ("Websites", "websites"), [
   ("/website-laten-maken/", "Website laten maken", "Wij maken hem af voor €49 per maand", "/en/website-for-small-business/", "Small business website design", "Done for you at $49 a month"),
+  ("/webshop-laten-maken/", "Webshop laten maken", "Verkopen met iDEAL, de prijs weet je vooraf", "/en/ecommerce-website-design/", "Ecommerce website design", "Sell online, with the price agreed up front"),
   ("/website-abonnement/", "Website abonnement", "Je website huren of kopen: de kosten vergeleken", "/en/pay-monthly-website/", "Pay monthly website", "Renting and buying a website compared"),
   ("/website-maken/", "Website maken met gratis voorbeeld", "Zie in 2 minuten een voorbeeld van jouw site", "/en/website-builder/", "Website builder with a free example", "Done for you or do it yourself"),
   ("/website-vernieuwen/", "Website vernieuwen", "Van verouderd naar snel en mobiel", "/en/website-redesign/", "Website redesign", "From outdated to fast and mobile"),

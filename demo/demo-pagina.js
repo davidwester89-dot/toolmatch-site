@@ -134,7 +134,7 @@ const zetTool = i => {
   const u = $("dm-uit"); u.className = "dm-uit leeg"; u.textContent = "Klik op de knop. Binnen een paar seconden staat hier je concept."; $("dm-kopieer").hidden = true;
 };
 if (TOOL) $("dm-kies").addEventListener("click", e => { const b = e.target.closest("button[data-n]"); if (b) { zetTool(+b.dataset.n); kt("demo-tool-" + tool.m, "tool", bSel.value); } });
-if (TOOL) bSel.addEventListener("change", () => { zetTool(0); kt("demo-branche-" + bSel.value, "tool"); });
+if (TOOL) bSel.addEventListener("change", () => { zetTool(0); links(); kt("demo-branche-" + bSel.value, "tool"); });
 if (TOOL) $("dm-in").addEventListener("input", () => { aangepast = true; });
 const FOUT = {limiet: "Je hebt de gratis tool nu een paar keer gebruikt. Over een uur kan het weer.", onderwerp: "Hier kan de tool niets mee. Beschrijf een klus, een klantvraag of een product van je bedrijf.", invoer: "Typ iets meer, minstens één volledige zin."};
 if (TOOL) $("dm-maak").addEventListener("click", async () => {
@@ -158,16 +158,22 @@ if (TOOL) $("dm-kopieer").addEventListener("click", async () => { try { await na
 
 // ---- tabbladen ----
 const CTA = EN ? {
-  site: ["Put this website live on your own domain", "We finish it with your own copy and photos, for $49 a month.", "Get this website", "See what is included"]
+  site: ["Put this website live on your own domain", "We finish it with your own copy and photos, for $49 a month.", "Get this website", "See what is included"],
+  winkel: ["Do you sell online? We build your store too", "Tell us how many products you have and you know the price up front. A website without a store is $49 a month.", "Request your store price", "Just this website"]
 } : {
   site: ["Zet deze website live op je eigen domein", "Wij maken hem af met je eigen teksten en foto's, voor €49 per maand.", "Bestel deze website", "Pas hem eerst aan"],
+  winkel: ["Verkoop je online? Dan maken we ook je webshop", "Vertel hoeveel producten je hebt en je hoort vooraf de prijs. Een website zonder winkel kost €49 per maand.", "Vraag je webshopprijs aan", "Alleen deze website"],
   tool: ["Deze tool met je eigen prijzen, toon en voorbeelden", "Eerst een gratis demo met jouw materiaal, daarna een vaste prijs. Vanaf €99 per maand.", "Vraag je tool op maat aan", "Bekijk de prijzen"]
 };
 let tab = "site";
+// Verkoopt de gescande site online, dan geldt de €49 niet: webshop krijgt vooraf een eigen prijs (Dave 29-12).
+const winkel = () => tab === "site" && !!c && bSel.value === "webshop";
 const links = () => {
   const basis = bewaardId ? "/website-maken/?bekijk=" + bewaardId : "/website-maken/?demo=1";
-  const v = CTA[tab]; $("dm-ctakop").textContent = v[0]; $("dm-ctasub").textContent = v[1]; $("dm-bestel").textContent = v[2]; $("dm-pasaan").textContent = v[3];
-  if (EN) { $("dm-bestel").href = "/en/website-builder/?pakket=Website+per+maand&site=" + encodeURIComponent(kaal(c && c.url)) + "&utm_source=demo#live"; $("dm-pasaan").href = "/en/website-builder/#plans-done"; return; }
+  const w = winkel(), v = CTA[w ? "winkel" : tab]; $("dm-ctakop").textContent = v[0]; $("dm-ctasub").textContent = v[1]; $("dm-bestel").textContent = v[2]; $("dm-pasaan").textContent = v[3];
+  const enSite = "/en/website-builder/?pakket=Website+per+maand&site=" + encodeURIComponent(kaal(c && c.url)) + "&utm_source=demo#live";
+  if (w) { $("dm-bestel").href = T("/webshop-laten-maken/", "/en/ecommerce-website-design/") + "?shop=" + encodeURIComponent(kaal(c.url)) + "&utm_source=demo" + T("#aanvragen", "#request"); $("dm-pasaan").href = EN ? enSite : basis; return; }
+  if (EN) { $("dm-bestel").href = enSite; $("dm-pasaan").href = "/en/website-builder/#plans-done"; return; }
   $("dm-bestel").href = tab === "site" ? basis + "&bestel=1&utm_source=demo" : "/?utm_source=demo#aanvragen"; $("dm-pasaan").href = tab === "site" ? basis : "/wat-kost-een-ai-tool/";
 };
 const zetTab = t => {
@@ -175,7 +181,7 @@ const zetTab = t => {
   $("dm-site-pane").hidden = t !== "site"; if (TOOL) $("dm-tool-pane").hidden = t !== "tool"; links(); if (t === "site") schaal();
 };
 document.querySelectorAll("[data-dm-tab]").forEach(x => x.addEventListener("click", () => { zetTab(x.dataset.dmTab); kt("demo-tab-" + x.dataset.dmTab, x.dataset.dmTab); }));
-$("dm-bestel").addEventListener("click", () => kt(tab === "site" ? "demo-bestel-website" : "demo-tool-op-maat", "bestel", tab));
+$("dm-bestel").addEventListener("click", () => kt(winkel() ? "demo-webshop-prijs" : tab === "site" ? "demo-bestel-website" : "demo-tool-op-maat", "bestel", tab));
 $("dm-pasaan").addEventListener("click", () => kt(tab === "site" ? "demo-pas-aan" : "demo-prijzen", "verder", tab));
 
 // ---- demo tonen ----

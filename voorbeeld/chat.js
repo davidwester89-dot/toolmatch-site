@@ -326,6 +326,12 @@
       taak: (test ? "[TEST] " : "") + (en ? "[EN] " : "") + taak + " (via chat op toolmatch.nl" + pad + (utm ? ", bron " + utm.slice(0, 30) : "") + ")" + (g ? "\n\nGesprek:\n" + g : "")
     }) }).then(function (r) { if (!r.ok) throw new Error(r.status); }).then(goed).catch(fout);
   }
+  // 2-1: lukt versturen niet (storing), dan staat alles wat is ingevuld al in een mail aan ons
+  function perMail(d, taak) {
+    return "mailto:info@toolmatch.nl?subject=" + encodeURIComponent(w("Bericht via de chat", "Bericht via de chat", "Message from the chat")) + "&body=" + encodeURIComponent(
+      (d.vraag || taak) + "\n\n" + [[w("Naam", "Naam", "Name"), d.naam], [w("Bedrijf", "Bedrijf", "Company"), d.bedrijf || naam], [w("E-mail", "E-mail", "Email"), d.email], [w("Telefoon", "Telefoon", "Phone"), d.telefoon]]
+        .filter(function (r) { return r[1]; }).map(function (r) { return r[0] + ": " + r[1]; }).join("\n"));
+  }
   function koppelForm(k, soort, goedTekst) {
     var f = k.querySelector("form"), fout = f.querySelector(".atc-fout"), go = f.querySelector(".atc-go"), knop = go.textContent;
     f.addEventListener("submit", function (ev) {
@@ -338,7 +344,7 @@
         meet({ bel: "chat-terugbel", vraag: "chat-mail", site: "chat-aanvraag", tool: "chat-aanvraag" }[soort], soort === "vraag" ? "verstuurd" : soort);
         k.remove(); zeg("bot", goedTekst(d));
       }, function () {
-        fout.innerHTML = w("Versturen lukte niet. Mail naar", "Versturen lukte niet. Mail naar", "Sending failed. Please email") + ' <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>.'; fout.hidden = false; go.disabled = false; go.textContent = knop; meet("chat-mislukt", soort);
+        fout.innerHTML = w("Versturen lukt nu niet. Mail het naar", "Versturen lukt nu niet. Mail het naar", "Sending isn’t working right now. Please email") + ' <a href="' + perMail(d, wat[1]).replace(/&/g, "&amp;").replace(/"/g, "&quot;") + '">info@toolmatch.nl</a>' + w(", het bericht staat al klaar.", ", je bericht staat al klaar.", ". Your message is ready to send."); fout.hidden = false; go.disabled = false; go.textContent = knop; meet("chat-mislukt", soort);
       });
     });
     var n = f.querySelector("input"); if (!smal()) setTimeout(function () { try { n.focus({ preventScroll: true }); } catch (er) {} }, 60);

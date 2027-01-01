@@ -69,6 +69,12 @@
   kAnders.addEventListener("click", function (ev) { ev.preventDefault(); kl(tool ? "voorbeeld-vraag" : "voorbeeld-anders"); open(fAnders); });
   var bron = " Voorbeeld toolmatch.nl" + location.pathname + (site ? " (huidige site " + site + ")" : "") + (u ? " (bron " + u.slice(0, 30) + ")" : "");
   var post = function (url, o) { return fetch(url, { method: "POST", credentials: "omit", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(o) }).then(function (r) { if (!r.ok) throw new Error(r.status); }); };
+  // 2-1: lukt versturen niet (storing), dan staat alles wat is ingevuld al in een mail aan ons
+  function perMail(code, mail, wat) {
+    var ja = code === "voorbeeld-ja";
+    return "mailto:info@toolmatch.nl?subject=" + encodeURIComponent(ja ? "Ja, zet onze website live" : tool ? "Vraag over ons voorbeeld" : "Ons voorbeeld: dit moet er anders") +
+      "&body=" + encodeURIComponent((ja ? "Ja, zet onze website live." : wat) + "\n\n" + (naam ? "Bedrijf: " + naam + "\n" : "") + "E-mail: " + mail + "\nVoorbeeld: https://toolmatch.nl" + location.pathname);
+  }
   // alleen e-mail (nacht 17-12: 2 van 2 'Ja'-klikkers op mobiel haakten af bij naam + e-mail); naam = bedrijf, die kennen we al
   function koppel(f, code, stuur, dank) {
     var uit = f.querySelector(".uit"), go = f.querySelector(".go");
@@ -80,7 +86,7 @@
       go.disabled = true; go.textContent = "Versturen...";
       stuur({ naam: naam || slug, bedrijf: naam || slug, email: mail, telefoon: "", website: f.elements.website.value, branche: br || (tool ? "aitool" : "website"), software: "" }, wat)
         .then(function () { kl(code + "-verstuurd"); f.innerHTML = '<div class="w"><p><b>Bedankt.</b> ' + dank(e(mail)) + '</p></div>'; if (f === fAnders) { if (kJa) kJa.style.display = ""; kop.innerHTML = kopTekst; } })
-        .catch(function () { go.disabled = false; go.textContent = "Opnieuw proberen"; uit.innerHTML = 'Versturen lukte niet. Mail even naar <a href="mailto:info@toolmatch.nl">info@toolmatch.nl</a>.'; kl(code + "-mislukt"); });
+        .catch(function () { go.disabled = false; go.textContent = "Opnieuw proberen"; uit.innerHTML = 'Versturen lukt nu niet. Mail het naar <a href="' + e(perMail(code, mail, wat)) + '">info@toolmatch.nl</a>, het bericht staat al klaar.'; kl(code + "-mislukt"); });
     });
   }
   if (fJa) koppel(fJa, "voorbeeld-ja", function (o) {
@@ -100,7 +106,8 @@
     var dv = document.createElement("div"); dv.className = "atm-dv"; dv.setAttribute("role", "region"); dv.setAttribute("aria-label", "Over de maker van dit voorbeeld");
     dv.innerHTML = '<div class="atm-dv-in"><div><div class="kop"><img src="/media/dave-480.webp" width="72" height="72" loading="lazy" alt="Dave van ToolMatch"><b>Hoi, ik ben Dave.</b></div>' +
       '<p>Ik heb dit voorbeeld gemaakt voor ' + e(naam || "jullie bedrijf") + '. Hebben jullie een vraag, dan krijgen jullie antwoord van mij.</p>' +
-      '<p class="na">Zeggen jullie ja, dan gaat het zo:</p><ol><li>Ik mail jullie binnen één werkdag.</li><li>Jullie eigen teksten en foto\'s komen erin.</li><li>Jullie kijken hem na. Pas daarna gaat hij live.</li></ol></div>' +
+      '<p class="na">Zeggen jullie ja, dan gaat het zo:</p><ol><li>Ik mail jullie binnen één werkdag.</li><li>Jullie eigen teksten en foto\'s komen erin.</li><li>Jullie kijken hem na. Pas daarna gaat hij live.</li></ol>' +
+      '<p style="margin-top:14px">Jullie domeinnaam en mail blijven van jullie. Stoppen kan elke maand, een mail is genoeg.</p></div>' +
       '<a class="werk" href="https://vanlangenart.nl/" target="_blank" rel="noopener"><img src="/media/werk/van-langen-art-home-1280.webp" width="1280" height="800" loading="lazy" alt="Homepage van Van Langen Art"><span>Ook door mij gemaakt: <u>vanlangenart.nl</u></span></a></div>';
     var vt = document.querySelectorAll("footer"); vt = vt[vt.length - 1];
     if (vt) vt.insertAdjacentElement("afterend", dv); else document.body.appendChild(dv);

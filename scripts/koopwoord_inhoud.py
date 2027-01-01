@@ -257,10 +257,10 @@ PAGINAS.append(dict(
 PAGINAS.append(dict(
  lang='en', pad='/en/answering-service-for-small-business/', alt='/telefoonservice-voor-bedrijven/', auteur='Maarten Schouten',
  title='Answering service for small business | ToolMatch',
- desc='An AI answering service for small businesses: answers with your business name, takes the message and emails you straight away. Fixed price, 300 minutes.',
+ desc='An AI answering service for small businesses: answers with your business name, takes the message and emails you right away. Fixed price, 300 minutes.',
  crumb='Answering service',
  h1='An answering service for small businesses, always picked up',
- answer='An answering service picks up when you can’t. At ToolMatch an AI phone assistant does it: it answers with your business name, handles common questions, takes the caller’s name, number and request, and emails you a summary straight away. It costs $99.95 per month with 300 call minutes and no per-call fees. You keep your own number.',
+ answer='An answering service picks up when you can’t. At ToolMatch an AI phone assistant does it: it answers with your business name, handles common questions, takes the caller’s name, number and request, and emails you a summary right away. It costs $99.95 per month with 300 call minutes and no per-call fees. You keep your own number.',
  voordelen=[('phone', 'Always answered', 'On a job, in the evening and on weekends.'),
             ('euro', 'Fixed price', '$99.95 a month, 300 minutes included.'),
             ('check', 'Makes nothing up', 'Only answers that are on your own site.')],
@@ -354,11 +354,11 @@ PAGINAS.append(dict(
 <h2>Wat heeft een zzp-website nodig?</h2>
 <ul><li><strong>Wat je doet en voor wie.</strong> In de eerste zin, zodat een bezoeker meteen weet of hij goed zit.</li><li><strong>Je werkgebied.</strong> Klanten zoeken op je vak en hun plaats. Noem de plaatsen waar je werkt.</li><li><strong>Voorbeelden van je werk.</strong> Foto’s van klussen of projecten overtuigen meer dan elke tekst.</li><li><strong>Ervaringen van klanten.</strong> Een paar echte reacties met naam.</li><li><strong>Een duidelijke knop.</strong> Bellen, appen of een offerte aanvragen, bovenaan en op elke pagina.</li></ul>
 <h2>Voor welke zzp’ers?</h2>
-<p>Voor vakmensen zoals schilders, stukadoors, timmerlieden, <a href="/ai-voor-installateurs/">installateurs</a> en <a href="/ai-voor-hoveniers/">hoveniers</a>, maar ook voor coaches, therapeuten, <a href="/ai-voor-kappers-en-salons/">kappers en schoonheidsspecialisten</a> en zakelijke dienstverleners.</p>
+<p>Voor vakmensen zoals schilders, stukadoors, timmerlieden, <a href="/ai-voor-installateurs/">installateurs</a> en <a href="/ai-voor-hoveniers/">hoveniers</a>, maar ook voor coaches, therapeuten, <a href="/ai-voor-kappers-en-salons/">kappers, schoonheidsspecialisten</a> en zakelijke dienstverleners.</p>
 <h2>En als je groeit?</h2>
 <p>Voor €79 per maand beantwoordt een <a href="/assistent/">AI-assistent</a> vragen van bezoekers en geeft een offertetool direct een prijsindicatie. Voor €149 per maand neemt een <a href="/telefoonservice-voor-bedrijven/">telefoonservice</a> op als jij aan het werk bent.</p>''',
  faq=[('Wat kost een website laten maken als zzp’er?', 'Bij ToolMatch €49 per maand excl. btw, met teksten, hosting en onderhoud. Geen opstartkosten. Kies je voor een jaar, dan krijg je 3 maanden gratis: €490 voor de eerste 15 maanden.'),
-      ('Heb ik als zzp’er wel een website nodig?', 'Klanten zoeken je eerst op Google voordat ze bellen. Zonder site, of met een verouderde site, kiezen ze sneller voor iemand anders.'),
+      ('Heb ik als zzp’er wel een website nodig?', 'Klanten zoeken je eerst op in Google, voordat ze bellen. Zonder site, of met een verouderde site, kiezen ze sneller voor iemand anders.'),
       ('Kan ik mijn eigen domeinnaam gebruiken?', 'Ja. Heb je er nog geen, dan helpen we je er een te kiezen en vast te leggen.'),
       ('Moet ik zelf teksten schrijven?', 'Nee. Wij schrijven ze op basis van een kort gesprek. Jij leest mee en keurt goed.'),
       ('Zit ik ergens aan vast?', 'Nee, je kunt elke maand opzeggen. Betaal je per jaar, dan loopt je abonnement een jaar.')],
@@ -387,11 +387,11 @@ PAGINAS.append(dict(
 <h2>Zo vernieuwen we je site</h2>
 <ol class="stappen"><li><strong>We lezen je huidige site.</strong> Teksten, diensten, foto’s en projecten die bruikbaar zijn, gaan mee.</li><li><strong>We schrijven bij.</strong> Duidelijk wat je doet, voor wie en waar, met je vak en werkgebied voor Google.</li><li><strong>Jij keurt goed.</strong> Pas als jij tevreden bent, gaat de nieuwe site live.</li><li><strong>Overzetten.</strong> We zetten de site op je eigen domein. Oude adressen sturen we door, zodat je vindbaarheid niet verloren gaat.</li></ol>
 <h2>Je vindbaarheid behouden</h2>
-<p>Bij een nieuwe site veranderen soms de adressen van pagina’s. Zonder doorverwijzing verlies je dan bezoekers uit Google. Daarom zetten we elke oude pagina door naar de nieuwe, en melden we de nieuwe site aan bij Google.</p>''',
+<p>Bij een nieuwe site veranderen soms de adressen van pagina’s. Zonder doorverwijzing verlies je dan bezoekers uit Google. Daarom sturen we elke oude pagina door naar de nieuwe en melden we de nieuwe site aan bij Google.</p>''',
  faq=[('Wat kost het om mijn website te vernieuwen?', '€49 per maand excl. btw, zonder opstartkosten. Kies je voor een jaar, dan krijg je 3 maanden gratis: €490 voor de eerste 15 maanden.'),
       ('Raak ik mijn plek in Google kwijt?', 'Niet als oude pagina’s worden doorgestuurd naar de nieuwe. Dat regelen wij.'),
       ('Blijft mijn mail werken?', 'Ja. We veranderen alleen waar je website staat. Je mail en domein blijven zoals ze zijn.'),
-      ('Kan ik mijn oude teksten houden?', 'Ja. Wat goed is gaat mee, wat beter kan schrijven we bij. Jij keurt alles goed.'),
+      ('Kan ik mijn oude teksten houden?', 'Ja. Wat goed is, gaat mee. Wat beter kan, herschrijven we. Jij keurt alles goed.'),
       ('Mijn site is in WordPress, kan dat ook?', 'Ja. We zetten de inhoud over naar een nieuwe, snelle site zonder plugins die je moet bijhouden.')],
  endkop='Tijd voor een site die weer klopt', endtekst='Stuur je huidige adres mee. Binnen 1 werkdag krijg je een voorstel.',
  endknoppen='<a class="btn" href="#aanvragen">Vraag een voorstel aan</a><a class="btn ghost" href="/website-onderhoud/">Over onderhoud</a>',
@@ -598,7 +598,7 @@ PAGINAS.append(dict(
  desc='Redesign your website for $49 a month: new copy, fast on mobile, keep your domain and email. We bring your existing content across.',
  crumb='Website redesign',
  h1='Website redesign: fast, mobile and no big invoice',
- answer='If your website is slow, looks dated on mobile or has not been updated in years, a redesign is often cheaper than patching it up. With ToolMatch we redesign your site for $49 a month with no setup fee. We bring your existing copy and photos across, rewrite where needed, and you keep your domain and email.',
+ answer='If your website is slow, looks dated on mobile or has not been updated in years, a redesign is often cheaper than patching it up. With ToolMatch we redesign your site for $49 a month with no setup fee. We bring your existing copy and photos over, rewrite where needed, and you keep your domain and email.',
  voordelen=[('check', 'Your content comes along', 'Your copy and photos, refreshed.'),
             ('clock', 'Live in 5 working days', 'On your own domain, email keeps working.'),
             ('euro', 'No setup fee', '$49 a month, hosting and maintenance included.')],
@@ -622,7 +622,7 @@ PAGINAS.append(dict(
  desc='An online virtual receptionist that answers 24/7 with your business name, takes messages and emails you. $99.95 a month.',
  crumb='Virtual receptionist',
  h1='Online virtual receptionist that answers day and night',
- answer='An online virtual receptionist answers your phone and passes on the message, without anyone at a desk. The AI virtual receptionist from ToolMatch does it around the clock, weekends included: it answers with your business name, handles common questions, notes who called and why, and emails you straight away. Fixed price: $99.95 a month with 300 call minutes. You keep your own number.',
+ answer='An online virtual receptionist answers your phone and passes on the message, without anyone at a desk. The AI virtual receptionist from ToolMatch does it around the clock, weekends included: it answers with your business name, handles common questions, notes who called and why, and emails you right away. Fixed price: $99.95 a month with 300 call minutes. You keep your own number.',
  voordelen=[('phone', '24/7', 'Nights, weekends and holidays.'),
             ('euro', 'No per-call fees', '$99.95 a month, 300 minutes.'),
             ('check', 'Straight to your inbox', 'Name, number, request and urgency.')],
@@ -635,7 +635,7 @@ PAGINAS.append(dict(
 <p>You get a number from us and set up <a href="/en/call-forwarding/">call forwarding</a> on no answer, busy or unreachable. Customers keep calling your own number.</p>''',
  faq=[('What does a virtual receptionist cost?', '$99.95 per month excl. tax with 300 call minutes, or $999.50 per year. Extra minutes $0.25. No per-call fees.'),
       ('Is it really available 24/7?', 'Yes. It answers day and night, including weekends and holidays.'),
-      ('Can it book appointments?', 'It takes the appointment request and emails it to you straight away. You confirm it yourself.')],
+      ('Can it book appointments?', 'It takes the appointment request and emails it to you right away. You confirm it yourself.')],
  endkop='Every caller gets an answer', endtekst='Hear for free how your own receptionist sounds.',
  endknoppen='<a class="btn" href="/en/phone-assistant/">Hear your own receptionist</a><a class="btn ghost" href="/en/answering-service-for-small-business/">Compare answering services</a>',
  meer=meer(MEER_EN, '/en/virtual-receptionist/')))
@@ -742,7 +742,7 @@ _EN['/en/website-redesign/'].update(
  title='Website redesign services from $49/month | ToolMatch',
  desc='Website redesign services for your business: new copy, fast on mobile, keep your domain and SEO. $49 a month, no setup fee.',
  h1='Website redesign services: fast, mobile and no big invoice',
- answer='If your website is slow, looks dated on mobile or has not been updated in years, a redesign is often cheaper than patching it up. Our website redesign service costs $49 per month with no setup fee. We bring your existing copy and photos across, rewrite where needed, set up redirects to protect your SEO, and you keep your domain and email.')
+ answer='If your website is slow, looks dated on mobile or has not been updated in years, a redesign is often cheaper than patching it up. Our website redesign service costs $49 per month with no setup fee. We bring your existing copy and photos over, rewrite where needed, set up redirects to protect your SEO, and you keep your domain and email.')
 _EN['/en/website-redesign/']['inhoud'] = _EN['/en/website-redesign/']['inhoud'].replace('<h2>What does a redesign cost?</h2>', '<h2>Website redesign cost</h2>').replace('<h2>Keeping your Google rankings</h2>', '<h2>Website redesign and SEO</h2>')
 
 _c = _EN['/en/contractor-website-design/']
@@ -756,7 +756,7 @@ _c.update(
             ('phone', 'Built to get calls', 'Click-to-call and quote button on every page.'),
             ('check', 'Cancel any month', 'Pay for a year and get 3 months free.')],
  inhoud='''<h2>What a contractor website needs</h2>
-<ul><li><strong>Your services and service area</strong> in the first screen, so a homeowner knows straight away they are in the right place.</li><li><strong>Photos of real jobs.</strong> Before and after shots sell better than any stock photo.</li><li><strong>Reviews</strong> from real customers, with names and towns.</li><li><strong>Click-to-call and a quote form</strong> on every page, so a visitor can reach you in one tap.</li><li><strong>Licences and insurance</strong> where they matter in your trade.</li><li><strong>A page per service and area</strong>, so you show up for searches like <em>roof repair in Austin</em> or <em>emergency plumber near me</em>.</li></ul>
+<ul><li><strong>Your services and service area</strong> in the first screen, so a homeowner knows right away they are in the right place.</li><li><strong>Photos of real jobs.</strong> Before-and-after shots sell better than any stock photo.</li><li><strong>Reviews</strong> from real customers, with names and towns.</li><li><strong>Click-to-call and a quote form</strong> on every page, so a visitor can reach you in one tap.</li><li><strong>Licenses and insurance</strong> where they matter in your trade.</li><li><strong>A page per service and area</strong>, so you show up for searches like <em>roof repair in Austin</em> or <em>emergency plumber near me</em>.</li></ul>
 <h2>Plumber, HVAC and roofing websites</h2>
 <p>Homeowners with a leak or a broken boiler search on their phone and call the first business that looks reliable. Your site loads fast, puts your number at the top and can add an <a href="/en/answering-service-for-small-business/">after-hours answering service</a> so no emergency call goes to voicemail. See also <a href="/en/ai-for-hvac-and-plumbing/">AI for HVAC and plumbing</a> and <a href="/en/ai-for-contractors/">AI for contractors</a>.</p>
 <h2>What does contractor website design cost?</h2>
@@ -882,7 +882,7 @@ _a.update(
  desc='AI answering service for small businesses, including after hours: answers with your business name, takes the message and emails you. $99.95 a month.',
  crumb='AI answering service',
  h1='AI answering service for small business, day and night',
- answer='An AI answering service picks up when you can’t, also after hours. It answers with your business name, handles common questions, takes the caller’s name, number and request, and emails you a summary straight away. With ToolMatch it costs $99.95 per month with 300 call minutes and no per-call fees. You keep your own number.')
+ answer='An AI answering service picks up when you can’t, also after hours. It answers with your business name, handles common questions, takes the caller’s name, number and request, and emails you a summary right away. With ToolMatch it costs $99.95 per month with 300 call minutes and no per-call fees. You keep your own number.')
 _a['inhoud'] = _a['inhoud'].replace('<h2>What it does</h2>', '''<h2>After-hours answering service</h2>
 <p>Most missed calls happen in the evening, on weekends and when you are on a job. An after-hours answering service makes sure an urgent caller gets an answer and you get the details at once. It works for HVAC and plumbing emergencies, property management, law firms and any business that cannot pick up around the clock.</p>
 <h2>What it does</h2>''').replace('Prices excl. sales tax/VAT; EU customers pay in euros.', 'Traditional answering services often charge around a dollar a minute or more. Prices excl. sales tax/VAT; EU customers pay in euros.')
@@ -893,7 +893,7 @@ _v.update(
  title='AI virtual receptionist service, 24/7 | ToolMatch',
  desc='An AI virtual receptionist service for small businesses: answers 24/7 with your business name, takes messages and emails you. $99.95 a month.',
  h1='AI virtual receptionist service that answers day and night',
- answer='A virtual receptionist service answers your phone and passes on the message. The AI virtual receptionist from ToolMatch does it around the clock, weekends included: it answers with your business name, handles common questions, notes who called and why, and emails you straight away. Fixed price: $99.95 a month with 300 call minutes. You keep your own number.')
+ answer='A virtual receptionist service answers your phone and passes on the message. The AI virtual receptionist from ToolMatch does it around the clock, weekends included: it answers with your business name, handles common questions, notes who called and why, and emails you right away. Fixed price: $99.95 a month with 300 call minutes. You keep your own number.')
 _v['inhoud'] = _v['inhoud'].replace('<h2>What does it cost?</h2>', '''<h2>Who uses a virtual receptionist?</h2>
 <p>Real estate agents on viewings, contractors on site, salons with their hands full, law and notary offices, and offices without a front desk. Anyone who loses business when the phone rings out.</p>
 <h2>What does it cost?</h2>''')

@@ -30,7 +30,7 @@ P = {
   pcalt='Van Langen Art homepage with paintings on a museum wall, in a laptop browser',
   rijen=[('van-langen-art-wand', 0, 'The paintings come first', 'The homepage opens like a room in a museum, with the paintings side by side on the wall. Click one and you see its title, size and price.', 'Five paintings by Peter and Lia van Langen on a museum wall, with a bench in front'),
          ('van-langen-art-kamer', 0, 'See how it looks at home', 'Visitors hang a painting above a sofa and pick a wall color. That way they see how big it is and whether it suits their room.', 'Painting above a sofa in a room with a green wall'),
-         ('van-langen-art-prijzen', 0, 'For sale, with all the details', 'Visitors search by title, maker or size and see the price of most works straight away. One button sends a question to their inbox.', 'Paintings for sale with title, technique, size and price')],
+         ('van-langen-art-prijzen', 0, 'For sale, with all the details', 'Visitors search by title, maker or size and see the price of most works right away. One button sends a question to their inbox.', 'Paintings for sale with title, technique, size and price')],
   telh='Just as good on a phone', telt='Every painting for sale has its own page. It reads well on a small screen and is easy to share.',
   nah='What we keep doing', nat='New pieces are added and prices are updated. We also write blog posts about their work and their exhibitions. Peter and Lia don’t have to maintain the site themselves.',
   telalt=('Painting above a sofa on a phone', 'Homepage on a phone', 'Page for a single painting on a phone'),

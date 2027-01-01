@@ -147,7 +147,24 @@
   var fotos = kaarten.map(function (b) { var im = $("img", b); return im ? im.src : ""; }), bak = $(".lichtbak"), cur = 0;
   function open(i) { cur = (i + fotos.length) % fotos.length; $("img", bak).src = fotos[cur]; $(".nr", bak).textContent = (cur + 1) + " / " + fotos.length; bak.classList.add("op"); bak.setAttribute("aria-hidden", "false"); $(".sluit", bak).focus(); }
   function dicht() { bak.classList.remove("op"); bak.setAttribute("aria-hidden", "true"); }
-  kaarten.forEach(function (b, i) { b.addEventListener("click", function () { open(i); }); });
+  kaarten.forEach(function (b) { b.addEventListener("click", function () { open(kaarten.indexOf(b)); }); });
+  /* beeld van de klantsite dat niet meer laadt: het logo wordt de naam, een foto valt weg (nooit een leeg kader) */
+  function kapot(im) {
+    var logo = im.closest(".logo"), k = im.closest(".spoor button"), top = im.closest(".beeld"), i = kaarten.indexOf(k);
+    if (logo) {
+      var as = $("#assistent"), naam = (as && as.getAttribute("data-naam")) || im.alt || "";
+      logo.className = "logo woord"; logo.innerHTML = '<span class="m">' + esc(naam.charAt(0).toUpperCase()) + "</span><b>" + esc(naam) + "</b>";
+    } else if (i > -1) {
+      kaarten.splice(i, 1); fotos.splice(i, 1); k.remove();
+      if (!kaarten.length) { $(".werk").style.display = "none"; $$('a[href="#projecten"]').forEach(function (a) { a.style.display = "none"; }); pin = null; return; }
+      kaarten.forEach(function (b, n) { b.setAttribute("aria-label", "Foto " + (n + 1) + " groot bekijken"); $(".nr", b).textContent = String(n + 1).padStart(2, "0"); });
+      if (teller) teller.textContent = "01 / " + String(kaarten.length).padStart(2, "0");
+      maat();
+    } else if (top) { top.classList.add("leeg"); im.style.display = "none"; }
+  }
+  $$(".logo img, .spoor img, .hero .beeld img").forEach(function (im) {
+    if (im.complete && !im.naturalWidth) kapot(im); else im.addEventListener("error", function () { kapot(im); });
+  });
   if (bak) {
     $(".sluit", bak).addEventListener("click", dicht);
     $(".lv", bak).addEventListener("click", function () { open(cur - 1); });

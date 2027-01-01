@@ -97,7 +97,7 @@ BLOGS.append(dict(
 <h2>How do you get more Google reviews?</h2>
 <p>Ask right after a job well done, while the customer is still happy. Send the review link from your profile with your invoice email or text. Reply to every review, critical ones too: new customers read your replies. Buying reviews or offering rewards for them is against Google\u2019s rules.</p>
 <h2>Why your profile needs a good website</h2>
-<p>Your profile sends people to your website or lets them call straight away. If your site is slow, outdated or hard to use on a phone, they still drop off. With our <a href="/en/website-for-small-business/">website service</a> we handle a complete site for $49 a month, including copy, hosting and maintenance, and if you pay for a year you get <a href="/en/start-2027/">3 months free</a>.</p>
+<p>Your profile sends people to your website or lets them call right away. If your site is slow, outdated or hard to use on a phone, they still drop off. With our <a href="/en/website-for-small-business/">website service</a> we handle a complete site for $49 a month, including copy, hosting and maintenance, and if you pay for a year you get <a href="/en/start-2027/">3 months free</a>.</p>
 <p>Missing calls because you are on a job? An <a href="/en/phone-assistant/">AI phone assistant</a> answers with your business name and passes on name, number and question.</p>''',
  faq=[('Is a Google Business Profile free?', 'Yes. Creating and managing a Google Business Profile is free. You only pay if you choose to run ads.'),
       ('Can I set up a Google Business Profile without an address?', 'Yes. If you don\u2019t serve customers at your address, hide it and set a service area instead. That is common for contractors, plumbers and cleaning companies.'),

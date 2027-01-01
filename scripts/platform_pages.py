@@ -153,7 +153,7 @@ page("nl", "/assistent/wix/", "/en/assistant/wix/", "Wix",
      wx_steps)
 
 # ---------------- EN ----------------
-EN_WAT = """  <h2>What does the assistant do on your site?</h2><p>A chat window in your own colors appears at the bottom right. Visitors ask their question in plain language and get an answer right away, in the evening and on weekends too. The assistant only uses what's on your own website. Prices, times and phone numbers are only mentioned when they are literally there. If it doesn't know, it asks the visitor for a name and email or phone, and you get them in your inbox straight away.</p>"""
+EN_WAT = """  <h2>What does the assistant do on your site?</h2><p>A chat window in your own colors appears at the bottom right. Visitors ask their question in plain language and get an answer right away, in the evening and on weekends too. The assistant only uses what's on your own website. Prices, times and phone numbers are only mentioned when they are literally there. If it doesn't know, it asks the visitor for a name and email or phone, and you get them in your inbox right away.</p>"""
 EN_PRIJS = """  <h2>What does it cost?</h2><div class="tabel"><table><thead><tr><th>Plan</th><th>Monthly</th><th>Yearly</th><th>Conversations per month</th></tr></thead><tbody><tr><td>Basic</td><td>$49</td><td>$490</td><td>500</td></tr><tr><td>Plus</td><td>$89</td><td>$890</td><td>1,500</td></tr><tr><td>Premium</td><td>$129</td><td>$1,290</td><td>4,000</td></tr></tbody></table></div><p>Excl. sales tax/VAT. With a yearly plan the first month is free and you can cancel free of charge during that month.</p>"""
 
 ewp = [("Create your assistant.", 'Enter your web address on <a href="/en/assistant/">the assistant page</a>. Within a minute you can try it on your own site. Then choose a plan and you get your 10-character assistant code.'),
@@ -214,5 +214,5 @@ page("en", "/en/assistant/wix/", "/assistent/wix/", "Wix",
       ("Is there a Wix app?", "We're working on an app for the Wix App Market. The line of code already works on every Wix site with a custom domain."),
       ("Does it work in Wix Studio?", "Yes, Custom Code is in the same place under your site settings."),
       ("Can I show it on one page only?", "Yes. Instead of All pages, choose the pages where it should appear."),
-      ("How soon will it be live?", "Right after saving. Republish your site if it doesn't show straight away.")],
+      ("How soon will it be live?", "Right after saving. Republish your site if it doesn't show right away.")],
      ewx)

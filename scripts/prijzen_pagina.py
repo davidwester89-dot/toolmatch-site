@@ -107,7 +107,7 @@ EN = dict(
     answer="With ToolMatch you only pay a monthly fee. No setup costs. Choose how you want to start: on your own, with a website that already has AI in it, or with a custom tool we build for you.",
     cta=('<a class="btn" href="/en/#request">Request a demo</a><a class="btn ghost" href="/en/assistant/#probeer">Try it on your site</a>'),
     routes=[
-      dict(k="Do it yourself", h="Online right away, no call", p="Try it on your own site straight away and put it live yourself.",
+      dict(k="Do it yourself", h="Online right away, no call", p="Try it on your own site right away and put it live yourself.",
            rows=[("AI assistant on your site","$49/mo")],
            btn=("Try it on my site","/en/assistant/#probeer"), hot=False),
       dict(k="Website with AI", h="We finish your site", p="With your own copy and photos, hosting and maintenance included. Live in 5 working days.",

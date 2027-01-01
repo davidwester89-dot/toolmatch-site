@@ -47,11 +47,11 @@ NL = dict(
 <ol><li>Wie zijn de drie klanten van wie je er meer wilt?</li><li>Waarom kozen zij jou en niet een ander? Vraag het ze.</li><li>Wat beloven je drie grootste concurrenten op hun homepage?</li><li>Wat kun jij beloven dat zij niet zeggen, en hoe bewijs je dat?</li><li>Welke zin zou een klant over jou tegen een vriend zeggen?</li></ol>
 <p>Lijkt je antwoord op vraag 4 op dat van je concurrenten, dan zit daar het werk.</p>
 <h2>Wanneer heb je dit niet nodig?</h2>
-<p>Komen je klanten vooral via via en zit je agenda vol, dan levert een merkstrategie nu weinig op. Heb je nog geen website, begin dan daar. Bij een <a href="/website-laten-maken/">website van ons</a> schrijven we de teksten ook zonder merkstrategie.</p>''',
- faq=[('Zit er een logo of huisstijl bij?', 'Nee. Je krijgt het verhaal en de woorden. Een ontwerper kan daar daarna een logo of huisstijl bij maken.'),
+<p>Komen je klanten vooral via via en zit je agenda vol, dan levert een merkstrategie nu weinig op. Heb je nog geen website, begin dan daarmee. Bij een <a href="/website-laten-maken/">website van ons</a> schrijven we de teksten ook zonder merkstrategie.</p>''',
+ faq=[('Zit er een logo of huisstijl bij?', 'Nee. Je krijgt het verhaal en de woorden. Een ontwerper kan er daarna een logo of huisstijl bij maken.'),
       ('Mag ik het document door een ander laten uitwerken?', 'Ja. Na betaling mag je het gebruiken, aanpassen en aan een ontwerper of tekstschrijver geven.'),
       ('Moet ik bij jullie langskomen?', 'Nee. Alles gaat schriftelijk, dus je vult de vragenlijst in wanneer het jou uitkomt.'),
-      ('Controleren jullie of mijn naam nog vrij is?', 'Nee. Of een naam of slogan al is vastgelegd, zoek je op in het merkenregister van het BOIP. Bij twijfel vraag je een merkengemachtigde.'),
+      ('Controleren jullie of mijn naam nog vrij is?', 'Nee. Of een naam of slogan al is vastgelegd, zoek je op in het merkenregister van het BOIP. Bij twijfel vraag je een merkengemachtigde om advies.'),
       ('Gebruiken jullie AI?', 'Ja, bij het verzamelen en schrijven. Bij elke concurrent staat waar we het hebben gelezen, zodat je het kunt nakijken.'),
       ('Levert een merkstrategie meer klanten op?', 'Dat kunnen we niet beloven. Je maakt het klanten wel makkelijker om te zien waarom ze jou moeten kiezen. Het werkt pas als je het ook gebruikt op je website en in je offertes.'),
       ('Kunnen jullie daarna mijn website aanpassen?', 'Ja. Heb je een website van ons, dan verwerk je de nieuwe teksten zelf of doen wij het. Heb je die nog niet, dan maken we er een voor €49 per maand.')],

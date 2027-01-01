@@ -42,6 +42,7 @@ header nav a:hover:after{transform:scaleX(1);transform-origin:left}
 .btn.ghost:hover{color:var(--bg)}
 .btn .tel{min-width:22px;height:22px;border-radius:11px;background:#111;color:#fff;font-size:12px;display:inline-grid;place-items:center;padding:0 6px;transform:scale(0);transition:transform .4s var(--ease)}
 .btn .tel.aan{transform:scale(1)}
+.btn .tel:not(.aan){display:none}
 .btn .tel.pop{animation:pop .5s var(--ease)}
 @keyframes pop{40%{transform:scale(1.5)}}
 
@@ -236,7 +237,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .logo img{height:32px}
   header .btn{padding:11px 18px;font-size:15px}
   header.nav .btn{white-space:nowrap;padding:12px 16px;font-size:14px}
-  header .btn .tel:not(.aan){display:none}
   body:has(.atm-bb.op) .atc-mini{display:none}
 }
 @media (max-width:900px) and (max-height:700px){

@@ -47,7 +47,7 @@ PAGINAS.append(dict(
 <p>Alle prijzen zijn excl. btw. Betaal je per jaar €490, dan krijg je de eerste keer 3 maanden gratis. Je huidige hosting kun je opzeggen, dat scheelt vaak €10 tot €30 per maand.</p>
 <div class="pcta"><a class="btn" href="#aanvragen">Vraag je website aan</a><a class="btn ghost" href="/start-2027/">Start 2027: 3 maanden gratis bij een jaar</a></div>
 <h2>Wat zit erin?</h2>
-<ul><li><strong>Teksten.</strong> Wij schrijven de teksten op basis van een kort gesprek of je huidige site. Jij leest mee en keurt goed.</li><li><strong>Je eigen foto’s en projecten.</strong> Geen stockfoto’s van vreemden, maar jouw werk, je bus, je team.</li><li><strong>Gevonden worden.</strong> Elke pagina krijgt een titel en omschrijving voor Google, met je vak en je werkgebied. We melden de site aan bij Google.</li><li><strong>Mobiel eerst.</strong> De meeste klanten zoeken op hun telefoon. Je site laadt snel en je telefoonnummer staat altijd binnen één tik.</li><li><strong>Contactformulier en offerteaanvraag.</strong> Aanvragen komen direct in je mail.</li><li><strong>Hosting, beveiliging en onderhoud.</strong> Updates, back-ups en een beveiligde verbinding regelen wij.</li></ul>
+<ul><li><strong>Teksten.</strong> Wij schrijven de teksten op basis van je huidige site en een paar vragen per mail. Jij leest mee en keurt goed.</li><li><strong>Je eigen foto’s en projecten.</strong> Geen stockfoto’s van vreemden, maar jouw werk, je bus, je team.</li><li><strong>Gevonden worden.</strong> Elke pagina krijgt een titel en omschrijving voor Google, met je vak en je werkgebied. We melden de site aan bij Google.</li><li><strong>Mobiel eerst.</strong> De meeste klanten zoeken op hun telefoon. Je site laadt snel en je telefoonnummer staat altijd binnen één tik.</li><li><strong>Contactformulier en offerteaanvraag.</strong> Aanvragen komen direct in je mail.</li><li><strong>Hosting, beveiliging en onderhoud.</strong> Updates, back-ups en een beveiligde verbinding regelen wij.</li></ul>
 <h2>Zo gaat het</h2><ol class="stappen"><li><strong>Aanvraag.</strong> Je vult het formulier in. Binnen 1 werkdag hoor je van ons.</li><li><strong>Inhoud.</strong> Je stuurt je logo, foto’s en wat je doet. Heb je al een site, dan nemen we de bruikbare teksten mee.</li><li><strong>Live.</strong> Binnen 5 werkdagen nadat we alles hebben, staat je site op je eigen domein.</li><li><strong>Bijhouden.</strong> Wil je iets veranderen, een nieuwe foto of een openingstijd, dan stuur je een mail en wij passen het aan.</li></ol>
 <h2>Website laten maken als installateur, aannemer of zzp’er</h2>
 <p>Je klanten zoeken op je vak en hun woonplaats, zoals <em>cv installateur Zeist</em> of <em>aannemer Haarlem</em>. Een site die daarop gevonden wordt, laat duidelijk zien wat je doet, waar je werkt en hoe snel iemand je kan bereiken. Daarom maken we voor elk vak en werkgebied een eigen stuk tekst, met je projecten erbij. Kijk ook bij <a href="/ai-voor-installateurs/">installateurs</a>, <a href="/ai-voor-aannemers/">aannemers</a>, <a href="/ai-voor-hoveniers/">hoveniers</a> en <a href="/ai-voor-kappers-en-salons/">kappers</a>.</p>
@@ -177,7 +177,7 @@ PAGINAS.append(dict(
 <h2>Meerwerk en minderwerk</h2>
 <p>Spreek in je offerte af hoe je omgaat met werk dat er tijdens de klus bij komt. Zet erin tegen welk uurtarief en welke materiaalprijzen je meerwerk rekent, en dat je het vooraf meldt. Zo voorkom je discussie bij de eindafrekening.</p>
 <h2>Offerte maken als installateur</h2>
-<p>Bij een warmtepomp, cv-ketel, airco of thuisbatterij wil de klant vooral weten wat hij krijgt en wat het oplevert. Zet het merk en type erin, het vermogen, wat er bij de installatie zit en wat niet, en waar dat geldt welke subsidie of regeling de klant kan aanvragen. Kijk ook bij <a href="/ai-voor-installateurs/">AI voor installateurs</a>.</p>
+<p>Bij een warmtepomp, cv-ketel, airco of thuisbatterij wil de klant vooral weten wat hij krijgt en wat het oplevert. Zet het merk en type erin, het vermogen, wat er bij de installatie zit en wat niet, en, als die er is, welke subsidie of regeling de klant kan aanvragen. Kijk ook bij <a href="/ai-voor-installateurs/">AI voor installateurs</a>.</p>
 <h2>Sneller offertes maken</h2>
 <p>Veel vakmensen maken offertes ’s avonds in Word of Excel. Dat kost per offerte al gauw drie kwartier. Een offertetool maakt het eerste concept uit je notities, een ingesproken bericht of de mail van de klant, met jouw prijslijst en je voorwaarden. Jij leest na en verstuurt. De AI mag geen prijzen verzinnen: ontbreekt er een prijs, dan staat er een vraag in het concept.</p>
 <div class="pcta"><a class="btn" href="#aanvragen">Vraag een gratis demo aan</a><a class="btn ghost" href="/offertes-automatiseren-met-ai/">Lees hoe het werkt</a></div>
@@ -214,7 +214,7 @@ PAGINAS.append(dict(
 </tbody></table></div>
 <p>Prices excl. sales tax/VAT. EU customers pay in euros. Pay $490 for a year and your first year comes with 3 extra months free.</p>
 <h2>What is included</h2>
-<ul><li><strong>Copy.</strong> We write it from a short call or your current site. You review and approve.</li><li><strong>Your own photos and projects.</strong> Your work, your van, your team, not stock photos.</li><li><strong>Found on Google.</strong> Every page gets a title and description with your trade and service area, and we submit the site to Google.</li><li><strong>Mobile first.</strong> Fast on phones, with your number always one tap away.</li><li><strong>Contact and quote forms.</strong> Requests land straight in your inbox.</li><li><strong>Hosting, security and maintenance.</strong> Updates and backups are on us.</li></ul>
+<ul><li><strong>Copy.</strong> We write it from your current site and a few questions by email. You review and approve.</li><li><strong>Your own photos and projects.</strong> Your work, your van, your team, not stock photos.</li><li><strong>Found on Google.</strong> Every page gets a title and description with your trade and service area, and we submit the site to Google.</li><li><strong>Mobile first.</strong> Fast on phones, with your number always one tap away.</li><li><strong>Contact and quote forms.</strong> Requests land straight in your inbox.</li><li><strong>Hosting, security and maintenance.</strong> Updates and backups are on us.</li></ul>
 <h2>How it works</h2><ol class="stappen"><li><strong>Request.</strong> You sign up. You hear from us within 1 working day.</li><li><strong>Content.</strong> You send your logo, photos and what you do.</li><li><strong>Live.</strong> Within 5 working days your site is on your own domain.</li><li><strong>Updates.</strong> Want a change? Send an email and we make it.</li></ol>
 <h2>For trades, contractors and freelancers</h2>
 <p>Your customers search for your trade and their town, like <em>plumber in Denver</em> or <em>contractor near me</em>. A site that shows up makes it clear what you do, where you work and how fast someone can reach you. See also <a href="/en/ai-for-hvac-and-plumbing/">HVAC and plumbing</a> and <a href="/en/ai-for-contractors/">contractors</a>.</p>''',
@@ -360,7 +360,7 @@ PAGINAS.append(dict(
  faq=[('Wat kost een website laten maken als zzp’er?', 'Bij ToolMatch €49 per maand excl. btw, met teksten, hosting en onderhoud. Geen opstartkosten. Kies je voor een jaar, dan krijg je 3 maanden gratis: €490 voor de eerste 15 maanden.'),
       ('Heb ik als zzp’er wel een website nodig?', 'Klanten zoeken je eerst op in Google, voordat ze bellen. Zonder site, of met een verouderde site, kiezen ze sneller voor iemand anders.'),
       ('Kan ik mijn eigen domeinnaam gebruiken?', 'Ja. Heb je er nog geen, dan helpen we je er een te kiezen en vast te leggen.'),
-      ('Moet ik zelf teksten schrijven?', 'Nee. Wij schrijven ze op basis van een kort gesprek. Jij leest mee en keurt goed.'),
+      ('Moet ik zelf teksten schrijven?', 'Nee. Wij schrijven ze op basis van je huidige site en een paar vragen per mail. Jij leest mee en keurt goed.'),
       ('Zit ik ergens aan vast?', 'Nee, je kunt elke maand opzeggen. Betaal je per jaar, dan loopt je abonnement een jaar.')],
  endkop='Een website die klopt, zonder gedoe', endtekst='Vraag je website aan. Binnen 1 werkdag hoor je van ons.',
  endknoppen='<a class="btn" href="#aanvragen">Vraag je website aan</a><a class="btn ghost" href="/website-laten-maken/">Meer over websites</a>',
@@ -654,8 +654,8 @@ PAGINAS.append(dict(
  inhoud='''<h2>Structure of a quote</h2>
 <ol class="stappen"><li><strong>Header.</strong> Logo, business details, quote number and date.</li><li><strong>Customer.</strong> Name, address and site address.</li><li><strong>Introduction.</strong> One or two sentences about the request.</li><li><strong>Scope.</strong> What you will do, with which materials, and what is excluded.</li><li><strong>Prices.</strong> Per line item, labor and materials separately, with tax and total.</li><li><strong>Schedule and validity.</strong> When you start and how long the quote stands.</li><li><strong>Closing.</strong> How to accept, your terms and contact details.</li></ol>
 <h2>Example wording</h2>
-<p><em>Opening:</em> Dear Ms Davis, thank you for your request and our conversation on Tuesday. Please find our quote for the exterior painting of your home below.</p>
-<p><em>Closing:</em> This quote is valid for 30 days. To accept, simply reply to this email. We will then agree a start date together.</p>
+<p><em>Opening:</em> Dear Ms. Davis, thank you for your request and our conversation on Tuesday. Please find our quote for the exterior painting of your home below.</p>
+<p><em>Closing:</em> This quote is valid for 30 days. To accept, simply reply to this email. We will then agree on a start date together.</p>
 <h2>Writing quotes in minutes</h2>
 <p>A quote tool drafts the quote from your notes, a voice message or the customer’s email, with your prices, wording and house style. You check and send. It is part of Website + AI for $79 a month, or a custom tool from $99 a month. See <a href="/en/automate-quotes-with-ai/">how automating quotes works</a>.</p>''',
  faq=[('What should a quote include?', 'Your details, the customer’s details, scope of work, price per line item, tax and total, schedule, validity and your terms.'),
@@ -766,7 +766,7 @@ _c.update(
  faq=[('What does contractor website design cost?', '$49 per month excl. tax including copy, hosting and maintenance, with no setup fee. Pay for a year and you get 3 months free: $490 for the first 15 months.'),
       ('Do you build websites for plumbers and HVAC companies?', 'Yes, and for general contractors, roofers, electricians, landscapers and other home service businesses.'),
       ('Will my site show up on Google?', 'Every page gets your trade and service area in its title and text, and we submit the site to Google. Rankings also depend on your competition, but you start with a solid base.'),
-      ('Do I have to write the copy?', 'No. We write it from a short call or your current site. You review and approve.')],
+      ('Do I have to write the copy?', 'No. We write it from your current site and a few questions by email. You review and approve.')],
  endkop='A website that brings in jobs', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.')
 
 _q = _EN['/en/construction-estimate-template/']
@@ -823,7 +823,7 @@ Signature: ____________  Date: ________</pre>
 <style>.offv{border:1px solid var(--line2,#dfe5e1);border-radius:12px;padding:18px 18px 8px;margin:12px 0 28px}.offv p{margin:0 0 10px}.offv td:last-child,.offv th:last-child{text-align:right;white-space:nowrap}.offv table{min-width:0}@media print{body.offv-print>*:not(#main),body.offv-print .doc>*:not(.offv-nu),body.offv-print .offv-k{display:none!important}body.offv-print .offv-nu{border:0;padding:0}}</style>
 <h3>Painting quote example</h3>
 <div class="offv">
-<p><strong>Quote 2027-014</strong> · January 11, 2027 · valid until February 10, 2027<br>For: Ms Davis, exterior painting</p>
+<p><strong>Quote 2027-014</strong> · January 11, 2027 · valid until February 10, 2027<br>For: Ms. Davis, exterior painting</p>
 <p>Thank you for your request. We will paint eight window frames and the front door, including preparation and cleanup.</p>
 <div class="tabel"><table><thead><tr><th>Item</th><th>Description</th><th>Amount</th></tr></thead><tbody>
 <tr><td>1</td><td>Sanding, cleaning and filling, 14 hours × $55</td><td>$770.00</td></tr>
@@ -837,7 +837,7 @@ Signature: ____________  Date: ________</pre>
 </div>
 <h3>HVAC quote example</h3>
 <div class="offv">
-<p><strong>Quote 2027-022</strong> · January 11, 2027 · valid until February 10, 2027<br>For: Mr Baker, mini split in the living room</p>
+<p><strong>Quote 2027-022</strong> · January 11, 2027 · valid until February 10, 2027<br>For: Mr. Baker, mini split in the living room</p>
 <p>Thank you for showing us around. We will supply and install one 12,000 BTU mini split, with the outdoor unit on the rear wall.</p>
 <div class="tabel"><table><thead><tr><th>Item</th><th>Description</th><th>Amount</th></tr></thead><tbody>
 <tr><td>1</td><td>Mini split 12,000 BTU, indoor and outdoor unit</td><td>$1,250.00</td></tr>

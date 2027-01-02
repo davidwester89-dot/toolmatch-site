@@ -342,6 +342,12 @@ $("wm-maak").addEventListener("click", async () => {
 });
 // Website bestellen: stuurt de gekozen instellingen mee naar het bestaande aanvraagformulier (Worker /aanvraag)
 const f = $("wm-form"), m = $("wm-msg");
+// 2-1: lukt versturen niet (storing), dan staat alles wat is ingevuld al in een mail aan ons
+function perMail(el, onderwerp, regels, slot) {
+  const a = document.createElement("a"); a.textContent = "info@toolmatch.nl"; a.style.color = "inherit";
+  a.href = "mailto:info@toolmatch.nl?subject=" + encodeURIComponent(onderwerp) + "&body=" + encodeURIComponent(regels.filter(r => r[1]).map(r => r[0] + ": " + r[1]).join("\n"));
+  el.style.color = "#ff8a8a"; el.textContent = "Versturen lukt nu niet. Mail het naar "; el.append(a, ", " + slot);
+}
 // Bestelstap: kopen opent een eigen bestelpagina in een nieuw tabblad (?bestel=1), met de website uit dit tabblad
 const BESTEL = new URLSearchParams(location.search).get("bestel") === "1";
 const naarBestel = (pk) => {
@@ -418,7 +424,7 @@ f.addEventListener("submit", async e => {
       const h = document.querySelector(".bm-kop h1"); if (h) h.textContent = "Bedankt";
       scrollTo({top: 0, behavior: "smooth"});
     } else dank.scrollIntoView({behavior: "smooth", block: "center"});
-  } catch (err) { m.style.color = "#ff8a8a"; m.textContent = "Versturen lukte niet. Probeer het later nog eens."; }
+  } catch (err) { perMail(m, "Bestelling " + x.pakket, [["Pakket", x.pakket], ["Naam", x.naam], ["Bedrijf", c.naam], ["E-mail", x.email], ["Telefoon", x.telefoon], ["Factuur", data.software], ["Domein", x.domein], ["Huidige site", c.url], ["Plaats", c.plaats], ["Diensten", c.diensten], ["Bestelling", window.WMWagen ? WMWagen.tekst() : ""]], "je bestelling staat al klaar."); if (window.ktKlik) ktKlik("formulier-mislukt", "aitoolmatch.nl/formulier-mislukt", "websitemaker"); }
 });
 const vp = document.querySelector(".vp"), fr = $("wm-frame");
 let modus = matchMedia("(max-width: 700px), (pointer: coarse) and (max-width: 900px)").matches ? "mobiel" : "desktop"; // standaard de weergave van het apparaat van de bezoeker
@@ -540,6 +546,8 @@ if (BESTEL) {
   const kop = document.createElement("div"); kop.className = "bm-kop";
   kop.innerHTML = '<a class="bm-terug" href="javascript:history.back()">Terug naar je website</a><ol class="bm-stap"><li class="ok"><span>1</span>Je website</li><li class="on"><span>2</span>Bestellen</li><li><span>3</span>Betalen</li></ol><h1>Bestel je website</h1><p class="bm-wie"><span id="bm-naam"></span> <button type="button" class="bm-bekijk" id="bm-bekijk">Bekijk je website</button></p>';
   const doc = document.querySelector(".doc"); doc.prepend(kop);
+  // 2-1: het fotoblok (.duo, sinds 28-12) en de knop in de kop horen niet op de bestelpagina: die schoven het formulier omlaag of leidden ervan weg
+  document.querySelectorAll(".doc > .duo, header.top .btn.sm").forEach(x => { x.style.display = "none"; });
   $("bm-bekijk").addEventListener("click", () => { if (window.WMVoorbeeld) window.open("/voorbeeld/" + window.WMVoorbeeld + "/", "_blank", "noopener"); else vol(); });
   const zetNaam = () => { const n = $("wm-naam").value.trim(); $("bm-naam").textContent = n ? "Voor " + n + "." : ""; };
   setTimeout(zetNaam, 400); setTimeout(zetNaam, 1500);
@@ -575,10 +583,14 @@ if (gf) gf.addEventListener("submit", async e => {
     const r = await fetch(GV, {method: "POST", credentials: "omit", headers: {"Content-Type": "text/plain"}, body: JSON.stringify({naam: $("wm-gnaam").value.trim(), bedrijf: $("wm-gbedrijf").value.trim(), email: $("wm-gmail").value.trim(), akkoord: $("wm-gok").checked, toestemming: $("wm-gtips").checked, website: $("wm-gweb").value, voorbeeld: c})});
     const j = await r.json().catch(() => ({}));
     if (r.status === 429) throw new Error("Je hebt er net al een paar verstuurd. Probeer het over een uur nog eens.");
-    if (!r.ok || !j.ok) throw new Error("Versturen lukte niet. Probeer het later nog eens.");
+    if (!r.ok || !j.ok) throw 0;
     gf.hidden = true; gm.style.color = "#5be07a"; gm.textContent = "Verstuurd! Check je mail (ook de spammap). De link werkt 14 dagen.";
     if (window.ktKlik) ktKlik("aanvraag-gratis-voorbeeld", "aitoolmatch.nl/website-maken/gratis-verstuurd", c.branche);
-  } catch (err) { gm.style.color = "#ff8a8a"; gm.textContent = err.message; knop.disabled = false; }
+  } catch (err) {
+    knop.disabled = false;
+    if (err && /net al een paar/.test(err.message)) { gm.style.color = "#ff8a8a"; gm.textContent = err.message; return; }
+    perMail(gm, "Mail mij mijn voorbeeldsite", [["Naam", $("wm-gnaam").value.trim()], ["Bedrijf", $("wm-gbedrijf").value.trim() || c.naam], ["E-mail", $("wm-gmail").value.trim()], ["Huidige site", c.url], ["Branche", (B[c.branche] || B.anders).w], ["Plaats", c.plaats], ["Diensten", c.diensten]], "je bericht staat al klaar.");
+  }
 });
 toon();
 // Vanaf de websitecheck (/website-check/): het gecheckte adres meteen inlezen

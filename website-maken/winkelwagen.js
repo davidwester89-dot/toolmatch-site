@@ -10,7 +10,7 @@ const PRIJS = {
   // Website + AI-pakketten (Dave 17-12): Website Compleet met AI erin, voordeliger dan los
   ai: {naam: "Website + AI", jaar: 790, maand: 79},
   aitel: {naam: "Website + AI + telefoon", jaar: 1490, maand: 149},
-  koppeling: {naam: "Koppelingen", opMaat: true, uitleg: "Met je agenda, boekhouding of CRM. Prijs op maat, we bellen je."}
+  koppeling: {naam: "Koppelingen", opMaat: true, uitleg: "Met je agenda, boekhouding of CRM. Je hoort de prijs vooraf."}
 };
 // Website Zelf en de losse extra's daarbij zijn sinds 28-12-2026 weg (Dave: "botst met de €49 per maand"). AI en telefoon zitten in de pakketten.
 const ADDONS = ["koppeling"];
@@ -50,7 +50,7 @@ doos.innerHTML = `<h3>Je bestelling</h3>
  <label><input type="radio" name="wg-pakket" value="ai"><span><b>Website + AI</b><small>Met een AI-assistent die vragen van bezoekers beantwoordt.</small></span><span class="pr" data-wg-pp="ai"></span></label>
  <label><input type="radio" name="wg-pakket" value="aitel"><span><b>Website + AI + telefoon</b><small>Ook met een telefoonassistent, 300 belminuten per maand.</small></span><span class="pr" data-wg-pp="aitel"></span></label>
 </div>
-<div class="wper" role="radiogroup" aria-label="Betaalwijze"><button type="button" data-wg-per="maand" role="radio">Per maand</button><button type="button" data-wg-per="jaar" role="radio">Per jaar, 3 maanden gratis</button></div>
+<div class="wper" role="radiogroup" aria-label="Betaalwijze"><button type="button" data-wg-per="maand" role="radio">Per maand</button><button type="button" data-wg-per="jaar" role="radio" style="flex-direction:column;line-height:1.25;padding-block:6px">Per jaar <span style="font-size:13px;font-weight:500">3 maanden gratis</span></button></div>
 <h4>Erbij als je wilt</h4>
 <div class="wa">${ADDONS.map(k => `<label><input type="checkbox" data-wg-add="${k}"><span><b>${PRIJS[k].naam}</b><small>${PRIJS[k].uitleg}</small></span><span class="pr" data-wg-pr="${k}"></span></label>`).join("")}</div>
 <div class="wtot" aria-live="polite"></div>

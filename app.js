@@ -280,7 +280,13 @@ if (form) form.addEventListener("submit", async e => {
     msg.textContent = form.dataset.dank || (/^Website/.test(data.pakket || "") ? (EN ? "Thank you! You'll hear from us within 1 working day." : "Dank je! Je hoort binnen 1 werkdag van ons.") : 0) || (EN ? "Thank you! You'll hear from us within 48 hours, with your demo." : "Dank je! Je hoort binnen 48 uur van ons, met je demo.");
   } catch (err) {
     msg.style.color = "#b3261e";
-    msg.textContent = EN ? "Sending failed. Please email us at info@toolmatch.nl, or try again later." : "Versturen lukte niet. Mail ons op info@toolmatch.nl of probeer het later nog eens.";
+    // 2-1: lukt versturen niet (storing), dan staat alles wat is ingevuld al in een mail aan ons
+    const regels = [[EN ? "Name" : "Naam", data.naam], [EN ? "Company" : "Bedrijf", data.bedrijf], [EN ? "Email" : "E-mail", data.email], [EN ? "Phone" : "Telefoon", data.telefoon], [EN ? "Industry" : "Branche", data.branche], [EN ? "Plan" : "Pakket", data.pakket]];
+    const a = document.createElement("a"); a.textContent = "info@toolmatch.nl"; a.style.color = "inherit";
+    a.href = "mailto:info@toolmatch.nl?subject=" + encodeURIComponent(EN ? "Request via toolmatch.nl" : "Aanvraag via toolmatch.nl") + "&body=" + encodeURIComponent(String(data.taak || "").replace(/^\[EN\] /, "") + "\n\n" + regels.filter(r => r[1]).map(r => r[0] + ": " + r[1]).join("\n"));
+    msg.textContent = EN ? "Sending isn’t working right now. Please email " : "Versturen lukt nu niet. Mail het naar ";
+    msg.append(a, EN ? ". Your request is ready to send." : ", je aanvraag staat al klaar.");
+    ktKlik("formulier-mislukt", "aitoolmatch.nl/formulier-mislukt", slug(data.pakket || "-"));
   }
 });
 
@@ -364,7 +370,7 @@ try {
   try {
     var p = location.pathname;
     if (/^\/(en\/)?(voorbeeld|betalen|betaald|start-2027|pilot|algemene-voorwaarden|terms|verwerkersovereenkomst|data-processing-agreement|demo|afmelden|correcties|koppelingen|klant|portaal|assistent\/app)/.test(p)) return;
-    if (document.querySelector(".s27-balk") || sessionStorage.getItem("s27-weg")) return;
+    if (document.querySelector(".s27-balk") || sessionStorage.getItem("s27-weg") || /[?&]bestel=1/.test(location.search)) return;
     var en = document.documentElement.lang === "en";
     var b = document.createElement("div");
     b.className = "s27-balk";

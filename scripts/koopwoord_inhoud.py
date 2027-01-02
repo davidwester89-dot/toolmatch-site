@@ -214,7 +214,7 @@ PAGINAS.append(dict(
 </tbody></table></div>
 <p>Prices excl. sales tax/VAT. EU customers pay in euros. Pay $490 for a year and your first year comes with 3 extra months free.</p>
 <h2>What is included</h2>
-<ul><li><strong>Copy.</strong> We write it from a short call or your current site. You review and approve.</li><li><strong>Your own photos and projects.</strong> Your work, your van, your team, not stock photos.</li><li><strong>Found on Google.</strong> Every page gets a title and description with your trade and service area, and we submit the site to Google.</li><li><strong>Mobile first.</strong> Fast on phones, with your number always one tap away.</li><li><strong>Contact and quote forms.</strong> Requests land straight in your inbox.</li><li><strong>Hosting, security and maintenance.</strong> Updates and backups are on us.</li></ul>
+<ul><li><strong>Copy.</strong> We write it from your current site and a few questions by email. You review and approve.</li><li><strong>Your own photos and projects.</strong> Your work, your van, your team, not stock photos.</li><li><strong>Found on Google.</strong> Every page gets a title and description with your trade and service area, and we submit the site to Google.</li><li><strong>Mobile first.</strong> Fast on phones, with your number always one tap away.</li><li><strong>Contact and quote forms.</strong> Requests land straight in your inbox.</li><li><strong>Hosting, security and maintenance.</strong> Updates and backups are on us.</li></ul>
 <h2>How it works</h2><ol class="stappen"><li><strong>Request.</strong> You sign up. You hear from us within 1 working day.</li><li><strong>Content.</strong> You send your logo, photos and what you do.</li><li><strong>Live.</strong> Within 5 working days your site is on your own domain.</li><li><strong>Updates.</strong> Want a change? Send an email and we make it.</li></ol>
 <h2>For trades, contractors and freelancers</h2>
 <p>Your customers search for your trade and their town, like <em>plumber in Denver</em> or <em>contractor near me</em>. A site that shows up makes it clear what you do, where you work and how fast someone can reach you. See also <a href="/en/ai-for-hvac-and-plumbing/">HVAC and plumbing</a> and <a href="/en/ai-for-contractors/">contractors</a>.</p>''',
@@ -766,7 +766,7 @@ _c.update(
  faq=[('What does contractor website design cost?', '$49 per month excl. tax including copy, hosting and maintenance, with no setup fee. Pay for a year and you get 3 months free: $490 for the first 15 months.'),
       ('Do you build websites for plumbers and HVAC companies?', 'Yes, and for general contractors, roofers, electricians, landscapers and other home service businesses.'),
       ('Will my site show up on Google?', 'Every page gets your trade and service area in its title and text, and we submit the site to Google. Rankings also depend on your competition, but you start with a solid base.'),
-      ('Do I have to write the copy?', 'No. We write it from a short call or your current site. You review and approve.')],
+      ('Do I have to write the copy?', 'No. We write it from your current site and a few questions by email. You review and approve.')],
  endkop='A website that brings in jobs', endtekst='$49 a month, cancel any month. Pay for a year and get 3 months free.')
 
 _q = _EN['/en/construction-estimate-template/']
